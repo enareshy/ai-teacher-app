@@ -404,5 +404,10 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Videos need the internet'), findsOneWidget);
     expect(find.text('Spoken lesson'), findsOneWidget);
+
+    // Close the app and let any short timers (lesson voice, retries) finish,
+    // so a slow test machine doesn't leave one pending.
+    await tester.pumpWidget(const SizedBox());
+    await tester.pump(const Duration(minutes: 3));
   });
 }
