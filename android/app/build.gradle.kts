@@ -29,6 +29,13 @@ android {
         versionName = flutter.versionName
     }
 
+    // Android's lint crashes on some plugins' code during release builds
+    // (a known lint bug); Flutter's own checks run before the build instead.
+    lint {
+        checkReleaseBuilds = false
+        abortOnError = false
+    }
+
     buildTypes {
         release {
             // TODO: Add your own signing config for the release build.
