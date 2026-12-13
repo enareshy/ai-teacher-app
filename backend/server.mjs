@@ -139,22 +139,46 @@ function imageLooksRight(b64, type) {
 
 // ---- chapter PDFs -------------------------------------------------------------
 const memPdf = new Map(); // url -> base64, small in-memory cache
+
+// NCERT's certificate comes from a Let's Encrypt root that many systems don't
+// trust yet, so HTTPS can fail. The same files are served over plain HTTP; we
+// only accept what starts like a PDF.
+/** @param {string} url */
+function ncertCandidates(url) {
+  const u = new URL(url);
+  if (u.protocol === "https:" && u.hostname === "ncert.nic.in") return [url, `http://${u.host}${u.pathname}`];
+  return [url];
+}
+
+/** Reads a chapter PDF from the cache, or from NCERT and keeps it. @param {string} url */
+async function chapterPdfBuffer(url) {
+  const file = path.join(CACHE_DIR, "pdf", path.basename(url));
+  try {
+    return await fs.readFile(file);
+  } catch {
+    /** @type {unknown} */
+    let last = null;
+    for (const u of ncertCandidates(url)) {
+      try {
+        const res = await fetch(u, { headers: { "User-Agent": "AITeacherServer/1.0" }, signal: AbortSignal.timeout(90_000) });
+        if (!res.ok) throw new Error(`NCERT returned ${res.status} for ${u}`);
+        const buf = Buffer.from(await res.arrayBuffer());
+        if (buf.subarray(0, 4).toString() !== "%PDF") throw new Error("NCERT did not return a PDF");
+        await fs.mkdir(path.dirname(file), { recursive: true });
+        await fs.writeFile(file, buf);
+        return buf;
+      } catch (e) {
+        last = e;
+      }
+    }
+    throw last instanceof Error ? last : new Error("Could not get the PDF from NCERT");
+  }
+}
+
 /** @param {string} url @returns {Promise<string>} */
 async function chapterPdfBase64(url) {
   if (memPdf.has(url)) return memPdf.get(url);
-  const file = path.join(CACHE_DIR, "pdf", path.basename(url));
-  let buf;
-  try {
-    buf = await fs.readFile(file);
-  } catch {
-    const res = await fetch(url, { headers: { "User-Agent": "AITeacherServer/1.0" } });
-    if (!res.ok) throw new Error(`NCERT returned ${res.status} for ${url}`);
-    buf = Buffer.from(await res.arrayBuffer());
-    if (buf.subarray(0, 4).toString() !== "%PDF") throw new Error("NCERT did not return a PDF");
-    await fs.mkdir(path.dirname(file), { recursive: true });
-    await fs.writeFile(file, buf);
-  }
-  const b64 = buf.toString("base64");
+  const b64 = (await chapterPdfBuffer(url)).toString("base64");
   if (memPdf.size > 60) memPdf.delete(memPdf.keys().next().value);
   memPdf.set(url, b64);
   return b64;
@@ -371,6 +395,20 @@ function sendError(res, err) {
 
 // ---- routes ---------------------------------------------------------------------
 app.get("/health", (_req, res) => res.json({ ok: true, mock: MOCK, model: MOCK ? null : MODEL }));
+
+// A chapter's book pages for the app, when the phone can't reach NCERT itself.
+// Only NCERT textbook file names are accepted, e.g. /api/book/gecu105.pdf.
+app.get("/api/book/:file", async (req, res) => {
+  const name = String(req.params.file || "");
+  if (!/^[a-z0-9]{4,12}\.pdf$/.test(name)) return res.status(400).json({ error: "Unknown book file" });
+  try {
+    const buf = await chapterPdfBuffer(`https://ncert.nic.in/textbook/pdf/${name}`);
+    res.set("Cache-Control", "public, max-age=604800").type("application/pdf").send(buf);
+  } catch (e) {
+    console.error("book", name, e);
+    res.status(502).json({ error: "NCERT could not be reached. Try again later." });
+  }
+});
 
 app.post("/api/ask", async (req, res) => {
   try {

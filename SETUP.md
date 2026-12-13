@@ -106,6 +106,7 @@ own, larger allowance).
 | `/api/check` | Marks a short written answer: correct, partly or not yet, with a tip. |
 | `/api/doubt` | Photo doubts: reads the photo, explains the question step by step, or finds the mistake in the student's working. Photos up to about 4 MB (JPG, PNG, WebP). |
 | `/api/lesson` | A guided class for a chapter (warm-up, 6 to 10 steps each with a check question and a simpler explanation, recap, homework). Made once per chapter and cached. The app asks for it only when the phone has no notes and questions to build a class from. |
+| `/api/book/<file>.pdf` | A chapter's NCERT PDF, fetched once and cached, for phones that can't reach NCERT directly. |
 | `/api/pack` | Offline downloads: one chapter's notes, practice questions and ready-made answers. |
 | `/api/sync` | Backs up a phone's progress and practice scores when it comes back online. |
 

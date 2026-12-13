@@ -1,6 +1,7 @@
 import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
+import 'package:webview_flutter/webview_flutter.dart';
 import 'package:youtube_player_iframe/youtube_player_iframe.dart';
 
 import '../models/catalogue.dart';
@@ -76,6 +77,25 @@ class _VideosTabState extends State<VideosTab> {
         ],
       );
     }
+    if (videos.isEmpty && !kIsWeb && WebViewPlatform.instance != null) {
+      // No hand-picked videos yet: show YouTube's own results for this chapter
+      // right here, so every chapter has videos to watch inside the app.
+      return Column(
+        children: [
+          ListTile(
+            dense: true,
+            leading: const Icon(Icons.video_library_outlined),
+            title: const Text('Videos from YouTube for this chapter'),
+            subtitle: const Text('Tap a video to watch it here.'),
+            trailing: TextButton(
+              onPressed: () => openClass(context, widget.chapterRef),
+              child: const Text('Start class'),
+            ),
+          ),
+          Expanded(child: _YoutubeResults(url: _searchUri)),
+        ],
+      );
+    }
     return ListView(
       padding: const EdgeInsets.all(16),
       children: [
@@ -143,6 +163,76 @@ class _VideosTabState extends State<VideosTab> {
         Text('Videos are made by other creators and play from YouTube.',
             style: t.textTheme.bodySmall, textAlign: TextAlign.center),
       ],
+    );
+  }
+}
+
+/// YouTube's search results for a chapter, shown inside the tab. Only YouTube
+/// (and Google's consent pages) can open, so adverts and outside links do nothing.
+class _YoutubeResults extends StatefulWidget {
+  const _YoutubeResults({required this.url});
+  final Uri url;
+
+  @override
+  State<_YoutubeResults> createState() => _YoutubeResultsState();
+}
+
+class _YoutubeResultsState extends State<_YoutubeResults> {
+  late final WebViewController _web;
+  bool _failed = false;
+  int _progress = 0;
+
+  static const _hosts = ['youtube.com', 'youtu.be', 'google.com', 'ytimg.com'];
+
+  bool _allowed(Uri u) =>
+      u.scheme == 'about' ||
+      (u.scheme == 'https' && _hosts.any((h) => u.host == h || u.host.endsWith('.$h')));
+
+  @override
+  void initState() {
+    super.initState();
+    _web = WebViewController()
+      ..setJavaScriptMode(JavaScriptMode.unrestricted)
+      ..setNavigationDelegate(NavigationDelegate(
+        onProgress: (p) => mounted ? setState(() => _progress = p) : null,
+        onPageStarted: (_) => mounted ? setState(() => _failed = false) : null,
+        onWebResourceError: (e) {
+          if ((e.isForMainFrame ?? true) && mounted) setState(() => _failed = true);
+        },
+        onNavigationRequest: (r) =>
+            _allowed(Uri.parse(r.url)) ? NavigationDecision.navigate : NavigationDecision.prevent,
+      ))
+      ..loadRequest(widget.url);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    if (_failed) {
+      return Center(
+        child: Column(mainAxisSize: MainAxisSize.min, children: [
+          const Icon(Icons.wifi_off, size: 48),
+          const SizedBox(height: 12),
+          const Text('YouTube could not load. Check the internet connection.'),
+          const SizedBox(height: 12),
+          OutlinedButton(onPressed: _web.reload, child: const Text('Try again')),
+        ]),
+      );
+    }
+    return PopScope(
+      canPop: false,
+      onPopInvokedWithResult: (didPop, _) async {
+        if (didPop) return;
+        final nav = Navigator.of(context);
+        if (await _web.canGoBack()) {
+          await _web.goBack();
+        } else {
+          nav.pop();
+        }
+      },
+      child: Stack(children: [
+        WebViewWidget(controller: _web),
+        if (_progress < 100) LinearProgressIndicator(value: _progress / 100),
+      ]),
     );
   }
 }

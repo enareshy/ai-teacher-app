@@ -1,0 +1,6 @@
+# NCERT chapters copied into the test APK so they open with no internet at all.
+# The build downloads each file from NCERT when it builds the APK; the PDFs are
+# not kept in the repository. One file name per line.
+gecu105.pdf
+jemh101.pdf
+jesc101.pdf

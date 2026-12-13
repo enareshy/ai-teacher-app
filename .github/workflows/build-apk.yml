@@ -26,6 +26,19 @@ jobs:
           channel: stable
           flutter-version: 3.50.3
           cache: true
+      - name: Add sample chapters that work with no internet
+        # NCERT serves these over HTTP too; its HTTPS certificate isn't trusted
+        # by this server yet. A chapter that fails is left out, not fatal.
+        run: |
+          grep -v '^#' assets/books/samples.txt | while read -r f; do
+            [ -z "$f" ] && continue
+            curl -sS --max-time 120 -A 'Mozilla/5.0 AITeacherBuild/1.0' -o "assets/books/$f" "http://ncert.nic.in/textbook/pdf/$f" || true
+            if head -c 4 "assets/books/$f" 2>/dev/null | grep -q '%PDF'; then
+              echo "added $f ($(stat -c %s "assets/books/$f") bytes)"
+            else
+              echo "::warning::could not add $f"; rm -f "assets/books/$f"
+            fi
+          done
       - run: flutter pub get
       - run: flutter analyze
       - run: flutter test
