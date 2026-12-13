@@ -1,0 +1,41 @@
+name: Check book and video sources
+
+# Run by hand from the Actions tab. Checks whether NCERT's PDFs and YouTube
+# can be reached from a server outside India, like the cloud emulator.
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Where this runner is
+        run: curl -s --max-time 10 https://ipinfo.io/json | grep -E '"(country|region|org)"' || true
+      - name: NCERT PDF with curl
+        run: |
+          for u in https://ncert.nic.in/textbook/pdf/gecu105.pdf https://www.ncert.nic.in/textbook/pdf/gecu105.pdf http://ncert.nic.in/textbook/pdf/gecu105.pdf; do
+            echo "== $u"
+            curl -sS -o /tmp/p.pdf -w 'status=%{http_code} size=%{size_download} type=%{content_type} redirect=%{redirect_url} time=%{time_total}\n' \
+              -A 'Mozilla/5.0 (Linux; Android) AITeacher/1.0' --max-time 60 "$u" || echo "curl failed: $?"
+            head -c 300 /tmp/p.pdf | strings | head -5 || true
+          done
+      - name: NCERT certificate chain
+        run: |
+          echo | openssl s_client -connect ncert.nic.in:443 -servername ncert.nic.in -showcerts 2>&1 \
+            | grep -E 's:|i:|Verify return code|depth' | head -20 || true
+      - name: NCERT with Python (no browser cert fetching)
+        run: |
+          python3 - <<'PY'
+          import ssl, urllib.request
+          try:
+              r = urllib.request.urlopen(urllib.request.Request('https://ncert.nic.in/textbook/pdf/gecu105.pdf', headers={'User-Agent': 'Mozilla/5.0'}), timeout=60)
+              print('python ok', r.status, len(r.read()))
+          except Exception as e:
+              print('python error:', repr(e))
+          PY
+      - name: YouTube
+        run: |
+          for id in leEAUU6MW_w MNzlome3Rbs; do
+            curl -sS -o /dev/null -w "oembed $id status=%{http_code}\n" --max-time 20 "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=$id&format=json" || true
+            curl -sS -o /dev/null -w "thumb $id status=%{http_code}\n" --max-time 20 "https://i.ytimg.com/vi/$id/mqdefault.jpg" || true
+          done
