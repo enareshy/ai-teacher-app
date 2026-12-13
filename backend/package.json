@@ -1,0 +1,21 @@
+{
+  "name": "ai-teacher-backend",
+  "version": "1.0.0",
+  "description": "AI Teacher backend: answers from the NCERT or OpenStax chapter",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "mock": "MOCK_MODE=1 node server.mjs",
+    "make-packs": "node --env-file-if-exists=.env make-packs.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "express": "^5.3.0",
+    "zod": "^4.6.7"
+  },
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  }
+}

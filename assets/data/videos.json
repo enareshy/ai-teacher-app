@@ -1,0 +1,116 @@
+{
+ "_how_to_add": "Key = chapter id from catalogue.json (class-bookcode-chapterNo). Value = list of {youtubeId, title, channel}.",
+ "videos": {
+  "8-hecu1-2": [
+   {
+    "youtubeId": "leEAUU6MW_w",
+    "title": "Class 8 Science Chapter 2 - The Invisible Living World: Beyond Our Naked Eye",
+    "channel": null
+   },
+   {
+    "youtubeId": "ZQUG6N9jvzw",
+    "title": "The Invisible Living World",
+    "channel": null
+   },
+   {
+    "youtubeId": "wbu8iYLqIRk",
+    "title": "2. The Invisible Living World: Beyond Our Naked Eye (Question Answer)",
+    "channel": null
+   }
+  ],
+  "8-hecu1-4": [
+   {
+    "youtubeId": "MNzlome3Rbs",
+    "title": "Class 8 Science Chapter 4 - Electricity: Magnetic and Heating Effects",
+    "channel": null
+   },
+   {
+    "youtubeId": "hOH7nmCvbak",
+    "title": "Grade 8 Science Curiosity Chapter 4 Electricity Magnetic and Heating Effects",
+    "channel": null
+   },
+   {
+    "youtubeId": "gjUx3ToNT9o",
+    "title": "4. Electricity: Magnetic and Heating Effects (Question Answer)",
+    "channel": null
+   }
+  ],
+  "8-hecu1-7": [
+   {
+    "youtubeId": "BYfc3XYHZY8",
+    "title": "Particulate Nature of Matter - Class 8 Science Curiosity Chapter 7",
+    "channel": null
+   },
+   {
+    "youtubeId": "Q_oPiKRDlU4",
+    "title": "Particulate Nature of Matter Class 8 || Animated Video || Curiosity Chapter 7",
+    "channel": null
+   },
+   {
+    "youtubeId": "WhPL1AHyLv8",
+    "title": "Full Marks NCERT Class 8 Science (Curiosity) Chapter 07 - Particulate Nature of Matter",
+    "channel": null
+   }
+  ],
+  "8-hecu1-10": [
+   {
+    "youtubeId": "iNsfl7_rerg",
+    "title": "Full Marks NCERT Class 8 Science (Curiosity) Chapter 10 - Light: Mirrors and Lenses",
+    "channel": null
+   },
+   {
+    "youtubeId": "5TuAtQY1MjE",
+    "title": "10. Light: Mirrors and Lenses - Question Answer",
+    "channel": null
+   }
+  ],
+  "10-jemh1-1": [
+   {
+    "youtubeId": "NvuiwEkGPkI",
+    "title": "Real Numbers in One-Shot | CBSE Class 10 Maths Chapter 1 NCERT",
+    "channel": "Vedantu- CBSE Topper"
+   },
+   {
+    "youtubeId": "B_bTyMPWMAQ",
+    "title": "Class 10 Maths NCERT Book chapter 1 [Real Numbers] one shot",
+    "channel": null
+   }
+  ],
+  "10-jemh1-4": [
+   {
+    "youtubeId": "fLiET5aVJ2w",
+    "title": "Quadratic Equations in One-Shot | CBSE Class 10 Maths NCERT Solutions",
+    "channel": "Vedantu- CBSE Topper"
+   },
+   {
+    "youtubeId": "zlv_7QgCOeY",
+    "title": "Quadratic Equations in One Shot (Full Chapter)",
+    "channel": null
+   }
+  ],
+  "10-jemh1-5": [
+   {
+    "youtubeId": "NHAfdzY6UJI",
+    "title": "Arithmetic Progression Class 10 in 1 Shot",
+    "channel": null
+   },
+   {
+    "youtubeId": "5cvri8eMR2c",
+    "title": "Arithmetic Progression Class 10 || One Shot - Live Session || NCERT Full Chapter 5",
+    "channel": null
+   }
+  ],
+  "10-jemh1-8": [
+   {
+    "youtubeId": "1qTZRJ1blAk",
+    "title": "Introduction to Trigonometry in One Shot",
+    "channel": null
+   },
+   {
+    "youtubeId": "MtYy2aCMaRg",
+    "title": "Introduction to Trigonometry Full Chapter - Class 10 || One Shot - Live Session || NCERT Chapter 8",
+    "channel": null
+   }
+  ]
+ }
+}

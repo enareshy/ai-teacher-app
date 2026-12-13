@@ -1,0 +1,794 @@
+{
+ "8-hecu1-2": [
+  {
+   "id": "8-hecu1-2.q1",
+   "q": "Which of these can multiply only inside the cells of another living thing?",
+   "options": [
+    "Bacteria",
+    "Viruses",
+    "Fungi",
+    "Algae"
+   ],
+   "answer": 1,
+   "hint": "Think of the one group that is not counted as fully living on its own.",
+   "explain": "Viruses have no working cell parts of their own, so they use a host cell to make copies of themselves.",
+   "topic": "Viruses"
+  },
+  {
+   "id": "8-hecu1-2.q2",
+   "q": "Which microorganism helps milk turn into curd?",
+   "options": [
+    "Yeast",
+    "Lactobacillus bacteria",
+    "Amoeba",
+    "Virus"
+   ],
+   "answer": 1,
+   "hint": "Its name sounds like the Latin word for milk.",
+   "explain": "Lactobacillus bacteria grow in warm milk and turn its sugar into acid, which sets it as curd.",
+   "topic": "Useful microbes"
+  },
+  {
+   "id": "8-hecu1-2.q3",
+   "q": "Why does bread dough rise when yeast is added?",
+   "options": [
+    "Yeast adds water",
+    "Yeast releases carbon dioxide gas",
+    "Yeast makes the flour heavier",
+    "Yeast kills bacteria"
+   ],
+   "answer": 1,
+   "hint": "Small bubbles inside the dough make it puff up.",
+   "explain": "Yeast feeds on sugar and gives off carbon dioxide, and the gas bubbles make the dough rise.",
+   "topic": "Useful microbes"
+  },
+  {
+   "id": "8-hecu1-2.q4",
+   "q": "What do we need to see most bacteria clearly?",
+   "options": [
+    "A magnifying glass",
+    "A microscope",
+    "Sunlight",
+    "A telescope"
+   ],
+   "answer": 1,
+   "hint": "The tool must make things look hundreds of times bigger.",
+   "explain": "Bacteria are far too small for the eye or a hand lens, so we use a microscope.",
+   "topic": "Seeing microbes"
+  },
+  {
+   "id": "8-hecu1-2.q5",
+   "q": "How do vaccines protect us from some diseases?",
+   "options": [
+    "They kill all microbes in the body",
+    "They train the body to fight a germ before it attacks",
+    "They act as food for good bacteria",
+    "They cool the body"
+   ],
+   "answer": 1,
+   "hint": "Think about preparing the body in advance.",
+   "explain": "A vaccine shows the body a harmless form of a germ, so the body learns to fight it quickly later.",
+   "topic": "Microbes and disease"
+  }
+ ],
+ "8-hecu1-4": [
+  {
+   "id": "8-hecu1-4.q1",
+   "q": "What happens to a wire when a current flows through it for some time?",
+   "options": [
+    "It gets cold",
+    "It gets warm",
+    "It becomes a magnet only when cold",
+    "Nothing changes"
+   ],
+   "answer": 1,
+   "hint": "Think of an electric iron or a heater.",
+   "explain": "Electric current flowing through a wire produces heat. This is the heating effect of current.",
+   "topic": "Heating effect"
+  },
+  {
+   "id": "8-hecu1-4.q2",
+   "q": "Which device uses the heating effect of electric current?",
+   "options": [
+    "Electric bell",
+    "Electric kettle",
+    "Compass",
+    "Electromagnet crane"
+   ],
+   "answer": 1,
+   "hint": "Which one is used to boil water?",
+   "explain": "A kettle has a coil that gets hot when current flows, and that heat boils the water.",
+   "topic": "Heating effect"
+  },
+  {
+   "id": "8-hecu1-4.q3",
+   "q": "A compass needle near a wire moves when the current is switched on. What does this show?",
+   "options": [
+    "Current makes heat",
+    "A current-carrying wire acts like a magnet",
+    "The wire is made of iron",
+    "The compass is broken"
+   ],
+   "answer": 1,
+   "hint": "A compass needle turns only near something magnetic.",
+   "explain": "A wire carrying current produces a magnetic effect around it, so the needle is deflected.",
+   "topic": "Magnetic effect"
+  },
+  {
+   "id": "8-hecu1-4.q4",
+   "q": "What is an electromagnet?",
+   "options": [
+    "A magnet made of plastic",
+    "A coil around an iron core that is magnetic while current flows",
+    "A permanent magnet",
+    "A battery"
+   ],
+   "answer": 1,
+   "hint": "Its magnetism can be switched on and off.",
+   "explain": "Winding wire around an iron piece and passing current makes it a magnet, which stops when the current stops.",
+   "topic": "Electromagnets"
+  },
+  {
+   "id": "8-hecu1-4.q5",
+   "q": "Why does a fuse wire melt when too much current flows?",
+   "options": [
+    "It is a good insulator",
+    "It is made to heat up and melt at a set current",
+    "It is magnetic",
+    "It has no resistance"
+   ],
+   "answer": 1,
+   "hint": "The fuse protects the circuit by breaking it.",
+   "explain": "A fuse wire gets hot quickly and melts when the current is too high, breaking the circuit and protecting it.",
+   "topic": "Safety"
+  }
+ ],
+ "8-hecu1-7": [
+  {
+   "id": "8-hecu1-7.q1",
+   "q": "Matter is made of very small pieces. What are they called?",
+   "options": [
+    "Cells",
+    "Particles",
+    "Waves",
+    "Rays"
+   ],
+   "answer": 1,
+   "hint": "This chapter's title gives a clue.",
+   "explain": "All matter is made of tiny particles that are too small to see.",
+   "topic": "Particles"
+  },
+  {
+   "id": "8-hecu1-7.q2",
+   "q": "In which state are particles packed most closely?",
+   "options": [
+    "Gas",
+    "Liquid",
+    "Solid",
+    "They are the same in all"
+   ],
+   "answer": 2,
+   "hint": "Which state keeps its own shape?",
+   "explain": "In a solid, particles are packed tightly and can only vibrate in place, so it keeps its shape.",
+   "topic": "States of matter"
+  },
+  {
+   "id": "8-hecu1-7.q3",
+   "q": "Why does the smell of incense spread across a room?",
+   "options": [
+    "Air stops moving",
+    "Gas particles move freely and mix with air",
+    "The smell is a solid",
+    "Light carries the smell"
+   ],
+   "answer": 1,
+   "hint": "Think about how far apart gas particles are and how fast they move.",
+   "explain": "Gas particles move quickly in all directions and spread through the air. This mixing is called diffusion.",
+   "topic": "Diffusion"
+  },
+  {
+   "id": "8-hecu1-7.q4",
+   "q": "What happens to the particles of water when it is heated?",
+   "options": [
+    "They stop moving",
+    "They move faster",
+    "They become smaller",
+    "They disappear"
+   ],
+   "answer": 1,
+   "hint": "Heat gives particles more energy.",
+   "explain": "Heating gives particles more energy, so they move faster and can move further apart.",
+   "topic": "Heat and particles"
+  },
+  {
+   "id": "8-hecu1-7.q5",
+   "q": "Sugar dissolves in water and the water level hardly rises. Why?",
+   "options": [
+    "Sugar disappears",
+    "Sugar particles fit into spaces between water particles",
+    "Water evaporates",
+    "Sugar is a gas"
+   ],
+   "answer": 1,
+   "hint": "There are gaps between particles of a liquid.",
+   "explain": "Water particles have spaces between them, and the sugar particles move into those spaces.",
+   "topic": "Spaces between particles"
+  }
+ ],
+ "8-hecu1-10": [
+  {
+   "id": "8-hecu1-10.q1",
+   "q": "What kind of image does a plane mirror form?",
+   "options": [
+    "Real and upside down",
+    "Virtual and upright, same size",
+    "Smaller and real",
+    "Larger and upside down"
+   ],
+   "answer": 1,
+   "hint": "Think of looking at yourself in a bathroom mirror.",
+   "explain": "A plane mirror forms an upright image of the same size that cannot be caught on a screen, so it is virtual.",
+   "topic": "Plane mirrors"
+  },
+  {
+   "id": "8-hecu1-10.q2",
+   "q": "Which mirror is used as a rear-view mirror in vehicles?",
+   "options": [
+    "Concave mirror",
+    "Convex mirror",
+    "Plane mirror",
+    "No mirror"
+   ],
+   "answer": 1,
+   "hint": "The driver needs to see a wide area behind.",
+   "explain": "A convex mirror gives a wider view of the road behind, though the images are smaller.",
+   "topic": "Curved mirrors"
+  },
+  {
+   "id": "8-hecu1-10.q3",
+   "q": "A lens that is thicker in the middle than at the edges is called",
+   "options": [
+    "a concave lens",
+    "a convex lens",
+    "a plane lens",
+    "a prism"
+   ],
+   "answer": 1,
+   "hint": "Think of a magnifying glass.",
+   "explain": "A convex lens bulges in the middle and brings light rays together.",
+   "topic": "Lenses"
+  },
+  {
+   "id": "8-hecu1-10.q4",
+   "q": "Which mirror can focus sunlight to a hot point?",
+   "options": [
+    "Convex mirror",
+    "Concave mirror",
+    "Plane mirror",
+    "Any mirror"
+   ],
+   "answer": 1,
+   "hint": "The mirror must bring rays together.",
+   "explain": "A concave mirror reflects parallel rays so they meet at a point, which can get very hot.",
+   "topic": "Curved mirrors"
+  },
+  {
+   "id": "8-hecu1-10.q5",
+   "q": "In a plane mirror, your raised right hand looks like",
+   "options": [
+    "your right hand",
+    "your left hand",
+    "both hands",
+    "no hand"
+   ],
+   "answer": 1,
+   "hint": "Mirrors swap one side for the other.",
+   "explain": "A plane mirror shows sides swapped, so your right hand appears as the left hand in the image.",
+   "topic": "Plane mirrors"
+  }
+ ],
+ "10-jemh1-1": [
+  {
+   "id": "10-jemh1-1.q1",
+   "q": "Which of these is an irrational number?",
+   "options": [
+    "0.5",
+    "√2",
+    "3/4",
+    "7"
+   ],
+   "answer": 1,
+   "hint": "An irrational number cannot be written as p/q.",
+   "explain": "√2 cannot be written as a fraction of two integers, so it is irrational.",
+   "topic": "Irrational numbers"
+  },
+  {
+   "id": "10-jemh1-1.q2",
+   "q": "What is the HCF of 12 and 18?",
+   "options": [
+    "3",
+    "6",
+    "9",
+    "36"
+   ],
+   "answer": 1,
+   "hint": "List the factors both numbers share.",
+   "explain": "Factors of 12 and 18 in common are 1, 2, 3 and 6, so the highest is 6.",
+   "topic": "HCF and LCM"
+  },
+  {
+   "id": "10-jemh1-1.q3",
+   "q": "For two numbers a and b, HCF × LCM equals",
+   "options": [
+    "a + b",
+    "a × b",
+    "a − b",
+    "a ÷ b"
+   ],
+   "answer": 1,
+   "hint": "Try it with 4 and 6: HCF 2, LCM 12.",
+   "explain": "For any two positive integers, HCF × LCM = a × b. For 4 and 6: 2 × 12 = 24 = 4 × 6.",
+   "topic": "HCF and LCM"
+  },
+  {
+   "id": "10-jemh1-1.q4",
+   "q": "What is 60 written as a product of primes?",
+   "options": [
+    "2 × 30",
+    "2² × 3 × 5",
+    "4 × 15",
+    "2 × 3 × 10"
+   ],
+   "answer": 1,
+   "hint": "Keep dividing by the smallest prime until only primes remain.",
+   "explain": "60 = 2 × 2 × 3 × 5 = 2² × 3 × 5, and each factor is a prime.",
+   "topic": "Prime factorisation"
+  },
+  {
+   "id": "10-jemh1-1.q5",
+   "q": "The Fundamental Theorem of Arithmetic says every composite number",
+   "options": [
+    "is even",
+    "can be written as a product of primes in one way, apart from order",
+    "is divisible by 10",
+    "has exactly two factors"
+   ],
+   "answer": 1,
+   "hint": "It is about breaking numbers into primes.",
+   "explain": "Each composite number has exactly one prime factorisation, if we ignore the order of the factors.",
+   "topic": "Prime factorisation"
+  }
+ ],
+ "10-jemh1-4": [
+  {
+   "id": "10-jemh1-4.q1",
+   "q": "Which of these is a quadratic equation?",
+   "options": [
+    "2x + 3 = 0",
+    "x² − 5x + 6 = 0",
+    "x³ = 8",
+    "1/x = 2"
+   ],
+   "answer": 1,
+   "hint": "Look for the highest power of x being 2.",
+   "explain": "A quadratic equation has the form ax² + bx + c = 0 with a not zero, like x² − 5x + 6 = 0.",
+   "topic": "Identifying quadratics"
+  },
+  {
+   "id": "10-jemh1-4.q2",
+   "q": "What are the roots of x² − 5x + 6 = 0?",
+   "options": [
+    "1 and 6",
+    "2 and 3",
+    "−2 and −3",
+    "5 and 6"
+   ],
+   "answer": 1,
+   "hint": "Find two numbers that multiply to 6 and add to 5.",
+   "explain": "x² − 5x + 6 = (x − 2)(x − 3), so x = 2 or x = 3.",
+   "topic": "Factorisation"
+  },
+  {
+   "id": "10-jemh1-4.q3",
+   "q": "The discriminant of ax² + bx + c = 0 is",
+   "options": [
+    "b² + 4ac",
+    "b² − 4ac",
+    "2a",
+    "−b/2a"
+   ],
+   "answer": 1,
+   "hint": "It is the part under the square root in the formula.",
+   "explain": "The discriminant is b² − 4ac. Its sign tells us what kind of roots the equation has.",
+   "topic": "Nature of roots"
+  },
+  {
+   "id": "10-jemh1-4.q4",
+   "q": "If b² − 4ac is less than 0, the equation has",
+   "options": [
+    "two equal real roots",
+    "two different real roots",
+    "no real roots",
+    "exactly one root of 0"
+   ],
+   "answer": 2,
+   "hint": "You cannot take the square root of a negative number among real numbers.",
+   "explain": "A negative discriminant means no real number satisfies the equation, so there are no real roots.",
+   "topic": "Nature of roots"
+  },
+  {
+   "id": "10-jemh1-4.q5",
+   "q": "Using the quadratic formula, x equals",
+   "options": [
+    "(−b ± √(b² − 4ac)) / 2a",
+    "(b ± √(b² + 4ac)) / 2a",
+    "−c / b",
+    "b / 2a"
+   ],
+   "answer": 0,
+   "hint": "It starts with minus b.",
+   "explain": "The roots of ax² + bx + c = 0 are x = (−b ± √(b² − 4ac)) / 2a.",
+   "topic": "Quadratic formula"
+  }
+ ],
+ "10-jemh1-5": [
+  {
+   "id": "10-jemh1-5.q1",
+   "q": "What is the common difference of 3, 7, 11, 15, …?",
+   "options": [
+    "3",
+    "4",
+    "7",
+    "11"
+   ],
+   "answer": 1,
+   "hint": "Subtract a term from the one after it.",
+   "explain": "7 − 3 = 4, and each later pair also differs by 4.",
+   "topic": "Common difference"
+  },
+  {
+   "id": "10-jemh1-5.q2",
+   "q": "The nth term of an AP is",
+   "options": [
+    "a + nd",
+    "a + (n − 1)d",
+    "a × d^n",
+    "n(a + d)"
+   ],
+   "answer": 1,
+   "hint": "The first term has no d added.",
+   "explain": "The nth term is aₙ = a + (n − 1)d, so the first term is a, the second a + d, and so on.",
+   "topic": "nth term"
+  },
+  {
+   "id": "10-jemh1-5.q3",
+   "q": "What is the 10th term of 2, 5, 8, …?",
+   "options": [
+    "27",
+    "29",
+    "30",
+    "32"
+   ],
+   "answer": 1,
+   "hint": "Use a = 2, d = 3 and n = 10.",
+   "explain": "a₁₀ = 2 + 9 × 3 = 29.",
+   "topic": "nth term"
+  },
+  {
+   "id": "10-jemh1-5.q4",
+   "q": "The sum of the first n terms of an AP is",
+   "options": [
+    "n/2 × [2a + (n − 1)d]",
+    "n × a × d",
+    "(a + d) × n²",
+    "n/2 × (a − d)"
+   ],
+   "answer": 0,
+   "hint": "It is half of n times the first plus last term.",
+   "explain": "Sₙ = n/2 × [2a + (n − 1)d], which is the same as n/2 × (first term + last term).",
+   "topic": "Sum of terms"
+  },
+  {
+   "id": "10-jemh1-5.q5",
+   "q": "What is the sum of the first 10 natural numbers?",
+   "options": [
+    "45",
+    "55",
+    "100",
+    "50"
+   ],
+   "answer": 1,
+   "hint": "Pair 1 with 10, 2 with 9, and so on.",
+   "explain": "There are 5 pairs each adding to 11, so the sum is 55.",
+   "topic": "Sum of terms"
+  }
+ ],
+ "10-jemh1-8": [
+  {
+   "id": "10-jemh1-8.q1",
+   "q": "In a right triangle, sin A is",
+   "options": [
+    "adjacent ÷ hypotenuse",
+    "opposite ÷ hypotenuse",
+    "opposite ÷ adjacent",
+    "hypotenuse ÷ opposite"
+   ],
+   "answer": 1,
+   "hint": "Remember the side facing the angle.",
+   "explain": "sin A = side opposite to A ÷ hypotenuse.",
+   "topic": "Trigonometric ratios"
+  },
+  {
+   "id": "10-jemh1-8.q2",
+   "q": "What is the value of tan 45°?",
+   "options": [
+    "0",
+    "1",
+    "√3",
+    "1/√3"
+   ],
+   "answer": 1,
+   "hint": "At 45° the two shorter sides are equal.",
+   "explain": "In a 45° right triangle the opposite and adjacent sides are equal, so tan 45° = 1.",
+   "topic": "Standard angles"
+  },
+  {
+   "id": "10-jemh1-8.q3",
+   "q": "sin² A + cos² A equals",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "tan A"
+   ],
+   "answer": 1,
+   "hint": "It comes from Pythagoras' theorem.",
+   "explain": "Dividing a² + b² = c² by c² gives sin² A + cos² A = 1.",
+   "topic": "Identities"
+  },
+  {
+   "id": "10-jemh1-8.q4",
+   "q": "What is sin 30°?",
+   "options": [
+    "1/2",
+    "√3/2",
+    "1",
+    "0"
+   ],
+   "answer": 0,
+   "hint": "It is the smallest non-zero value in the standard table.",
+   "explain": "sin 30° = 1/2: the side opposite 30° is half the hypotenuse.",
+   "topic": "Standard angles"
+  },
+  {
+   "id": "10-jemh1-8.q5",
+   "q": "tan A can also be written as",
+   "options": [
+    "cos A ÷ sin A",
+    "sin A ÷ cos A",
+    "1 ÷ sin A",
+    "sin A × cos A"
+   ],
+   "answer": 1,
+   "hint": "Divide opposite/hypotenuse by adjacent/hypotenuse.",
+   "explain": "tan A = sin A ÷ cos A, because the hypotenuse cancels out.",
+   "topic": "Trigonometric ratios"
+  }
+ ],
+ "us-phys-2": [
+  {
+   "id": "us-phys-2.q1",
+   "q": "You walk 3 m east and then 3 m back west. What is your displacement?",
+   "options": [
+    "6 m east",
+    "3 m west",
+    "0 m",
+    "6 m west"
+   ],
+   "answer": 2,
+   "hint": "Displacement only cares where you end up compared with where you started.",
+   "explain": "You finish where you began, so the change in position is zero even though you walked 6 m.",
+   "topic": "Distance and displacement"
+  },
+  {
+   "id": "us-phys-2.q2",
+   "q": "Which of these is a vector?",
+   "options": [
+    "Distance",
+    "Speed",
+    "Displacement",
+    "Time"
+   ],
+   "answer": 2,
+   "hint": "A vector has both a size and a direction.",
+   "explain": "Displacement says how far and in which direction, so it is a vector. Distance, speed and time have size only.",
+   "topic": "Scalars and vectors"
+  },
+  {
+   "id": "us-phys-2.q3",
+   "q": "A car travels 100 km in 2 hours. What is its average speed?",
+   "options": [
+    "200 km/h",
+    "50 km/h",
+    "98 km/h",
+    "102 km/h"
+   ],
+   "answer": 1,
+   "hint": "Average speed is distance divided by time.",
+   "explain": "100 km ÷ 2 h = 50 km/h.",
+   "topic": "Speed and velocity"
+  },
+  {
+   "id": "us-phys-2.q4",
+   "q": "On a position against time graph, what does the slope of the line show?",
+   "options": [
+    "Acceleration",
+    "Distance",
+    "Velocity",
+    "Mass"
+   ],
+   "answer": 2,
+   "hint": "Slope is rise over run: change in position over change in time.",
+   "explain": "Change in position divided by change in time is velocity, so the slope of a position-time graph is the velocity.",
+   "topic": "Graphs of motion"
+  },
+  {
+   "id": "us-phys-2.q5",
+   "q": "A runner finishes one full lap of a 400 m track. Which statement is true?",
+   "options": [
+    "Distance 400 m, displacement 400 m",
+    "Distance 0 m, displacement 400 m",
+    "Distance 400 m, displacement 0 m",
+    "Both are 0 m"
+   ],
+   "answer": 2,
+   "hint": "Where does the runner finish compared with the start?",
+   "explain": "The runner covers 400 m of ground but ends at the starting line, so the displacement is zero.",
+   "topic": "Distance and displacement"
+  }
+ ],
+ "us-cbio-1": [
+  {
+   "id": "us-cbio-1.q1",
+   "q": "Which of these is a property shared by all living things?",
+   "options": [
+    "They can fly",
+    "They are made of one or more cells",
+    "They live in water",
+    "They are green"
+   ],
+   "answer": 1,
+   "hint": "Think of the smallest unit of life.",
+   "explain": "Every living thing, from bacteria to whales, is made of one or more cells.",
+   "topic": "Properties of life"
+  },
+  {
+   "id": "us-cbio-1.q2",
+   "q": "Keeping a steady internal state, like body temperature, is called",
+   "options": [
+    "Evolution",
+    "Homeostasis",
+    "Reproduction",
+    "Adaptation"
+   ],
+   "answer": 1,
+   "hint": "The word starts with a Greek root meaning 'same'.",
+   "explain": "Homeostasis is how living things keep conditions inside them steady even when the outside changes.",
+   "topic": "Properties of life"
+  },
+  {
+   "id": "us-cbio-1.q3",
+   "q": "What is a hypothesis?",
+   "options": [
+    "A proven law",
+    "A possible explanation that can be tested",
+    "A list of results",
+    "A kind of microscope"
+   ],
+   "answer": 1,
+   "hint": "It comes before the experiment.",
+   "explain": "A hypothesis is a suggested explanation that an experiment can support or reject.",
+   "topic": "Scientific method"
+  },
+  {
+   "id": "us-cbio-1.q4",
+   "q": "Put these levels in order from smallest to largest.",
+   "options": [
+    "Organ, cell, tissue",
+    "Cell, tissue, organ",
+    "Tissue, organ, cell",
+    "Organ, tissue, cell"
+   ],
+   "answer": 1,
+   "hint": "Start with the basic unit of life.",
+   "explain": "Cells group into tissues, and tissues work together as organs.",
+   "topic": "Levels of organization"
+  },
+  {
+   "id": "us-cbio-1.q5",
+   "q": "In an experiment, the group that does not get the treatment is the",
+   "options": [
+    "Variable group",
+    "Control group",
+    "Hypothesis group",
+    "Data group"
+   ],
+   "answer": 1,
+   "hint": "This group is used to compare against.",
+   "explain": "The control group is left unchanged so results from the treated group can be compared with it.",
+   "topic": "Scientific method"
+  }
+ ],
+ "us-prealg-1": [
+  {
+   "id": "us-prealg-1.q1",
+   "q": "In the number 5,382, what is the place value of the digit 3?",
+   "options": [
+    "Ones",
+    "Tens",
+    "Hundreds",
+    "Thousands"
+   ],
+   "answer": 2,
+   "hint": "Count places from the right: ones, tens, hundreds.",
+   "explain": "Reading from the right, 2 is ones, 8 is tens and 3 is hundreds, so the 3 stands for 300.",
+   "topic": "Place value"
+  },
+  {
+   "id": "us-prealg-1.q2",
+   "q": "Round 4,768 to the nearest hundred.",
+   "options": [
+    "4,700",
+    "4,800",
+    "5,000",
+    "4,770"
+   ],
+   "answer": 1,
+   "hint": "Look at the tens digit to decide.",
+   "explain": "The tens digit is 6, which is 5 or more, so 4,768 rounds up to 4,800.",
+   "topic": "Rounding"
+  },
+  {
+   "id": "us-prealg-1.q3",
+   "q": "What is 36 ÷ 4?",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "12"
+   ],
+   "answer": 1,
+   "hint": "Which number times 4 gives 36?",
+   "explain": "4 × 9 = 36, so 36 ÷ 4 = 9.",
+   "topic": "Division"
+  },
+  {
+   "id": "us-prealg-1.q4",
+   "q": "Which property says 7 + 5 = 5 + 7?",
+   "options": [
+    "Associative property",
+    "Commutative property",
+    "Distributive property",
+    "Identity property"
+   ],
+   "answer": 1,
+   "hint": "The order of the numbers is swapped.",
+   "explain": "The commutative property says you can add numbers in any order and get the same sum.",
+   "topic": "Properties of addition"
+  },
+  {
+   "id": "us-prealg-1.q5",
+   "q": "What is 23 × 4?",
+   "options": [
+    "82",
+    "92",
+    "96",
+    "27"
+   ],
+   "answer": 1,
+   "hint": "Work out 20 × 4 and 3 × 4, then add.",
+   "explain": "20 × 4 = 80 and 3 × 4 = 12, so 23 × 4 = 92.",
+   "topic": "Multiplication"
+  }
+ ]
+}

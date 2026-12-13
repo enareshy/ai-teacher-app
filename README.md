@@ -1,0 +1,98 @@
+# AI Teacher: free NCERT and US STEM learning app (Android, Flutter)
+
+Every NCERT textbook for Classes 1 to 12 (English medium, 2026-27 books), with an AI
+teacher that answers from the chapter itself, by chat and by voice, with an animated
+talking avatar, plus hand-picked YouTube videos played inside the app.
+
+Learning features: checked practice with hints (Practice tab), chapter progress that the
+teacher can see, a 5-minute **Revise today** set on Home that works offline, and
+**photo doubts** (photograph a question or your working and the teacher explains it).
+
+Two syllabuses: the student first picks **India (NCERT)** or **US STEM**, then the class or
+grade. US STEM uses 13 OpenStax open textbooks (Grades 7 to 12 maths, biology, chemistry,
+physics, statistics, calculus, astronomy and Python), read page by page inside the app with
+proper maths, pictures and worked answers. Grades 1 to 6, and middle-school science, are
+topic lists taught by the AI teacher, because no open textbook covers them that may be used
+here (see "Licences" below). Practice, progress, revision and photo doubts work the same in both.
+
+**Works offline.** Download a class or a subject (the size is shown first, and downloads
+can be managed and deleted). A downloaded chapter keeps its book pages or PDF, pictures,
+notes, practice questions and about 50 ready-made teacher answers. Offline, the teacher
+matches a typed or spoken question to the closest ready answer, voice uses the phone's own
+speech recognition and voice, the avatar reads the chapter notes aloud in place of videos,
+and a photographed question is read on the phone. Anything it can't answer is saved and
+sent when the phone is back online, together with progress and practice scores.
+
+**Parent consent.** After sign-in the app asks the student's age. For students under 18,
+progress stays on the phone until a parent agrees with a code sent to the parent's phone
+(demo code 123456 until SMS is set up). The parent can withdraw later, which deletes the
+server's copy. Class 10 Maths and Science already carry about 30 ready answers per chapter
+inside the app; the server's answer-set maker fills in other classes once the AI key is added.
+
+**Guided classes.** Every chapter has a Start class button. The avatar teacher runs the
+class the way a good classroom teacher does: a warm-up on the basics from the chapter before,
+short steps with the main line on a board, a quick question after each step (with a simpler
+explanation and one more try when it's missed), a pause for doubts in the middle and at the
+end, a recap of the key points, and homework that comes back in Revise today. Students earn
+stars for right answers and finished classes and keep a daily streak. A plan card on Home
+suggests the next class and a weak topic to practise, and the menu has a weekly report for
+parents. Classes work offline from the chapter's notes and practice questions; for other
+chapters the server makes one. These are general teaching methods; the comparison with
+Oda Class that led to them is in a separate shared doc.
+
+## What's in this folder
+
+| Path | What it is |
+|---|---|
+| `lib/` | The Flutter app (Dart). |
+| `lib/screens/` | Sign-in, class picker, subjects, books and chapters, chapter page, and an in-app web screen for video search. |
+| `lib/widgets/read_tab.dart` | Opens the chapter PDF from ncert.nic.in inside the app, and keeps a copy for offline reading. For US STEM it lists the chapter's OpenStax sections. |
+| `lib/openstax/` | US STEM book reader: reads OpenStax's source pages (CNXML), turns their maths (MathML) into rendered formulas, keeps pages for offline reading. |
+| `lib/screens/section_screen.dart` | One OpenStax section, with Previous and Next and the licence credit. |
+| `lib/widgets/notes_tab.dart` | One-minute summary, key ideas and a self-check quiz. |
+| `lib/widgets/videos_tab.dart` | Curated YouTube videos with YouTube's own player, plus "Find more videos", a YouTube search shown inside the app. |
+| `lib/widgets/teacher_tab.dart` | Ask the teacher: chat, voice input (speech to text), spoken answers (text to speech), and photo doubts (camera or gallery). |
+| `lib/widgets/practice_tab.dart` | Practice: tap-to-answer questions marked at once, with a hint first, and short written answers the teacher marks. Shows the chapter's progress and weak topics. |
+| `lib/widgets/quiz_runner.dart` | Runs a set of questions: hint after a wrong first try, then the answer and a short explanation. |
+| `lib/screens/revise_screen.dart` | Revise today: missed questions come back after 1, 3, 7 and 21 days. |
+| `lib/services/progress_service.dart` | Progress kept on the phone only: chapter status (not started, read, practised, mastered), answers, revision schedule, recent mistakes for the teacher. |
+| `lib/widgets/teacher_avatar.dart` | The animated teacher (drawn in code, mouth moves while she speaks). |
+| `lib/offline/` | Offline: download packs (`pack_service.dart`), ready-made answer matching (`answer_matcher.dart`, `offline_teacher.dart`), saved questions and progress sync (`sync_service.dart`), on-device photo reading (`ocr_mlkit.dart`), online/offline status. |
+| `lib/screens/consent_screens.dart` | Age question after sign-in, and the parent consent screen (parent's phone code, agree, withdraw and delete the backup). |
+| `lib/services/consent_service.dart` | Keeps the age answer and consent status; progress is backed up only for adults or after a parent agrees. |
+| `lib/screens/packs_screen.dart` | Download for offline: pick a class or subject, see the size, download, delete. |
+| `lib/screens/class_screen.dart` | Guided class: warm-up, short steps with a check after each, doubt pauses, recap, homework and stars. |
+| `lib/offline/lesson_plan.dart` | Builds a class from a chapter's notes and practice questions, or reads one from the server. |
+| `lib/widgets/class_cards.dart` | Start class card on the chapter page, and the plan-for-today card on Home. |
+| `lib/services/rewards_service.dart` | Stars, daily streak and finished classes, kept on the phone. Stars are only a score; nothing can be bought with them. |
+| `lib/screens/parent_report_screen.dart` | Weekly report for parents, made on the phone from the last 7 days. |
+| `lib/widgets/lesson_player.dart` | Spoken lesson: the avatar reads the chapter notes aloud, line by line (used offline in place of videos). |
+| `lib/widgets/offline_card.dart` | Home card for saved questions waiting to send and answers that came back. |
+| `assets/data/answers.json` | Ready-made answers written in our own words: a pilot of 812 for all 27 chapters of Class 10 Maths and Science, plus samples for 7 other chapters. Downloads add about 50 per chapter from the server once its answer-set maker has run. |
+| `lib/services/auth_service.dart` | Phone sign-in. Demo sign-in now, Firebase later (code sketch included). |
+| `lib/services/teacher_api.dart` | Calls the teacher server. Falls back to demo answers if the server is off. |
+| `assets/data/catalogue.json` | 12 classes, 161 books, 1,475 chapters, 1,293 chapter PDF links. |
+| `assets/data/videos.json` | Curated videos per chapter (easy to extend, see SETUP.md). |
+| `assets/data/us_catalogue.json` | US STEM: Grades 1 to 12, 362 chapters, 13 OpenStax books with their section lists and licences. |
+| `assets/stem/` | Three OpenStax chapters bundled so they open offline (Physics ch. 2, Concepts of Biology ch. 1, Prealgebra ch. 1). Other chapters load from OpenStax's public source on first open. |
+| `assets/data/notes.json` | Hand-written study notes for 11 chapters (8 NCERT, 3 US STEM). |
+| `assets/data/questions.json` | 55 practice questions (5 each for the same 11 chapters), written in our own words. Other chapters get questions from the teacher server. |
+| `tool/build_assets.py` | Rebuilds the asset files from the catalogue research files. |
+| `tool/build_us_catalogue.py` | Rebuilds the US STEM catalogue from OpenStax collection files. |
+| `.github/workflows/build-apk.yml` | Builds the APK on GitHub for free. |
+| `../backend/` | The small teacher server that holds the AI key. |
+
+Start with **SETUP.md**.
+
+## Licences (US STEM)
+
+- **OpenStax** books are free under Creative Commons. Physics and Introductory Statistics are
+  CC BY 4.0; the other 11 books are CC BY-NC-SA 4.0, which allows only **noncommercial** use and
+  asks that adaptations are shared under the same licence. The app shows the credit OpenStax
+  asks for (book title, "OpenStax", licence, openstax.org) on every chapter and page. If the app
+  ever charges money or shows ads, ask OpenStax for permission first. Notes and questions that
+  the AI teacher writes from an NC-SA book may count as adaptations under the same licence.
+- **CK-12** is not used. Its licence allows educational use only, bars aggregators and
+  for-profit offerings even when free, and bars making new content from it with automated
+  tools or AI. Using CK-12 needs written permission from CK-12 (legal@ck12.org).
+- Videos and NCERT books are unchanged from before.

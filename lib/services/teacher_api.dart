@@ -1,0 +1,374 @@
+import 'dart:async';
+import 'dart:convert';
+import 'dart:typed_data';
+
+import 'package:http/http.dart' as http;
+
+import '../config.dart';
+import '../models/catalogue.dart';
+import '../models/practice.dart';
+import '../offline/answer_matcher.dart';
+import '../offline/lesson_plan.dart';
+import 'auth_service.dart';
+
+class ChatTurn {
+  ChatTurn(this.fromStudent, this.text,
+      {this.demo = false, this.image, this.badge, this.suggestions = const []});
+  final bool fromStudent;
+  final String text;
+  final bool demo;
+
+  /// A photo the student sent with this turn, if any.
+  final Uint8List? image;
+
+  /// A small label under a teacher turn, like "Ready answer, offline".
+  final String? badge;
+
+  /// Questions the student can tap to ask next.
+  final List<String> suggestions;
+}
+
+/// A practice mistake passed to the teacher so answers can address it.
+class Mistake {
+  Mistake({required this.question, required this.given, required this.correct});
+  final String question;
+  final String given;
+  final String correct;
+
+  Map<String, String> toJson() => {'question': question, 'given': given, 'correct': correct};
+}
+
+class QuizResult {
+  QuizResult(this.questions, {this.demo = false, this.message});
+  final List<PracticeQuestion> questions;
+  final bool demo;
+  final String? message;
+}
+
+enum Verdict { correct, partly, notYet, unknown }
+
+class CheckResult {
+  CheckResult(this.verdict, this.feedback, {this.modelAnswer = '', this.demo = false});
+  final Verdict verdict;
+  final String feedback;
+  final String modelAnswer;
+  final bool demo;
+}
+
+class TeacherReply {
+  TeacherReply(this.text, {this.demo = false, this.offline = false, this.failed = false});
+  final String text;
+  final bool demo;
+
+  /// The teacher server could not be reached (no internet, or not running).
+  final bool offline;
+
+  /// The server answered with an error; [text] says what went wrong.
+  final bool failed;
+}
+
+/// The server's answer to a parent-consent step.
+class ConsentReply {
+  ConsentReply({required this.ok, this.message = '', this.demo = false, this.parent, this.at});
+  final bool ok;
+
+  /// What went wrong, in words the student or parent can read.
+  final String message;
+
+  /// The code was a demo code (no text message was sent).
+  final bool demo;
+
+  /// The parent's number with most digits hidden, as the server recorded it.
+  final String? parent;
+  final int? at;
+}
+
+/// Teacher content for one chapter in a download pack.
+class PackContent {
+  PackContent({this.notes, this.questions = const [], this.answers = const [], this.mock = false});
+  final StudyNotes? notes;
+  final List<PracticeQuestion> questions;
+  final List<ReadyAnswer> answers;
+  final bool mock;
+}
+
+/// Talks to the AI teacher backend. The backend holds the AI key and reads
+/// the chapter's own book (NCERT's PDF, or the OpenStax pages for US STEM),
+/// so answers come from the book.
+///
+/// When the backend can't be reached, a short demo answer is returned so the
+/// app can still be tried without a server.
+class TeacherApi {
+  TeacherApi(this.auth);
+  final AuthService auth;
+
+  Map<String, dynamic> _chapterJson(ChapterRef r) => {
+        'chapterId': r.chapter.id,
+        'classNo': r.classNo,
+        'subject': r.subject.name,
+        'book': r.book.title,
+        'chapterNo': r.chapter.no,
+        'chapterTitle': r.chapter.title,
+        'pdfUrl': r.chapter.pdf,
+        'curriculum': r.curriculum.key,
+        if (r.book.isOpenStax && r.chapter.sections.isNotEmpty)
+          'openstax': {
+            'repo': r.book.repo,
+            'license': r.book.license,
+            'modules': [for (final s in r.chapter.sections.take(12)) s.module],
+          },
+      };
+
+  Future<Map<String, String>> _headers() async {
+    final token = await auth.idToken();
+    return {
+      'Content-Type': 'application/json',
+      if (AppConfig.appToken.isNotEmpty) 'X-App-Token': AppConfig.appToken,
+      if (token != null) 'Authorization': 'Bearer $token',
+    };
+  }
+
+  Future<Map<String, dynamic>> _post(String path, Map<String, dynamic> body) async {
+    final res = await http
+        .post(Uri.parse('${AppConfig.backendUrl}$path'),
+            headers: await _headers(), body: jsonEncode(body))
+        .timeout(const Duration(seconds: 120));
+    final data = jsonDecode(utf8.decode(res.bodyBytes)) as Map<String, dynamic>;
+    if (res.statusCode != 200) {
+      throw TeacherApiException(
+          (data['error'] as String?) ?? 'The teacher server had a problem (${res.statusCode}).');
+    }
+    return data;
+  }
+
+  Future<TeacherReply> ask(ChapterRef r, String question, List<ChatTurn> history,
+      {List<Mistake> mistakes = const []}) async {
+    try {
+      final data = await _post('/api/ask', {
+        ..._chapterJson(r),
+        'question': question,
+        'history': _history(history),
+        if (mistakes.isNotEmpty) 'mistakes': [for (final m in mistakes.take(5)) m.toJson()],
+      });
+      return TeacherReply(data['answer'] as String, demo: data['mock'] == true);
+    } on TeacherApiException catch (e) {
+      return TeacherReply(e.message, demo: true, failed: true);
+    } catch (_) {
+      return TeacherReply(_demoAnswer(r, question), demo: true, offline: true);
+    }
+  }
+
+  List<Map<String, String>> _history(List<ChatTurn> history) => [
+        for (final t in history
+            .where((t) => !t.demo && t.image == null && t.badge == null)
+            .toList()
+            .reversed
+            .take(10)
+            .toList()
+            .reversed)
+          {'role': t.fromStudent ? 'user' : 'assistant', 'content': t.text}
+      ];
+
+  /// The teacher explains a photographed question or spots the mistake in
+  /// the student's working. [mediaType] is image/jpeg, image/png or image/webp.
+  Future<TeacherReply> doubt(ChapterRef r, Uint8List image, String mediaType, String note) async {
+    try {
+      final data = await _post('/api/doubt', {
+        ..._chapterJson(r),
+        'image': {'mediaType': mediaType, 'data': base64Encode(image)},
+        'question': note,
+      });
+      return TeacherReply(data['answer'] as String, demo: data['mock'] == true);
+    } on TeacherApiException catch (e) {
+      return TeacherReply(e.message, demo: true, failed: true);
+    } catch (_) {
+      return TeacherReply(
+          offline: true,
+          'This is a demo answer, because the teacher server is not connected yet. '
+          'Once it is, I will read your photo, explain the question step by step, '
+          'and if it shows your working, point out where it went wrong.',
+          demo: true);
+    }
+  }
+
+  /// New practice questions for a chapter, made by the teacher server.
+  Future<QuizResult> quiz(ChapterRef r) async {
+    try {
+      final data = await _post('/api/quiz', _chapterJson(r));
+      final qs = [
+        for (final q in (data['questions'] as List? ?? const []))
+          ?PracticeQuestion.tryParse(q as Map<String, dynamic>, r.chapter.id)
+      ];
+      return QuizResult(qs, demo: data['mock'] == true);
+    } on TeacherApiException catch (e) {
+      return QuizResult(const [], demo: true, message: e.message);
+    } catch (_) {
+      return QuizResult(const [],
+          demo: true,
+          message: 'New practice questions come from the teacher server, which is not connected yet.');
+    }
+  }
+
+  /// Marks a short written answer.
+  Future<CheckResult> check(ChapterRef r, String question, String answer) async {
+    try {
+      final data = await _post('/api/check', {
+        ..._chapterJson(r),
+        'question': question,
+        'answer': answer,
+      });
+      final v = switch (data['verdict']) {
+        'correct' => Verdict.correct,
+        'partly' => Verdict.partly,
+        'not_yet' => Verdict.notYet,
+        _ => Verdict.unknown,
+      };
+      return CheckResult(v, (data['feedback'] ?? '').toString(),
+          modelAnswer: (data['modelAnswer'] ?? '').toString(), demo: data['mock'] == true);
+    } on TeacherApiException catch (e) {
+      return CheckResult(Verdict.unknown, e.message, demo: true);
+    } catch (_) {
+      return CheckResult(
+          Verdict.unknown,
+          'Written answers are marked by the teacher server, which is not connected yet. '
+          'For now, compare your answer with the Notes tab.',
+          demo: true);
+    }
+  }
+
+  Future<StudyNotes> notes(ChapterRef r) async {
+    try {
+      final data = await _post('/api/notes', _chapterJson(r));
+      return StudyNotes.fromJson(data['notes'] as Map<String, dynamic>);
+    } catch (_) {
+      return StudyNotes(
+        summary:
+            'Demo notes: the teacher server is not connected yet, so these are placeholder notes for "${r.chapter.title}". Once the server is running, real notes are made from the chapter itself.',
+        ideas: [
+          'Read the chapter once, slowly, and mark new words.',
+          'Look at every picture and table: they often carry the main idea.',
+          'Try the questions at the end of the chapter.',
+        ],
+        quiz: ['What is the main idea of "${r.chapter.title}"?'],
+      );
+    }
+  }
+
+  /// A guided class for the chapter (warm-up, steps with checks, recap,
+  /// homework), made by the teacher server from the chapter itself.
+  /// Returns null when the server can't be reached or sends no usable class.
+  Future<LessonPlan?> lesson(ChapterRef r) async {
+    try {
+      final data = await _post('/api/lesson', _chapterJson(r));
+      if (data['mock'] == true) return null;
+      return LessonPlan.fromJson(data['lesson'] as Map<String, dynamic>, r);
+    } catch (_) {
+      return null;
+    }
+  }
+
+  /// The teacher content of one chapter for a download pack: study notes,
+  /// practice questions and about 50 ready-made answers to common questions.
+  /// Returns null when the server can't be reached or has no pack for it.
+  Future<PackContent?> pack(ChapterRef r) async {
+    try {
+      final data = await _post('/api/pack', _chapterJson(r));
+      final n = data['notes'];
+      return PackContent(
+        notes: n is Map<String, dynamic> ? StudyNotes.fromJson(n) : null,
+        questions: [
+          for (final q in (data['questions'] as List? ?? const []))
+            ?PracticeQuestion.tryParse(q as Map<String, dynamic>, r.chapter.id)
+        ],
+        answers: [for (final a in (data['answers'] as List? ?? const [])) ?ReadyAnswer.tryParse(a)],
+        mock: data['mock'] == true,
+      );
+    } catch (_) {
+      return null;
+    }
+  }
+
+  /// Sends a parent a one-time code by text message, to give or withdraw consent.
+  /// [purpose] is 'give' or 'withdraw'. [phoneE164] is like +919876543210.
+  Future<ConsentReply> consentStart(String deviceId, String phoneE164, String purpose) async {
+    try {
+      final data = await _post('/api/consent/start',
+          {'deviceId': deviceId, 'parentPhone': phoneE164, 'purpose': purpose});
+      return ConsentReply(ok: true, demo: data['demo'] == true);
+    } on TeacherApiException catch (e) {
+      return ConsentReply(ok: false, message: e.message);
+    } catch (_) {
+      if (!AppConfig.backendConfigured) return ConsentReply(ok: true, demo: true);
+      return ConsentReply(
+          ok: false, message: 'This needs the internet. Please connect and try again.');
+    }
+  }
+
+  /// Checks the parent's code. For 'give', the server records the consent; for
+  /// 'withdraw', it records the withdrawal and deletes this phone's backed-up data.
+  Future<ConsentReply> consentVerify(String deviceId, String phoneE164, String code,
+      String purpose, String noticeVersion) async {
+    try {
+      final data = await _post('/api/consent/verify', {
+        'deviceId': deviceId,
+        'parentPhone': phoneE164,
+        'code': code,
+        'purpose': purpose,
+        'noticeVersion': noticeVersion,
+      });
+      return ConsentReply(
+          ok: true,
+          demo: data['demo'] == true,
+          parent: data['parent'] as String?,
+          at: data['at'] as int?);
+    } on TeacherApiException catch (e) {
+      return ConsentReply(ok: false, message: e.message);
+    } catch (_) {
+      // Demo builds without a teacher server: the demo code works on the phone only.
+      if (!AppConfig.backendConfigured) {
+        if (code.trim() != AppConfig.demoOtp) {
+          return ConsentReply(
+              ok: false,
+              message: 'That code is not right. In demo mode the code is ${AppConfig.demoOtp}.');
+        }
+        return ConsentReply(
+            ok: true,
+            demo: true,
+            parent: maskPhone(phoneE164),
+            at: DateTime.now().millisecondsSinceEpoch);
+      }
+      return ConsentReply(
+          ok: false, message: 'This needs the internet. Please connect and try again.');
+    }
+  }
+
+  /// Backs up this phone's progress to the teacher server. Returns true when saved.
+  /// [adult] says the student told the app they are 18 or older; otherwise the
+  /// server keeps the backup only once a parent has given consent.
+  Future<bool> syncProgress(String deviceId, Map<String, dynamic> progress,
+      {bool adult = false}) async {
+    try {
+      final data = await _post(
+          '/api/sync', {'deviceId': deviceId, 'progress': progress, 'adult': adult});
+      return data['ok'] == true;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  String _demoAnswer(ChapterRef r, String q) =>
+      'This is a demo answer, because the teacher server is not connected yet. '
+      'Once it is, I will answer "$q" using the text of "${r.chapter.title}" from your '
+      '${r.levelLabel} ${r.subject.name} book, in simple words, with an example.';
+}
+
+class TeacherApiException implements Exception {
+  TeacherApiException(this.message);
+  final String message;
+}
+
+/// +919876543210 -> +91******3210
+String maskPhone(String e164) {
+  if (e164.length <= 7) return e164;
+  return '${e164.substring(0, 3)}${'*' * (e164.length - 7)}${e164.substring(e164.length - 4)}';
+}

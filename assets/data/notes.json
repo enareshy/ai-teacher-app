@@ -1,0 +1,151 @@
+{
+ "8-hecu1-2": {
+  "summary": "Most living things on Earth are too small to see with the naked eye. A microscope opens up this hidden world of microorganisms: bacteria, fungi, protozoa, algae and viruses.",
+  "ideas": [
+   "Microorganisms live almost everywhere: soil, water, air and inside our bodies.",
+   "Many are helpful: they make curd and bread rise, add nutrients to soil and help make medicines.",
+   "Some cause diseases in people, animals and plants, so hygiene and vaccines matter.",
+   "Viruses are different: they can multiply only inside the cells of another living thing."
+  ],
+  "quiz": [
+   "Name two ways microorganisms help us in the kitchen.",
+   "Why do we need a microscope to study bacteria?"
+  ]
+ },
+ "8-hecu1-4": {
+  "summary": "An electric current does more than light a bulb. It can make a wire behave like a magnet, and it can make a wire hot. This chapter looks at both effects and where we use them.",
+  "ideas": [
+   "A wire carrying current acts like a magnet; coiling it around iron makes an electromagnet.",
+   "An electromagnet can be switched on and off, which is why it is used in cranes, bells and speakers.",
+   "Current flowing through a wire with resistance produces heat, used in heaters, irons and kettles.",
+   "A fuse melts when too much current flows, protecting the circuit."
+  ],
+  "quiz": [
+   "How is an electromagnet different from a bar magnet?",
+   "Why does a fuse wire melt?"
+  ]
+ },
+ "8-hecu1-7": {
+  "summary": "All matter is made of tiny particles that we cannot see. How closely these particles are packed, and how strongly they attract each other, explains why solids, liquids and gases behave so differently.",
+  "ideas": [
+   "Particles of matter have spaces between them and are always moving.",
+   "In solids the particles are packed closely and only vibrate, so solids keep their shape.",
+   "In liquids the particles slide past each other, so liquids flow and take the shape of the container.",
+   "In gases the particles are far apart and move freely, so gases fill any space and can be compressed."
+  ],
+  "quiz": [
+   "Why can you smell perfume across a room?",
+   "Which state of matter is easiest to compress, and why?"
+  ]
+ },
+ "8-hecu1-10": {
+  "summary": "Mirrors and lenses change the path of light. Plane, concave and convex mirrors reflect light in different ways, and convex and concave lenses bend it, which lets us make images bigger, smaller or sharper.",
+  "ideas": [
+   "A plane mirror forms an image that is upright, the same size and laterally inverted.",
+   "A concave mirror can focus light; it is used in torches and by dentists.",
+   "A convex mirror shows a wider view, which is why it is used as a rear-view mirror.",
+   "A convex lens converges light and can act as a magnifying glass; a concave lens spreads light out."
+  ],
+  "quiz": [
+   "Why are convex mirrors used in vehicles?",
+   "What does lateral inversion mean?"
+  ]
+ },
+ "10-jemh1-1": {
+  "summary": "Real numbers include all rational and irrational numbers. This chapter uses the Fundamental Theorem of Arithmetic, that every composite number is a product of primes in exactly one way, to find HCF and LCM and to prove that numbers like the square root of 2 are irrational.",
+  "ideas": [
+   "Every composite number can be written as a product of primes, and this factorisation is unique apart from order.",
+   "HCF is the product of the smallest powers of common prime factors; LCM uses the greatest powers.",
+   "For two numbers a and b, HCF(a, b) × LCM(a, b) = a × b.",
+   "Proof by contradiction shows that the square root of 2, 3 or 5 cannot be written as p/q."
+  ],
+  "quiz": [
+   "Find the HCF and LCM of 96 and 404 by prime factorisation.",
+   "Prove that 3 + 2√5 is irrational."
+  ]
+ },
+ "10-jemh1-4": {
+  "summary": "A quadratic equation has the form ax² + bx + c = 0 with a not zero. You can solve it by factorising or by the quadratic formula, and the discriminant tells you what kind of roots to expect before you solve.",
+  "ideas": [
+   "Standard form: ax² + bx + c = 0, where a ≠ 0.",
+   "Factorisation: split the middle term so the equation becomes a product of two linear factors.",
+   "Quadratic formula: x = (−b ± √(b² − 4ac)) / 2a.",
+   "Discriminant D = b² − 4ac: D > 0 gives two different real roots, D = 0 two equal roots, D < 0 no real roots."
+  ],
+  "quiz": [
+   "Solve 2x² − 5x + 3 = 0 by factorisation.",
+   "For which value of k does kx² − 6x + 1 = 0 have equal roots?"
+  ]
+ },
+ "10-jemh1-5": {
+  "summary": "An arithmetic progression is a list of numbers where each term is the previous one plus a fixed number, called the common difference. Two formulas let you find any term and the sum of the first n terms.",
+  "ideas": [
+   "In an AP, d = a₂ − a₁ stays the same throughout.",
+   "The nth term is aₙ = a + (n − 1)d.",
+   "The sum of the first n terms is Sₙ = n/2 [2a + (n − 1)d], or n/2 (a + l) when the last term l is known.",
+   "APs model real situations such as savings that grow by a fixed amount each month."
+  ],
+  "quiz": [
+   "Find the 10th term of 2, 7, 12, ...",
+   "How many terms of 24, 21, 18, ... add up to 78?"
+  ]
+ },
+ "10-jemh1-8": {
+  "summary": "Trigonometry studies the relationship between the sides and angles of a right triangle. The six ratios, sin, cos, tan and their reciprocals, depend only on the angle, not on the size of the triangle.",
+  "ideas": [
+   "For an acute angle A in a right triangle: sin A = opposite/hypotenuse, cos A = adjacent/hypotenuse, tan A = opposite/adjacent.",
+   "cosec, sec and cot are the reciprocals of sin, cos and tan.",
+   "Learn the values for 0°, 30°, 45°, 60° and 90°; they appear in almost every problem.",
+   "The key identity is sin²A + cos²A = 1, with two others derived from it."
+  ],
+  "quiz": [
+   "If tan A = 4/3, find sin A and cos A.",
+   "Show that (1 − sin²A) sec²A = 1."
+  ]
+ },
+ "us-phys-2": {
+  "summary": "This chapter is about describing motion. Position is where something is, measured from a reference point. Distance is how much ground you cover, while displacement is how far and in which direction you end up from where you started. Speed tells how fast you go; velocity adds the direction. Graphs of position against time show motion at a glance: the slope of the line is the velocity.",
+  "ideas": [
+   "Distance is a scalar (size only); displacement is a vector (size and direction).",
+   "Average speed = total distance ÷ total time.",
+   "Average velocity = displacement ÷ time, so it can be zero after a round trip.",
+   "On a position-time graph, a steeper line means faster motion.",
+   "A flat line on a position-time graph means the object is not moving."
+  ],
+  "quiz": [
+   "Explain the difference between distance and displacement with an example from your day.",
+   "A bus goes 30 km north in 30 minutes. What is its average velocity in km/h?",
+   "Sketch a position-time graph for someone who walks, stops, then walks back home."
+  ]
+ },
+ "us-cbio-1": {
+  "summary": "Biology is the study of life. Living things share a set of properties: they are made of cells, respond to their surroundings, grow, reproduce, use energy and keep a steady inside state (homeostasis). Scientists learn about life using the scientific method: observing, asking a question, making a testable hypothesis, running an experiment with a control group and drawing conclusions. Life is organized in levels, from atoms and cells up to organisms, ecosystems and the whole biosphere.",
+  "ideas": [
+   "All living things are made of one or more cells.",
+   "Homeostasis keeps conditions inside an organism steady.",
+   "A hypothesis must be testable and can be supported or rejected.",
+   "A control group lets you compare results fairly.",
+   "Levels of life go from cell to tissue to organ to organ system to organism."
+  ],
+  "quiz": [
+   "List four properties that all living things share.",
+   "Why does an experiment need a control group?",
+   "Give an example of homeostasis in the human body."
+  ]
+ },
+ "us-prealg-1": {
+  "summary": "Whole numbers are 0, 1, 2, 3 and so on. Each digit in a number has a place value: ones, tens, hundreds, thousands and beyond. Rounding gives a simpler number close to the original, using the digit to the right of the rounding place. The chapter then practises adding, subtracting, multiplying and dividing whole numbers, and the properties that make these easier, such as the commutative and associative properties.",
+  "ideas": [
+   "Place value tells what each digit is worth, for example the 3 in 5,382 is 300.",
+   "To round, look at the digit to the right: 5 or more rounds up, less than 5 rounds down.",
+   "Addition and multiplication can be done in any order (commutative property).",
+   "Grouping does not change a sum or product (associative property).",
+   "Division undoes multiplication: 36 ÷ 4 = 9 because 4 × 9 = 36."
+  ],
+  "quiz": [
+   "Write 7,405 in words and give the place value of each digit.",
+   "Round 12,649 to the nearest thousand.",
+   "Show that (2 + 3) + 4 = 2 + (3 + 4)."
+  ]
+ }
+}

@@ -1,0 +1,8 @@
+The .cnxml files in this folder are pages from OpenStax open textbooks
+(Rice University), unchanged, taken from OpenStax's public source files on GitHub:
+
+  Physics (osbooks-physics), Chapter 2, licensed CC BY 4.0
+  Concepts of Biology (osbooks-biology-bundle), Chapter 1, licensed CC BY-NC-SA 4.0
+  Prealgebra 2e (osbooks-prealgebra-bundle), Chapter 1, licensed CC BY-NC-SA 4.0
+
+Access the books for free at https://openstax.org
