@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
+import '../config.dart';
 import '../models/catalogue.dart';
 import '../offline/net_status.dart';
 import '../services/progress_service.dart';
@@ -36,6 +37,11 @@ class _NotesTabState extends State<NotesTab> with AutomaticKeepAliveClientMixin 
     final cached = context.read<AppState>().cachedNotes(id);
     if (_notes == null && cached != null) {
       _notes = StudyNotes.fromJson(jsonDecode(cached) as Map<String, dynamic>);
+    }
+    // A test build with no teacher server: show the demo notes straight away
+    // instead of asking the student to wait for a server that isn't there.
+    if (_notes == null && !AppConfig.backendConfigured) {
+      _notes = TeacherApi.demoNotes(widget.chapterRef);
     }
   }
 
@@ -86,12 +92,15 @@ class _NotesTabState extends State<NotesTab> with AutomaticKeepAliveClientMixin 
         ),
       );
     }
+    final demo = n.summary.startsWith('Demo notes');
     return ListView(
       padding: const EdgeInsets.all(16),
       children: [
-        _Section(title: 'In one minute', child: Text(n.summary, style: t.textTheme.bodyLarge)),
         _Section(
-          title: 'Key ideas',
+            title: demo ? 'About these notes' : 'In one minute',
+            child: Text(n.summary, style: t.textTheme.bodyLarge)),
+        _Section(
+          title: demo ? 'How to study this chapter' : 'Key ideas',
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [

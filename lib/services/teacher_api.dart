@@ -128,7 +128,36 @@ class TeacherApi {
     };
   }
 
+  // When the server was last seen up or down, so a missing server costs one
+  // short check and not a long wait on every tap.
+  static DateTime? _upUntil;
+  static DateTime? _downAt;
+
+  /// Throws [NoServerException] at once when this build names no teacher
+  /// server, or quickly (within about 10 seconds) when the server can't be reached.
+  Future<void> _ensureServer() async {
+    if (!AppConfig.backendConfigured) throw const NoServerException();
+    final now = DateTime.now();
+    if (_upUntil != null && now.isBefore(_upUntil!)) return;
+    if (_downAt != null && now.difference(_downAt!) < const Duration(seconds: 30)) {
+      throw const NoServerException();
+    }
+    try {
+      final res = await http
+          .get(Uri.parse('${AppConfig.backendUrl}/health'))
+          .timeout(const Duration(seconds: 10));
+      if (res.statusCode == 200) {
+        _upUntil = now.add(const Duration(minutes: 2));
+        _downAt = null;
+        return;
+      }
+    } catch (_) {}
+    _downAt = now;
+    throw const NoServerException();
+  }
+
   Future<Map<String, dynamic>> _post(String path, Map<String, dynamic> body) async {
+    await _ensureServer();
     final res = await http
         .post(Uri.parse('${AppConfig.backendUrl}$path'),
             headers: await _headers(), body: jsonEncode(body))
@@ -241,18 +270,27 @@ class TeacherApi {
       final data = await _post('/api/notes', _chapterJson(r));
       return StudyNotes.fromJson(data['notes'] as Map<String, dynamic>);
     } catch (_) {
-      return StudyNotes(
-        summary:
-            'Demo notes: the teacher server is not connected yet, so these are placeholder notes for "${r.chapter.title}". Once the server is running, real notes are made from the chapter itself.',
-        ideas: [
-          'Read the chapter once, slowly, and mark new words.',
-          'Look at every picture and table: they often carry the main idea.',
-          'Try the questions at the end of the chapter.',
-        ],
-        quiz: ['What is the main idea of "${r.chapter.title}"?'],
-      );
+      return demoNotes(r);
     }
   }
+
+  /// Notes shown when there is no teacher server. They start with "Demo notes"
+  /// so they are never saved as real notes.
+  static StudyNotes demoNotes(ChapterRef r) => StudyNotes(
+        summary: 'Demo notes. Real notes for "${r.chapter.title}" are written by the AI teacher '
+            'from the chapter itself, once the teacher server is set up. This test app has no '
+            'server yet, so here is a simple way to study the chapter on your own.',
+        ideas: [
+          'Open Read and go through the chapter once, slowly. Note down every new word.',
+          'Look closely at each picture, table and box: they often carry the main idea.',
+          'After each section, close the book and say in your own words what it was about.',
+          'Try the questions at the end of the chapter, then check them in Practice.',
+        ],
+        quiz: [
+          'What is the main idea of "${r.chapter.title}"?',
+          'Which three new words did you learn, and what do they mean?',
+        ],
+      );
 
   /// A guided class for the chapter (warm-up, steps with checks, recap,
   /// homework), made by the teacher server from the chapter itself.
@@ -360,6 +398,11 @@ class TeacherApi {
       'This is a demo answer, because the teacher server is not connected yet. '
       'Once it is, I will answer "$q" using the text of "${r.chapter.title}" from your '
       '${r.levelLabel} ${r.subject.name} book, in simple words, with an example.';
+}
+
+/// No teacher server in this build, or it can't be reached right now.
+class NoServerException implements Exception {
+  const NoServerException();
 }
 
 class TeacherApiException implements Exception {
