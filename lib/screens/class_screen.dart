@@ -12,6 +12,7 @@ import '../services/rewards_service.dart';
 import '../services/teacher_api.dart';
 import '../widgets/teacher_avatar.dart';
 import 'chapter_screen.dart';
+import '../layout.dart';
 
 enum _Kind { talk, warmup, step, check, doubt, recap, done }
 
@@ -291,11 +292,11 @@ class _ClassScreenState extends State<ClassScreen> {
                 child: LinearProgressIndicator(value: (_at + 1) / _list.length),
               ),
       ),
-      body: _loading
+      body: Readable(child: _loading
           ? const Center(child: CircularProgressIndicator())
           : _plan == null
               ? _NotReady(chapterRef: widget.chapterRef)
-              : SafeArea(child: _body(t)),
+              : SafeArea(child: _body(t))),
     );
   }
 

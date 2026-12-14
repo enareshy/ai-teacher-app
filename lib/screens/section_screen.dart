@@ -4,6 +4,7 @@ import '../models/catalogue.dart';
 import '../openstax/cnxml.dart';
 import '../openstax/cnxml_view.dart';
 import '../openstax/openstax_loader.dart';
+import '../layout.dart';
 
 /// Reads one section of an OpenStax chapter inside the app.
 class SectionScreen extends StatefulWidget {
@@ -51,7 +52,7 @@ class _SectionScreenState extends State<SectionScreen> {
           ],
         ),
       ),
-      body: FutureBuilder<CnxmlPage>(
+      body: Readable(child: FutureBuilder<CnxmlPage>(
         future: _page,
         builder: (context, snap) {
           if (snap.connectionState != ConnectionState.done) {
@@ -118,7 +119,7 @@ class _SectionScreenState extends State<SectionScreen> {
             },
           );
         },
-      ),
+      )),
     );
   }
 }

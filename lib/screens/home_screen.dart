@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 import '../config.dart';
+import '../layout.dart';
 import '../models/catalogue.dart';
 import '../offline/pack_service.dart';
 import '../services/app_state.dart';
@@ -28,7 +29,7 @@ class HomeScreen extends StatelessWidget {
     final t = Theme.of(context);
     final recent = [
       for (final id in state.recent)
-        if (cat.chapterById(id) != null) cat.chapterById(id)!
+        if (cat.chapterById(id) != null) cat.chapterById(id)!,
     ];
     return Scaffold(
       appBar: AppBar(
@@ -37,25 +38,34 @@ class HomeScreen extends StatelessWidget {
           IconButton(
             tooltip: 'Download for offline',
             icon: const Icon(Icons.download_for_offline_outlined),
-            onPressed: () => Navigator.of(context)
-                .push(MaterialPageRoute<void>(builder: (_) => const PacksScreen())),
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => const PacksScreen()),
+            ),
           ),
           IconButton(
             tooltip: 'Search chapters',
             icon: const Icon(Icons.search),
             onPressed: () => showSearch(
-                context: context, delegate: ChapterSearch(cat, state.curriculum)),
+              context: context,
+              delegate: ChapterSearch(cat, state.curriculum),
+            ),
           ),
           PopupMenuButton<String>(
             onSelected: (v) async {
               if (v == 'out') await context.read<AuthService>().signOut();
               if (v == 'report' && context.mounted) {
                 await Navigator.of(context).push(
-                    MaterialPageRoute<void>(builder: (_) => const ParentReportScreen()));
+                  MaterialPageRoute<void>(
+                    builder: (_) => const ParentReportScreen(),
+                  ),
+                );
               }
               if (v == 'consent' && context.mounted) {
                 await Navigator.of(context).push(
-                    MaterialPageRoute<void>(builder: (_) => const ParentConsentScreen()));
+                  MaterialPageRoute<void>(
+                    builder: (_) => const ParentConsentScreen(),
+                  ),
+                );
               }
             },
             itemBuilder: (_) => [
@@ -63,94 +73,151 @@ class HomeScreen extends StatelessWidget {
                 enabled: false,
                 child: Text(context.read<AuthService>().phone ?? ''),
               ),
-              const PopupMenuItem(value: 'report', child: Text('Weekly report for parents')),
-              const PopupMenuItem(value: 'consent', child: Text('Parent consent')),
+              const PopupMenuItem(
+                value: 'report',
+                child: Text('Weekly report for parents'),
+              ),
+              const PopupMenuItem(
+                value: 'consent',
+                child: Text('Parent consent'),
+              ),
               const PopupMenuItem(value: 'out', child: Text('Sign out')),
             ],
           ),
         ],
       ),
-      body: ListView(
-        padding: const EdgeInsets.all(16),
-        children: [
-          Text(state.name.isEmpty ? 'Namaste!' : 'Namaste, ${state.name}!',
-              style: t.textTheme.headlineSmall),
-          const SizedBox(height: 12),
-          const OfflineCard(),
-          const MentorCard(),
-          const ReviseTodayCard(),
-          const SizedBox(height: 16),
-          Text('Which syllabus do you follow?', style: t.textTheme.bodyLarge),
-          const SizedBox(height: 8),
-          SegmentedButton<Curriculum>(
-            segments: const [
-              ButtonSegment(
+      body: LayoutBuilder(
+        builder: (context, box) {
+          // Tablets in landscape: your day on the left, classes on the right.
+          // Phones and tablets in portrait keep one column, in the usual order.
+          final wide = box.maxWidth >= Layout.expanded;
+          final colWidth = wide
+              ? box.maxWidth / 2
+              : box.maxWidth.clamp(0.0, Layout.readable);
+          final classColumns = ((colWidth - 32) / 110).floor().clamp(4, 6);
+          final top = <Widget>[
+            Text(
+              state.name.isEmpty ? 'Namaste!' : 'Namaste, ${state.name}!',
+              style: t.textTheme.headlineSmall,
+            ),
+            const SizedBox(height: 12),
+            const OfflineCard(),
+            const MentorCard(),
+            const ReviseTodayCard(),
+          ];
+          final choose = <Widget>[
+            const SizedBox(height: 16),
+            Text('Which syllabus do you follow?', style: t.textTheme.bodyLarge),
+            const SizedBox(height: 8),
+            SegmentedButton<Curriculum>(
+              segments: const [
+                ButtonSegment(
                   value: Curriculum.ncert,
                   label: Text('India (NCERT)'),
-                  icon: Icon(Icons.menu_book_outlined)),
-              ButtonSegment(
+                  icon: Icon(Icons.menu_book_outlined),
+                ),
+                ButtonSegment(
                   value: Curriculum.us,
                   label: Text('US STEM'),
-                  icon: Icon(Icons.science_outlined)),
-            ],
-            selected: {state.curriculum},
-            onSelectionChanged: (v) => state.setCurriculum(v.first),
-          ),
-          const SizedBox(height: 16),
-          Text(
+                  icon: Icon(Icons.science_outlined),
+                ),
+              ],
+              selected: {state.curriculum},
+              onSelectionChanged: (v) => state.setCurriculum(v.first),
+            ),
+            const SizedBox(height: 16),
+            Text(
               state.curriculum == Curriculum.us
                   ? 'Which grade are you in?'
                   : 'Which class are you in?',
-              style: t.textTheme.bodyLarge),
-          const SizedBox(height: 12),
-          GridView.count(
-            crossAxisCount: 4,
-            shrinkWrap: true,
-            physics: const NeverScrollableScrollPhysics(),
-            mainAxisSpacing: 10,
-            crossAxisSpacing: 10,
-            children: [
-              for (final c in cat.classesFor(state.curriculum))
-                _ClassTile(
-                  number: c.number,
-                  word: c.curriculum.levelWord,
-                  selected: state.classNo == c.number,
-                  onTap: () {
-                    state.setClass(c.number);
-                    Navigator.of(context).push(MaterialPageRoute<void>(
-                        builder: (_) => SubjectsScreen(classLevel: c)));
-                  },
-                ),
+              style: t.textTheme.bodyLarge,
+            ),
+            const SizedBox(height: 12),
+            GridView.count(
+              crossAxisCount: classColumns,
+              shrinkWrap: true,
+              physics: const NeverScrollableScrollPhysics(),
+              mainAxisSpacing: 10,
+              crossAxisSpacing: 10,
+              children: [
+                for (final c in cat.classesFor(state.curriculum))
+                  _ClassTile(
+                    number: c.number,
+                    word: c.curriculum.levelWord,
+                    selected: state.classNo == c.number,
+                    onTap: () {
+                      state.setClass(c.number);
+                      Navigator.of(context).push(
+                        MaterialPageRoute<void>(
+                          builder: (_) => SubjectsScreen(classLevel: c),
+                        ),
+                      );
+                    },
+                  ),
+              ],
+            ),
+          ];
+          final recentList = <Widget>[
+            if (recent.isNotEmpty) ...[
+              const SizedBox(height: 24),
+              Text('Continue learning', style: t.textTheme.titleMedium),
+              const SizedBox(height: 4),
+              for (final r in recent)
+                ChapterTile(chapterRef: r, showBook: true),
             ],
-          ),
-          if (recent.isNotEmpty) ...[
+          ];
+          final extras = <Widget>[
             const SizedBox(height: 24),
-            Text('Continue learning', style: t.textTheme.titleMedium),
-            const SizedBox(height: 4),
-            for (final r in recent) ChapterTile(chapterRef: r, showBook: true),
-          ],
-          const SizedBox(height: 24),
-          Card(
-            child: ListTile(
-              leading: Icon(Icons.record_voice_over_outlined, color: t.colorScheme.secondary),
-              title: const Text('Speak the teacher\'s answers aloud'),
-              trailing: Switch(
-                value: state.speakAnswers,
-                onChanged: (v) => state.setSpeakAnswers(v),
+            Card(
+              child: ListTile(
+                leading: Icon(
+                  Icons.record_voice_over_outlined,
+                  color: t.colorScheme.secondary,
+                ),
+                title: const Text('Speak the teacher\'s answers aloud'),
+                trailing: Switch(
+                  value: state.speakAnswers,
+                  onChanged: (v) => state.setSpeakAnswers(v),
+                ),
               ),
             ),
-          ),
-          const SizedBox(height: 8),
-          Text(
-            state.curriculum == Curriculum.us
-                ? 'US STEM books are OpenStax open textbooks (Rice University), shown under '
-                    'their Creative Commons licences. Grades 1 to 6 and some science topics are '
-                    'taught by the AI teacher, since no open textbook covers them yet.'
-                : 'Books are NCERT\'s own textbooks, opened from ncert.nic.in.',
-            style: t.textTheme.bodySmall,
-            textAlign: TextAlign.center,
-          ),
-        ],
+            const SizedBox(height: 8),
+            Text(
+              state.curriculum == Curriculum.us
+                  ? 'US STEM books are OpenStax open textbooks (Rice University), shown under '
+                        'their Creative Commons licences. Grades 1 to 6 and some science topics are '
+                        'taught by the AI teacher, since no open textbook covers them yet.'
+                  : 'Books are NCERT\'s own textbooks, opened from ncert.nic.in.',
+              style: t.textTheme.bodySmall,
+              textAlign: TextAlign.center,
+            ),
+          ];
+          if (!wide) {
+            return Readable(
+              child: ListView(
+                padding: const EdgeInsets.all(16),
+                children: [...top, ...choose, ...recentList, ...extras],
+              ),
+            );
+          }
+          return Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Expanded(
+                child: ListView(
+                  padding: const EdgeInsets.all(16),
+                  children: [...top, ...recentList],
+                ),
+              ),
+              Expanded(
+                child: ListView(
+                  padding: const EdgeInsets.all(16),
+                  children: [...choose, ...extras],
+                ),
+              ),
+            ],
+          );
+        },
       ),
     );
   }
@@ -168,22 +235,29 @@ class ReviseTodayCard extends StatelessWidget {
     final cs = Theme.of(context).colorScheme;
     final String subtitle;
     if (due > 0) {
-      subtitle = '$due question${due == 1 ? '' : 's'} to revise · about 5 minutes';
+      subtitle =
+          '$due question${due == 1 ? '' : 's'} to revise · about 5 minutes';
     } else if (later > 0) {
-      subtitle = 'All done for today. $later question${later == 1 ? '' : 's'} will come back on later days.';
+      subtitle =
+          'All done for today. $later question${later == 1 ? '' : 's'} will come back on later days.';
     } else {
       subtitle = 'Questions you miss in Practice come back here the next day.';
     }
     return Card(
       color: due > 0 ? cs.secondaryContainer : null,
       child: ListTile(
-        leading: Icon(Icons.replay_circle_filled_outlined, color: cs.secondary, size: 32),
+        leading: Icon(
+          Icons.replay_circle_filled_outlined,
+          color: cs.secondary,
+          size: 32,
+        ),
         title: const Text('Revise today'),
         subtitle: Text(subtitle),
         trailing: due > 0
             ? FilledButton(
-                onPressed: () => Navigator.of(context)
-                    .push(MaterialPageRoute<void>(builder: (_) => const ReviseScreen())),
+                onPressed: () => Navigator.of(context).push(
+                  MaterialPageRoute<void>(builder: (_) => const ReviseScreen()),
+                ),
                 child: const Text('Start'),
               )
             : null,
@@ -193,8 +267,12 @@ class ReviseTodayCard extends StatelessWidget {
 }
 
 class _ClassTile extends StatelessWidget {
-  const _ClassTile(
-      {required this.number, required this.word, required this.selected, required this.onTap});
+  const _ClassTile({
+    required this.number,
+    required this.word,
+    required this.selected,
+    required this.onTap,
+  });
   final int number;
   final String word;
   final bool selected;
@@ -212,13 +290,21 @@ class _ClassTile extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Text('$number',
-                style: TextStyle(
-                    fontSize: 24,
-                    fontWeight: FontWeight.w700,
-                    color: selected ? cs.onPrimary : cs.primary)),
-            Text(word,
-                style: TextStyle(fontSize: 12, color: selected ? cs.onPrimary : cs.onSurface)),
+            Text(
+              '$number',
+              style: TextStyle(
+                fontSize: 24,
+                fontWeight: FontWeight.w700,
+                color: selected ? cs.onPrimary : cs.primary,
+              ),
+            ),
+            Text(
+              word,
+              style: TextStyle(
+                fontSize: 12,
+                color: selected ? cs.onPrimary : cs.onSurface,
+              ),
+            ),
           ],
         ),
       ),
@@ -227,7 +313,11 @@ class _ClassTile extends StatelessWidget {
 }
 
 class ChapterTile extends StatelessWidget {
-  const ChapterTile({super.key, required this.chapterRef, this.showBook = false});
+  const ChapterTile({
+    super.key,
+    required this.chapterRef,
+    this.showBook = false,
+  });
   final ChapterRef chapterRef;
   final bool showBook;
 
@@ -238,7 +328,10 @@ class ChapterTile extends StatelessWidget {
       child: ListTile(
         leading: CircleAvatar(
           backgroundColor: kAccent.withValues(alpha: 0.18),
-          child: Text('${c.no}', style: const TextStyle(fontWeight: FontWeight.w700)),
+          child: Text(
+            '${c.no}',
+            style: const TextStyle(fontWeight: FontWeight.w700),
+          ),
         ),
         title: Text(c.title),
         subtitle: showBook ? Text(chapterRef.label) : null,
@@ -248,14 +341,23 @@ class ChapterTile extends StatelessWidget {
             if (context.watch<PackService>().chapterSaved(c.id))
               const Padding(
                 padding: EdgeInsets.only(right: 6),
-                child: Tooltip(message: 'Downloaded', child: Icon(Icons.download_done, size: 18)),
+                child: Tooltip(
+                  message: 'Downloaded',
+                  child: Icon(Icons.download_done, size: 18),
+                ),
               ),
-            ChapterStatusIcon(status: context.watch<ProgressService>().status(c.id), size: 20),
+            ChapterStatusIcon(
+              status: context.watch<ProgressService>().status(c.id),
+              size: 20,
+            ),
             const Icon(Icons.chevron_right),
           ],
         ),
         onTap: () => Navigator.of(context).push(
-            MaterialPageRoute<void>(builder: (_) => ChapterScreen(chapterRef: chapterRef))),
+          MaterialPageRoute<void>(
+            builder: (_) => ChapterScreen(chapterRef: chapterRef),
+          ),
+        ),
       ),
     );
   }
@@ -263,17 +365,20 @@ class ChapterTile extends StatelessWidget {
 
 class ChapterSearch extends SearchDelegate<void> {
   ChapterSearch(this.cat, this.curriculum)
-      : super(searchFieldLabel: 'Search chapters, e.g. photosynthesis');
+    : super(searchFieldLabel: 'Search chapters, e.g. photosynthesis');
   final Catalogue cat;
   final Curriculum curriculum;
 
   @override
-  List<Widget>? buildActions(BuildContext context) =>
-      [IconButton(icon: const Icon(Icons.clear), onPressed: () => query = '')];
+  List<Widget>? buildActions(BuildContext context) => [
+    IconButton(icon: const Icon(Icons.clear), onPressed: () => query = ''),
+  ];
 
   @override
-  Widget? buildLeading(BuildContext context) =>
-      IconButton(icon: const BackButtonIcon(), onPressed: () => close(context, null));
+  Widget? buildLeading(BuildContext context) => IconButton(
+    icon: const BackButtonIcon(),
+    onPressed: () => close(context, null),
+  );
 
   @override
   Widget buildResults(BuildContext context) => buildSuggestions(context);
@@ -283,11 +388,18 @@ class ChapterSearch extends SearchDelegate<void> {
     final results = cat.search(query, curriculum: curriculum);
     if (results.isEmpty) {
       return Center(
-          child: Text(query.length < 2 ? 'Type a chapter or book name' : 'No chapters found'));
+        child: Text(
+          query.length < 2
+              ? 'Type a chapter or book name'
+              : 'No chapters found',
+        ),
+      );
     }
     return ListView(
       padding: const EdgeInsets.all(12),
-      children: [for (final r in results) ChapterTile(chapterRef: r, showBook: true)],
+      children: [
+        for (final r in results) ChapterTile(chapterRef: r, showBook: true),
+      ],
     );
   }
 }

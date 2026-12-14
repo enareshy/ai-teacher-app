@@ -5,6 +5,7 @@ import '../models/practice.dart';
 import '../services/progress_service.dart';
 import '../services/rewards_service.dart';
 import '../widgets/quiz_runner.dart';
+import '../layout.dart';
 
 /// Revise today: a short daily set of questions the student missed before.
 /// Works without the internet: everything it needs is saved on the phone.
@@ -23,7 +24,7 @@ class _ReviseScreenState extends State<ReviseScreen> {
     final progress = context.read<ProgressService>();
     return Scaffold(
       appBar: AppBar(title: const Text('Revise today')),
-      body: _set.isEmpty
+      body: Readable(child: _set.isEmpty
           ? const Center(
               child: Padding(
                 padding: EdgeInsets.all(24),
@@ -40,7 +41,7 @@ class _ReviseScreenState extends State<ReviseScreen> {
               },
               onFinished: () => Navigator.of(context).pop(),
               finishedNote: 'The ones you missed will come back tomorrow. The ones you got right come back after a longer gap.',
-            ),
+            )),
     );
   }
 }

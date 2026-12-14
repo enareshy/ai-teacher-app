@@ -47,6 +47,7 @@ Oda Class that led to them is in a separate shared doc.
 | `lib/` | The Flutter app (Dart). |
 | `lib/screens/` | Sign-in, class picker, subjects, books and chapters, chapter page, and an in-app web screen for video search. |
 | `lib/widgets/read_tab.dart` | Opens the chapter PDF inside the app, and keeps a copy for offline reading. For US STEM it lists the chapter's OpenStax sections. |
+| `lib/layout.dart` | Phone and tablet sizes. Tablets get wider, centred columns; in landscape (1000 wide or more) the AI teacher sits beside the chapter and the home screen uses two columns. Phones are unchanged. |
 | `lib/services/pdf_loader.dart` | Gets a chapter PDF: the copy on the phone, a sample chapter inside the app (`assets/books/samples.txt`, downloaded when the APK is built), NCERT over HTTPS, then over HTTP (NCERT's certificate uses a Let's Encrypt root most phones don't trust yet), then the teacher server's `/api/book/<file>.pdf`. |
 | `lib/openstax/` | US STEM book reader: reads OpenStax's source pages (CNXML), turns their maths (MathML) into rendered formulas, keeps pages for offline reading. |
 | `lib/screens/section_screen.dart` | One OpenStax section, with Previous and Next and the licence credit. |

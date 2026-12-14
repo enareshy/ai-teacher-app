@@ -5,6 +5,7 @@ import 'package:provider/provider.dart';
 import '../config.dart';
 import '../services/consent_service.dart';
 import '../widgets/teacher_avatar.dart';
+import '../layout.dart';
 
 /// Asked once after sign-in: is the student under 18?
 class AgeCheckScreen extends StatelessWidget {
@@ -15,7 +16,7 @@ class AgeCheckScreen extends StatelessWidget {
     final t = Theme.of(context);
     final consent = context.read<ConsentService>();
     return Scaffold(
-      body: SafeArea(
+      body: Readable(maxWidth: 520, child: SafeArea(
         child: Center(
           child: SingleChildScrollView(
             padding: const EdgeInsets.all(24),
@@ -64,7 +65,7 @@ class AgeCheckScreen extends StatelessWidget {
             ),
           ),
         ),
-      ),
+      )),
     );
   }
 }
@@ -172,7 +173,7 @@ class _ParentConsentScreenState extends State<ParentConsentScreen> {
         title: const Text('Parent consent'),
         automaticallyImplyLeading: !widget.firstTime,
       ),
-      body: SingleChildScrollView(
+      body: Readable(child: SingleChildScrollView(
         padding: const EdgeInsets.all(20),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -317,7 +318,7 @@ class _ParentConsentScreenState extends State<ParentConsentScreen> {
             ],
           ],
         ),
-      ),
+      )),
     );
   }
 }

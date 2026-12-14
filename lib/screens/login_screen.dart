@@ -6,6 +6,7 @@ import '../config.dart';
 import '../services/app_state.dart';
 import '../services/auth_service.dart';
 import '../widgets/teacher_avatar.dart';
+import '../layout.dart';
 
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});
@@ -71,7 +72,7 @@ class _LoginScreenState extends State<LoginScreen> {
     final t = Theme.of(context);
     final codeSent = _verificationId != null;
     return Scaffold(
-      body: SafeArea(
+      body: Readable(maxWidth: 480, child: SafeArea(
         child: Center(
           child: SingleChildScrollView(
             padding: const EdgeInsets.all(24),
@@ -156,7 +157,7 @@ class _LoginScreenState extends State<LoginScreen> {
             ),
           ),
         ),
-      ),
+      )),
     );
   }
 }

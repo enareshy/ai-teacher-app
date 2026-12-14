@@ -7,6 +7,7 @@ import '../offline/pack_service.dart';
 import '../offline/sync_service.dart';
 import '../screens/chapter_screen.dart';
 import '../screens/packs_screen.dart';
+import '../layout.dart';
 
 /// Home card: says when the phone is offline, how many questions are waiting
 /// to be sent, and when the teacher's answers to them have come back.
@@ -100,7 +101,7 @@ class _SavedQuestionsScreenState extends State<SavedQuestionsScreen> {
     final all = <QueuedDoubt>{...sync.pending.reversed, ...sync.unseenAnswers, ..._fresh}.toList();
     return Scaffold(
       appBar: AppBar(title: const Text('Saved questions')),
-      body: all.isEmpty
+      body: Readable(child: all.isEmpty
           ? const Center(child: Text('No saved questions.'))
           : ListView(
               padding: const EdgeInsets.all(12),
@@ -137,7 +138,7 @@ class _SavedQuestionsScreenState extends State<SavedQuestionsScreen> {
                     ),
                   ),
               ],
-            ),
+            )),
     );
   }
 }

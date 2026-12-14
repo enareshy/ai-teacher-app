@@ -5,6 +5,7 @@ import '../models/catalogue.dart';
 import '../offline/net_status.dart';
 import '../offline/pack_service.dart';
 import '../services/app_state.dart';
+import '../layout.dart';
 
 String formatBytes(int b) {
   if (b < 1000) return '$b B';
@@ -43,7 +44,7 @@ class _PacksScreenState extends State<PacksScreen> {
     final plans = _classNo == null ? const <PackPlan>[] : packs.plansFor(_cur, _classNo!);
     return Scaffold(
       appBar: AppBar(title: const Text('Download for offline')),
-      body: ListView(
+      body: Readable(child: ListView(
         padding: const EdgeInsets.all(16),
         children: [
           Text(
@@ -98,7 +99,7 @@ class _PacksScreenState extends State<PacksScreen> {
           const SizedBox(height: 8),
           for (final p in plans) _PlanTile(plan: p),
         ],
-      ),
+      )),
     );
   }
 }

@@ -5,6 +5,7 @@ import '../models/catalogue.dart';
 import '../services/app_state.dart';
 import '../services/progress_service.dart';
 import '../services/rewards_service.dart';
+import '../layout.dart';
 
 /// A weekly report for parents, made on the phone from the last 7 days.
 /// Nothing is sent anywhere; a parent reads it on this screen.
@@ -47,7 +48,7 @@ class ParentReportScreen extends StatelessWidget {
 
     return Scaffold(
       appBar: AppBar(title: const Text('Weekly report for parents')),
-      body: ListView(
+      body: Readable(child: ListView(
         padding: const EdgeInsets.all(16),
         children: [
           Text(name.isEmpty ? 'The last 7 days' : '$name\'s last 7 days', style: t.textTheme.titleLarge),
@@ -101,7 +102,7 @@ class ParentReportScreen extends StatelessWidget {
           Text('This report is made on this phone from your child\'s own study. It is not sent anywhere.',
               style: t.textTheme.bodySmall, textAlign: TextAlign.center),
         ],
-      ),
+      )),
     );
   }
 }
