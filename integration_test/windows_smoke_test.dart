@@ -19,7 +19,16 @@ import 'package:provider/provider.dart';
 import 'package:provider/single_child_widget.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-void diag(String s) => stdout.writeln('DIAG $s');
+/// Prints a line and also keeps it in diag.txt in the checkout, so the build
+/// log can show it even when the test runner hides the app's output.
+void diag(String s) {
+  // ignore: avoid_print
+  print('DIAG $s');
+  final root = Platform.environment['GITHUB_WORKSPACE'];
+  if (root != null) {
+    File('$root/diag.txt').writeAsStringSync('DIAG $s\n', mode: FileMode.append, flush: true);
+  }
+}
 
 Future<void> step(String name, Future<Object?> Function() f) async {
   try {
@@ -81,7 +90,7 @@ void main() {
       providers: providers,
       child: MaterialApp(theme: buildTheme(Brightness.light), home: ChapterScreen(chapterRef: r)),
     ));
-    String seen() => tester.allWidgets.whereType<Text>().map((t) => t.data ?? '').where((s) => s.isNotEmpty).take(40).join(' | ');
+    String seen() => tester.allWidgets.whereType<Text>().map((t) => t.data ?? '').where((s) => s.isNotEmpty).take(60).join(' | ');
 
     // Read tab: wait up to 90 seconds for the pages.
     var ok = false;
@@ -104,6 +113,21 @@ void main() {
         await tester.pump();
       }
       diag('$tab TAB: ${seen()}');
+    }
+    // Ask a question that has a ready answer, and one that doesn't.
+    for (final q in ['What is a prime number?', 'Why is the sky blue?']) {
+      final box = find.byType(TextField);
+      if (box.evaluate().isEmpty) {
+        diag('ASK no question box');
+        break;
+      }
+      await tester.enterText(box.last, q);
+      await tester.testTextInput.receiveAction(TextInputAction.send);
+      for (var i = 0; i < 20; i++) {
+        await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 500)));
+        await tester.pump();
+      }
+      diag('ASK "$q": ${seen()}');
     }
     final err = tester.takeException();
     if (err != null) diag('EXCEPTION $err');

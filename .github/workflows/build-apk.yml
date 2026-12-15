@@ -135,7 +135,11 @@ jobs:
       - name: Try the app on this Windows machine
         # Opens a chapter in the real app and prints what works (lines start with DIAG).
         continue-on-error: true
-        run: flutter test integration_test/windows_smoke_test.dart -d windows --dart-define-from-file=config.json
+        run: flutter test integration_test/windows_smoke_test.dart -d windows --dart-define-from-file=config.json --reporter expanded
+      - name: Show what worked
+        if: always()
+        shell: bash
+        run: cat diag.txt 2>/dev/null || echo "no diag.txt"
       - name: Build Windows app
         run: flutter build windows --release --dart-define-from-file=config.json
       - name: Zip it
