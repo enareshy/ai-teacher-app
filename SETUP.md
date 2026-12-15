@@ -26,33 +26,49 @@ Pick one way.
 
 **Demo sign-in:** any 10-digit mobile number, code `123456`.
 
-The release build is signed with the debug key, which is fine for testing. Before the
-Play Store, create an upload key and change `applicationId` in
-`android/app/build.gradle.kts` (now `com.vidyaai.ncert_learn`) to your own.
+**Build settings** live in `config.json`, never in the code. Copy `config.example.json`
+to `config.json`, fill in what you have, and build with
+`flutter build apk --release --dart-define-from-file=config.json`. `config.json` is
+ignored by git. On GitHub, paste the same contents into a repository secret named
+`APP_CONFIG` and the workflow uses it.
+
+**Signing for the Play Store.** Without an upload key the build is signed with the
+debug key, which is fine for testing only. To make a signed Play bundle:
+1. Make a key once (keep the file and passwords safe; losing them locks you out of updates):
+   `keytool -genkey -v -keystore upload-keystore.jks -keyalg RSA -keysize 2048 -validity 10000 -alias upload`
+2. Local builds: put `upload-keystore.jks` in `android/` and create `android/key.properties`:
+   ```
+   storePassword=...
+   keyPassword=...
+   keyAlias=upload
+   storeFile=../upload-keystore.jks
+   ```
+   then `flutter build appbundle --release --dart-define-from-file=config.json`.
+3. GitHub builds: add secrets `UPLOAD_KEYSTORE_BASE64` (`base64 -w0 upload-keystore.jks`),
+   `UPLOAD_KEYSTORE_PASSWORD`, `UPLOAD_KEY_ALIAS` and `UPLOAD_KEY_PASSWORD`. Each run then
+   also uploads **ai-teacher-play-bundle** (the .aab for Play).
+4. Change `applicationId` in `android/app/build.gradle.kts` (now `com.vidyaai.ncert_learn`)
+   to your own before the first upload; it can't change later.
 
 ## 2. Real phone sign-in with Firebase
 
+The Firebase code is already in the app; it switches on when the settings are filled in.
 1. Create a project at console.firebase.google.com.
-2. Add an Android app with package name `com.vidyaai.ncert_learn` (or your own, see above).
-3. Add your signing key's SHA-1 and SHA-256 (`cd android && ./gradlew signingReport`).
-   Phone sign-in needs these.
+2. Add an Android app with package name `com.vidyaai.ncert_learn` (or your own), and a
+   Web app if you want the laptop version.
+3. Add your signing keys' SHA-1 and SHA-256 to the Android app (debug key and upload key;
+   `cd android && ./gradlew signingReport`, and Play's app-signing key from the Play
+   Console). Phone sign-in needs these.
 4. In **Authentication > Sign-in method**, turn on **Phone**. Add a test number
-   (for example +91 99999 99999 with code 123456) so you can test without SMS charges.
-5. Install the FlutterFire CLI and connect the app:
-   ```
-   dart pub global activate flutterfire_cli
-   flutterfire configure
-   flutter pub add firebase_core firebase_auth
-   ```
-   This creates `lib/firebase_options.dart` and `android/app/google-services.json`.
-6. In `lib/services/auth_service.dart`, uncomment `FirebaseAuthService` at the bottom
-   (and its imports).
-7. In `lib/main.dart`, add `await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);`
-   and replace `MockAuthService()` with `FirebaseAuthService()`.
-8. Remove the "Demo mode" card in `lib/screens/login_screen.dart`.
-9. On the server, check the sign-in token: in `backend/server.mjs` the access-control
-   block has a TODO showing where to verify the `Authorization: Bearer` token with
-   `firebase-admin`.
+   (for example +91 99999 99999 with code 123456) to test without SMS charges. For the
+   web version, add your web address under **Authorized domains**.
+5. Put the values from **Project settings** into `config.json`: `FIREBASE_API_KEY`,
+   `FIREBASE_APP_ID` (Android), `FIREBASE_WEB_APP_ID`, `FIREBASE_SENDER_ID`,
+   `FIREBASE_PROJECT_ID`. These are not secrets; Firebase expects them in the app.
+6. On the server set `FIREBASE_PROJECT_ID` to the same value. The server then refuses
+   any request without a valid sign-in token.
+
+Once set, the login screen sends real SMS codes and the "Demo mode" card disappears.
 
 ## 3. The teacher server and the AI key
 
@@ -150,18 +166,27 @@ offline use; offline, the avatar reads the chapter's notes aloud instead.
 
 ## 4. Videos
 
-Videos live in `assets/data/videos.json`, keyed by chapter id:
-```
-"10-jesc1-1": [
-  {"youtubeId": "abc123XYZ00", "title": "Chemical Reactions and Equations", "channel": "Channel name"}
-]
-```
+The Videos tab shows clean tiles (picture and title); a tap plays the video inside the
+app in YouTube's privacy-enhanced player. Only videos you picked are shown: there is no
+search box, and links inside the player (logo, title, end-screen suggestions) do
+nothing. YouTube may still show its own ads and its logo in the player; the app can't
+remove those.
+
+Where the list comes from, first match wins:
+1. `assets/data/videos.json` in the app (bundled, chapter id to list):
+   ```
+   "10-jesc1-1": [
+     {"youtubeId": "abc123XYZ00", "title": "Chemical Reactions and Equations", "channel": "Channel name"}
+   ]
+   ```
+2. The server's `CACHE_DIR/videos.json`, same format. Change it any time without a new app.
+3. If the server has `YOUTUBE_API_KEY`, it searches YouTube once per chapter for
+   embeddable, safe-search videos, keeps the top 5 for 30 days, and shares them with
+   every student. Set `TRUSTED_CHANNELS` (comma-separated channel ids) to only allow
+   channels you trust. Get the key free in Google Cloud Console (YouTube Data API v3).
+
 The chapter id is `class-bookcode-chapterNo`; find it in `assets/data/catalogue.json`.
-The `youtubeId` is the part after `v=` in a YouTube link. 8 chapters have videos today
-(Class 8 Science); every chapter also has a "Find more videos" button, which shows a YouTube search inside the app.
-Nothing in the app opens an outside browser: book pages, videos and video search all stay inside it.
-Prefer channels that allow embedding; a video whose owner blocks embedding shows an
-error in the player.
+Chapters with no videos show "Videos for this chapter are coming soon".
 
 ## 5. Updating the book list
 
@@ -189,13 +214,59 @@ Known gaps (also in the research files' notes):
 
 - `android:usesCleartextTraffic="true"` in `AndroidManifest.xml` lets the app talk to a
   test server over plain http. Remove it once the server has an https address.
-- Add a privacy policy (the app records voice only while the mic button is on, and
-  sends questions and photos the student chooses to your server).
+- Privacy policy and account deletion: the server serves `/privacy` and
+  `/delete-account` pages. Set `PRIVACY_CONTACT` to the email parents can write to, and
+  give Play the two addresses (`https://your-server/privacy`, `.../delete-account`).
+  Students can also delete everything from **Settings > Delete my account**.
+- Fill in Play's Data safety form from `DATA.md`.
 - Progress and practice answers are backed up to your server (`/api/sync`, under a
   random phone id, no name or number) only for students who say they are 18 or older, or
   after a parent has agreed (see **Parental consent** below). Build with
-  `--dart-define=BACKUP_PROGRESS=false` to keep progress on the phone for everyone.
+  `BACKUP_PROGRESS=false` in `config.json` to keep progress on the phone for everyone.
+- "Report this answer" saves reports to `CACHE_DIR/reports.jsonl` on the server; read it
+  to fix bad answers.
 - Replace the launcher icon (`flutter_launcher_icons` makes this easy).
+
+## 7. The laptop version
+
+The same app runs in a laptop browser with a wide layout, mouse and keyboard
+(Esc goes back from a video).
+- Build: `flutter build web --release --dart-define-from-file=config.json`, or download
+  **ai-teacher-web** from a GitHub Actions run.
+- Easiest hosting: copy `build/web` to the server and set `WEB_DIR` to that folder. The
+  teacher server then serves the app at its own address, so no extra setup is needed.
+- Or host `build/web` on any static host (Firebase Hosting, Netlify, Cloudflare Pages).
+  Then the server must allow that address to call it (add a CORS rule).
+- To try it on your own computer: `cd build/web && python3 -m http.server 8000`, then open
+  http://localhost:8000.
+- Known gap: NCERT book pages don't open in the web version because NCERT's site doesn't
+  allow other sites to load its PDFs. Notes, the teacher, videos and practice work.
+- A Windows app isn't worth building yet: the video player and photo-question reader
+  don't support Windows, and the web version covers laptops.
+
+## 8. Free and paid AI teachers
+
+**Free students** use your server and its key. Set `ANTHROPIC_MODEL=claude-haiku-5-5` for
+the lowest cost per question; ready-made answers (offline packs) cost nothing per
+student once made. The model is a setting, so you can change it any time.
+
+**Students with their own AI subscription** can link it in **Settings > Your AI accounts**.
+Two ways:
+1. **Connector (no key, uses their chat app's subscription).** The server offers an MCP
+   connector at `https://your-server/mcp` with the chapter list, notes, practice
+   questions, ready answers and a class plan. The student adds that address as a custom
+   connector in their chat app on the web:
+   - Claude: Settings > Connectors > Add custom connector.
+   - ChatGPT: Settings > Apps, turn on Developer mode, then create an app with the address.
+   - Gemini: Settings > Connected services, then add a custom server. Reported to be
+     limited to some countries and adults at first.
+   - Grok: grok.com/connectors, add a custom connector.
+   These menus change often; the app shows the current steps. The connector shares only
+   book content, nothing personal. Turn it off with `MCP_ENABLED=0`.
+2. **Own API key (inside this app).** The student pastes a key from Anthropic, OpenAI,
+   Google or xAI; it is kept in the phone's secure storage and goes only to that
+   company. Questions then go straight from the phone to that company, billed to the
+   student. Choose which companies to offer with `AI_PROVIDERS` in `config.json`.
 
 ## Parental consent (India's DPDP Act)
 

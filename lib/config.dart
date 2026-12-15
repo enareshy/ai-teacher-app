@@ -1,5 +1,6 @@
-/// App-wide settings. Values can be set at build time, for example:
-///   flutter build apk --dart-define=BACKEND_URL=https://teacher.example.com
+/// App-wide settings, set at build time and never written in the code:
+///   flutter build appbundle --dart-define-from-file=config.json
+/// Copy config.example.json to config.json (which git ignores) and fill it in.
 class AppConfig {
   /// Address of the AI teacher backend (see /backend in this repository).
   /// 10.0.2.2 is the Android emulator's address for the computer it runs on.
@@ -24,4 +25,28 @@ class AppConfig {
   static const backupProgress = bool.fromEnvironment('BACKUP_PROGRESS', defaultValue: true);
 
   static const appName = 'AI Teacher';
+
+  // ---- Firebase phone sign-in (SETUP.md, section 2) -------------------------
+  // Values from Firebase console, Project settings, Your apps. With these set,
+  // the app signs in with a real SMS code instead of the demo code.
+  static const firebaseApiKey = String.fromEnvironment('FIREBASE_API_KEY');
+  static const firebaseAppId = String.fromEnvironment('FIREBASE_APP_ID');
+  static const firebaseWebAppId = String.fromEnvironment('FIREBASE_WEB_APP_ID');
+  static const firebaseSenderId = String.fromEnvironment('FIREBASE_SENDER_ID');
+  static const firebaseProjectId = String.fromEnvironment('FIREBASE_PROJECT_ID');
+  static const firebaseConfigured =
+      firebaseApiKey != '' && firebaseAppId != '' && firebaseProjectId != '';
+
+  // ---- Students' own AI accounts ------------------------------------------
+  /// Which AI services a student can link, in order. Change without code with
+  /// --dart-define=AI_PROVIDERS=claude,chatgpt,gemini,grok
+  static const aiProviders =
+      String.fromEnvironment('AI_PROVIDERS', defaultValue: 'claude,chatgpt,gemini,grok');
+
+  /// The teacher's connector address for Claude, ChatGPT, Gemini and Grok apps.
+  static String get mcpUrl => '$backendUrl/mcp';
+
+  /// Public pages Google Play asks for.
+  static String get privacyUrl => '$backendUrl/privacy';
+  static String get deleteAccountUrl => '$backendUrl/delete-account';
 }

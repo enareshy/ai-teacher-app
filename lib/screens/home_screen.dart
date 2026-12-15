@@ -17,6 +17,7 @@ import 'consent_screens.dart';
 import 'packs_screen.dart';
 import 'parent_report_screen.dart';
 import 'revise_screen.dart';
+import 'settings_screen.dart';
 import 'subjects_screen.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -51,37 +52,36 @@ class HomeScreen extends StatelessWidget {
             ),
           ),
           PopupMenuButton<String>(
+            tooltip: 'Profile and settings',
+            icon: const ProfileAvatar(size: 32),
             onSelected: (v) async {
+              final page = switch (v) {
+                'profile' => const ProfileScreen(),
+                'settings' => const SettingsScreen(),
+                'ai' => const AiAccountsScreen(),
+                'report' => const ParentReportScreen(),
+                'consent' => const ParentConsentScreen(),
+                _ => null,
+              };
               if (v == 'out') await context.read<AuthService>().signOut();
-              if (v == 'report' && context.mounted) {
-                await Navigator.of(context).push(
-                  MaterialPageRoute<void>(
-                    builder: (_) => const ParentReportScreen(),
-                  ),
-                );
-              }
-              if (v == 'consent' && context.mounted) {
-                await Navigator.of(context).push(
-                  MaterialPageRoute<void>(
-                    builder: (_) => const ParentConsentScreen(),
-                  ),
-                );
+              if (page != null && context.mounted) {
+                await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => page));
               }
             },
             itemBuilder: (_) => [
               PopupMenuItem(
-                enabled: false,
-                child: Text(context.read<AuthService>().phone ?? ''),
+                value: 'profile',
+                child: ListTile(
+                  leading: const ProfileAvatar(size: 32),
+                  title: Text(state.name.isEmpty ? 'Profile' : state.name),
+                  subtitle: Text(context.read<AuthService>().phone ?? ''),
+                ),
               ),
-              const PopupMenuItem(
-                value: 'report',
-                child: Text('Weekly report for parents'),
-              ),
-              const PopupMenuItem(
-                value: 'consent',
-                child: Text('Parent consent'),
-              ),
-              const PopupMenuItem(value: 'out', child: Text('Sign out')),
+              const PopupMenuItem(value: 'settings', child: ListTile(leading: Icon(Icons.settings_outlined), title: Text('Settings'))),
+              const PopupMenuItem(value: 'ai', child: ListTile(leading: Icon(Icons.hub_outlined), title: Text('Your AI accounts'))),
+              const PopupMenuItem(value: 'report', child: ListTile(leading: Icon(Icons.insights_outlined), title: Text('Weekly report for parents'))),
+              const PopupMenuItem(value: 'consent', child: ListTile(leading: Icon(Icons.family_restroom_outlined), title: Text('Parent consent'))),
+              const PopupMenuItem(value: 'out', child: ListTile(leading: Icon(Icons.logout), title: Text('Sign out'))),
             ],
           ),
         ],

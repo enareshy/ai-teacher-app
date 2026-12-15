@@ -12,6 +12,9 @@ import express from "express";
 import Anthropic from "@anthropic-ai/sdk";
 import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
 import { z } from "zod";
+import { createRemoteJWKSet, jwtVerify } from "jose";
+import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
+import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/streamableHttp.js";
 
 const PORT = Number(process.env.PORT || 8080);
 const MODEL = process.env.ANTHROPIC_MODEL || "claude-opus-5-5";
@@ -50,9 +53,28 @@ app.use((req, res, next) =>
 );
 
 // ---- access control -------------------------------------------------------
-// TODO(Firebase): once phone sign-in uses Firebase, verify the
-// "Authorization: Bearer <idToken>" header here with firebase-admin
-// (admin.auth().verifyIdToken) and reject requests without a valid token.
+// With FIREBASE_PROJECT_ID set, every /api call needs the signed-in student's
+// Firebase ID token ("Authorization: Bearer <token>"), checked against Google's
+// public keys. Without it (demo builds), only the optional APP_TOKEN is checked.
+const FIREBASE_PROJECT = process.env.FIREBASE_PROJECT_ID || "";
+const googleKeys = createRemoteJWKSet(
+  new URL("https://www.googleapis.com/service_accounts/v1/jwk/securetoken@system.gserviceaccount.com"),
+);
+app.use("/api", async (req, res, next) => {
+  if (!FIREBASE_PROJECT) return next();
+  const token = (req.get("Authorization") || "").replace(/^Bearer\s+/i, "");
+  try {
+    const { payload } = await jwtVerify(token, googleKeys, {
+      issuer: `https://securetoken.google.com/${FIREBASE_PROJECT}`,
+      audience: FIREBASE_PROJECT,
+    });
+    if (!payload.sub) throw new Error("no user");
+    res.locals.uid = payload.sub;
+    next();
+  } catch {
+    res.status(401).json({ error: "Please sign in again." });
+  }
+});
 app.use("/api", (req, res, next) => {
   if (APP_TOKEN && req.get("X-App-Token") !== APP_TOKEN) {
     return res.status(401).json({ error: "This app version is not allowed to use the teacher." });
@@ -65,7 +87,7 @@ app.use("/api", (req, res, next) => {
 const hits = new Map();
 app.use("/api", (req, res, next) => {
   const now = Date.now();
-  const bulk = req.path === "/pack" || req.path === "/sync";
+  const bulk = req.path === "/pack" || req.path === "/sync" || req.path.startsWith("/videos/");
   const key = `${bulk ? "bulk" : "ask"}|${req.ip}`;
   const list = (hits.get(key) || []).filter((/** @type {number} */ t) => now - t < 10 * 60 * 1000);
   if (list.length >= (bulk ? 400 : 40)) {
@@ -90,6 +112,8 @@ const Chapter = z.object({
   chapterTitle: z.string().max(200),
   pdfUrl: z.string().regex(PDF_URL).nullable(),
   curriculum: z.enum(["ncert", "us"]).default("ncert"),
+  // The language the student chose in Settings for the teacher's answers.
+  language: z.enum(["en", "hi"]).optional(),
   // US STEM chapters from an OpenStax open textbook: the server reads these
   // pages from OpenStax's public GitHub source (and nowhere else).
   openstax: z
@@ -252,6 +276,18 @@ async function openstaxText(o) {
 
 /** @param {ChapterInfo} c @param {z.infer<typeof Mistakes>} [mistakes] */
 function teacherSystem(c, mistakes = []) {
+  return [teacherSystemBase(c, mistakes), languageLine(c)].filter(Boolean).join("\n\n");
+}
+
+/** @param {{ language?: "en" | "hi" }} c */
+function languageLine(c) {
+  return c.language === "hi"
+    ? "Answer in simple Hindi written in Devanagari. Keep science and maths terms in English in brackets the first time you use them."
+    : "";
+}
+
+/** @param {z.infer<typeof Chapter>} c @param {{question: string, given: string, correct: string}[]} mistakes */
+function teacherSystemBase(c, mistakes = []) {
   const memory = mistakes.length
     ? [
         "Recent practice answers this student got wrong in this chapter (newest first):",
@@ -360,16 +396,24 @@ async function chapterMessages(c, history, finalText) {
   return msgs;
 }
 
+// Models that take server-side fallbacks when they decline a request.
+const FALLBACK_MODELS = new Set(["claude-fable-5-2", "claude-fable-5-1", "claude-opus-5-5", "claude-opus-5", "claude-sonnet-5-5"]);
+
 function common() {
   return {
     model: MODEL,
     max_tokens: 16000,
     output_config: { effort: EFFORT },
     // If the main model declines, the API retries on a suitable fallback model.
-    betas: /** @type {import("@anthropic-ai/sdk").Anthropic.Beta.AnthropicBeta[]} */ ([
-      "server-side-fallback-2026-07-01",
-    ]),
-    fallbacks: /** @type {const} */ ("default"),
+    // Haiku and older models don't take this setting, so it is left off for them.
+    ...(FALLBACK_MODELS.has(MODEL)
+      ? {
+          betas: /** @type {import("@anthropic-ai/sdk").Anthropic.Beta.AnthropicBeta[]} */ ([
+            "server-side-fallback-2026-07-01",
+          ]),
+          fallbacks: /** @type {const} */ ("default"),
+        }
+      : {}),
   };
 }
 
@@ -407,6 +451,76 @@ app.get("/api/book/:file", async (req, res) => {
   } catch (e) {
     console.error("book", name, e);
     res.status(502).json({ error: "NCERT could not be reached. Try again later." });
+  }
+});
+
+// Picked YouTube videos for a chapter, shown as tiles in the app's Videos tab.
+// 1. Hand-picked lists in CACHE_DIR/videos.json win: { "8-hecu1-2": [{ youtubeId, title, channel }] }.
+// 2. Otherwise, when YOUTUBE_API_KEY is set, YouTube's search is asked once for
+//    embeddable, safe-search videos (from TRUSTED_CHANNELS only, if that is set)
+//    and the top 5 are kept for 30 days, as YouTube's API rules allow.
+// 3. Otherwise the list is empty and the app says videos are coming soon.
+const YT_KEY = process.env.YOUTUBE_API_KEY || "";
+const TRUSTED = (process.env.TRUSTED_CHANNELS || "").split(",").map((s) => s.trim()).filter(Boolean);
+const VideoItem = z.object({
+  youtubeId: z.string().regex(/^[A-Za-z0-9_-]{11}$/),
+  title: z.string().min(1).max(200),
+  channel: z.string().max(120).optional(),
+});
+const VIDEO_DAYS = 30;
+
+/** @param {string} chapterId @param {string} q @returns {Promise<z.infer<typeof VideoItem>[]>} */
+async function chapterVideos(chapterId, q) {
+  const picked = (await readCached(path.join(CACHE_DIR, "videos.json")))?.[chapterId];
+  if (Array.isArray(picked)) return picked.flatMap((v) => (VideoItem.safeParse(v).success ? [v] : []));
+  if (!YT_KEY || !q) return [];
+  const file = path.join(CACHE_DIR, "videos", `${chapterId}.json`);
+  const old = await readCached(file);
+  if (old && Date.now() - old.at < VIDEO_DAYS * 864e5) return old.videos;
+  const url = new URL("https://www.googleapis.com/youtube/v3/search");
+  for (const [k, v] of Object.entries({
+    part: "snippet", type: "video", videoEmbeddable: "true", safeSearch: "strict",
+    regionCode: "IN", relevanceLanguage: "en", maxResults: "15", q, key: YT_KEY,
+  })) url.searchParams.set(k, v);
+  const r = await fetch(url, { signal: AbortSignal.timeout(15000) });
+  if (!r.ok) throw new Error(`YouTube search returned ${r.status}`);
+  const data = /** @type {any} */ (await r.json());
+  const videos = (data.items || [])
+    .filter((/** @type {any} */ it) => !TRUSTED.length || TRUSTED.includes(it.snippet?.channelId))
+    .map((/** @type {any} */ it) => ({
+      youtubeId: it.id?.videoId,
+      title: decodeEntities(String(it.snippet?.title || "")),
+      channel: decodeEntities(String(it.snippet?.channelTitle || "")) || undefined,
+    }))
+    .filter((/** @type {any} */ v) => VideoItem.safeParse(v).success)
+    .slice(0, 5);
+  await fs.mkdir(path.dirname(file), { recursive: true });
+  await fs.writeFile(file, JSON.stringify({ at: Date.now(), videos }));
+  return videos;
+}
+
+/** @param {string} s */
+function decodeEntities(s) {
+  return s.replace(/&(#\d+|#x[0-9a-f]+|[a-z]+);/gi, (m, e) => {
+    if (e[0] === "#") {
+      const n = e[1] === "x" || e[1] === "X" ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10);
+      return Number.isFinite(n) ? String.fromCodePoint(n) : m;
+    }
+    return ENTITIES[/** @type {keyof typeof ENTITIES} */ (e.toLowerCase())] ?? m;
+  });
+}
+
+app.get("/api/videos/:chapterId", async (req, res) => {
+  const chapterId = String(req.params.chapterId || "");
+  if (!/^[a-z0-9]{1,8}-[a-z0-9]{2,12}-\d{1,3}$/.test(chapterId)) {
+    return res.status(400).json({ error: "Unknown chapter" });
+  }
+  const q = String(req.query.q || "").replace(/\s+/g, " ").trim().slice(0, 120);
+  try {
+    res.json({ videos: await chapterVideos(chapterId, q) });
+  } catch (e) {
+    console.error("videos", chapterId, e);
+    res.json({ videos: [] });
   }
 });
 
@@ -478,12 +592,27 @@ async function cachedOrMake(file, make) {
 /** Where a chapter's notes, quiz, ready answers or class plan are cached.
  * @param {z.infer<typeof Chapter>} c @param {"notes" | "quiz" | "answers" | "lesson"} kind */
 function cacheFile(c, kind) {
+  noteChapter(c);
   const tag = kind === "notes" ? "" : `${kind}|`; // notes keep their original key
   const key = crypto
     .createHash("sha1")
     .update(`${MODEL}|${tag}${c.chapterId}|${c.pdfUrl}|${c.openstax?.modules.join(",") ?? ""}`)
     .digest("hex");
   return path.join(CACHE_DIR, kind, `${key}.json`);
+}
+
+// Every chapter the server has made content for, so the AI connector can find
+// a chapter's notes, quiz and ready answers by its id.
+const noted = new Set();
+/** @param {z.infer<typeof Chapter>} c */
+function noteChapter(c) {
+  if (noted.has(c.chapterId) || !/^[a-z0-9-]{3,40}$/.test(c.chapterId)) return;
+  noted.add(c.chapterId);
+  const { language: _l, ...chapter } = /** @type {any} */ (c);
+  const file = path.join(CACHE_DIR, "chapters", `${c.chapterId}.json`);
+  fs.mkdir(path.dirname(file), { recursive: true })
+    .then(() => fs.writeFile(file, JSON.stringify(chapter)))
+    .catch((e) => console.error("chapter index", e));
 }
 
 /** @param {z.infer<typeof Chapter>} c */
@@ -962,6 +1091,204 @@ app.post("/api/sync", async (req, res) => {
     sendError(res, err);
   }
 });
+
+// ---- reports, deleting data, privacy pages ------------------------------------
+// A student or parent can flag a wrong or unsuitable teacher answer. Reports are
+// kept for a teacher to review; they hold the chapter, question and answer only.
+const ReportBody = z.object({
+  chapterId: z.string().max(80),
+  question: z.string().max(2000),
+  answer: z.string().max(8000),
+  reason: z.enum(["wrong", "unclear", "unsafe", "other"]),
+  note: z.string().max(500).optional(),
+});
+app.post("/api/report", async (req, res) => {
+  try {
+    const b = ReportBody.parse(req.body);
+    await fs.mkdir(CACHE_DIR, { recursive: true });
+    await fs.appendFile(path.join(CACHE_DIR, "reports.jsonl"), JSON.stringify({ ...b, at: Date.now(), model: MODEL }) + "\n");
+    res.json({ ok: true });
+  } catch (err) {
+    sendError(res, err);
+  }
+});
+
+// Deletes everything the server keeps for this phone: the progress backup and
+// the parent-consent record. Content made for chapters is shared and holds no
+// personal data, so it stays.
+app.post("/api/delete-my-data", async (req, res) => {
+  try {
+    const { deviceId } = z.object({ deviceId: DeviceId }).parse(req.body);
+    await Promise.all([progressFile(deviceId), consentFile(deviceId)].map((f) => fs.rm(f, { force: true })));
+    res.json({ ok: true });
+  } catch (err) {
+    sendError(res, err);
+  }
+});
+
+// What the server keeps for this phone, for the "Download my data" button.
+app.post("/api/my-data", async (req, res) => {
+  try {
+    const { deviceId } = z.object({ deviceId: DeviceId }).parse(req.body);
+    const [progress, consent] = await Promise.all([readCached(progressFile(deviceId)), readCached(consentFile(deviceId))]);
+    res.json({ progress, consent });
+  } catch (err) {
+    sendError(res, err);
+  }
+});
+
+const PAGE = (/** @type {string} */ title, /** @type {string} */ body) => `<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title}</title>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;color:#222}h1{font-size:1.6rem}h2{font-size:1.15rem;margin-top:1.6rem}</style>
+</head><body><h1>${title}</h1>${body}</body></html>`;
+const CONTACT = process.env.PRIVACY_CONTACT || "the contact address shown on the app's Play Store page";
+
+app.get("/privacy", (_req, res) =>
+  res.type("html").send(
+    PAGE(
+      "AI Teacher privacy policy",
+      `<p>AI Teacher helps students learn from their NCERT and US STEM school books. This page says what the app keeps and why.</p>
+<h2>What the app keeps on the phone</h2><p>Your name if you type one, your class and syllabus, reading progress, practice scores, downloaded chapters and your chosen settings. You can remove all of it in Settings, Delete my account.</p>
+<h2>What the teacher server keeps</h2><p>Your mobile number is used only to sign you in. When a parent has agreed (or you are 18 or older), a backup of progress and practice scores is kept so it is not lost. The parent's mobile number is kept with the consent record. Questions you ask are sent to the AI to answer and are not stored with your name. Answers you report as wrong are kept, without your name, so a teacher can check them.</p>
+<h2>Children</h2><p>Students under 18 need a parent's consent, given with a code sent to the parent's phone, before any progress is backed up. The app shows no adverts of its own and does no tracking or profiling for adverts. Videos play from YouTube in privacy-enhanced mode; the video owner may show YouTube's own adverts.</p>
+<h2>Your own AI account</h2><p>If you link your own Claude, ChatGPT, Gemini or Grok key, it stays on your device and is sent only to that company to answer your questions.</p>
+<h2>Your rights</h2><p>You can download what is kept and delete it at any time from Settings in the app, or at <a href="/delete-account">the delete account page</a>. A parent can withdraw consent in the app. Questions: ${CONTACT}.</p>`,
+    ),
+  ),
+);
+
+app.get("/delete-account", (_req, res) =>
+  res.type("html").send(
+    PAGE(
+      "Delete your AI Teacher account",
+      `<p>In the app, open Settings and choose <b>Delete my account</b>. This removes your progress backup and the parent-consent record from the teacher server and clears everything on the phone. It happens straight away.</p>
+<p>If you no longer have the app, write to ${CONTACT} from the parent's or student's registered mobile number details, and we will delete the data within 30 days.</p>
+<p>Chapter notes and practice questions made by the teacher are shared by all students and hold no personal data, so they are not deleted.</p>`,
+    ),
+  ),
+);
+
+// ---- AI connector (MCP) for students who use their own Claude, ChatGPT, Gemini or Grok
+// A remote MCP server at /mcp. It gives the student's own AI app the chapters'
+// ready-made study content (notes, practice questions, ready answers, class plans),
+// so their own plan pays for the AI. It shares no personal data, so it needs no
+// sign-in. Turn it off with MCP_ENABLED=0.
+const MCP_ON = process.env.MCP_ENABLED !== "0";
+const ChapterIdArg = z.string().regex(/^[a-z0-9-]{3,40}$/).describe('Chapter id, e.g. "10-jesc1-1". Use list_chapters to find it.');
+
+/** @param {string} id */
+async function indexedChapter(id) {
+  const c = await readCached(path.join(CACHE_DIR, "chapters", `${id}.json`));
+  const parsed = Chapter.safeParse(c);
+  return parsed.success ? parsed.data : null;
+}
+/** @param {unknown} data */
+const asText = (data) => ({ content: [{ type: /** @type {const} */ ("text"), text: typeof data === "string" ? data : JSON.stringify(data, null, 2) }] });
+const notFound = asText("No ready-made content for that chapter yet. Ask the student which chapter they are on, or use list_chapters.");
+
+function teacherMcp() {
+  const server = new McpServer({ name: "ai-teacher", version: "1.0.0" });
+  server.registerTool(
+    "list_chapters",
+    {
+      title: "List chapters",
+      description: "Lists NCERT and US STEM chapters that have ready-made study content. Filter by class/grade and subject.",
+      inputSchema: { classNo: z.number().int().min(1).max(12).optional(), subject: z.string().max(80).optional(), curriculum: z.enum(["ncert", "us"]).optional() },
+      annotations: { readOnlyHint: true },
+    },
+    async ({ classNo, subject, curriculum }) => {
+      const dir = path.join(CACHE_DIR, "chapters");
+      const files = await fs.readdir(dir).catch(() => /** @type {string[]} */ ([]));
+      const out = [];
+      for (const f of files) {
+        const c = await indexedChapter(f.replace(/\.json$/, ""));
+        if (!c) continue;
+        if (classNo && c.classNo !== classNo) continue;
+        if (curriculum && c.curriculum !== curriculum) continue;
+        if (subject && !c.subject.toLowerCase().includes(subject.toLowerCase())) continue;
+        out.push({ id: c.chapterId, curriculum: c.curriculum, class: c.classNo, subject: c.subject, book: c.book, chapter: `${c.chapterNo}. ${c.chapterTitle}` });
+      }
+      out.sort((a, b) => a.class - b.class || a.id.localeCompare(b.id));
+      return asText(out.slice(0, 300));
+    },
+  );
+  for (const [kind, name, title, description] of /** @type {const} */ ([
+    ["notes", "get_chapter_notes", "Chapter notes", "Summary, key ideas and quick-check questions for a chapter, written from the school book."],
+    ["quiz", "get_practice_questions", "Practice questions", "Multiple-choice practice questions for a chapter, with answers and hints."],
+    ["answers", "get_ready_answers", "Ready answers", "The book's exercise questions with checked model answers for a chapter."],
+    ["lesson", "get_class_plan", "Class plan", "A step-by-step class plan for teaching the chapter, like a classroom teacher would."],
+  ])) {
+    server.registerTool(
+      name,
+      { title, description, inputSchema: { chapterId: ChapterIdArg }, annotations: { readOnlyHint: true } },
+      async ({ chapterId }) => {
+        const c = await indexedChapter(chapterId);
+        const data = c && (await readCached(cacheFile(c, kind)));
+        if (!c || !data) return notFound;
+        return asText({ chapter: `${c.curriculum === "us" ? "Grade" : "Class"} ${c.classNo} ${c.subject}: ${c.chapterNo}. ${c.chapterTitle}`, book: c.book, source: c.pdfUrl ?? c.openstax?.repo ?? null, [kind]: data });
+      },
+    );
+  }
+  server.registerPrompt(
+    "teach_chapter",
+    {
+      title: "Teach me this chapter",
+      description: "Starts a class on one chapter in the AI Teacher style: short steps, a question after each, kind feedback.",
+      argsSchema: { chapterId: ChapterIdArg },
+    },
+    ({ chapterId }) => ({
+      messages: [
+        {
+          role: "user",
+          content: {
+            type: "text",
+            text:
+              `Be my school teacher for chapter ${chapterId}. First call get_class_plan and get_chapter_notes for it. ` +
+              "Teach one small step at a time in simple words with an everyday example, ask me one question after each step, " +
+              "wait for my answer, and gently correct mistakes. Stay on the chapter. At the end, give me 3 practice questions from get_practice_questions.",
+          },
+        },
+      ],
+    }),
+  );
+  return server;
+}
+
+if (MCP_ON) {
+  const mcpHits = new Map();
+  app.post("/mcp", async (req, res) => {
+    const now = Date.now();
+    const list = (mcpHits.get(req.ip) || []).filter((/** @type {number} */ t) => now - t < 60_000);
+    if (list.length >= 120) return res.status(429).json({ error: "Too many requests" });
+    list.push(now);
+    mcpHits.set(req.ip, list);
+    // A fresh server and transport per request: nothing is kept between calls.
+    const server = teacherMcp();
+    const transport = new StreamableHTTPServerTransport({ sessionIdGenerator: undefined, enableJsonResponse: true });
+    res.on("close", () => {
+      transport.close();
+      server.close();
+    });
+    try {
+      await server.connect(transport);
+      await transport.handleRequest(req, res, req.body);
+    } catch (e) {
+      console.error("mcp", e);
+      if (!res.headersSent) res.status(500).json({ jsonrpc: "2.0", error: { code: -32603, message: "Internal error" }, id: null });
+    }
+  });
+  const noSessions = (/** @type {import("express").Request} */ _req, /** @type {import("express").Response} */ res) =>
+    res.status(405).set("Allow", "POST").json({ jsonrpc: "2.0", error: { code: -32000, message: "Method not allowed." }, id: null });
+  app.get("/mcp", noSessions);
+  app.delete("/mcp", noSessions);
+}
+
+// ---- the laptop (web) version --------------------------------------------------
+// When WEB_DIR points at a Flutter web build (build/web), the server hosts it at /,
+// so the laptop version and the teacher share one address and need no extra setup.
+if (process.env.WEB_DIR) {
+  app.use(express.static(path.resolve(process.env.WEB_DIR), { maxAge: "1h", index: "index.html" }));
+}
 
 // ---- marking a short written answer ------------------------------------------------
 const Marked = z.object({

@@ -1,0 +1,11 @@
+{
+  "BACKEND_URL": "https://ai-teacher-xxxxxxxx-el.a.run.app",
+  "APP_TOKEN": "",
+  "FIREBASE_API_KEY": "",
+  "FIREBASE_APP_ID": "",
+  "FIREBASE_WEB_APP_ID": "",
+  "FIREBASE_SENDER_ID": "",
+  "FIREBASE_PROJECT_ID": "",
+  "AI_PROVIDERS": "claude,chatgpt,gemini,grok",
+  "BACKUP_PROGRESS": "true"
+}

@@ -83,4 +83,14 @@ class OfflinePaths {
       if (await f.exists()) await f.delete();
     } catch (_) {}
   }
+
+  /// Deletes every downloaded and saved file (used by Delete my account).
+  static Future<void> deleteAll() async {
+    if (_root == null) return;
+    try {
+      final d = Directory(_root!);
+      if (await d.exists()) await d.delete(recursive: true);
+      await Directory(_root!).create(recursive: true);
+    } catch (_) {}
+  }
 }

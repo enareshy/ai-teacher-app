@@ -9,6 +9,7 @@ import '../models/catalogue.dart';
 import '../models/practice.dart';
 import '../offline/answer_matcher.dart';
 import '../offline/lesson_plan.dart';
+import 'ai_link_service.dart';
 import 'auth_service.dart';
 
 class ChatTurn {
@@ -99,8 +100,14 @@ class PackContent {
 /// When the backend can't be reached, a short demo answer is returned so the
 /// app can still be tried without a server.
 class TeacherApi {
-  TeacherApi(this.auth);
+  TeacherApi(this.auth, {this.link});
   final AuthService auth;
+
+  /// A paid student's own AI account. When one is active, the Ask tab uses it.
+  final AiLinkService? link;
+
+  /// The language chosen in Settings for the teacher's answers ("en" or "hi").
+  String language = 'en';
 
   Map<String, dynamic> _chapterJson(ChapterRef r) => {
         'chapterId': r.chapter.id,
@@ -111,6 +118,7 @@ class TeacherApi {
         'chapterTitle': r.chapter.title,
         'pdfUrl': r.chapter.pdf,
         'curriculum': r.curriculum.key,
+        if (language != 'en') 'language': language,
         if (r.book.isOpenStax && r.chapter.sections.isNotEmpty)
           'openstax': {
             'repo': r.book.repo,
@@ -170,8 +178,32 @@ class TeacherApi {
     return data;
   }
 
+  /// Picked YouTube videos for a chapter from the teacher server, or an empty
+  /// list when there is no server or it has none for this chapter.
+  Future<List<VideoItem>> videos(ChapterRef r) async {
+    try {
+      await _ensureServer();
+      final q = r.curriculum == Curriculum.us
+          ? 'Grade ${r.classNo} ${r.subject.name} ${r.chapter.title}'
+          : 'NCERT Class ${r.classNo} ${r.subject.name} ${r.chapter.title}';
+      final uri = Uri.parse('${AppConfig.backendUrl}/api/videos/${Uri.encodeComponent(r.chapter.id)}')
+          .replace(queryParameters: {'q': q});
+      final res = await http.get(uri, headers: await _headers()).timeout(const Duration(seconds: 20));
+      if (res.statusCode != 200) return const [];
+      final data = jsonDecode(utf8.decode(res.bodyBytes)) as Map<String, dynamic>;
+      return [
+        for (final v in (data['videos'] as List? ?? const []))
+          if (v is Map<String, dynamic> && v['youtubeId'] is String && v['title'] is String)
+            VideoItem.fromJson(v),
+      ];
+    } catch (_) {
+      return const [];
+    }
+  }
+
   Future<TeacherReply> ask(ChapterRef r, String question, List<ChatTurn> history,
       {List<Mistake> mistakes = const []}) async {
+    if (link?.active != null) return _askOwn(r, question, history, mistakes);
     try {
       final data = await _post('/api/ask', {
         ..._chapterJson(r),
@@ -391,6 +423,77 @@ class TeacherApi {
       return data['ok'] == true;
     } catch (_) {
       return false;
+    }
+  }
+
+  /// Asks the student's own linked AI account, in the same teacher style.
+  Future<TeacherReply> _askOwn(
+      ChapterRef r, String question, List<ChatTurn> history, List<Mistake> mistakes) async {
+    final system = [
+      'You are a kind, patient school teacher for a ${r.levelLabel} student.',
+      'They are studying "${r.chapter.title}" (chapter ${r.chapter.no}) from the ${r.subject.name} book "${r.book.title}"'
+          '${r.curriculum == Curriculum.ncert ? ' by NCERT, India' : ' (US STEM, OpenStax)'}.',
+      'Answer from what that chapter teaches, in simple words for their age, with one everyday example.',
+      'Keep answers short. Show working step by step for sums. End with one small question to check they understood.',
+      'Stay on school learning. If asked about anything unsafe or unrelated, gently bring them back to the chapter.',
+      if (mistakes.isNotEmpty)
+        'They recently got these practice questions wrong: '
+            '${mistakes.take(5).map((m) => '"${m.question}" (chose ${m.given}, right answer ${m.correct})').join('; ')}. '
+            'Clear up those misunderstandings when relevant.',
+      if (language == 'hi')
+        'Answer in simple Hindi written in Devanagari, keeping science and maths terms in English in brackets the first time.',
+    ].join(' ');
+    final turns = [
+      for (final t in history.where((t) => !t.demo && t.image == null && t.badge == null).toList().reversed.take(10).toList().reversed)
+        AiTurn(t.fromStudent, t.text),
+      AiTurn(true, question),
+    ];
+    // Providers expect the conversation to start with the student.
+    while (turns.isNotEmpty && !turns.first.fromStudent) {
+      turns.removeAt(0);
+    }
+    try {
+      return TeacherReply(await link!.ask(system: system, history: turns));
+    } on AiLinkException catch (e) {
+      return TeacherReply(e.message, failed: true);
+    }
+  }
+
+  /// Sends a student's report about a wrong or unsuitable answer.
+  /// Returns false when there is no teacher server to send it to.
+  Future<bool> reportAnswer(ChapterRef r, String question, String answer, String reason) async {
+    try {
+      final data = await _post('/api/report', {
+        'chapterId': r.chapter.id,
+        'question': question,
+        'answer': answer,
+        'reason': reason,
+      });
+      return data['ok'] == true;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  /// Deletes this phone's backup and consent record on the teacher server.
+  /// True when deleted, or when this build has no server (nothing is kept).
+  Future<bool> deleteMyData(String deviceId) async {
+    if (!AppConfig.backendConfigured) return true;
+    try {
+      final data = await _post('/api/delete-my-data', {'deviceId': deviceId});
+      return data['ok'] == true;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  /// What the teacher server keeps for this phone, or null when it can't say.
+  Future<Map<String, dynamic>?> myData(String deviceId) async {
+    if (!AppConfig.backendConfigured) return {};
+    try {
+      return await _post('/api/my-data', {'deviceId': deviceId});
+    } catch (_) {
+      return null;
     }
   }
 

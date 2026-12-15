@@ -42,16 +42,53 @@ jobs:
       - run: flutter pub get
       - run: flutter analyze
       - run: flutter test
-      - name: Build APK
+      - name: Write build settings
+        # APP_CONFIG is an optional repository secret holding the contents of
+        # config.json (see config.example.json). Without it the app builds in
+        # demo mode, or with only the server address typed above.
         env:
+          APP_CONFIG: ${{ secrets.APP_CONFIG }}
           URL: ${{ github.event.inputs.backend_url }}
         run: |
-          if [ -n "$URL" ]; then
-            flutter build apk --release --dart-define=BACKEND_URL="$URL"
+          if [ -n "$APP_CONFIG" ]; then
+            printf '%s' "$APP_CONFIG" > config.json
+          elif [ -n "$URL" ]; then
+            printf '{"BACKEND_URL": "%s"}' "$URL" > config.json
           else
-            flutter build apk --release
+            echo '{}' > config.json
           fi
+      - name: Add the upload key, if it is set up
+        # Optional secrets: UPLOAD_KEYSTORE_BASE64, UPLOAD_KEYSTORE_PASSWORD,
+        # UPLOAD_KEY_ALIAS, UPLOAD_KEY_PASSWORD. Without them the build is
+        # signed with a debug key, which is fine for testing only.
+        env:
+          KS: ${{ secrets.UPLOAD_KEYSTORE_BASE64 }}
+          KS_PASS: ${{ secrets.UPLOAD_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.UPLOAD_KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.UPLOAD_KEY_PASSWORD }}
+        run: |
+          if [ -n "$KS" ]; then
+            echo "$KS" | base64 -d > android/upload-keystore.jks
+            printf 'storePassword=%s\nkeyPassword=%s\nkeyAlias=%s\nstoreFile=../upload-keystore.jks\n' "$KS_PASS" "$KEY_PASS" "$KEY_ALIAS" > android/key.properties
+            echo "SIGNED=1" >> "$GITHUB_ENV"
+          fi
+      - name: Build APK
+        run: flutter build apk --release --dart-define-from-file=config.json
       - uses: actions/upload-artifact@v4
         with:
           name: ai-teacher-apk
           path: build/app/outputs/flutter-apk/app-release.apk
+      - name: Build Play Store bundle
+        if: env.SIGNED == '1'
+        run: flutter build appbundle --release --dart-define-from-file=config.json
+      - uses: actions/upload-artifact@v4
+        if: env.SIGNED == '1'
+        with:
+          name: ai-teacher-play-bundle
+          path: build/app/outputs/bundle/release/app-release.aab
+      - name: Build laptop (web) version
+        run: flutter build web --release --dart-define-from-file=config.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ai-teacher-web
+          path: build/web

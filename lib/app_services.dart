@@ -9,6 +9,7 @@ import 'offline/offline_paths.dart';
 import 'offline/offline_teacher.dart';
 import 'offline/pack_service.dart';
 import 'offline/sync_service.dart';
+import 'services/ai_link_service.dart';
 import 'services/app_state.dart';
 import 'services/auth_service.dart';
 import 'services/consent_service.dart';
@@ -23,6 +24,7 @@ Future<List<SingleChildWidget>> startServices({required AuthService auth, NetSta
   final progress = ProgressService();
   final rewards = RewardsService();
   final netStatus = net ?? NetStatus();
+  final link = AiLinkService();
   final results = await Future.wait([
     Catalogue.load(),
     auth.init(),
@@ -31,11 +33,13 @@ Future<List<SingleChildWidget>> startServices({required AuthService auth, NetSta
     rewards.init(),
     SharedPreferences.getInstance(),
     OfflinePaths.init(),
+    link.init(),
     if (net == null) netStatus.init(),
   ]);
   final catalogue = results[0] as Catalogue;
   final prefs = results[5] as SharedPreferences;
-  final api = TeacherApi(auth);
+  final api = TeacherApi(auth, link: link)..language = state.language;
+  state.addListener(() => api.language = state.language);
   final answers = AnswerStore(prefs);
   final packs = PackService(api: api, state: state, answers: answers, catalogue: catalogue);
   final consent = ConsentService(api);
@@ -52,6 +56,7 @@ Future<List<SingleChildWidget>> startServices({required AuthService auth, NetSta
     ChangeNotifierProvider<PackService>.value(value: packs),
     ChangeNotifierProvider<SyncService>.value(value: sync),
     ChangeNotifierProvider<ConsentService>.value(value: consent),
+    ChangeNotifierProvider<AiLinkService>.value(value: link),
     Provider<Catalogue>.value(value: catalogue),
     Provider<TeacherApi>.value(value: api),
     Provider<AnswerStore>.value(value: answers),

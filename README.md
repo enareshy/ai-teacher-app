@@ -45,14 +45,18 @@ Oda Class that led to them is in a separate shared doc.
 | Path | What it is |
 |---|---|
 | `lib/` | The Flutter app (Dart). |
-| `lib/screens/` | Sign-in, class picker, subjects, books and chapters, chapter page, and an in-app web screen for video search. |
+| `lib/screens/` | Sign-in, class picker, subjects, books and chapters, chapter page, video player. |
+| `lib/screens/settings_screen.dart` | Profile (name, class, board, school, avatar, parent link), Settings (language, offline packs, linked AI accounts, privacy, download my data, delete account, sign out), and the AI accounts screen. |
+| `lib/screens/video_screen.dart` | Plays a picked video inside the app in YouTube's privacy-enhanced player, with the chapter's other videos beside it. Links inside the player do nothing. |
+| `lib/services/ai_link_service.dart` | A student's own Claude, ChatGPT, Gemini or Grok API key (secure storage on the phone) and the calls to that company. |
+| `lib/services/firebase_auth_service.dart` | Real phone sign-in with Firebase; on when `config.json` has the Firebase settings. |
 | `lib/widgets/read_tab.dart` | Opens the chapter PDF inside the app, and keeps a copy for offline reading. For US STEM it lists the chapter's OpenStax sections. |
 | `lib/layout.dart` | Phone and tablet sizes. Tablets get wider, centred columns; in landscape (1000 wide or more) the AI teacher sits beside the chapter and the home screen uses two columns. Phones are unchanged. |
 | `lib/services/pdf_loader.dart` | Gets a chapter PDF: the copy on the phone, a sample chapter inside the app (`assets/books/samples.txt`, downloaded when the APK is built), NCERT over HTTPS, then over HTTP (NCERT's certificate uses a Let's Encrypt root most phones don't trust yet), then the teacher server's `/api/book/<file>.pdf`. |
 | `lib/openstax/` | US STEM book reader: reads OpenStax's source pages (CNXML), turns their maths (MathML) into rendered formulas, keeps pages for offline reading. |
 | `lib/screens/section_screen.dart` | One OpenStax section, with Previous and Next and the licence credit. |
 | `lib/widgets/notes_tab.dart` | One-minute summary, key ideas and a self-check quiz. |
-| `lib/widgets/videos_tab.dart` | Curated YouTube videos with YouTube's own player, plus "Find more videos", a YouTube search shown inside the app. |
+| `lib/widgets/videos_tab.dart` | Clean video tiles (picture and title) for the chapter's picked videos, from the app or the server. |
 | `lib/widgets/teacher_tab.dart` | Ask the teacher: chat, voice input (speech to text), spoken answers (text to speech), and photo doubts (camera or gallery). |
 | `lib/widgets/practice_tab.dart` | Practice: tap-to-answer questions marked at once, with a hint first, and short written answers the teacher marks. Shows the chapter's progress and weak topics. |
 | `lib/widgets/quiz_runner.dart` | Runs a set of questions: hint after a wrong first try, then the answer and a short explanation. |
@@ -71,7 +75,7 @@ Oda Class that led to them is in a separate shared doc.
 | `lib/widgets/lesson_player.dart` | Spoken lesson: the avatar reads the chapter notes aloud, line by line (used offline in place of videos). |
 | `lib/widgets/offline_card.dart` | Home card for saved questions waiting to send and answers that came back. |
 | `assets/data/answers.json` | Ready-made answers written in our own words: a pilot of 812 for all 27 chapters of Class 10 Maths and Science, plus samples for 7 other chapters. Downloads add about 50 per chapter from the server once its answer-set maker has run. |
-| `lib/services/auth_service.dart` | Phone sign-in. Demo sign-in now, Firebase later (code sketch included). |
+| `lib/services/auth_service.dart` | Sign-in interface and the demo sign-in used until Firebase is set up. |
 | `lib/services/teacher_api.dart` | Calls the teacher server. Falls back to demo answers if the server is off. |
 | `assets/data/catalogue.json` | 12 classes, 161 books, 1,475 chapters, 1,293 chapter PDF links. |
 | `assets/data/videos.json` | Curated videos per chapter (easy to extend, see SETUP.md). |
@@ -81,7 +85,9 @@ Oda Class that led to them is in a separate shared doc.
 | `assets/data/questions.json` | 55 practice questions (5 each for the same 11 chapters), written in our own words. Other chapters get questions from the teacher server. |
 | `tool/build_assets.py` | Rebuilds the asset files from the catalogue research files. |
 | `tool/build_us_catalogue.py` | Rebuilds the US STEM catalogue from OpenStax collection files. |
-| `.github/workflows/build-apk.yml` | Builds the APK on GitHub for free. |
+| `.github/workflows/build-apk.yml` | Builds the APK, the laptop (web) version and, once the upload key is set, the Play bundle, on GitHub for free. |
+| `config.example.json` | Build settings (server address, Firebase, AI companies offered). Copy to `config.json`. |
+| `DATA.md` | What personal data the app and server keep, where and why (for the DPDP Act and Play's Data safety form). |
 | `../backend/` | The small teacher server that holds the AI key. |
 
 Start with **SETUP.md**.

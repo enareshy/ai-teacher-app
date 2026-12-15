@@ -14,6 +14,13 @@ class AppState extends ChangeNotifier {
   int? get classNo => curriculum == Curriculum.us ? _usGrade : _ncertClass;
   List<String> recent = [];
   bool speakAnswers = true;
+
+  /// Profile details the student can change in Profile.
+  String school = '';
+  int avatar = 0;
+
+  /// The language for the teacher's answers: "en" (English) or "hi" (Hindi).
+  String language = 'en';
   late SharedPreferences _p;
 
   Future<void> init() async {
@@ -24,6 +31,27 @@ class AppState extends ChangeNotifier {
     _usGrade = _p.getInt('profile.usGrade');
     recent = _p.getStringList('recent') ?? [];
     speakAnswers = _p.getBool('voice.speak') ?? true;
+    school = _p.getString('profile.school') ?? '';
+    avatar = _p.getInt('profile.avatar') ?? 0;
+    language = _p.getString('profile.language') ?? 'en';
+  }
+
+  Future<void> setSchool(String v) async {
+    school = v.trim();
+    await _p.setString('profile.school', school);
+    notifyListeners();
+  }
+
+  Future<void> setAvatar(int v) async {
+    avatar = v;
+    await _p.setInt('profile.avatar', v);
+    notifyListeners();
+  }
+
+  Future<void> setLanguage(String v) async {
+    language = v;
+    await _p.setString('profile.language', v);
+    notifyListeners();
   }
 
   Future<void> setName(String v) async {

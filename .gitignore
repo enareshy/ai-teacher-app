@@ -49,3 +49,6 @@ app.*.map.json
 
 # Sample NCERT chapters are downloaded at build time, not stored here
 /assets/books/*.pdf
+
+# Build settings with real addresses and keys (copy config.example.json)
+/config.json

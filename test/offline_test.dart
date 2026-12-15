@@ -372,9 +372,11 @@ void main() {
     });
     await tester.pumpWidget(app);
     await tester.enterText(find.byType(TextField).at(1), '9876543210');
+    await tester.ensureVisible(find.text('Send code'));
     await tester.tap(find.text('Send code'));
     await tester.pump(const Duration(seconds: 1));
     await tester.enterText(find.byType(TextField).first, '123456');
+    await tester.ensureVisible(find.text('Verify and start'));
     await tester.tap(find.text('Verify and start'));
     await tester.pump(const Duration(seconds: 1));
     await tester.pump(const Duration(milliseconds: 300));

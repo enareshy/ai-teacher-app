@@ -1,3 +1,7 @@
+import 'dart:ui' show PointerDeviceKind;
+
+import 'package:firebase_core/firebase_core.dart';
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
@@ -7,15 +11,27 @@ import 'screens/consent_screens.dart';
 import 'screens/home_screen.dart';
 import 'screens/login_screen.dart';
 import 'services/auth_service.dart';
+import 'services/firebase_auth_service.dart';
 import 'services/consent_service.dart';
 import 'theme.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  // Real sign-in: replace MockAuthService with FirebaseAuthService and call
-  // `await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);`
-  // here first. See SETUP.md section 2.
-  final AuthService auth = MockAuthService();
+  // Real SMS sign-in when the build has Firebase settings (SETUP.md section 2);
+  // otherwise the demo sign-in, so the app runs without any keys.
+  AuthService auth = MockAuthService();
+  if (AppConfig.firebaseConfigured) {
+    await Firebase.initializeApp(
+      options: FirebaseOptions(
+        apiKey: AppConfig.firebaseApiKey,
+        appId: kIsWeb && AppConfig.firebaseWebAppId != '' ? AppConfig.firebaseWebAppId : AppConfig.firebaseAppId,
+        messagingSenderId: AppConfig.firebaseSenderId,
+        projectId: AppConfig.firebaseProjectId,
+        authDomain: '${AppConfig.firebaseProjectId}.firebaseapp.com',
+      ),
+    );
+    auth = FirebaseAuthService();
+  }
   runApp(MultiProvider(
     providers: await startServices(auth: auth),
     child: const AiTeacherApp(),
@@ -32,6 +48,11 @@ class AiTeacherApp extends StatelessWidget {
     return MaterialApp(
       title: AppConfig.appName,
       debugShowCheckedModeBanner: false,
+      // On a laptop, lists can be dragged with the mouse or trackpad as well as
+      // scrolled with the wheel, the same as with a finger on a phone.
+      scrollBehavior: const MaterialScrollBehavior().copyWith(
+        dragDevices: PointerDeviceKind.values.toSet(),
+      ),
       theme: buildTheme(Brightness.light),
       darkTheme: buildTheme(Brightness.dark),
       home: !signedIn

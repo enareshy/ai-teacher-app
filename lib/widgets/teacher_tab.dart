@@ -157,6 +157,33 @@ class _TeacherTabState extends State<TeacherTab> with AutomaticKeepAliveClientMi
     if (speak) await _tts.speak(_forSpeech(turn.text));
   }
 
+  /// Lets the student flag a wrong or unsuitable answer for a teacher to check.
+  Future<void> _report(String question, String answer) async {
+    final reason = await showModalBottomSheet<String>(
+      context: context,
+      showDragHandle: true,
+      builder: (c) => SafeArea(
+        child: Column(mainAxisSize: MainAxisSize.min, children: [
+          const ListTile(title: Text('What is wrong with this answer?')),
+          for (final (key, label) in const [
+            ('wrong', 'It is wrong'),
+            ('unclear', 'It is hard to understand'),
+            ('unsafe', 'It is not suitable for students'),
+            ('other', 'Something else'),
+          ])
+            ListTile(title: Text(label), onTap: () => Navigator.pop(c, key)),
+        ]),
+      ),
+    );
+    if (reason == null || !mounted) return;
+    final messenger = ScaffoldMessenger.of(context);
+    final sent = await context.read<TeacherApi>().reportAnswer(widget.chapterRef, question, answer, reason);
+    messenger.showSnackBar(SnackBar(
+        content: Text(sent
+            ? 'Thank you. A teacher will check this answer.'
+            : 'Could not send the report. Reports work once the teacher server is connected and you are online.')));
+  }
+
   /// When the teacher server can't be reached: answer from what is on the
   /// phone, or save the question to send later.
   Future<ChatTurn> _offlineTurn(String q, {String? readFromPhoto, Uint8List? photo, String? mediaType}) async {
@@ -397,10 +424,13 @@ class _TeacherTabState extends State<TeacherTab> with AutomaticKeepAliveClientMi
                   ),
                 );
               }
+              final turn = _turns[i];
+              final canReport = !turn.fromStudent && !turn.demo && i > 0 && _turns[i - 1].fromStudent;
               return _Bubble(
-                turn: _turns[i],
-                onSpeak: _turns[i].fromStudent ? null : () => _tts.speak(_forSpeech(_turns[i].text)),
+                turn: turn,
+                onSpeak: turn.fromStudent ? null : () => _tts.speak(_forSpeech(turn.text)),
                 onAsk: _thinking ? null : _send,
+                onReport: canReport ? () => _report(_turns[i - 1].text, turn.text) : null,
               );
             },
           ),
@@ -466,9 +496,10 @@ class _TeacherTabState extends State<TeacherTab> with AutomaticKeepAliveClientMi
 }
 
 class _Bubble extends StatelessWidget {
-  const _Bubble({required this.turn, this.onSpeak, this.onAsk});
+  const _Bubble({required this.turn, this.onSpeak, this.onAsk, this.onReport});
   final ChatTurn turn;
   final VoidCallback? onSpeak;
+  final VoidCallback? onReport;
   final void Function(String)? onAsk;
 
   @override
@@ -531,6 +562,14 @@ class _Bubble extends StatelessWidget {
                       tooltip: 'Read aloud',
                       onPressed: onSpeak,
                       icon: const Icon(Icons.volume_up_outlined),
+                    ),
+                  if (onReport != null)
+                    IconButton(
+                      visualDensity: VisualDensity.compact,
+                      iconSize: 18,
+                      tooltip: 'Report this answer',
+                      onPressed: onReport,
+                      icon: const Icon(Icons.flag_outlined),
                     ),
                 ],
               ),

@@ -5,10 +5,8 @@ import '../config.dart';
 
 /// Sign-in by phone number with a one-time code.
 ///
-/// The app ships with [MockAuthService] so it runs without any keys.
-/// To switch to real Firebase phone sign-in, follow SETUP.md section 2:
-/// add `firebase_core` and `firebase_auth`, create `FirebaseAuthService`
-/// (a sketch is at the bottom of this file) and use it in main.dart.
+/// Builds without Firebase settings use [MockAuthService], so the app runs
+/// without any keys. With them, main.dart uses FirebaseAuthService.
 abstract class AuthService extends ChangeNotifier {
   String? get phone;
   bool get signedIn => phone != null;
@@ -25,6 +23,12 @@ abstract class AuthService extends ChangeNotifier {
 
   /// Token the backend can check. Mock sign-in returns null.
   Future<String?> idToken();
+
+  /// True when sign-in sends a real SMS (not the demo code).
+  bool get real => false;
+
+  /// Removes the sign-in account, then signs out.
+  Future<void> deleteAccount() => signOut();
 }
 
 class AuthException implements Exception {
@@ -79,38 +83,3 @@ class MockAuthService extends AuthService {
   @override
   Future<String?> idToken() async => null;
 }
-
-/*
-// ---- FirebaseAuthService sketch (enable after adding Firebase, see SETUP.md) ----
-// import 'dart:async';
-// import 'package:firebase_auth/firebase_auth.dart';
-//
-// class FirebaseAuthService extends AuthService {
-//   final _auth = FirebaseAuth.instance;
-//   @override String? get phone => _auth.currentUser?.phoneNumber;
-//   @override Future<void> init() async {
-//     _auth.authStateChanges().listen((_) => notifyListeners());
-//   }
-//   @override Future<String> sendCode(String phoneE164) {
-//     final c = Completer<String>();
-//     _auth.verifyPhoneNumber(
-//       phoneNumber: phoneE164,
-//       verificationCompleted: (cred) async { await _auth.signInWithCredential(cred); },
-//       verificationFailed: (e) => c.completeError(AuthException(e.message ?? 'Could not send the code')),
-//       codeSent: (id, _) => c.complete(id),
-//       codeAutoRetrievalTimeout: (_) {},
-//     );
-//     return c.future;
-//   }
-//   @override Future<void> verifyCode(String id, String code) async {
-//     try {
-//       await _auth.signInWithCredential(
-//           PhoneAuthProvider.credential(verificationId: id, smsCode: code));
-//     } on FirebaseAuthException catch (e) {
-//       throw AuthException(e.message ?? 'That code is not right.');
-//     }
-//   }
-//   @override Future<void> signOut() => _auth.signOut();
-//   @override Future<String?> idToken() async => _auth.currentUser?.getIdToken();
-// }
-*/
