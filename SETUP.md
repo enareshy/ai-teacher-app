@@ -241,8 +241,21 @@ The same app runs in a laptop browser with a wide layout, mouse and keyboard
   http://localhost:8000.
 - Known gap: NCERT book pages don't open in the web version because NCERT's site doesn't
   allow other sites to load its PDFs. Notes, the teacher, videos and practice work.
-- A Windows app isn't worth building yet: the video player and photo-question reader
-  don't support Windows, and the web version covers laptops.
+- For book pages on a laptop, use the Windows app below.
+
+**Windows app (for testing).** The same app built for Windows. Book pages open there,
+because a desktop app isn't held back by the browser rule that blocks NCERT's PDFs.
+- Download **ai-teacher-windows** from a GitHub Actions run (or build on a Windows PC with
+  Visual Studio 2022 and `flutter build windows --release --dart-define-from-file=config.json`).
+- Unzip the whole folder and run `AITeacher.exe`. Keep the other files beside it.
+- The test build isn't signed, so Windows SmartScreen says "Windows protected your PC".
+  Click **More info**, then **Run anyway**. Before giving it to students, sign it with a
+  code-signing certificate or publish it through the Microsoft Store.
+- Videos play in Microsoft Edge WebView2, which comes with Windows 10 and 11.
+- Not on Windows: taking a photo with the camera (choosing a saved photo works), real SMS
+  sign-in (Firebase has no phone sign-in on Windows; the demo sign-in is used), and
+  reading a photographed question with no internet. Voice input uses Windows' own
+  speech recognition.
 
 ## 8. Free and paid AI teachers
 

@@ -86,6 +86,7 @@ Oda Class that led to them is in a separate shared doc.
 | `tool/build_assets.py` | Rebuilds the asset files from the catalogue research files. |
 | `tool/build_us_catalogue.py` | Rebuilds the US STEM catalogue from OpenStax collection files. |
 | `.github/workflows/build-apk.yml` | Builds the APK, the laptop (web) version and, once the upload key is set, the Play bundle, on GitHub for free. |
+| `windows/` | The Windows desktop app (same code). Videos there play through `lib/widgets/windows_video_player.dart`. |
 | `config.example.json` | Build settings (server address, Firebase, AI companies offered). Copy to `config.json`. |
 | `DATA.md` | What personal data the app and server keep, where and why (for the DPDP Act and Play's Data safety form). |
 | `../backend/` | The small teacher server that holds the AI key. |
