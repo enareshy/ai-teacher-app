@@ -65,7 +65,7 @@ class PdfLoader {
           ..._ua,
           if (src.path.startsWith('/api/') && AppConfig.appToken.isNotEmpty) 'X-App-Token': AppConfig.appToken,
         };
-        final res = await http.get(src, headers: headers).timeout(const Duration(seconds: 90));
+        final res = await http.get(src, headers: headers).timeout(const Duration(seconds: 45));
         if (res.statusCode != 200 || !looksLikePdf(res.bodyBytes)) {
           last = Exception('${src.host} returned ${res.statusCode}');
           continue;

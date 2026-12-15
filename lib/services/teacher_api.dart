@@ -57,9 +57,13 @@ class CheckResult {
 }
 
 class TeacherReply {
-  TeacherReply(this.text, {this.demo = false, this.offline = false, this.failed = false});
+  TeacherReply(this.text, {this.demo = false, this.offline = false, this.failed = false, this.noServer = false});
   final String text;
   final bool demo;
+
+  /// This build has no teacher server set up at all (a test build), as
+  /// opposed to a server that can't be reached right now.
+  final bool noServer;
 
   /// The teacher server could not be reached (no internet, or not running).
   final bool offline;
@@ -215,7 +219,8 @@ class TeacherApi {
     } on TeacherApiException catch (e) {
       return TeacherReply(e.message, demo: true, failed: true);
     } catch (_) {
-      return TeacherReply(_demoAnswer(r, question), demo: true, offline: true);
+      return TeacherReply(_demoAnswer(r, question),
+          demo: true, offline: true, noServer: !AppConfig.backendConfigured);
     }
   }
 
@@ -266,7 +271,9 @@ class TeacherApi {
     } catch (_) {
       return QuizResult(const [],
           demo: true,
-          message: 'New practice questions come from the teacher server, which is not connected yet.');
+          message: AppConfig.backendConfigured
+              ? 'New practice questions come from the teacher server, which can\'t be reached right now. Please try again in a little while.'
+              : 'New practice questions are made by the AI teacher, which isn\'t set up in this test app yet.');
     }
   }
 

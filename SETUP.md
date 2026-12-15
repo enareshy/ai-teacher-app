@@ -256,6 +256,13 @@ because a desktop app isn't held back by the browser rule that blocks NCERT's PD
   sign-in (Firebase has no phone sign-in on Windows; the demo sign-in is used), and
   reading a photographed question with no internet. Voice input uses Windows' own
   speech recognition.
+- **Test builds with no teacher server** (no `BACKEND_URL`) say so plainly and use what
+  ships in the app: ready answers in Ask, notes made from the ready answers, questions with
+  answers in Practice, and the picked videos. Class 10 Maths chapter 1 (Real Numbers) has
+  everything, including a copy of the book chapter, so it is the one to demo. Adding your own
+  AI key in **Settings > Your AI accounts** lets Ask answer anything without a server.
+- If Windows says there is no network while the internet works (it can, behind some
+  proxies), the app checks with a real request and stays online.
 
 ## 8. Free and paid AI teachers
 

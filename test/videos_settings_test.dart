@@ -34,7 +34,7 @@ void main() {
     expect(find.text('Start class'), findsNothing);
   });
 
-  testWidgets('a chapter with no picked videos says they are coming soon', (tester) async {
+  testWidgets('a chapter with no picked videos says videos need the AI teacher in a test build', (tester) async {
     final cat = await tester.runAsync(Catalogue.load);
     final ref = cat!.chapterById('10-jesc1-1')!;
     expect(cat.videos['10-jesc1-1'], isNull);
@@ -43,7 +43,7 @@ void main() {
     await tester.pumpWidget(app);
     await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 50)));
     await tester.pumpAndSettle();
-    expect(find.text('Videos for this chapter are coming soon'), findsOneWidget);
+    expect(find.textContaining('Videos for this chapter are picked by the AI teacher'), findsOneWidget);
   });
 
   testWidgets('settings lists the AI accounts, privacy and delete my account', (tester) async {

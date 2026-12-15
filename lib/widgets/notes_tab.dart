@@ -5,6 +5,7 @@ import 'package:provider/provider.dart';
 
 import '../config.dart';
 import '../models/catalogue.dart';
+import '../offline/answer_matcher.dart';
 import '../offline/net_status.dart';
 import '../services/progress_service.dart';
 import '../services/app_state.dart';
@@ -41,7 +42,8 @@ class _NotesTabState extends State<NotesTab> with AutomaticKeepAliveClientMixin 
     // A test build with no teacher server: show the demo notes straight away
     // instead of asking the student to wait for a server that isn't there.
     if (_notes == null && !AppConfig.backendConfigured) {
-      _notes = TeacherApi.demoNotes(widget.chapterRef);
+      final ready = context.read<Catalogue>().answers[id] ?? const <ReadyAnswer>[];
+      _notes = ready.isNotEmpty ? notesFromReadyAnswers(ready) : TeacherApi.demoNotes(widget.chapterRef);
     }
   }
 
@@ -93,11 +95,12 @@ class _NotesTabState extends State<NotesTab> with AutomaticKeepAliveClientMixin 
       );
     }
     final demo = n.summary.startsWith('Demo notes');
+    final fromReady = n.summary.startsWith(_fromReadyLead);
     return ListView(
       padding: const EdgeInsets.all(16),
       children: [
         _Section(
-            title: demo ? 'About these notes' : 'In one minute',
+            title: demo || fromReady ? 'About these notes' : 'In one minute',
             child: Text(n.summary, style: t.textTheme.bodyLarge)),
         _Section(
           title: demo ? 'How to study this chapter' : 'Key ideas',
@@ -136,6 +139,27 @@ class _NotesTabState extends State<NotesTab> with AutomaticKeepAliveClientMixin 
       ],
     );
   }
+}
+
+const _fromReadyLead = 'These notes come from the ready answers saved in the app';
+
+/// Notes made on the device from a chapter's ready answers, for a test build
+/// with no teacher server. They are shown but never saved.
+StudyNotes notesFromReadyAnswers(List<ReadyAnswer> ready) {
+  String short(String a) {
+    final m = RegExp(r'^(.+?[.!?])(\s|\$)').firstMatch(a.trim());
+    final first = m?.group(1) ?? a.trim();
+    return first.length > 220 ? '${first.substring(0, 217)}…' : first;
+  }
+
+  final ideas = [for (final a in ready.take(8)) '${a.q} ${short(a.a)}'];
+  final rest = ready.length > 8 ? ready.skip(8) : ready;
+  return StudyNotes(
+    summary: '$_fromReadyLead. Fuller notes written by the AI teacher from the chapter come '
+        'once the teacher server is set up. The Ask tab has the full answers.',
+    ideas: ideas,
+    quiz: [for (final a in rest.take(4)) a.q],
+  );
 }
 
 class _Section extends StatelessWidget {

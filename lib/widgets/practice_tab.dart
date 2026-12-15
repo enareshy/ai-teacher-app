@@ -5,6 +5,7 @@ import 'package:provider/provider.dart';
 
 import '../models/catalogue.dart';
 import '../models/practice.dart';
+import '../offline/answer_matcher.dart';
 import '../services/app_state.dart';
 import '../services/progress_service.dart';
 import '../services/rewards_service.dart';
@@ -26,6 +27,7 @@ class _PracticeTabState extends State<PracticeTab> with AutomaticKeepAliveClient
   List<PracticeQuestion>? _round;
   List<PracticeQuestion> _made = [];
   bool _making = false;
+  String? _makeNote;
 
   String get _id => widget.chapterRef.chapter.id;
 
@@ -80,10 +82,11 @@ class _PracticeTabState extends State<PracticeTab> with AutomaticKeepAliveClient
     if (!mounted) return;
     setState(() => _making = false);
     if (res.questions.isEmpty) {
-      ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-          content: Text(res.message ?? 'No new questions could be made just now. Please try again.')));
+      // Shown on the page, not as a passing snackbar, so it can't be missed.
+      setState(() => _makeNote = res.message ?? 'No new questions could be made just now. Please try again.');
       return;
     }
+    _makeNote = null;
     final known = {for (final q in _all) q.q};
     final fresh = res.questions.where((q) => !known.contains(q.q)).toList();
     _made = [..._made, ...fresh];
@@ -118,6 +121,7 @@ class _PracticeTabState extends State<PracticeTab> with AutomaticKeepAliveClient
     final weak = progress.weakTopics(_id);
     final all = _all;
     final written = _writtenQuestions;
+    final ready = context.read<Catalogue>().answers[_id] ?? const <ReadyAnswer>[];
     return ListView(
       padding: const EdgeInsets.all(16),
       children: [
@@ -170,6 +174,31 @@ class _PracticeTabState extends State<PracticeTab> with AutomaticKeepAliveClient
               : const Icon(Icons.auto_awesome_outlined),
           label: Text(all.isEmpty ? 'Make practice questions' : 'Get new questions from the teacher'),
         ),
+        if (_makeNote != null)
+          Card(
+            color: t.colorScheme.secondaryContainer,
+            child: ListTile(
+              leading: const Icon(Icons.info_outline),
+              title: Text(_makeNote!),
+              subtitle: ready.isEmpty ? null : const Text('Meanwhile, try the questions with answers below.'),
+            ),
+          ),
+        if (ready.isNotEmpty) ...[
+          const SizedBox(height: 24),
+          Text('Questions with answers', style: t.textTheme.titleMedium),
+          const SizedBox(height: 4),
+          Text('Think of your answer first, then tap to check it.', style: t.textTheme.bodyMedium),
+          for (final a in ready)
+            Card(
+              child: ExpansionTile(
+                leading: const Icon(Icons.quiz_outlined),
+                title: Text(a.q),
+                childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
+                expandedCrossAxisAlignment: CrossAxisAlignment.start,
+                children: [Text(a.a)],
+              ),
+            ),
+        ],
         const SizedBox(height: 24),
         Text('Write an answer', style: t.textTheme.titleMedium),
         const SizedBox(height: 4),

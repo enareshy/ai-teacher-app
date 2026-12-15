@@ -146,7 +146,7 @@ class _TeacherTabState extends State<TeacherTab> with AutomaticKeepAliveClientMi
         : TeacherReply('', offline: true);
     if (!mounted) return;
     final turn = reply.offline
-        ? await _offlineTurn(q)
+        ? await _offlineTurn(q, noServer: reply.noServer)
         : ChatTurn(false, reply.text, demo: reply.demo);
     if (!mounted) return;
     setState(() {
@@ -186,7 +186,8 @@ class _TeacherTabState extends State<TeacherTab> with AutomaticKeepAliveClientMi
 
   /// When the teacher server can't be reached: answer from what is on the
   /// phone, or save the question to send later.
-  Future<ChatTurn> _offlineTurn(String q, {String? readFromPhoto, Uint8List? photo, String? mediaType}) async {
+  Future<ChatTurn> _offlineTurn(String q,
+      {String? readFromPhoto, Uint8List? photo, String? mediaType, bool noServer = false}) async {
     final teacher = context.read<OfflineTeacher>();
     final sync = context.read<SyncService>();
     final ask = [q, ?readFromPhoto].where((x) => x.trim().isNotEmpty).join('\n');
@@ -207,7 +208,20 @@ class _TeacherTabState extends State<TeacherTab> with AutomaticKeepAliveClientMi
           badge: 'Saved for later', suggestions: a.suggestions);
     }
     if (a.found) {
-      return ChatTurn(false, a.text, badge: 'Ready answer, offline', suggestions: a.suggestions);
+      return ChatTurn(false, a.text,
+          badge: noServer ? 'Ready answer' : 'Ready answer, offline', suggestions: a.suggestions);
+    }
+    if (noServer) {
+      // A test build with no teacher server: nothing to save for later.
+      return ChatTurn(
+        false,
+        'The AI teacher isn\'t set up in this test app yet, so I can only answer from the ready '
+        'answers saved in the app. '
+        '${a.suggestions.isEmpty ? 'This chapter has no ready answers yet.' : 'Tap one of these questions to see its answer.'}'
+        ' To ask me anything, add your own AI key in Settings, under Your AI accounts.',
+        badge: 'Ready answers only',
+        suggestions: a.suggestions,
+      );
     }
     await sync.queue(widget.chapterRef, q);
     return ChatTurn(

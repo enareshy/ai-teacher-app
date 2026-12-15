@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
+import '../config.dart';
 import '../models/catalogue.dart';
 import '../offline/net_status.dart';
 import '../screens/video_screen.dart';
@@ -187,7 +188,13 @@ class _ComingSoon extends StatelessWidget {
           child: Column(mainAxisSize: MainAxisSize.min, children: [
             const Icon(Icons.video_library_outlined, size: 48),
             const SizedBox(height: 12),
-            const Text('Videos for this chapter are coming soon', textAlign: TextAlign.center),
+            Text(
+                AppConfig.backendConfigured
+                    ? 'Videos for this chapter are coming soon'
+                    : 'Videos for this chapter are picked by the AI teacher, which isn\'t set up in this '
+                        'test app yet. Videos are ready for Class 10 Maths chapters 1, 4, 5 and 8, and '
+                        'Class 8 Science chapters 2, 4, 7 and 10.',
+                textAlign: TextAlign.center),
             const SizedBox(height: 16),
             FilledButton.tonalIcon(
               icon: const Icon(Icons.co_present_outlined),

@@ -113,11 +113,20 @@ class _ReadTabState extends State<ReadTab> with AutomaticKeepAliveClientMixin {
     }
     if (_pages1 != null) return _windowsReader(_pages1!);
     if (_controller == null) {
-      return const Center(
+      final r = widget.chapterRef;
+      return Center(
         child: Column(mainAxisSize: MainAxisSize.min, children: [
-          CircularProgressIndicator(),
-          SizedBox(height: 12),
-          Text('Opening the chapter from NCERT…'),
+          const CircularProgressIndicator(),
+          const SizedBox(height: 12),
+          const Text('Opening the chapter from NCERT…'),
+          if (_onWindows && r.chapter.pdf != null) ...[
+            const SizedBox(height: 16),
+            TextButton(
+              onPressed: () => Navigator.of(context).push(MaterialPageRoute<void>(
+                  builder: (_) => WindowsWebScreen(url: r.chapter.pdf!, title: r.chapter.title))),
+              child: const Text('Taking long? Open on NCERT\'s site'),
+            ),
+          ],
         ]),
       );
     }
