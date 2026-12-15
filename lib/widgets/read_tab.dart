@@ -1,12 +1,14 @@
 import 'dart:typed_data';
 
-import 'package:flutter/foundation.dart' show kIsWeb;
+import 'package:flutter/foundation.dart' show defaultTargetPlatform, kIsWeb, TargetPlatform;
+import 'package:flutter/services.dart' show LogicalKeyboardKey;
 import 'package:material_ui/material_ui.dart';
 import 'package:pdfx/pdfx.dart';
 import 'package:provider/provider.dart';
 
 import '../models/catalogue.dart';
 import '../screens/section_screen.dart';
+import '../screens/windows_web_screen.dart';
 import '../services/pdf_loader.dart';
 import '../services/progress_service.dart';
 
@@ -20,8 +22,13 @@ class ReadTab extends StatefulWidget {
   State<ReadTab> createState() => _ReadTabState();
 }
 
+/// The pinch-zoom reader doesn't work on Windows, so Windows uses the
+/// page-by-page reader with Previous and Next.
+bool get _onWindows => !kIsWeb && defaultTargetPlatform == TargetPlatform.windows;
+
 class _ReadTabState extends State<ReadTab> with AutomaticKeepAliveClientMixin {
   PdfControllerPinch? _controller;
+  PdfController? _pages1;
   String? _error;
   int _page = 1;
   int _pages = 0;
@@ -44,10 +51,17 @@ class _ReadTabState extends State<ReadTab> with AutomaticKeepAliveClientMixin {
     try {
       final Uint8List bytes = await PdfLoader.load(url);
       if (!mounted) return;
-      setState(() => _controller = PdfControllerPinch(document: PdfDocument.openData(bytes)));
+      setState(() {
+        if (_onWindows) {
+          _pages1 = PdfController(document: PdfDocument.openData(bytes));
+        } else {
+          _controller = PdfControllerPinch(document: PdfDocument.openData(bytes));
+        }
+      });
     } catch (e) {
+      debugPrint('Read tab: could not load $url: $e');
       if (mounted) {
-        setState(() => _error = 'Could not load this chapter\'s pages. Check the internet connection and try again. '
+        setState(() => _error = 'Could not load this chapter\'s pages from NCERT. Check the internet connection and try again. '
             'To read without the internet, download this class from the download button on the home screen.');
       }
     }
@@ -56,6 +70,7 @@ class _ReadTabState extends State<ReadTab> with AutomaticKeepAliveClientMixin {
   @override
   void dispose() {
     _controller?.dispose();
+    _pages1?.dispose();
     super.dispose();
   }
 
@@ -82,12 +97,21 @@ class _ReadTabState extends State<ReadTab> with AutomaticKeepAliveClientMixin {
               ),
               const SizedBox(height: 16),
               if (_error != null)
-                OutlinedButton(onPressed: _open, child: const Text('Try again')),
+                Wrap(spacing: 12, runSpacing: 8, alignment: WrapAlignment.center, children: [
+                  OutlinedButton(onPressed: _open, child: const Text('Try again')),
+                  if (_onWindows)
+                    FilledButton.tonal(
+                      onPressed: () => Navigator.of(context).push(MaterialPageRoute<void>(
+                          builder: (_) => WindowsWebScreen(url: r.chapter.pdf!, title: r.chapter.title))),
+                      child: const Text('Open on NCERT\'s site'),
+                    ),
+                ]),
             ],
           ),
         ),
       );
     }
+    if (_pages1 != null) return _windowsReader(_pages1!);
     if (_controller == null) {
       return const Center(
         child: Column(mainAxisSize: MainAxisSize.min, children: [
@@ -114,6 +138,60 @@ class _ReadTabState extends State<ReadTab> with AutomaticKeepAliveClientMixin {
       ],
     );
   }
+
+  /// Page-by-page reader for Windows: mouse wheel, arrow keys or the buttons.
+  Widget _windowsReader(PdfController c) {
+    void go(int delta) {
+      final p = _page + delta;
+      if (p >= 1 && p <= _pages) c.animateToPage(p, duration: const Duration(milliseconds: 200), curve: Curves.easeOut);
+    }
+
+    return CallbackShortcuts(
+      bindings: {
+        const SingleActivator(LogicalKeyboardKey.arrowRight): () => go(1),
+        const SingleActivator(LogicalKeyboardKey.pageDown): () => go(1),
+        const SingleActivator(LogicalKeyboardKey.arrowLeft): () => go(-1),
+        const SingleActivator(LogicalKeyboardKey.pageUp): () => go(-1),
+      },
+      child: Focus(
+        autofocus: true,
+        child: Column(children: [
+          Expanded(
+            child: PdfView(
+              controller: c,
+              scrollDirection: Axis.vertical,
+              onDocumentLoaded: (d) => setState(() => _pages = d.pagesCount),
+              onPageChanged: (p) => setState(() => _page = p),
+              onDocumentError: (e) {
+                debugPrint('Read tab: PDF could not be shown: $e');
+                setState(() {
+                  _pages1 = null;
+                  _error = 'This chapter\'s pages could not be shown in the app.';
+                });
+              },
+            ),
+          ),
+          Material(
+            elevation: 2,
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+              child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+                IconButton(
+                    tooltip: 'Previous page', onPressed: _page > 1 ? () => go(-1) : null, icon: const Icon(Icons.chevron_left)),
+                Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 12),
+                  child: Text(_pages > 0 ? 'Page $_page of $_pages' : 'Opening…'),
+                ),
+                IconButton(
+                    tooltip: 'Next page', onPressed: _page < _pages ? () => go(1) : null, icon: const Icon(Icons.chevron_right)),
+              ]),
+            ),
+          ),
+        ]),
+      ),
+    );
+  }
+
 }
 
 /// A US STEM chapter: its OpenStax sections, or a note for teacher-led topics.

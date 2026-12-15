@@ -118,6 +118,10 @@ jobs:
             echo '{}' > config.json
           fi
       - run: flutter pub get
+      - name: Try the app on this Windows machine
+        # Opens a chapter in the real app and prints what works (lines start with DIAG).
+        continue-on-error: true
+        run: flutter test integration_test/windows_smoke_test.dart -d windows --dart-define-from-file=config.json
       - name: Build Windows app
         run: flutter build windows --release --dart-define-from-file=config.json
       - name: Zip it
