@@ -235,11 +235,13 @@ class _TeacherTabState extends State<TeacherTab> with AutomaticKeepAliveClientMi
               title: Text('Ask about a photo'),
               subtitle: Text('A question from your book, a worksheet, or your own working.'),
             ),
-            ListTile(
-              leading: const Icon(Icons.photo_camera_outlined),
-              title: const Text('Take a photo'),
-              onTap: () => Navigator.pop(ctx, ImageSource.camera),
-            ),
+            // Windows has no camera picker; students choose a saved photo instead.
+            if (kIsWeb || defaultTargetPlatform != TargetPlatform.windows)
+              ListTile(
+                leading: const Icon(Icons.photo_camera_outlined),
+                title: const Text('Take a photo'),
+                onTap: () => Navigator.pop(ctx, ImageSource.camera),
+              ),
             ListTile(
               leading: const Icon(Icons.photo_library_outlined),
               title: const Text('Choose a photo'),

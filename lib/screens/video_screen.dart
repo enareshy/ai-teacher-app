@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart' show defaultTargetPlatform, kIsWeb, TargetPlatform;
 import 'package:flutter/services.dart' show LogicalKeyboardKey;
 import 'package:material_ui/material_ui.dart';
 import 'package:webview_flutter/webview_flutter.dart';
@@ -5,6 +6,10 @@ import 'package:youtube_player_iframe/youtube_player_iframe.dart';
 
 import '../models/catalogue.dart';
 import '../widgets/videos_tab.dart';
+import '../widgets/windows_video_player.dart';
+
+/// The Windows app plays videos in Edge WebView2; elsewhere YouTube's own player package.
+bool get _onWindows => !kIsWeb && defaultTargetPlatform == TargetPlatform.windows;
 
 /// Plays one of the chapter's picked videos in YouTube's own player, inside
 /// the app, with the chapter's other videos underneath (or beside it on a
@@ -21,7 +26,8 @@ class VideoScreen extends StatefulWidget {
 }
 
 class _VideoScreenState extends State<VideoScreen> {
-  late final YoutubePlayerController _player;
+  YoutubePlayerController? _player;
+  late final Set<String> _picked = {for (final v in widget.videos) v.youtubeId};
   late int _index = widget.start;
 
   VideoItem get _video => widget.videos[_index];
@@ -29,7 +35,8 @@ class _VideoScreenState extends State<VideoScreen> {
   @override
   void initState() {
     super.initState();
-    _player = YoutubePlayerController.fromVideoId(
+    if (_onWindows) return;
+    final player = _player = YoutubePlayerController.fromVideoId(
       videoId: _video.youtubeId,
       autoPlay: true,
       params: const YoutubePlayerParams(
@@ -44,11 +51,10 @@ class _VideoScreenState extends State<VideoScreen> {
     // Keep everything inside the app. A tap on the YouTube logo, the title or
     // a suggestion would normally open YouTube; here it plays only if it is
     // one of this chapter's picked videos, and otherwise does nothing.
-    final picked = {for (final v in widget.videos) v.youtubeId};
-    _player.webViewController.setNavigationDelegate(NavigationDelegate(
+    player.webViewController.setNavigationDelegate(NavigationDelegate(
       onNavigationRequest: (request) {
         final id = Uri.tryParse(request.url)?.queryParameters['v'];
-        if (id != null && picked.contains(id)) _select(widget.videos.indexWhere((v) => v.youtubeId == id));
+        if (id != null && _picked.contains(id)) _select(widget.videos.indexWhere((v) => v.youtubeId == id));
         return NavigationDecision.prevent;
       },
     ));
@@ -57,12 +63,12 @@ class _VideoScreenState extends State<VideoScreen> {
   void _select(int i) {
     if (i < 0 || i == _index) return;
     setState(() => _index = i);
-    _player.loadVideoById(videoId: _video.youtubeId);
+    _player?.loadVideoById(videoId: _video.youtubeId);
   }
 
   @override
   void dispose() {
-    _player.close();
+    _player?.close();
     super.dispose();
   }
 
@@ -72,7 +78,13 @@ class _VideoScreenState extends State<VideoScreen> {
     final wide = MediaQuery.sizeOf(context).width >= 900;
     final player = ClipRRect(
       borderRadius: BorderRadius.circular(wide ? 16 : 0),
-      child: YoutubePlayer(controller: _player, aspectRatio: 16 / 9),
+      child: _onWindows
+          ? WindowsVideoPlayer(
+              videoId: _video.youtubeId,
+              picked: _picked,
+              onPick: (id) => _select(widget.videos.indexWhere((v) => v.youtubeId == id)),
+            )
+          : YoutubePlayer(controller: _player!, aspectRatio: 16 / 9),
     );
     final about = Padding(
       padding: const EdgeInsets.fromLTRB(16, 12, 16, 4),

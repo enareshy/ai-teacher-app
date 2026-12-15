@@ -1,7 +1,7 @@
 import 'dart:ui' show PointerDeviceKind;
 
 import 'package:firebase_core/firebase_core.dart';
-import 'package:flutter/foundation.dart' show kIsWeb;
+import 'package:flutter/foundation.dart' show defaultTargetPlatform, kIsWeb, TargetPlatform;
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
@@ -20,7 +20,10 @@ Future<void> main() async {
   // Real SMS sign-in when the build has Firebase settings (SETUP.md section 2);
   // otherwise the demo sign-in, so the app runs without any keys.
   AuthService auth = MockAuthService();
-  if (AppConfig.firebaseConfigured) {
+  // Firebase has no phone sign-in on Windows, so the Windows test app keeps the
+  // demo sign-in.
+  final windows = !kIsWeb && defaultTargetPlatform == TargetPlatform.windows;
+  if (AppConfig.firebaseConfigured && !windows) {
     await Firebase.initializeApp(
       options: FirebaseOptions(
         apiKey: AppConfig.firebaseApiKey,

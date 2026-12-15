@@ -92,3 +92,38 @@ jobs:
         with:
           name: ai-teacher-web
           path: build/web
+
+  windows:
+    # A Windows test build of the same app, zipped. It isn't signed, so Windows
+    # SmartScreen warns the first time it runs (More info, then Run anyway).
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.50.3
+          cache: true
+      - name: Write build settings
+        shell: bash
+        env:
+          APP_CONFIG: ${{ secrets.APP_CONFIG }}
+          URL: ${{ github.event.inputs.backend_url }}
+        run: |
+          if [ -n "$APP_CONFIG" ]; then
+            printf '%s' "$APP_CONFIG" > config.json
+          elif [ -n "$URL" ]; then
+            printf '{"BACKEND_URL": "%s"}' "$URL" > config.json
+          else
+            echo '{}' > config.json
+          fi
+      - run: flutter pub get
+      - name: Build Windows app
+        run: flutter build windows --release --dart-define-from-file=config.json
+      - name: Zip it
+        shell: pwsh
+        run: Compress-Archive -Path build/windows/x64/runner/Release/* -DestinationPath AITeacher-windows.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ai-teacher-windows
+          path: AITeacher-windows.zip
