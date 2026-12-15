@@ -14,6 +14,7 @@ import 'services/auth_service.dart';
 import 'services/firebase_auth_service.dart';
 import 'services/consent_service.dart';
 import 'theme.dart';
+import 'widgets/celebrations.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -58,6 +59,8 @@ class AiTeacherApp extends StatelessWidget {
       ),
       theme: buildTheme(Brightness.light),
       darkTheme: buildTheme(Brightness.dark),
+      // Badges, new levels and the daily goal pop up over any screen.
+      builder: (context, child) => CelebrationHost(child: child ?? const SizedBox.shrink()),
       home: !signedIn
           ? const LoginScreen()
           : askAge

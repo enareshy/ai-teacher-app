@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import '../models/catalogue.dart';
 import '../services/app_state.dart';
 import '../services/progress_service.dart';
+import '../services/achievements.dart' as game;
 import '../services/rewards_service.dart';
 import '../layout.dart';
 
@@ -60,7 +61,17 @@ class ParentReportScreen extends StatelessWidget {
             _Stat(label: 'Right first try', value: pct == null ? '-' : '$pct%'),
             _Stat(label: 'Stars this week', value: '${rewards.starsInLast(7)}'),
             _Stat(label: 'Streak', value: '${rewards.streak} day${rewards.streak == 1 ? '' : 's'}'),
+            _Stat(label: 'Level', value: '${rewards.level.number}: ${rewards.level.name}'),
+            _Stat(label: 'Badges', value: '${rewards.badges.length} of ${game.Award.all.length}'),
           ]),
+          if (rewards.badges.isNotEmpty) ...[
+            const SizedBox(height: 8),
+            Wrap(spacing: 6, runSpacing: 6, children: [
+              for (final id in rewards.badges.keys)
+                if (game.Award.byId(id) case final b?)
+                  Chip(avatar: Icon(b.icon, size: 18, color: Colors.amber), label: Text(b.title)),
+            ]),
+          ],
           const SizedBox(height: 16),
           Card(
             child: ListTile(

@@ -556,6 +556,12 @@ const Notes = z.object({
   summary: z.string(),
   ideas: z.array(z.string()),
   quiz: z.array(z.string()),
+  // Two or three words per idea, for the app's mind map.
+  labels: z.array(z.string()),
+  // A worked example or picture-in-words per idea, shown big on its swipe card.
+  visuals: z.array(z.string()),
+  // The same summary and ideas in simple Hindi, for listen mode.
+  hi: z.object({ summary: z.string(), ideas: z.array(z.string()) }),
 });
 
 /** Reads a cached JSON file, or null when there is none.
@@ -593,7 +599,8 @@ async function cachedOrMake(file, make) {
  * @param {z.infer<typeof Chapter>} c @param {"notes" | "quiz" | "answers" | "lesson"} kind */
 function cacheFile(c, kind) {
   noteChapter(c);
-  const tag = kind === "notes" ? "" : `${kind}|`; // notes keep their original key
+  // Notes moved to a new key when they gained labels, visuals and Hindi.
+  const tag = kind === "notes" ? "notes-v2|" : `${kind}|`;
   const key = crypto
     .createHash("sha1")
     .update(`${MODEL}|${tag}${c.chapterId}|${c.pdfUrl}|${c.openstax?.modules.join(",") ?? ""}`)
@@ -621,6 +628,9 @@ function mockNotes(c) {
     summary: `(Mock mode) A one-minute summary of "${c.chapterTitle}" will appear here once the server has an AI key.`,
     ideas: ["Key idea one from the chapter.", "Key idea two from the chapter.", "Key idea three from the chapter."],
     quiz: ["A question to check yourself."],
+    labels: ["Idea one", "Idea two", "Idea three"],
+    visuals: ["", "", ""],
+    hi: { summary: "(Mock mode) अध्याय का सारांश यहाँ दिखेगा।", ideas: ["पहली मुख्य बात।", "दूसरी मुख्य बात।", "तीसरी मुख्य बात।"] },
   };
 }
 
@@ -636,6 +646,11 @@ function makeNotes(c) {
         [],
         "Make short study notes for this chapter: a 'summary' of 3 to 4 sentences a student can read in one minute, " +
           "4 to 6 'ideas' (one sentence each, the most important points of the chapter), and 3 'quiz' questions to check understanding. " +
+          "For each idea, in the same order, give a 'labels' entry of 2 or 3 words for a mind map, and a 'visuals' entry: " +
+          "a short worked example, formula or picture in words that makes the idea easy to see (up to 4 short lines, " +
+          "separated by newlines; an empty string if none fits). " +
+          "Under 'hi', give the summary and ideas again in simple Hindi (Devanagari) that a school student can follow, " +
+          "keeping maths and science terms students know in English where that is clearer. " +
           "Write everything in your own words.",
       ),
       output_config: { effort: EFFORT, format: betaZodOutputFormat(Notes) },

@@ -40,6 +40,14 @@ parents. Classes work offline from the chapter's notes and practice questions; f
 chapters the server makes one. These are general teaching methods; the comparison with
 Oda Class that led to them is in a separate shared doc.
 
+**Notes and games.** The Notes tab shows each chapter as bright swipe cards (a summary card,
+one card per key idea with a worked example, and a quick win at the end), as a mind map that
+fills in as ideas are learned, or as a plain list. Listen has the avatar teacher read the notes
+aloud in English or Hindi. The quick win is 3 questions that earn stars once a day per chapter.
+Stars add up to levels (Beginner to Legend), there is a daily goal of 10 stars, and 13 badges
+pop up with a banner when earned. All of it is private to the device: there is no leaderboard,
+nothing to buy and no ads.
+
 ## What's in this folder
 
 | Path | What it is |
@@ -55,7 +63,11 @@ Oda Class that led to them is in a separate shared doc.
 | `lib/services/pdf_loader.dart` | Gets a chapter PDF: the copy on the phone, a sample chapter inside the app (`assets/books/samples.txt`, downloaded when the APK is built), NCERT over HTTPS, then over HTTP (NCERT's certificate uses a Let's Encrypt root most phones don't trust yet), then the teacher server's `/api/book/<file>.pdf`. |
 | `lib/openstax/` | US STEM book reader: reads OpenStax's source pages (CNXML), turns their maths (MathML) into rendered formulas, keeps pages for offline reading. |
 | `lib/screens/section_screen.dart` | One OpenStax section, with Previous and Next and the licence credit. |
-| `lib/widgets/notes_tab.dart` | One-minute summary, key ideas and a self-check quiz. |
+| `lib/widgets/notes_tab.dart` | Notes as swipe cards, a mind map or a list, with Listen mode (English or Hindi) and a quick win. |
+| `lib/widgets/notes_views.dart` | The swipe cards, the chapter mind map and the 3-question quick win. |
+| `lib/services/achievements.dart` | Levels and badges. |
+| `lib/screens/badges_screen.dart` | My stars and badges: level, daily goal and every badge. |
+| `lib/widgets/celebrations.dart` | The banner that pops up for a new badge, level or daily goal. |
 | `lib/widgets/videos_tab.dart` | Clean video tiles (picture and title) for the chapter's picked videos, from the app or the server. |
 | `lib/widgets/teacher_tab.dart` | Ask the teacher: chat, voice input (speech to text), spoken answers (text to speech), and photo doubts (camera or gallery). |
 | `lib/widgets/practice_tab.dart` | Practice: tap-to-answer questions marked at once, with a hint first, and short written answers the teacher marks. Shows the chapter's progress and weak topics. |
@@ -70,7 +82,7 @@ Oda Class that led to them is in a separate shared doc.
 | `lib/screens/class_screen.dart` | Guided class: warm-up, short steps with a check after each, doubt pauses, recap, homework and stars. |
 | `lib/offline/lesson_plan.dart` | Builds a class from a chapter's notes and practice questions, or reads one from the server. |
 | `lib/widgets/class_cards.dart` | Start class card on the chapter page, and the plan-for-today card on Home. |
-| `lib/services/rewards_service.dart` | Stars, daily streak and finished classes, kept on the phone. Stars are only a score; nothing can be bought with them. |
+| `lib/services/rewards_service.dart` | Stars, levels, badges, the daily goal, daily streak, learned ideas and finished classes, kept on the phone. Stars are only a score; nothing can be bought with them and there is no leaderboard. |
 | `lib/screens/parent_report_screen.dart` | Weekly report for parents, made on the phone from the last 7 days. |
 | `lib/widgets/lesson_player.dart` | Spoken lesson: the avatar reads the chapter notes aloud, line by line (used offline in place of videos). |
 | `lib/widgets/offline_card.dart` | Home card for saved questions waiting to send and answers that came back. |
@@ -81,7 +93,7 @@ Oda Class that led to them is in a separate shared doc.
 | `assets/data/videos.json` | Curated videos per chapter (easy to extend, see SETUP.md). |
 | `assets/data/us_catalogue.json` | US STEM: Grades 1 to 12, 362 chapters, 13 OpenStax books with their section lists and licences. |
 | `assets/stem/` | Three OpenStax chapters bundled so they open offline (Physics ch. 2, Concepts of Biology ch. 1, Prealgebra ch. 1). Other chapters load from OpenStax's public source on first open. |
-| `assets/data/notes.json` | Hand-written study notes for 11 chapters (8 NCERT, 3 US STEM). |
+| `assets/data/notes.json` | Hand-written study notes for 11 chapters (8 NCERT, 3 US STEM). The 8 NCERT chapters also have mind-map labels, a worked example per idea and Hindi. |
 | `assets/data/questions.json` | 55 practice questions (5 each for the same 11 chapters), written in our own words. Other chapters get questions from the teacher server. |
 | `tool/build_assets.py` | Rebuilds the asset files from the catalogue research files. |
 | `tool/build_us_catalogue.py` | Rebuilds the US STEM catalogue from OpenStax collection files. |

@@ -72,6 +72,8 @@ void main() {
     await show(tester, '10-jesc1-1');
     expect(find.text('About these notes'), findsOneWidget);
     expect(find.textContaining('ready answers saved in the app'), findsOneWidget);
+    await tester.tap(find.text('List'));
+    await tester.pumpAndSettle();
     expect(find.text('Key ideas'), findsOneWidget);
     await finish(tester);
   });

@@ -10,7 +10,28 @@
   "quiz": [
    "Name two ways microorganisms help us in the kitchen.",
    "Why do we need a microscope to study bacteria?"
-  ]
+  ],
+  "labels": [
+   "Everywhere",
+   "Helpful microbes",
+   "Harmful microbes",
+   "Viruses"
+  ],
+  "visuals": [
+   "Soil · Water · Air · Our body",
+   "Curd · Bread · Medicines · Healthy soil",
+   "Wash hands · Get vaccinated",
+   "Virus → multiplies only inside a living cell"
+  ],
+  "hi": {
+   "summary": "पृथ्वी पर ज़्यादातर जीव इतने छोटे हैं कि आँखों से दिखाई नहीं देते। सूक्ष्मदर्शी हमें सूक्ष्मजीवों की यह छिपी दुनिया दिखाता है: जीवाणु, कवक, प्रोटोज़ोआ, शैवाल और विषाणु।",
+   "ideas": [
+    "सूक्ष्मजीव लगभग हर जगह रहते हैं: मिट्टी, पानी, हवा और हमारे शरीर के अंदर।",
+    "कई सूक्ष्मजीव उपयोगी हैं: वे दही जमाते हैं, ब्रेड फुलाते हैं, मिट्टी को पोषक तत्व देते हैं और दवाइयाँ बनाने में मदद करते हैं।",
+    "कुछ सूक्ष्मजीव मनुष्यों, जानवरों और पौधों में रोग फैलाते हैं, इसलिए सफ़ाई और टीके ज़रूरी हैं।",
+    "विषाणु अलग होते हैं: वे केवल किसी दूसरे जीव की कोशिकाओं के अंदर ही बढ़ सकते हैं।"
+   ]
+  }
  },
  "8-hecu1-4": {
   "summary": "An electric current does more than light a bulb. It can make a wire behave like a magnet, and it can make a wire hot. This chapter looks at both effects and where we use them.",
@@ -23,7 +44,28 @@
   "quiz": [
    "How is an electromagnet different from a bar magnet?",
    "Why does a fuse wire melt?"
-  ]
+  ],
+  "labels": [
+   "Electromagnet",
+   "On and off",
+   "Heating effect",
+   "Fuse"
+  ],
+  "visuals": [
+   "Battery → coil around iron nail → magnet",
+   "Cranes · Electric bells · Speakers",
+   "Heaters · Irons · Kettles",
+   "Too much current → fuse wire melts → circuit safe"
+  ],
+  "hi": {
+   "summary": "विद्युत धारा केवल बल्ब नहीं जलाती। यह तार को चुंबक की तरह बना सकती है, और तार को गर्म भी कर सकती है। इस अध्याय में इन दोनों प्रभावों और उनके उपयोगों को देखते हैं।",
+   "ideas": [
+    "धारा वाला तार चुंबक की तरह काम करता है; इसे लोहे पर लपेटने से विद्युत चुंबक बनता है।",
+    "विद्युत चुंबक को चालू और बंद किया जा सकता है, इसलिए इसका उपयोग क्रेन, घंटी और स्पीकर में होता है।",
+    "प्रतिरोध वाले तार से धारा बहने पर ऊष्मा बनती है, जिसका उपयोग हीटर, इस्त्री और केतली में होता है।",
+    "बहुत ज़्यादा धारा बहने पर फ़्यूज़ पिघल जाता है और परिपथ की रक्षा करता है।"
+   ]
+  }
  },
  "8-hecu1-7": {
   "summary": "All matter is made of tiny particles that we cannot see. How closely these particles are packed, and how strongly they attract each other, explains why solids, liquids and gases behave so differently.",
@@ -36,7 +78,28 @@
   "quiz": [
    "Why can you smell perfume across a room?",
    "Which state of matter is easiest to compress, and why?"
-  ]
+  ],
+  "labels": [
+   "Moving particles",
+   "Solids",
+   "Liquids",
+   "Gases"
+  ],
+  "visuals": [
+   "● ● ●   spaces between, always moving",
+   "Packed close · only vibrate · fixed shape",
+   "Slide past each other · flow · take the container's shape",
+   "Far apart · move freely · fill any space"
+  ],
+  "hi": {
+   "summary": "सारा पदार्थ छोटे-छोटे कणों से बना है जिन्हें हम देख नहीं सकते। ये कण कितने पास-पास हैं और एक-दूसरे को कितनी ज़ोर से खींचते हैं, इसी से पता चलता है कि ठोस, द्रव और गैस अलग-अलग व्यवहार क्यों करते हैं।",
+   "ideas": [
+    "पदार्थ के कणों के बीच खाली जगह होती है और वे हमेशा गति करते रहते हैं।",
+    "ठोस में कण बहुत पास-पास होते हैं और केवल कंपन करते हैं, इसलिए ठोस का आकार बना रहता है।",
+    "द्रव में कण एक-दूसरे पर फिसलते हैं, इसलिए द्रव बहते हैं और बर्तन का आकार ले लेते हैं।",
+    "गैस में कण दूर-दूर होते हैं और आज़ादी से घूमते हैं, इसलिए गैस हर जगह भर जाती है और दबाई जा सकती है।"
+   ]
+  }
  },
  "8-hecu1-10": {
   "summary": "Mirrors and lenses change the path of light. Plane, concave and convex mirrors reflect light in different ways, and convex and concave lenses bend it, which lets us make images bigger, smaller or sharper.",
@@ -49,7 +112,28 @@
   "quiz": [
    "Why are convex mirrors used in vehicles?",
    "What does lateral inversion mean?"
-  ]
+  ],
+  "labels": [
+   "Plane mirror",
+   "Concave mirror",
+   "Convex mirror",
+   "Lenses"
+  ],
+  "visuals": [
+   "Upright · same size · left and right swapped",
+   "Torch · Dentist's mirror",
+   "Rear-view mirror · wider view",
+   "Convex lens → magnifying glass\nConcave lens → spreads light"
+  ],
+  "hi": {
+   "summary": "दर्पण और लेंस प्रकाश का रास्ता बदलते हैं। समतल, अवतल और उत्तल दर्पण प्रकाश को अलग-अलग तरह से परावर्तित करते हैं, और उत्तल व अवतल लेंस उसे मोड़ते हैं, जिससे हम प्रतिबिंब को बड़ा, छोटा या साफ़ बना सकते हैं।",
+   "ideas": [
+    "समतल दर्पण का प्रतिबिंब सीधा, उतना ही बड़ा और पार्श्व रूप से उलटा होता है।",
+    "अवतल दर्पण प्रकाश को एक बिंदु पर केंद्रित कर सकता है; इसका उपयोग टॉर्च में और दंत चिकित्सक करते हैं।",
+    "उत्तल दर्पण ज़्यादा चौड़ा दृश्य दिखाता है, इसलिए इसे पीछे देखने वाले दर्पण के रूप में लगाते हैं।",
+    "उत्तल लेंस प्रकाश को मिलाता है और आवर्धक लेंस की तरह काम कर सकता है; अवतल लेंस प्रकाश को फैलाता है।"
+   ]
+  }
  },
  "10-jemh1-1": {
   "summary": "Real numbers include all rational and irrational numbers. This chapter uses the Fundamental Theorem of Arithmetic, that every composite number is a product of primes in exactly one way, to find HCF and LCM and to prove that numbers like the square root of 2 are irrational.",
@@ -62,7 +146,28 @@
   "quiz": [
    "Find the HCF and LCM of 96 and 404 by prime factorisation.",
    "Prove that 3 + 2√5 is irrational."
-  ]
+  ],
+  "labels": [
+   "Prime factors",
+   "HCF and LCM",
+   "HCF × LCM",
+   "Irrational numbers"
+  ],
+  "visuals": [
+   "60 = 2 × 2 × 3 × 5",
+   "12 = 2² × 3\n18 = 2 × 3²\nHCF = 2 × 3 = 6\nLCM = 2² × 3² = 36",
+   "6 × 36 = 216\n12 × 18 = 216",
+   "√2 ≠ p/q"
+  ],
+  "hi": {
+   "summary": "वास्तविक संख्याओं में सभी परिमेय और अपरिमेय संख्याएँ आती हैं। इस अध्याय में अंकगणित की आधारभूत प्रमेय का उपयोग होता है, कि हर भाज्य संख्या अभाज्य संख्याओं के गुणनफल के रूप में केवल एक ही तरह से लिखी जा सकती है। इससे हम HCF और LCM निकालते हैं और सिद्ध करते हैं कि वर्गमूल 2 जैसी संख्याएँ अपरिमेय हैं।",
+   "ideas": [
+    "हर भाज्य संख्या को अभाज्य संख्याओं के गुणनफल के रूप में लिखा जा सकता है, और यह गुणनखंडन क्रम को छोड़कर एक ही होता है।",
+    "HCF साझा अभाज्य गुणनखंडों की सबसे छोटी घातों का गुणनफल है; LCM में सबसे बड़ी घातें ली जाती हैं।",
+    "दो संख्याओं a और b के लिए, HCF(a, b) × LCM(a, b) = a × b।",
+    "विरोधाभास द्वारा उपपत्ति से पता चलता है कि वर्गमूल 2, 3 या 5 को p/q के रूप में नहीं लिखा जा सकता।"
+   ]
+  }
  },
  "10-jemh1-4": {
   "summary": "A quadratic equation has the form ax² + bx + c = 0 with a not zero. You can solve it by factorising or by the quadratic formula, and the discriminant tells you what kind of roots to expect before you solve.",
@@ -75,7 +180,28 @@
   "quiz": [
    "Solve 2x² − 5x + 3 = 0 by factorisation.",
    "For which value of k does kx² − 6x + 1 = 0 have equal roots?"
-  ]
+  ],
+  "labels": [
+   "Standard form",
+   "Factorisation",
+   "Quadratic formula",
+   "Discriminant"
+  ],
+  "visuals": [
+   "ax² + bx + c = 0\na ≠ 0",
+   "x² − 5x + 6 = 0\n(x − 2)(x − 3) = 0\nx = 2 or 3",
+   "x = (−b ± √(b² − 4ac)) / 2a",
+   "D > 0: two roots\nD = 0: equal roots\nD < 0: no real roots"
+  ],
+  "hi": {
+   "summary": "द्विघात समीकरण का रूप ax² + bx + c = 0 होता है, जहाँ a शून्य नहीं है। इसे गुणनखंड करके या द्विघाती सूत्र से हल कर सकते हैं, और विविक्तकर हल करने से पहले ही बता देता है कि मूल कैसे होंगे।",
+   "ideas": [
+    "मानक रूप: ax² + bx + c = 0, जहाँ a ≠ 0।",
+    "गुणनखंडन: बीच वाले पद को ऐसे तोड़ें कि समीकरण दो रैखिक गुणनखंडों का गुणनफल बन जाए।",
+    "द्विघाती सूत्र: x = (−b ± √(b² − 4ac)) / 2a।",
+    "विविक्तकर D = b² − 4ac: D > 0 हो तो दो अलग वास्तविक मूल, D = 0 हो तो दो बराबर मूल, D < 0 हो तो कोई वास्तविक मूल नहीं।"
+   ]
+  }
  },
  "10-jemh1-5": {
   "summary": "An arithmetic progression is a list of numbers where each term is the previous one plus a fixed number, called the common difference. Two formulas let you find any term and the sum of the first n terms.",
@@ -88,7 +214,28 @@
   "quiz": [
    "Find the 10th term of 2, 7, 12, ...",
    "How many terms of 24, 21, 18, ... add up to 78?"
-  ]
+  ],
+  "labels": [
+   "Common difference",
+   "nth term",
+   "Sum of n terms",
+   "Real life"
+  ],
+  "visuals": [
+   "3, 7, 11, 15 …\nd = 4",
+   "aₙ = a + (n − 1)d",
+   "Sₙ = n/2 [2a + (n − 1)d]",
+   "₹100, ₹150, ₹200, ₹250 …"
+  ],
+  "hi": {
+   "summary": "समांतर श्रेढ़ी संख्याओं की ऐसी सूची है जिसमें हर पद पिछले पद में एक निश्चित संख्या जोड़कर मिलता है, जिसे सार्व अंतर कहते हैं। दो सूत्रों से हम कोई भी पद और पहले n पदों का योग निकाल सकते हैं।",
+   "ideas": [
+    "समांतर श्रेढ़ी में d = a₂ − a₁ हर जगह एक जैसा रहता है।",
+    "n वाँ पद है aₙ = a + (n − 1)d।",
+    "पहले n पदों का योग Sₙ = n/2 [2a + (n − 1)d] है, या अंतिम पद l पता हो तो n/2 (a + l)।",
+    "समांतर श्रेढ़ी असली जीवन की स्थितियाँ दिखाती है, जैसे हर महीने एक तय रकम से बढ़ती बचत।"
+   ]
+  }
  },
  "10-jemh1-8": {
   "summary": "Trigonometry studies the relationship between the sides and angles of a right triangle. The six ratios, sin, cos, tan and their reciprocals, depend only on the angle, not on the size of the triangle.",
@@ -101,7 +248,28 @@
   "quiz": [
    "If tan A = 4/3, find sin A and cos A.",
    "Show that (1 − sin²A) sec²A = 1."
-  ]
+  ],
+  "labels": [
+   "sin, cos, tan",
+   "Reciprocals",
+   "Special angles",
+   "Key identity"
+  ],
+  "visuals": [
+   "sin A = opposite / hypotenuse\ncos A = adjacent / hypotenuse\ntan A = opposite / adjacent",
+   "cosec A = 1 / sin A\nsec A = 1 / cos A\ncot A = 1 / tan A",
+   "sin 30° = 1/2\nsin 45° = 1/√2\nsin 60° = √3/2",
+   "sin²A + cos²A = 1"
+  ],
+  "hi": {
+   "summary": "त्रिकोणमिति समकोण त्रिभुज की भुजाओं और कोणों के बीच संबंध का अध्ययन है। छह अनुपात, sin, cos, tan और उनके व्युत्क्रम, केवल कोण पर निर्भर करते हैं, त्रिभुज के आकार पर नहीं।",
+   "ideas": [
+    "समकोण त्रिभुज के न्यून कोण A के लिए: sin A = लंब/कर्ण, cos A = आधार/कर्ण, tan A = लंब/आधार।",
+    "cosec, sec और cot क्रमशः sin, cos और tan के व्युत्क्रम हैं।",
+    "0°, 30°, 45°, 60° और 90° के मान याद करें; ये लगभग हर प्रश्न में आते हैं।",
+    "मुख्य सर्वसमिका है sin²A + cos²A = 1, और दो अन्य इसी से निकलती हैं।"
+   ]
+  }
  },
  "us-phys-2": {
   "summary": "This chapter is about describing motion. Position is where something is, measured from a reference point. Distance is how much ground you cover, while displacement is how far and in which direction you end up from where you started. Speed tells how fast you go; velocity adds the direction. Graphs of position against time show motion at a glance: the slope of the line is the velocity.",

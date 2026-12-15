@@ -3,6 +3,7 @@ import 'package:provider/provider.dart';
 
 import '../models/catalogue.dart';
 import '../screens/chapter_screen.dart';
+import '../screens/badges_screen.dart';
 import '../screens/class_screen.dart';
 import '../services/app_state.dart';
 import '../services/progress_service.dart';
@@ -90,6 +91,28 @@ class MentorCard extends StatelessWidget {
             const Icon(Icons.star_rounded, color: Colors.amber, size: 20),
             Text(' ${rewards.stars}', semanticsLabel: '${rewards.stars} stars'),
           ]),
+          const SizedBox(height: 8),
+          InkWell(
+            borderRadius: BorderRadius.circular(10),
+            onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const BadgesScreen())),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(vertical: 4),
+              child: Row(children: [
+                DailyGoalRing(today: rewards.starsToday, goal: RewardsService.dailyGoal),
+                const SizedBox(width: 12),
+                Expanded(child: LevelCard(stars: rewards.stars, compact: true)),
+                const SizedBox(width: 8),
+                Tooltip(
+                  message: 'My stars and badges',
+                  child: Badge.count(
+                    count: rewards.badges.length,
+                    isLabelVisible: rewards.badges.isNotEmpty,
+                    child: const Icon(Icons.military_tech, color: Colors.amber, size: 28),
+                  ),
+                ),
+              ]),
+            ),
+          ),
           const SizedBox(height: 4),
           Text(
             rewards.learnedToday

@@ -15,6 +15,7 @@ import 'package:ncert_learn/screens/chapter_screen.dart';
 import 'package:ncert_learn/services/auth_service.dart';
 import 'package:ncert_learn/services/pdf_loader.dart';
 import 'package:ncert_learn/theme.dart';
+import 'package:ncert_learn/widgets/celebrations.dart';
 import 'package:pdfx/pdfx.dart';
 import 'package:provider/provider.dart';
 import 'package:provider/single_child_widget.dart';
@@ -141,5 +142,57 @@ void main() {
     }
     final err = tester.takeException();
     if (err != null) diag('EXCEPTION $err');
+  });
+
+  testWidgets('notes: cards, mind map, listen and quick win', (tester) async {
+    late List<SingleChildWidget> providers;
+    late Catalogue cat;
+    await tester.runAsync(() async {
+      providers = await startServices(auth: MockAuthService());
+      cat = await Catalogue.load();
+    });
+    final r = cat.chapterById('10-jemh1-1')!;
+    await tester.pumpWidget(MultiProvider(
+      providers: providers,
+      child: MaterialApp(
+        theme: buildTheme(Brightness.light),
+        builder: (context, child) => CelebrationHost(child: child!),
+        home: ChapterScreen(chapterRef: r, initialTab: 1),
+      ),
+    ));
+    String seen() => tester.allWidgets.whereType<Text>().map((t) => t.data ?? '').where((s) => s.isNotEmpty).take(40).join(' | ');
+    Future<void> wait(int halfSeconds) async {
+      for (var i = 0; i < halfSeconds; i++) {
+        await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 500)));
+        await tester.pump(const Duration(milliseconds: 100));
+      }
+    }
+
+    Future<void> tap(Finder f, String what) async {
+      if (f.evaluate().isEmpty) {
+        diag('NOTES no $what');
+        return;
+      }
+      await tester.tap(f.first);
+      await wait(3);
+    }
+
+    await wait(4);
+    diag('NOTES CARDS: ${seen()}');
+    await tap(find.byTooltip('Next card'), 'next card button');
+    await tap(find.text('Got it'), 'Got it button');
+    diag('NOTES AFTER GOT IT: ${seen()}');
+    await wait(10);
+    await tap(find.text('Mind map'), 'Mind map button');
+    diag('NOTES MIND MAP: ${seen()}');
+    await tap(find.text('Listen'), 'Listen button');
+    await wait(12);
+    diag('NOTES LISTENING: ${seen()}');
+    await tap(find.text('Stop'), 'Stop button');
+    await tap(find.text('Mind map'), 'Mind map button');
+    await tap(find.text('Quick win'), 'Quick win button');
+    diag('NOTES QUICK WIN: ${seen()}');
+    final err = tester.takeException();
+    if (err != null) diag('NOTES EXCEPTION $err');
   });
 }

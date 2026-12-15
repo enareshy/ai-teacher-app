@@ -161,18 +161,64 @@ class VideoItem {
 }
 
 class StudyNotes {
-  StudyNotes({required this.summary, required this.ideas, required this.quiz});
+  StudyNotes({
+    required this.summary,
+    required this.ideas,
+    required this.quiz,
+    this.labels = const [],
+    this.visuals = const [],
+    this.hiSummary,
+    this.hiIdeas = const [],
+  });
   final String summary;
   final List<String> ideas;
   final List<String> quiz;
 
-  factory StudyNotes.fromJson(Map<String, dynamic> j) => StudyNotes(
-        summary: (j['summary'] ?? '') as String,
-        ideas: [for (final i in (j['ideas'] as List? ?? const [])) i.toString()],
-        quiz: [for (final q in (j['quiz'] as List? ?? const [])) q.toString()],
-      );
+  /// Two or three words per idea, for the mind map. May be empty.
+  final List<String> labels;
 
-  Map<String, dynamic> toJson() => {'summary': summary, 'ideas': ideas, 'quiz': quiz};
+  /// A worked example or picture-in-words per idea, shown big on its card.
+  /// May be empty, or have empty entries.
+  final List<String> visuals;
+
+  /// The same notes in Hindi, when they have been written.
+  final String? hiSummary;
+  final List<String> hiIdeas;
+
+  bool get hasHindi => hiSummary != null && hiIdeas.length == ideas.length;
+
+  /// The short name of idea [i] for the mind map.
+  String label(int i) {
+    if (i < labels.length && labels[i].trim().isNotEmpty) return labels[i];
+    final words = ideas[i].replaceAll(RegExp(r'[^\w\s\-²³√×÷=+]'), ' ').split(RegExp(r'\s+')).where((w) => w.isNotEmpty);
+    return words.take(3).join(' ');
+  }
+
+  String? visual(int i) => i < visuals.length && visuals[i].trim().isNotEmpty ? visuals[i] : null;
+
+  static List<String> _list(Object? x) => [for (final i in (x as List? ?? const [])) i.toString()];
+
+  factory StudyNotes.fromJson(Map<String, dynamic> j) {
+    final hi = j['hi'] as Map<String, dynamic>?;
+    return StudyNotes(
+      summary: (j['summary'] ?? '') as String,
+      ideas: _list(j['ideas']),
+      quiz: _list(j['quiz']),
+      labels: _list(j['labels']),
+      visuals: _list(j['visuals']),
+      hiSummary: hi?['summary'] as String?,
+      hiIdeas: _list(hi?['ideas']),
+    );
+  }
+
+  Map<String, dynamic> toJson() => {
+        'summary': summary,
+        'ideas': ideas,
+        'quiz': quiz,
+        if (labels.isNotEmpty) 'labels': labels,
+        if (visuals.isNotEmpty) 'visuals': visuals,
+        if (hiSummary != null) 'hi': {'summary': hiSummary, 'ideas': hiIdeas},
+      };
 }
 
 /// Everything needed to talk about one chapter.

@@ -131,8 +131,8 @@ const [pin, pout, pwrite, pread] = PRICES[model] || PRICES["claude-opus-5-5"];
 let dollars = 0;
 for (const { bookTokens, need } of todo) {
   const prompt = bookTokens + 2_000;
-  // Output tokens per call (with thinking): notes, questions, ready answers.
-  const calls = [need.notes ? 2_000 : 0, need.quiz ? 5_000 : 0, need.answers ? 16_000 : 0].filter((n) => n > 0);
+  // Output tokens per call (with thinking): notes (with Hindi), questions, ready answers.
+  const calls = [need.notes ? 4_000 : 0, need.quiz ? 5_000 : 0, need.answers ? 16_000 : 0].filter((n) => n > 0);
   // The first call writes the chapter to the prompt cache; the others read it.
   calls.forEach((out, i) => {
     dollars += ((i === 0 ? prompt * pwrite : prompt * pread) + 300 * pin + out * pout) / 1e6;
