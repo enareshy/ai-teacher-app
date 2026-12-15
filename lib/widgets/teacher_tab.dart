@@ -123,6 +123,24 @@ class _TeacherTabState extends State<TeacherTab> with AutomaticKeepAliveClientMi
     return AvatarMood.idle;
   }
 
+  /// Voice is a nice extra: if the computer's speech engine fails, the
+  /// question and answer still go through.
+  Future<void> _stopVoice() async {
+    try {
+      await _tts.stop();
+    } catch (e) {
+      debugPrint('Teacher voice: could not stop: $e');
+    }
+  }
+
+  Future<void> _say(String text) async {
+    try {
+      await _tts.speak(_forSpeech(text));
+    } catch (e) {
+      debugPrint('Teacher voice: could not speak: $e');
+    }
+  }
+
   Future<void> _send([String? text]) async {
     final q = (text ?? _input.text).trim();
     if (q.isEmpty || _thinking) return;
@@ -133,7 +151,7 @@ class _TeacherTabState extends State<TeacherTab> with AutomaticKeepAliveClientMi
       for (final m in context.read<ProgressService>().recentMistakes(widget.chapterRef.chapter.id))
         Mistake(question: m.question, given: m.given, correct: m.answer)
     ];
-    await _tts.stop();
+    await _stopVoice();
     final history = List<ChatTurn>.from(_turns.skip(1));
     setState(() {
       _turns.add(ChatTurn(true, q));
@@ -154,7 +172,7 @@ class _TeacherTabState extends State<TeacherTab> with AutomaticKeepAliveClientMi
       _turns.add(turn);
     });
     _scrollDown();
-    if (speak) await _tts.speak(_forSpeech(turn.text));
+    if (speak) await _say(turn.text);
   }
 
   /// Lets the student flag a wrong or unsuitable answer for a teacher to check.
@@ -298,7 +316,7 @@ class _TeacherTabState extends State<TeacherTab> with AutomaticKeepAliveClientMi
     final api = context.read<TeacherApi>();
     final speak = context.read<AppState>().speakAnswers;
     final online = context.read<NetStatus>().online;
-    await _tts.stop();
+    await _stopVoice();
     setState(() {
       _turns.add(ChatTurn(true, note.isEmpty ? 'Please help me with this.' : note, image: bytes));
       _thinking = true;
@@ -324,7 +342,7 @@ class _TeacherTabState extends State<TeacherTab> with AutomaticKeepAliveClientMi
       _turns.add(turn);
     });
     _scrollDown();
-    if (speak) await _tts.speak(_forSpeech(turn.text));
+    if (speak) await _say(turn.text);
   }
 
   void _snack(String text) {
@@ -349,7 +367,7 @@ class _TeacherTabState extends State<TeacherTab> with AutomaticKeepAliveClientMi
       setState(() => _listening = false);
       return;
     }
-    await _tts.stop();
+    await _stopVoice();
     if (!_speechReady) {
       _speechReady = await _speech
           .initialize(

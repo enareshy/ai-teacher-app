@@ -122,12 +122,14 @@ void main() {
         break;
       }
       await tester.enterText(box.last, q);
-      await tester.testTextInput.receiveAction(TextInputAction.send);
+      await tester.tap(find.byTooltip('Send').last);
       for (var i = 0; i < 20; i++) {
         await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 500)));
         await tester.pump();
       }
-      diag('ASK "$q": ${seen()}');
+      await tester.pump(const Duration(seconds: 1));
+      final chat = tester.widgetList<EditableText>(find.byType(EditableText)).map((t) => t.controller.text);
+      diag('ASK "$q": ${chat.where((t) => t.isNotEmpty).toList().reversed.take(2).join(' | ')}');
     }
     final err = tester.takeException();
     if (err != null) diag('EXCEPTION $err');
