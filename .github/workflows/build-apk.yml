@@ -32,8 +32,15 @@ jobs:
         run: |
           grep -v '^#' assets/books/samples.txt | while read -r f; do
             [ -z "$f" ] && continue
-            curl -sS --max-time 120 -A 'Mozilla/5.0 AITeacherBuild/1.0' -o "assets/books/$f" "http://ncert.nic.in/textbook/pdf/$f" || true
-            if head -c 4 "assets/books/$f" 2>/dev/null | grep -q '%PDF'; then
+            # NCERT's site is often slow: try a few times, and keep only a whole
+            # file (starts with %PDF and ends with %%EOF), never one cut short.
+            for try in 1 2 3; do
+              rm -f "assets/books/$f"
+              curl -sSf --max-time 300 -A 'Mozilla/5.0 AITeacherBuild/1.0' -o "assets/books/$f" "http://ncert.nic.in/textbook/pdf/$f" && \
+                head -c 4 "assets/books/$f" | grep -q '%PDF' && tail -c 2048 "assets/books/$f" | grep -aq '%%EOF' && break
+              echo "try $try for $f did not give a whole file"
+            done
+            if [ -f "assets/books/$f" ] && head -c 4 "assets/books/$f" | grep -q '%PDF' && tail -c 2048 "assets/books/$f" | grep -aq '%%EOF'; then
               echo "added $f ($(stat -c %s "assets/books/$f") bytes)"
             else
               echo "::warning::could not add $f"; rm -f "assets/books/$f"
@@ -124,8 +131,15 @@ jobs:
         run: |
           grep -v '^#' assets/books/samples.txt | while read -r f; do
             [ -z "$f" ] && continue
-            curl -sS --max-time 120 -A 'Mozilla/5.0 AITeacherBuild/1.0' -o "assets/books/$f" "http://ncert.nic.in/textbook/pdf/$f" || true
-            if head -c 4 "assets/books/$f" 2>/dev/null | grep -q '%PDF'; then
+            # NCERT's site is often slow: try a few times, and keep only a whole
+            # file (starts with %PDF and ends with %%EOF), never one cut short.
+            for try in 1 2 3; do
+              rm -f "assets/books/$f"
+              curl -sSf --max-time 300 -A 'Mozilla/5.0 AITeacherBuild/1.0' -o "assets/books/$f" "http://ncert.nic.in/textbook/pdf/$f" && \
+                head -c 4 "assets/books/$f" | grep -q '%PDF' && tail -c 2048 "assets/books/$f" | grep -aq '%%EOF' && break
+              echo "try $try for $f did not give a whole file"
+            done
+            if [ -f "assets/books/$f" ] && head -c 4 "assets/books/$f" | grep -q '%PDF' && tail -c 2048 "assets/books/$f" | grep -aq '%%EOF'; then
               echo "added $f ($(stat -c %s "assets/books/$f") bytes)"
             else
               echo "::warning::could not add $f"; rm -f "assets/books/$f"

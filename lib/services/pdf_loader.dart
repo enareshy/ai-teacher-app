@@ -34,8 +34,24 @@ class PdfLoader {
     ];
   }
 
+  /// A whole PDF: it starts with %PDF and its end marker %%EOF is near the
+  /// end. A download cut short (NCERT's site is often slow) has no end marker,
+  /// and the reader can't open it.
   static bool looksLikePdf(List<int> b) =>
-      b.length > 1000 && b[0] == 0x25 && b[1] == 0x50 && b[2] == 0x44 && b[3] == 0x46; // %PDF
+      b.length > 1000 && b[0] == 0x25 && b[1] == 0x50 && b[2] == 0x44 && b[3] == 0x46 && _hasEnd(b); // %PDF
+
+  static bool _hasEnd(List<int> b) {
+    const eof = [0x25, 0x25, 0x45, 0x4F, 0x46]; // %%EOF
+    final from = b.length > 2048 ? b.length - 2048 : 0;
+    for (var i = b.length - eof.length; i >= from; i--) {
+      var ok = true;
+      for (var j = 0; j < eof.length && ok; j++) {
+        ok = b[i + j] == eof[j];
+      }
+      if (ok) return true;
+    }
+    return false;
+  }
 
   /// The copy that ships inside the app, or null.
   static Future<Uint8List?> bundled(String url) async {
@@ -52,7 +68,14 @@ class PdfLoader {
     await OfflinePaths.init();
     final path = OfflinePaths.pdf(url);
     final saved = OfflinePaths.existing(path);
-    if (saved != null && saved.lengthSync() > 1000) return saved.readAsBytes();
+    if (saved != null && saved.lengthSync() > 1000) {
+      final bytes = await saved.readAsBytes();
+      if (looksLikePdf(bytes)) return bytes;
+      // A copy cut short by an earlier slow download: fetch it again.
+      try {
+        await saved.delete();
+      } catch (_) {}
+    }
     final inApp = await bundled(url);
     if (inApp != null) {
       if (path != null) await OfflinePaths.writeBytes(path, inApp);
