@@ -10,6 +10,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:ncert_learn/app_services.dart';
 import 'package:ncert_learn/models/catalogue.dart';
 import 'package:ncert_learn/offline/net_status.dart';
+import 'package:ncert_learn/offline/offline_paths.dart';
 import 'package:ncert_learn/screens/chapter_screen.dart';
 import 'package:ncert_learn/services/auth_service.dart';
 import 'package:ncert_learn/services/pdf_loader.dart';
@@ -67,14 +68,21 @@ void main() {
         await p.setString('smoke', 'ok');
         return p.getString('smoke');
       });
-      await step('chapter PDF load and render', () async {
-        final bytes = await PdfLoader.load(pdf);
-        final doc = await PdfDocument.openData(bytes);
-        final page = await doc.getPage(1);
-        final img = await page.render(width: page.width, height: page.height, format: PdfPageImageFormat.png);
-        await page.close();
-        return '${bytes.length} bytes, ${doc.pagesCount} pages, page 1 picture ${img?.bytes.length} bytes';
-      });
+      for (final f in ['jemh101', 'jesc101', 'jemh102', 'jemh101']) {
+        final pdf = 'https://ncert.nic.in/textbook/pdf/$f.pdf';
+        await step('chapter PDF $f load and render', () async {
+          final bytes = await PdfLoader.load(pdf);
+          final saved = OfflinePaths.existing(OfflinePaths.pdf(pdf));
+          diag('saved copy: ${saved?.path} ${saved?.lengthSync()}');
+          final doc = saved != null ? await PdfDocument.openFile(saved.path) : await PdfDocument.openData(bytes);
+          final page = await doc.getPage(1);
+          final img = await page.render(width: page.width, height: page.height, format: PdfPageImageFormat.png);
+          await page.close();
+          final pages = doc.pagesCount;
+          await doc.close();
+          return '${bytes.length} bytes, $pages pages, page 1 picture ${img?.bytes.length} bytes';
+        });
+      }
     });
   });
 

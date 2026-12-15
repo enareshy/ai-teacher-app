@@ -9,6 +9,7 @@ import 'package:provider/provider.dart';
 import '../models/catalogue.dart';
 import '../screens/section_screen.dart';
 import '../screens/windows_web_screen.dart';
+import '../offline/offline_paths.dart';
 import '../services/pdf_loader.dart';
 import '../services/progress_service.dart';
 
@@ -53,7 +54,12 @@ class _ReadTabState extends State<ReadTab> with AutomaticKeepAliveClientMixin {
       if (!mounted) return;
       setState(() {
         if (_onWindows) {
-          _pages1 = PdfController(document: PdfDocument.openData(bytes));
+          // On Windows pdfx reads a document from memory unreliably (it can
+          // fail with "Document failed to open"), so open the copy that
+          // PdfLoader saved on disk, and use memory only if there is none.
+          final saved = OfflinePaths.existing(OfflinePaths.pdf(url));
+          _pages1 = PdfController(
+              document: saved != null ? PdfDocument.openFile(saved.path) : PdfDocument.openData(bytes));
         } else {
           _controller = PdfControllerPinch(document: PdfDocument.openData(bytes));
         }
