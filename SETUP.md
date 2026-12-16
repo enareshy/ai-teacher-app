@@ -137,7 +137,7 @@ are **off by default**: a download then carries only answers already in the serv
 Two ways to make them:
 - Ahead of time, with the answer-set maker. Run it first without `--yes`: it only counts
   what is still missing and prints a rough cost, and calls nothing.
-  `npm run make-packs -- --catalogue ../app/assets/data/catalogue.json --class 10`
+  `npm run make-packs -- --catalogue ../assets/data/catalogue.json --class 10`
   Then add `--yes` to start. Add `--subject Mathematics` to narrow it, `--limit 5` to try a
   few chapters first, or `--skip-answers` for notes and practice only. US STEM: use
   `us_catalogue.json`. It can be stopped and run again: finished chapters are skipped.
@@ -154,8 +154,11 @@ To ship everything the server has made inside the app (so it works offline and i
 builds with no server), export notes, practice questions and ready answers together, then
 merge them into the app's data:
 
-    npm run make-packs -- --catalogue ../app/assets/data/catalogue.json --export-app made
-    python3 ../app/tool/merge_content.py made
+    npm run make-packs -- --catalogue ../assets/data/catalogue.json --export-app made
+    python3 ../tool/merge_content.py made
+
+(These paths are for the GitHub repo, run from its `backend` folder. In the source zip,
+where `app` and `backend` sit side by side, `../app/...` paths work too.)
 
 The merge keeps chapters the app already has (add `--replace` to overwrite them) and
 drops any question without four different options and a valid answer. Rough costs for

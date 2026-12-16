@@ -1,3 +1,7 @@
+// Run it from the backend folder of the GitHub repo, where the app's data is in
+// ../assets/data. (In the source zip, where app and backend sit side by side,
+// use ../app/assets/data instead; either path is accepted.)
+//
 // Makes the teacher content for offline download packs ahead of time: study
 // notes, practice questions and about 50 ready-made answers per chapter, read
 // from the chapter itself and saved in the server's cache. Every student's
@@ -7,10 +11,10 @@
 // left and a rough cost, and only starts when you add --yes. It can be stopped
 // and run again: finished chapters are kept and skipped.
 //
-//   npm run make-packs -- --catalogue ../app/assets/data/catalogue.json --class 10
-//   npm run make-packs -- --catalogue ../app/assets/data/catalogue.json --class 10 --subject Mathematics --yes
-//   npm run make-packs -- --catalogue ../app/assets/data/us_catalogue.json --class 9 --yes
-//   npm run make-packs -- --catalogue ../app/assets/data/catalogue.json --class 10 --export answers-10.json
+//   npm run make-packs -- --catalogue ../assets/data/catalogue.json --class 10
+//   npm run make-packs -- --catalogue ../assets/data/catalogue.json --class 10 --subject Mathematics --yes
+//   npm run make-packs -- --catalogue ../assets/data/us_catalogue.json --class 9 --yes
+//   npm run make-packs -- --catalogue ../assets/data/catalogue.json --class 10 --export answers-10.json
 //
 // Options: --catalogue <file> (required), --class <n>, --subject <name>,
 // --limit <n>, --skip-answers, --yes (start), --export <file> (write the ready
@@ -20,7 +24,7 @@
 // as notes.json, questions.json and answers.json in the app's formats; then run
 // tool/merge_content.py to add them to app/assets/data).
 //
-//   npm run make-packs -- --catalogue ../app/assets/data/catalogue.json --export-app made
+//   npm run make-packs -- --catalogue ../assets/data/catalogue.json --export-app made
 import fs from "node:fs/promises";
 import { MOCK, cacheFile, makeAnswers, makeNotes, makeQuiz, Chapter } from "./server.mjs";
 
@@ -42,7 +46,15 @@ const limit = arg("limit") ? Number(arg("limit")) : Infinity;
 const skipAnswers = flag("skip-answers");
 const model = process.env.ANTHROPIC_MODEL || "claude-opus-5-5";
 
-const cat = JSON.parse(await fs.readFile(file, "utf8"));
+// Accept both layouts: the repo (../assets/data) and the source zip (../app/assets/data).
+const catFile = await fs.access(file).then(
+  () => file,
+  async () => {
+    const other = file.includes("/app/assets/") ? file.replace("/app/assets/", "/assets/") : file.replace("/assets/", "/app/assets/");
+    return fs.access(other).then(() => other, () => file);
+  },
+);
+const cat = JSON.parse(await fs.readFile(catFile, "utf8"));
 const curriculum = cat.curriculum === "us" ? "us" : "ncert";
 
 /** @typedef {import("zod").infer<typeof Chapter>} ChapterInfo */
