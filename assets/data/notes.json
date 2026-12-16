@@ -315,5 +315,1130 @@
    "Round 12,649 to the nearest thousand.",
    "Show that (2 + 3) + 4 = 2 + (3 + 4)."
   ]
+ },
+ "10-jemh1-2": {
+  "summary": "A polynomial's zeroes are the x-values where it equals zero, which is where its graph meets the x-axis. A quadratic ax² + bx + c has at most two zeroes, and their sum and product come straight from its coefficients.",
+  "ideas": [
+   "The degree is the highest power of x: degree 1 is linear, 2 is quadratic, 3 is cubic.",
+   "A zero of p(x) is a number k with p(k) = 0; on the graph it is where the curve cuts the x-axis.",
+   "A polynomial of degree n has at most n zeroes; a quadratic's graph is a parabola with 0, 1 or 2 zeroes.",
+   "For ax² + bx + c with zeroes α and β: α + β = −b/a and αβ = c/a."
+  ],
+  "quiz": [
+   "Find the zeroes of x² − 2x − 8 and check the sum and product.",
+   "Write a quadratic whose zeroes have sum 3 and product −10."
+  ],
+  "labels": [
+   "Degree",
+   "Zeroes",
+   "Graph and zeroes",
+   "Sum and product"
+  ],
+  "visuals": [
+   "3x + 2 → linear\nx² − 4 → quadratic\nx³ + x → cubic",
+   "p(x) = x − 3\np(3) = 0, so 3 is a zero",
+   "y = x² − 4 cuts the x-axis\nat x = −2 and x = 2",
+   "x² − 5x + 6\nα + β = 5, αβ = 6\n(α, β = 2, 3)"
+  ]
+ },
+ "10-jemh1-3": {
+  "summary": "Two linear equations in x and y can be solved together to find the values that satisfy both. On a graph each equation is a line, and the lines may cross once, never, or lie on top of each other.",
+  "ideas": [
+   "Each equation like ax + by + c = 0 is a straight line; the solution is the point where the two lines meet.",
+   "Intersecting lines give one solution; parallel lines give none; coincident lines give infinitely many.",
+   "Compare a₁/a₂, b₁/b₂ and c₁/c₂ to tell which case it is without drawing.",
+   "Solve by substitution (put one variable in terms of the other) or by elimination (add or subtract to remove a variable)."
+  ],
+  "quiz": [
+   "Solve 2x + 3y = 13 and x − y = −1 by substitution.",
+   "Are 2x + 4y = 6 and x + 2y = 5 consistent? Why?"
+  ],
+  "labels": [
+   "Lines and solutions",
+   "Three cases",
+   "Ratio test",
+   "Substitution and elimination"
+  ],
+  "visuals": [
+   "x + y = 5\nx − y = 1\nmeet at (3, 2)",
+   "Cross → 1 solution\nParallel → none\nSame line → infinite",
+   "a₁/a₂ ≠ b₁/b₂ → unique\na₁/a₂ = b₁/b₂ ≠ c₁/c₂ → none",
+   "x + y = 5\nx − y = 1\nadd: 2x = 6 → x = 3"
+  ]
+ },
+ "10-jemh1-6": {
+  "summary": "Similar triangles have the same shape but not always the same size: their angles are equal and their sides are in the same ratio. The Basic Proportionality Theorem and the AAA, SSS and SAS tests let you prove triangles similar and find unknown lengths.",
+  "ideas": [
+   "Similar figures have equal corresponding angles and proportional corresponding sides; all congruent figures are similar.",
+   "Basic Proportionality Theorem (Thales): a line parallel to one side of a triangle divides the other two sides in the same ratio.",
+   "Triangles are similar by AAA (or AA), SSS (sides in proportion) or SAS (one angle equal and the sides around it in proportion).",
+   "Once triangles are similar, use the equal ratios of sides to find missing lengths, for example heights from shadows."
+  ],
+  "quiz": [
+   "In △ABC, DE ∥ BC with AD = 2 cm, DB = 3 cm and AE = 4 cm. Find EC.",
+   "State the three tests for similarity of triangles."
+  ],
+  "labels": [
+   "Similar figures",
+   "Thales theorem",
+   "AA, SSS, SAS",
+   "Using similarity"
+  ],
+  "visuals": [
+   "Same shape,\nsides in ratio 1 : 2",
+   "DE ∥ BC ⇒\nAD/DB = AE/EC",
+   "∠A = ∠P, ∠B = ∠Q\n⇒ △ABC ~ △PQR",
+   "pole 2 m → shadow 3 m\ntower h → shadow 30 m\nh = 20 m"
+  ]
+ },
+ "10-jemh1-7": {
+  "summary": "Coordinate geometry places points on a grid with (x, y) so that shapes can be handled with algebra. Two formulas do most of the work: the distance between two points, and the point that divides a line segment in a given ratio.",
+  "ideas": [
+   "Every point has coordinates (x, y): x is the distance from the y-axis and y from the x-axis.",
+   "Distance formula: the distance between (x₁, y₁) and (x₂, y₂) is √[(x₂ − x₁)² + (y₂ − y₁)²].",
+   "Section formula: the point dividing the join of A and B in ratio m : n is ((mx₂ + nx₁)/(m + n), (my₂ + ny₁)/(m + n)).",
+   "The midpoint is the 1 : 1 case: ((x₁ + x₂)/2, (y₁ + y₂)/2)."
+  ],
+  "quiz": [
+   "Find the distance between (−1, 3) and (5, −5).",
+   "Find the point dividing (4, −3) and (8, 5) in the ratio 3 : 1."
+  ],
+  "labels": [
+   "Coordinates",
+   "Distance formula",
+   "Section formula",
+   "Midpoint"
+  ],
+  "visuals": [
+   "(3, 2): 3 right, 2 up",
+   "(0, 0) to (3, 4):\n√(9 + 16) = 5",
+   "A(1, 2), B(7, 8), 1 : 2\n→ (3, 4)",
+   "(2, 4) and (6, 8)\n→ midpoint (4, 6)"
+  ]
+ },
+ "10-jemh1-9": {
+  "summary": "Trigonometry helps find heights and distances you cannot measure directly. You draw a right triangle using the line of sight, then use tan, sin or cos of the angle of elevation or depression.",
+  "ideas": [
+   "The line of sight joins the eye to the object being viewed.",
+   "Angle of elevation: looking up from the horizontal. Angle of depression: looking down from the horizontal.",
+   "The angle of elevation from a point equals the angle of depression from the object back to that point (alternate angles).",
+   "Use tan θ = height ÷ distance most often; know tan 30° = 1/√3, tan 45° = 1, tan 60° = √3."
+  ],
+  "quiz": [
+   "A tower casts a shadow 20 m long when the sun's elevation is 45°. How tall is it?",
+   "From a 50 m cliff, a boat is seen at a depression of 30°. How far is it from the cliff?"
+  ],
+  "labels": [
+   "Line of sight",
+   "Elevation and depression",
+   "Equal angles",
+   "Using tan"
+  ],
+  "visuals": [
+   "eye ●──── object",
+   "↗ elevation\n↘ depression",
+   "elevation at A\n= depression at B",
+   "tan 60° = h / 10\nh = 10√3 ≈ 17.3 m"
+  ]
+ },
+ "10-jemh1-10": {
+  "summary": "A tangent is a line that touches a circle at exactly one point. The tangent is always perpendicular to the radius at that point, and the two tangents from an outside point to a circle are equal in length.",
+  "ideas": [
+   "A secant cuts a circle at two points; a tangent touches it at only one point, the point of contact.",
+   "The tangent at any point is perpendicular to the radius through that point.",
+   "From a point inside the circle there is no tangent, on the circle one, and outside exactly two.",
+   "The two tangents from an external point are equal in length."
+  ],
+  "quiz": [
+   "From a point 13 cm from the centre, a tangent is drawn to a circle of radius 5 cm. Find its length.",
+   "Prove that the tangents from an external point are equal."
+  ],
+  "labels": [
+   "Tangent and secant",
+   "Tangent ⊥ radius",
+   "Number of tangents",
+   "Equal tangents"
+  ],
+  "visuals": [
+   "secant: 2 points\ntangent: 1 point",
+   "OP ⊥ tangent at P\n∠OPT = 90°",
+   "inside: 0\non: 1\noutside: 2",
+   "PA = PB\n(tangents from P)"
+  ]
+ },
+ "10-jemh1-11": {
+  "summary": "This chapter finds the areas of parts of a circle. A sector is a slice between two radii, and a segment is the part between a chord and its arc; both come from the angle at the centre as a fraction of 360°.",
+  "ideas": [
+   "Circle: area πr² and circumference 2πr.",
+   "Sector of angle θ: area (θ/360) × πr²; arc length (θ/360) × 2πr.",
+   "Minor segment area = sector area − area of the triangle made by the chord and the two radii.",
+   "Major sector or segment = whole circle − the minor one."
+  ],
+  "quiz": [
+   "Find the area of a sector of radius 6 cm and angle 60°.",
+   "A chord subtends 90° at the centre of a circle of radius 10 cm. Find the minor segment area (π = 3.14)."
+  ],
+  "labels": [
+   "Circle formulas",
+   "Sector",
+   "Segment",
+   "Major parts"
+  ],
+  "visuals": [
+   "A = πr²\nC = 2πr",
+   "θ = 90°, r = 7\nA = ¼ × 22/7 × 49 = 38.5",
+   "segment = sector − △",
+   "major = πr² − minor"
+  ]
+ },
+ "10-jemh1-12": {
+  "summary": "Many real objects are made by joining simple solids, like a cone on a hemisphere. To find their surface area, add only the outside faces you can see; to find their volume, add the volumes of the parts.",
+  "ideas": [
+   "Know the basic solids: cuboid, cube, cylinder, cone, sphere and hemisphere, with their surface area and volume formulas.",
+   "For a combined solid, the total surface area counts only the exposed surfaces, not the faces where parts join.",
+   "The volume of a combined solid is the sum (or difference) of the volumes of its parts.",
+   "Useful formulas: cylinder V = πr²h, cone V = ⅓πr²h, sphere V = ⁴⁄₃πr³, hemisphere V = ⅔πr³."
+  ],
+  "quiz": [
+   "A toy is a cone of radius 3.5 cm on a hemisphere of the same radius; total height 15.5 cm. Find its surface area.",
+   "Find the volume of a capsule of radius 0.25 cm and total length 2 cm."
+  ],
+  "labels": [
+   "Basic solids",
+   "Combined surface",
+   "Combined volume",
+   "Key formulas"
+  ],
+  "visuals": [
+   "cylinder, cone,\nsphere, hemisphere",
+   "toy = cone + hemisphere\nadd curved surfaces only",
+   "capsule = cylinder\n+ 2 hemispheres",
+   "cone = ⅓ × cylinder\n(same r and h)"
+  ]
+ },
+ "10-jemh1-13": {
+  "summary": "Statistics summarises grouped data with three measures of central tendency: mean, median and mode. Each has a formula for grouped data, and the three are linked by the empirical relation 3 median = mode + 2 mean.",
+  "ideas": [
+   "Mean of grouped data: use class marks xᵢ and frequencies fᵢ; mean = Σfᵢxᵢ ÷ Σfᵢ (or the assumed-mean or step-deviation method).",
+   "Mode: from the modal class (highest frequency), mode = l + [(f₁ − f₀)/(2f₁ − f₀ − f₂)] × h.",
+   "Median: from the median class (where cumulative frequency first reaches n/2), median = l + [(n/2 − cf)/f] × h.",
+   "Empirical relation: 3 median = mode + 2 mean."
+  ],
+  "quiz": [
+   "Find the mean of the data: 0–10 (5), 10–20 (8), 20–30 (7) using class marks.",
+   "If the mean is 30 and the median is 32, estimate the mode."
+  ],
+  "labels": [
+   "Mean",
+   "Mode",
+   "Median",
+   "Empirical relation"
+  ],
+  "visuals": [
+   "class mark = (upper + lower)/2\nmean = Σfx / Σf",
+   "modal class = highest f",
+   "find n/2 in the\ncumulative frequency",
+   "3 Median = Mode + 2 Mean"
+  ]
+ },
+ "10-jemh1-14": {
+  "summary": "Probability measures how likely an event is, as a number from 0 to 1. When all outcomes are equally likely, P(E) = favourable outcomes ÷ total outcomes, and the chance of an event not happening is 1 − P(E).",
+  "ideas": [
+   "Theoretical probability: P(E) = number of favourable outcomes ÷ number of all equally likely outcomes.",
+   "0 ≤ P(E) ≤ 1: an impossible event has probability 0 and a sure event has probability 1.",
+   "Complementary events: P(not E) = 1 − P(E).",
+   "Common experiments: a coin (2 outcomes), a die (6), two dice (36) and a deck of 52 cards."
+  ],
+  "quiz": [
+   "Two dice are thrown. What is the probability that the sum is 7?",
+   "A card is drawn from a deck. Find P(a red king)."
+  ],
+  "labels": [
+   "P(E) formula",
+   "0 to 1",
+   "Complement",
+   "Coins, dice, cards"
+  ],
+  "visuals": [
+   "die: P(even) = 3/6 = ½",
+   "impossible 0 ← → 1 sure",
+   "P(rain) = 0.3\nP(no rain) = 0.7",
+   "52 cards: 4 suits × 13\n4 aces, 12 face cards"
+  ]
+ },
+ "10-jesc1-1": {
+  "summary": "A chemical reaction turns substances into new ones, and we write it as a balanced chemical equation with the same number of each atom on both sides. Reactions come in types such as combination, decomposition, displacement, double displacement and redox.",
+  "ideas": [
+   "Signs of a chemical reaction: change of state, colour or temperature, a gas given off, or a precipitate formed.",
+   "A balanced equation has equal numbers of each kind of atom on both sides, because mass is conserved.",
+   "Types: combination (A + B → AB), decomposition (AB → A + B), displacement, and double displacement.",
+   "Oxidation is gain of oxygen or loss of hydrogen; reduction is the reverse. Corrosion and rancidity are everyday oxidation."
+  ],
+  "quiz": [
+   "Balance: Fe + H₂O → Fe₃O₄ + H₂.",
+   "Why is iron painted?"
+  ],
+  "labels": [
+   "Signs of reaction",
+   "Balancing",
+   "Types of reaction",
+   "Oxidation and reduction"
+  ],
+  "visuals": [
+   "fizz, heat, colour change,\nprecipitate",
+   "2H₂ + O₂ → 2H₂O",
+   "CaO + H₂O → Ca(OH)₂\n(combination)",
+   "CuO + H₂ → Cu + H₂O\nCuO reduced, H₂ oxidised"
+  ]
+ },
+ "10-jesc1-2": {
+  "summary": "Acids taste sour and turn blue litmus red; bases taste bitter, feel soapy and turn red litmus blue. When they react they neutralise each other to form a salt and water, and the pH scale from 0 to 14 shows how acidic or basic a solution is.",
+  "ideas": [
+   "Indicators like litmus, turmeric, phenolphthalein and methyl orange show whether a substance is acidic or basic.",
+   "Acids react with metals to give hydrogen gas, and with carbonates to give carbon dioxide.",
+   "Acid + base → salt + water: this is neutralisation.",
+   "pH 7 is neutral, below 7 acidic, above 7 basic; our body works between about pH 7.0 and 7.8."
+  ],
+  "quiz": [
+   "Why does tooth decay start below pH 5.5?",
+   "Name the salt used to make bleaching powder and baking soda."
+  ],
+  "labels": [
+   "Indicators",
+   "Acid reactions",
+   "Neutralisation",
+   "pH scale"
+  ],
+  "visuals": [
+   "acid: blue litmus → red\nbase: red litmus → blue",
+   "Zn + 2HCl → ZnCl₂ + H₂↑",
+   "NaOH + HCl → NaCl + H₂O",
+   "0 ← acidic | 7 | basic → 14"
+  ]
+ },
+ "10-jesc1-3": {
+  "summary": "Metals are usually shiny, hard, malleable, ductile and good conductors, while non-metals are mostly the opposite. The reactivity series ranks metals, explains how they react with oxygen, water and acids, and decides how each metal is extracted from its ore.",
+  "ideas": [
+   "Metals are lustrous, malleable, ductile and conduct heat and electricity; non-metals are usually dull and brittle.",
+   "Metals form basic oxides; non-metals form acidic oxides. Some oxides like Al₂O₃ are amphoteric.",
+   "The reactivity series (K, Na, Ca, Mg, Al, Zn, Fe, Pb, H, Cu, Hg, Ag, Au) says which metal displaces which.",
+   "Metals and non-metals form ionic compounds by transferring electrons; corrosion damages metals and is prevented by painting, galvanising or alloying."
+  ],
+  "quiz": [
+   "Why is sodium kept under kerosene?",
+   "How is zinc extracted from zinc carbonate?"
+  ],
+  "labels": [
+   "Properties",
+   "Oxides",
+   "Reactivity series",
+   "Ionic compounds and corrosion"
+  ],
+  "visuals": [
+   "metal: shiny, bends\nnon-metal: dull, breaks",
+   "Na₂O basic\nSO₂ acidic",
+   "K > Na > Ca > Mg > Al > Zn\n> Fe > Pb > H > Cu > Ag > Au",
+   "Na → Na⁺ + e⁻\nCl + e⁻ → Cl⁻\nNaCl"
+  ]
+ },
+ "10-jesc1-4": {
+  "summary": "Carbon forms millions of compounds because it shares electrons in covalent bonds and links to itself in chains and rings. These compounds are grouped into homologous series by functional groups, and they take part in combustion, oxidation, addition and substitution reactions.",
+  "ideas": [
+   "Carbon has 4 valence electrons and forms covalent bonds by sharing them.",
+   "Catenation (carbon linking to carbon) and tetravalency let carbon form chains, branches and rings.",
+   "Functional groups such as –OH (alcohol), –CHO, –CO–, –COOH and halogens decide a compound's properties; a homologous series differs by –CH₂–.",
+   "Ethanol and ethanoic acid are important; soaps clean by forming micelles around oily dirt."
+  ],
+  "quiz": [
+   "Draw the electron dot structure of ethane.",
+   "Why does soap not lather well in hard water?"
+  ],
+  "labels": [
+   "Covalent bonds",
+   "Catenation",
+   "Functional groups",
+   "Ethanol, acid and soaps"
+  ],
+  "visuals": [
+   "CH₄: C shares 4 pairs\nwith 4 H",
+   "C–C–C–C chains\nand rings",
+   "CH₃OH, C₂H₅OH, C₃H₇OH\n(differ by CH₂)",
+   "CH₃COOH + C₂H₅OH\n→ ester + H₂O"
+  ]
+ },
+ "10-jesc1-5": {
+  "summary": "Life processes are the jobs every living body does to stay alive: nutrition, respiration, transport and excretion. Plants make food by photosynthesis, while humans digest food, breathe, pump blood around the body and filter waste through the kidneys.",
+  "ideas": [
+   "Autotrophs like green plants make food by photosynthesis: CO₂ + water + light → glucose + oxygen; heterotrophs eat other organisms.",
+   "Human digestion breaks food down step by step in the mouth, stomach and small intestine, where it is absorbed by villi.",
+   "Respiration releases energy from glucose: aerobic (with oxygen) gives much more energy than anaerobic.",
+   "The heart pumps blood through arteries, veins and capillaries; kidneys filter blood in nephrons to make urine."
+  ],
+  "quiz": [
+   "Why is the human heart divided into four chambers?",
+   "How do guard cells control stomata?"
+  ],
+  "labels": [
+   "Nutrition",
+   "Digestion",
+   "Respiration",
+   "Transport and excretion"
+  ],
+  "visuals": [
+   "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂\n(light, chlorophyll)",
+   "mouth → stomach →\nsmall intestine → villi",
+   "glucose → pyruvate\n+O₂ → CO₂ + H₂O + energy",
+   "heart: 4 chambers\nkidney: nephrons"
+  ]
+ },
+ "10-jesc1-6": {
+  "summary": "Our body controls and coordinates its actions in two ways: the nervous system sends fast electrical messages, and hormones send slower chemical ones. Plants have no nerves, but they respond to light, gravity and touch using plant hormones.",
+  "ideas": [
+   "A neuron receives signals through dendrites and passes them along the axon to the next neuron across a synapse.",
+   "A reflex action is a quick automatic response controlled by the spinal cord, like pulling your hand from a hot object.",
+   "The brain has three parts: forebrain (thinking), midbrain and hindbrain (balance, breathing, heartbeat).",
+   "Hormones from glands like the pituitary, thyroid, pancreas and adrenals control growth and body functions; plants use auxins, gibberellins, cytokinins and abscisic acid."
+  ],
+  "quiz": [
+   "Draw the path of a reflex arc.",
+   "Why is iodised salt advised?"
+  ],
+  "labels": [
+   "Neurons",
+   "Reflex action",
+   "Brain",
+   "Hormones"
+  ],
+  "visuals": [
+   "dendrite → cell body →\naxon → synapse",
+   "receptor → sensory nerve →\nspinal cord → motor nerve → muscle",
+   "forebrain: think\ncerebellum: balance",
+   "insulin → blood sugar\nauxin → bending to light"
+  ]
+ },
+ "10-jesc1-7": {
+  "summary": "Living things reproduce to make more of their kind. Asexual reproduction uses one parent and gives near-identical young, while sexual reproduction joins gametes from two parents and creates variation; flowering plants and humans both reproduce sexually.",
+  "ideas": [
+   "DNA copying during reproduction is not perfect, and the small variations help species survive.",
+   "Asexual methods: fission (Amoeba), budding (Hydra), fragmentation, regeneration, spore formation and vegetative propagation.",
+   "In flowers, pollen reaches the stigma (pollination); the male gamete fuses with the egg (fertilisation) to form a seed.",
+   "Humans reach reproductive maturity at puberty; contraception and awareness of sexually transmitted diseases protect health."
+  ],
+  "quiz": [
+   "Why is variation useful to a species?",
+   "What is the role of the placenta?"
+  ],
+  "labels": [
+   "Variation",
+   "Asexual reproduction",
+   "Flowers and seeds",
+   "Human reproduction"
+  ],
+  "visuals": [
+   "DNA copy → small changes\n→ variation",
+   "Amoeba: fission\nHydra: budding",
+   "pollen → stigma → ovule\n→ seed",
+   "puberty → maturity"
+  ]
+ },
+ "10-jesc1-8": {
+  "summary": "Heredity is how traits pass from parents to children. Mendel's pea experiments showed that traits are carried by pairs of factors (genes), one from each parent, and that some forms are dominant over others; sex in humans is set by the X and Y chromosomes.",
+  "ideas": [
+   "Variation arises during reproduction, and more of it comes from sexual reproduction.",
+   "Mendel crossed tall and dwarf pea plants: F1 were all tall, and F2 came in a 3 : 1 tall to dwarf ratio.",
+   "Each trait is controlled by a gene with two copies; the dominant form shows even if only one copy is present.",
+   "Human sex: mother gives X; father gives X (girl) or Y (boy)."
+  ],
+  "quiz": [
+   "Show Mendel's monohybrid cross with a diagram.",
+   "Who decides the sex of a human child?"
+  ],
+  "labels": [
+   "Variation",
+   "Mendel's peas",
+   "Dominant and recessive",
+   "Sex determination"
+  ],
+  "visuals": [
+   "children look like parents,\nbut not exactly",
+   "TT × tt → Tt (all tall)\nTt × Tt → 3 tall : 1 dwarf",
+   "T dominant, t recessive\nTt looks tall",
+   "XX girl\nXY boy"
+  ]
+ },
+ "10-jesc1-9": {
+  "summary": "Light travels in straight lines and bounces off mirrors (reflection) or bends when it passes between materials (refraction). Mirror and lens formulas link object distance, image distance and focal length, and tell where an image forms and how big it is.",
+  "ideas": [
+   "Laws of reflection: angle of incidence equals angle of reflection, and all rays lie in one plane.",
+   "Concave mirrors can form real or virtual images; convex mirrors always form small, upright virtual images (used as rear-view mirrors).",
+   "Mirror formula 1/v + 1/u = 1/f; lens formula 1/v − 1/u = 1/f; magnification m = h′/h.",
+   "Refraction: light bends at a boundary; refractive index n = c/v; lens power P = 1/f (in metres), measured in dioptres."
+  ],
+  "quiz": [
+   "An object is 20 cm from a concave mirror of focal length 15 cm. Find the image position.",
+   "Find the power of a concave lens of focal length 2 m."
+  ],
+  "labels": [
+   "Reflection",
+   "Concave and convex",
+   "Formulas",
+   "Refraction and power"
+  ],
+  "visuals": [
+   "∠i = ∠r",
+   "concave: torch, shaving mirror\nconvex: rear-view mirror",
+   "1/v + 1/u = 1/f (mirror)\n1/v − 1/u = 1/f (lens)",
+   "f = 0.5 m → P = +2 D"
+  ]
+ },
+ "10-jesc1-10": {
+  "summary": "The human eye works like a camera, with a lens that changes shape to focus on near and far objects. Common defects such as short-sightedness and long-sightedness are fixed with lenses, and the way light bends and scatters explains rainbows, twinkling stars and the blue sky.",
+  "ideas": [
+   "The eye lens focuses light on the retina; the ciliary muscles change its focal length (accommodation).",
+   "Myopia (near-sightedness) is fixed with a concave lens; hypermetropia (far-sightedness) with a convex lens.",
+   "A glass prism splits white light into seven colours (dispersion); a rainbow forms the same way in raindrops.",
+   "Stars twinkle because of atmospheric refraction; the sky is blue because air scatters blue light most."
+  ],
+  "quiz": [
+   "Why does the sun look reddish at sunrise?",
+   "Why do planets not twinkle?"
+  ],
+  "labels": [
+   "The eye",
+   "Defects and lenses",
+   "Dispersion",
+   "Refraction and scattering"
+  ],
+  "visuals": [
+   "cornea → lens → retina\n→ optic nerve",
+   "myopia: concave lens\nhypermetropia: convex lens",
+   "white → VIBGYOR",
+   "blue scattered most\n→ blue sky"
+  ]
+ },
+ "10-jesc1-11": {
+  "summary": "Electric current is the flow of charge through a circuit, pushed by a potential difference. Ohm's law V = IR links them, resistors can be joined in series or parallel, and current produces heat that we use in heaters and fuses.",
+  "ideas": [
+   "Current I = Q/t (ampere); potential difference V = W/Q (volt).",
+   "Ohm's law: V = IR, where R is resistance in ohms; it depends on length, area and material of the wire.",
+   "Series: R = R₁ + R₂ + …; parallel: 1/R = 1/R₁ + 1/R₂ + …; home wiring is parallel.",
+   "Heating effect H = I²Rt; electric power P = VI = I²R, and energy is billed in kWh."
+  ],
+  "quiz": [
+   "Three 6 Ω resistors: find the total resistance in series and in parallel.",
+   "Why are coils of heaters made of alloys?"
+  ],
+  "labels": [
+   "Current and voltage",
+   "Ohm's law",
+   "Series and parallel",
+   "Heating and power"
+  ],
+  "visuals": [
+   "I = Q / t\nV = W / Q",
+   "V = I × R\n6 V, 2 Ω → 3 A",
+   "series: 2 + 3 = 5 Ω\nparallel: 2 ∥ 2 = 1 Ω",
+   "100 W × 10 h = 1 kWh"
+  ]
+ },
+ "10-jesc1-12": {
+  "summary": "An electric current makes a magnetic field around it. The direction of the field follows the right-hand thumb rule, a coil of wire (solenoid) acts like a bar magnet, and a current-carrying wire in a magnetic field feels a force used in motors.",
+  "ideas": [
+   "Magnetic field lines go from north to south outside a magnet and never cross.",
+   "A straight wire carrying current has circular field lines around it; the right-hand thumb rule gives their direction.",
+   "A solenoid's field is like a bar magnet; with a soft iron core it becomes an electromagnet.",
+   "A current-carrying wire in a field feels a force (Fleming's left-hand rule); home circuits use earthing and fuses for safety."
+  ],
+  "quiz": [
+   "Draw the field around a bar magnet.",
+   "Why is a fuse used in household circuits?"
+  ],
+  "labels": [
+   "Field lines",
+   "Thumb rule",
+   "Solenoid",
+   "Force and safety"
+  ],
+  "visuals": [
+   "N → S outside the magnet",
+   "thumb = current\nfingers = field",
+   "solenoid ≈ bar magnet",
+   "Fleming left hand:\nField, Current, Motion"
+  ]
+ },
+ "10-jesc1-13": {
+  "summary": "An ecosystem is all the living things in an area together with their surroundings. Energy flows from producers to consumers along food chains, only about 10% passing to each next level, and human waste, especially non-biodegradable waste and ozone-damaging chemicals, harms the environment.",
+  "ideas": [
+   "An ecosystem has biotic parts (plants, animals, microbes) and abiotic parts (air, water, soil, light).",
+   "Food chains go producer → herbivore → carnivore; linked food chains make a food web.",
+   "10% law: only about 10% of energy passes to the next trophic level; harmful chemicals build up along the chain (biological magnification).",
+   "Ozone in the upper atmosphere blocks UV rays and is damaged by CFCs; non-biodegradable waste like plastic does not break down."
+  ],
+  "quiz": [
+   "Why are food chains usually only 3 or 4 steps long?",
+   "How can you cut down the waste you make at home?"
+  ],
+  "labels": [
+   "Ecosystem",
+   "Food chains",
+   "10% law",
+   "Ozone and waste"
+  ],
+  "visuals": [
+   "biotic + abiotic",
+   "grass → deer → lion",
+   "1000 J → 100 J → 10 J",
+   "CFCs → ozone hole\nplastic: not biodegradable"
+  ]
+ },
+ "10-jess3-1": {
+  "summary": "In the 1800s, nationalism changed Europe: people began to see themselves as one nation with a shared language, history and culture. The French Revolution spread these ideas, liberals demanded rights and constitutions, and Germany and Italy were unified in the 1860s and 1870s.",
+  "ideas": [
+   "The French Revolution (1789) gave the idea of a nation of citizens, with symbols like the tricolour and a common language.",
+   "Liberals wanted freedom for the individual, equality before the law and government by consent; conservatives tried to bring back the old order after 1815.",
+   "Germany was unified in 1871 under Prussia, led by Otto von Bismarck; Italy was unified by Mazzini, Cavour and Garibaldi by 1871.",
+   "Nations were shown as female figures such as Marianne (France) and Germania; nationalism later fed rivalries in the Balkans."
+  ],
+  "quiz": [
+   "Why did conservatives meet at Vienna in 1815?",
+   "Who was Giuseppe Mazzini?"
+  ],
+  "labels": [
+   "French Revolution",
+   "Liberalism",
+   "Unification",
+   "Symbols and Balkans"
+  ],
+  "visuals": [
+   "1789: tricolour,\nla patrie, le citoyen",
+   "liberty, equality,\nrule by law",
+   "Germany 1871: Bismarck\nItaly: Mazzini, Cavour, Garibaldi",
+   "Marianne (France)\nGermania (Germany)"
+  ]
+ },
+ "10-jess3-2": {
+  "summary": "Indian nationalism grew as people joined together against colonial rule. Under Mahatma Gandhi, the Non-Cooperation Movement and the Civil Disobedience Movement brought peasants, workers, traders and students into the freedom struggle, using satyagraha, the non-violent force of truth.",
+  "ideas": [
+   "Satyagraha means non-violent resistance; Gandhiji used it at Champaran (1917), Kheda (1917) and Ahmedabad (1918).",
+   "The Rowlatt Act (1919) and the Jallianwala Bagh massacre angered people; the Non-Cooperation Movement began in 1920 and ended after Chauri Chaura (1922).",
+   "The Civil Disobedience Movement began with the Salt March to Dandi in 1930, breaking the salt law.",
+   "Different groups joined for their own reasons; songs, images like Bharat Mata, and the tricolour flag built a shared sense of belonging."
+  ],
+  "quiz": [
+   "Why did Gandhiji choose salt for his march?",
+   "Why did the Non-Cooperation Movement slow down in the cities?"
+  ],
+  "labels": [
+   "Satyagraha",
+   "Non-Cooperation",
+   "Salt March",
+   "A sense of belonging"
+  ],
+  "visuals": [
+   "truth + non-violence",
+   "1919 Rowlatt Act → 1920 NCM\n→ 1922 Chauri Chaura",
+   "Sabarmati → Dandi, 1930\n(about 240 miles)",
+   "Bharat Mata, Vande Mataram,\nswaraj flag"
+  ]
+ },
+ "10-jess3-3": {
+  "summary": "The world became linked over centuries through trade, travel, migration and the spread of ideas, food and diseases. In the 1800s the world economy grew fast with steamships, railways and colonies, then the Great Depression of 1929 hit hard, and after World War II new institutions like the IMF and World Bank shaped trade.",
+  "ideas": [
+   "Before modern times, silk routes linked Asia, Europe and Africa; foods like potatoes, chillies and maize travelled from the Americas.",
+   "In the 1800s, flows of goods, labour and capital grew; Indian indentured labourers went to the Caribbean, Fiji and other colonies.",
+   "Rinderpest, a cattle disease, spread through Africa in the 1890s and helped colonisers take control.",
+   "The Great Depression began in 1929; after 1945 the Bretton Woods system set up the IMF and the World Bank."
+  ],
+  "quiz": [
+   "How did the potato change Ireland's history?",
+   "Who were indentured labourers?"
+  ],
+  "labels": [
+   "Silk routes and food",
+   "19th century flows",
+   "Colonialism",
+   "Depression and Bretton Woods"
+  ],
+  "visuals": [
+   "China ⇄ Europe\npotato, chilli, maize",
+   "goods + labour + capital",
+   "rinderpest 1890s\nin Africa",
+   "1929 crash\n1944 Bretton Woods: IMF, World Bank"
+  ]
+ },
+ "10-jess3-4": {
+  "summary": "Industrialisation did not begin only with factories: before them, merchants paid village workers to produce goods (proto-industrialisation). Factories spread in Britain from the late 1700s, hand labour stayed important for a long time, and in India the Indian textile trade declined under British rule before Indian industrialists built mills.",
+  "ideas": [
+   "Proto-industrialisation: merchants gave money and raw material to rural spinners and weavers before factories existed.",
+   "Cotton and iron led the factory age in Britain; but many industries still used hand labour, which was cheap and could make varied goods.",
+   "Indian weavers lost markets as Manchester cloth flooded India in the 1800s.",
+   "Early Indian industrialists like Dwarkanath Tagore, Dinshaw Petit, Jamsetjee Tata and G.D. Birla set up industries; jobbers recruited workers."
+  ],
+  "quiz": [
+   "Why did some industrialists prefer hand labour over machines?",
+   "Who was a gomastha?"
+  ],
+  "labels": [
+   "Proto-industry",
+   "Factories",
+   "Indian weavers",
+   "Indian industrialists"
+  ],
+  "visuals": [
+   "merchant → village workers\n→ goods",
+   "cotton mills, iron, steam",
+   "Manchester cloth\n→ Indian market",
+   "Tata steel, 1912\nmill workers via jobbers"
+  ]
+ },
+ "10-jess3-5": {
+  "summary": "Printing changed how ideas spread. It began in China, Japan and Korea, reached Europe through Gutenberg's press around 1450, helped spark the Protestant Reformation and the French Revolution, and in India print helped religious debate, social reform and the national movement.",
+  "ideas": [
+   "Hand printing with wooden blocks began in China; the oldest Japanese printed book is the Diamond Sutra (868 CE).",
+   "Johann Gutenberg perfected his printing press by 1448; the Bible was the first book he printed.",
+   "Print spread new ideas: Martin Luther's writings helped start the Reformation; Enlightenment books shaped the French Revolution.",
+   "In India, print reached Goa with Portuguese missionaries in the 1550s; newspapers and books spread reform ideas and nationalism, so the British passed the Vernacular Press Act in 1878."
+  ],
+  "quiz": [
+   "Why were some people afraid of printed books?",
+   "How did print help women in India?"
+  ],
+  "labels": [
+   "Print in East Asia",
+   "Gutenberg",
+   "Print and new ideas",
+   "Print in India"
+  ],
+  "visuals": [
+   "woodblock printing\nDiamond Sutra, 868 CE",
+   "Gutenberg press\nfirst book: the Bible",
+   "Luther's 95 Theses\n→ Reformation",
+   "Vernacular Press Act\n1878"
+  ]
+ },
+ "10-jess1-1": {
+  "summary": "Resources are things in our environment that meet our needs and are technically possible, economically useful and culturally acceptable to use. India needs to plan and conserve its resources, especially land and soil, which can be damaged by over-use and erosion.",
+  "ideas": [
+   "Resources can be classified by origin (biotic, abiotic), exhaustibility (renewable, non-renewable), ownership and status of development.",
+   "Sustainable development means using resources so that future generations can also meet their needs; the Rio Earth Summit (1992) promoted Agenda 21.",
+   "India's major soils: alluvial (most widespread and fertile), black (good for cotton), red and yellow, laterite, arid and forest soils.",
+   "Soil erosion from deforestation, overgrazing and wrong farming is reduced by contour ploughing, terrace farming, strip cropping and shelter belts."
+  ],
+  "quiz": [
+   "Why is resource planning important in India?",
+   "Which soil is called regur soil and why?"
+  ],
+  "labels": [
+   "Types of resources",
+   "Sustainable development",
+   "Soil types",
+   "Soil conservation"
+  ],
+  "visuals": [
+   "renewable: water, forests\nnon-renewable: coal, oil",
+   "Rio 1992 → Agenda 21",
+   "alluvial | black (cotton)\nred | laterite",
+   "terraces, contour ploughing,\nshelter belts"
+  ]
+ },
+ "10-jess1-2": {
+  "summary": "India is rich in plants and animals, but many species are under threat because of habitat loss, hunting, pollution and over-use. Governments and communities protect forests and wildlife through laws, protected areas and movements like Chipko and Joint Forest Management.",
+  "ideas": [
+   "Biodiversity is the variety of life; India is one of the world's mega-biodiverse countries.",
+   "Species are grouped as normal, endangered, vulnerable, rare, endemic and extinct.",
+   "The Indian Wildlife (Protection) Act 1972 and Project Tiger (1973) protect wildlife; forests are reserved, protected or unclassed.",
+   "Communities help conservation: the Chipko movement, sacred groves, Bishnois of Rajasthan and Joint Forest Management (from 1988)."
+  ],
+  "quiz": [
+   "Why are reserved forests important?",
+   "How did the Chipko movement help forests?"
+  ],
+  "labels": [
+   "Biodiversity",
+   "Kinds of species",
+   "Laws and projects",
+   "Community conservation"
+  ],
+  "visuals": [
+   "many plants and animals\nin one area",
+   "endangered: tiger\nendemic: Andaman teal",
+   "1972 Act\n1973 Project Tiger",
+   "Chipko: hug the trees"
+  ]
+ },
+ "10-jess1-3": {
+  "summary": "Water is renewable, but fresh water is limited and unevenly spread, and growing population, farming and industry cause scarcity. Multi-purpose dams help with irrigation and power but bring problems, so rainwater harvesting is an important old and new way to save water.",
+  "ideas": [
+   "Only about 2.5% of the world's water is fresh water; scarcity comes from over-use, pollution and unequal access.",
+   "Multi-purpose river projects (like Bhakra Nangal and Hirakud) give irrigation, electricity, flood control and water supply.",
+   "Dams also displace people, harm river ecosystems and cause disputes; Nehru called dams 'the temples of modern India'.",
+   "Rainwater harvesting: guls and kuls in the western Himalayas, tankas in Rajasthan, rooftop harvesting in Shillong and Tamil Nadu."
+  ],
+  "quiz": [
+   "Why did Nehru call dams 'temples of modern India'?",
+   "How does rooftop rainwater harvesting work?"
+  ],
+  "labels": [
+   "Water scarcity",
+   "Multi-purpose projects",
+   "Problems of dams",
+   "Rainwater harvesting"
+  ],
+  "visuals": [
+   "fresh water ≈ 2.5%",
+   "dam → irrigation, power,\nflood control",
+   "displacement,\nsilting, disputes",
+   "rooftop → tank\nRajasthan tankas"
+  ]
+ },
+ "10-jess1-4": {
+  "summary": "Agriculture is the main source of livelihood for most Indians. Farming ranges from primitive subsistence to commercial farming, there are three cropping seasons (rabi, kharif and zaid), and the government supports farmers with reforms and technology.",
+  "ideas": [
+   "Types of farming: primitive subsistence (slash and burn), intensive subsistence, and commercial farming like plantations.",
+   "Cropping seasons: rabi (winter, e.g. wheat), kharif (monsoon, e.g. rice), zaid (summer, e.g. watermelon).",
+   "Major crops: rice, wheat, millets, pulses, sugarcane, oilseeds, tea, coffee, cotton and jute.",
+   "Reforms like land reform, the Green Revolution, crop insurance and minimum support prices help farmers; the Bhoodan-Gramdan movement was led by Vinoba Bhave."
+  ],
+  "quiz": [
+   "Why is jute called the golden fibre?",
+   "How did the Green Revolution change farming?"
+  ],
+  "labels": [
+   "Types of farming",
+   "Cropping seasons",
+   "Major crops",
+   "Reforms"
+  ],
+  "visuals": [
+   "slash and burn → subsistence\nplantation → commercial",
+   "rabi: winter\nkharif: monsoon\nzaid: summer",
+   "rice, wheat, tea,\ncotton, jute",
+   "Green Revolution\nminimum support price"
+  ]
+ },
+ "10-jess1-5": {
+  "summary": "Minerals are natural substances with a definite make-up, found in rocks, and they are used for metals, fuels and building. India has metallic minerals like iron ore and bauxite, non-metallic ones like mica, and energy from coal, petroleum and renewable sources that we must use carefully.",
+  "ideas": [
+   "Minerals occur in veins and lodes, beds and layers, and alluvial deposits; ores have enough mineral to mine.",
+   "Ferrous minerals: iron ore (magnetite, haematite) and manganese; non-ferrous: copper, bauxite (for aluminium).",
+   "Conventional energy: coal (most abundant fossil fuel in India), petroleum, natural gas and electricity.",
+   "Non-conventional energy: solar, wind, tidal, geothermal, biogas and nuclear; conserving energy matters for the future."
+  ],
+  "quiz": [
+   "Why should we conserve minerals?",
+   "Why is solar energy useful in rural areas?"
+  ],
+  "labels": [
+   "Minerals and ores",
+   "Metallic minerals",
+   "Conventional energy",
+   "Non-conventional energy"
+  ],
+  "visuals": [
+   "rocks → minerals\nore = rich enough to mine",
+   "haematite, magnetite (iron)\nbauxite → aluminium",
+   "coal, oil, gas,\nthermal power",
+   "solar, wind,\nbiogas, tidal"
+  ]
+ },
+ "10-jess1-6": {
+  "summary": "Manufacturing turns raw materials into more valuable products, creates jobs and helps a country grow. Industries are located near raw materials, power, labour and markets; important ones in India include textiles, iron and steel, aluminium, chemicals and electronics, but they also cause pollution.",
+  "ideas": [
+   "Manufacturing is part of the secondary sector; it reduces dependence on farming and earns foreign exchange.",
+   "Factors for location: raw material, power, labour, capital, market and transport.",
+   "Agro-based industries (cotton, jute, sugar) and mineral-based industries (iron and steel, aluminium, cement); iron and steel is a basic industry.",
+   "Industries pollute air, water, land and cause noise; treating waste and using clean technology reduce harm."
+  ],
+  "quiz": [
+   "Why is the iron and steel industry called a basic industry?",
+   "How can industries reduce water pollution?"
+  ],
+  "labels": [
+   "Why manufacturing matters",
+   "Location factors",
+   "Kinds of industry",
+   "Industrial pollution"
+  ],
+  "visuals": [
+   "raw cotton → yarn → cloth",
+   "raw material + power +\nlabour + market",
+   "agro-based: cotton, sugar\nmineral-based: steel",
+   "smoke, effluents\n→ treatment plants"
+  ]
+ },
+ "10-jess1-7": {
+  "summary": "Transport and communication are the lifelines of the economy: they move people, goods and messages. India uses roads, railways, pipelines, waterways and airways, plus communication like post, phone and media, and its trade with other countries also depends on them.",
+  "ideas": [
+   "Roads include national highways, state highways, district roads and the Golden Quadrilateral linking Delhi, Mumbai, Chennai and Kolkata.",
+   "Railways are the main way to carry goods and passengers over long distances; pipelines carry oil and gas.",
+   "Waterways and major seaports like Mumbai, Kandla and Chennai handle trade; airways are fast but costly.",
+   "Trade is exchange of goods; when exports are more than imports the balance of trade is favourable."
+  ],
+  "quiz": [
+   "Why are pipelines a good way to carry oil?",
+   "Why is tourism called a trade?"
+  ],
+  "labels": [
+   "Roads",
+   "Railways and pipelines",
+   "Waterways and airways",
+   "Trade"
+  ],
+  "visuals": [
+   "Golden Quadrilateral:\nDelhi–Mumbai–Chennai–Kolkata",
+   "rail for bulk goods\npipelines for oil and gas",
+   "seaports: Mumbai, Kandla,\nChennai, Paradip",
+   "exports > imports\n= favourable balance"
+  ]
+ },
+ "10-jess4-1": {
+  "summary": "Power sharing means dividing power among different groups and levels so no one group dominates. Belgium shared power among its language groups and stayed united, while Sri Lanka's majoritarian policies led to conflict; democracies share power among organs, levels, social groups and parties.",
+  "ideas": [
+   "Belgium has Dutch, French and German speakers; its constitution shares power between them, including a community government.",
+   "In Sri Lanka, the 1956 Act made Sinhala the only official language; this majoritarianism alienated Sri Lankan Tamils and led to civil war.",
+   "Power sharing is good because it reduces conflict (prudential reason) and is the spirit of democracy (moral reason).",
+   "Forms: horizontal (legislature, executive, judiciary), vertical (central, state, local), among social groups, and among parties and pressure groups."
+  ],
+  "quiz": [
+   "What is majoritarianism?",
+   "Explain checks and balances."
+  ],
+  "labels": [
+   "Belgium",
+   "Sri Lanka",
+   "Why share power",
+   "Forms of sharing"
+  ],
+  "visuals": [
+   "Dutch 59% | French 40%\n| German 1%",
+   "1956: Sinhala only\n→ conflict",
+   "fewer conflicts +\nspirit of democracy",
+   "horizontal | vertical\n| groups | parties"
+  ]
+ },
+ "10-jess4-2": {
+  "summary": "Federalism divides power between a central authority and its units like states. India is a federation with three lists of subjects (Union, State and Concurrent), local self-government in panchayats and municipalities, and languages and states reorganised to respect diversity.",
+  "ideas": [
+   "In a federation, each level has its own powers set by the constitution; it cannot be changed by one level alone.",
+   "Union List (defence, foreign affairs, banking), State List (police, agriculture, trade within a state), Concurrent List (education, forests, marriage).",
+   "Linguistic states were formed from 1956; Hindi is the official language, and 22 languages are in the Eighth Schedule.",
+   "Decentralisation: the 1992 amendment made panchayats and municipalities a third tier with elections, reserved seats and state election commissions."
+  ],
+  "quiz": [
+   "Which subjects are in the Concurrent List?",
+   "Why are one-third of seats in local bodies reserved for women?"
+  ],
+  "labels": [
+   "What federalism is",
+   "Three lists",
+   "Language and states",
+   "Local government"
+  ],
+  "visuals": [
+   "centre + states,\nset by the constitution",
+   "Union | State |\nConcurrent",
+   "linguistic states from 1956\n22 scheduled languages",
+   "gram panchayat → panchayat\nsamiti → zila parishad"
+  ]
+ },
+ "10-jess4-3": {
+  "summary": "Social differences of gender, religion and caste shape politics. Democracy works for equality by giving women more voice, keeping the state secular, and fighting caste discrimination, while warning against communalism and casteism that divide people.",
+  "ideas": [
+   "The sexual division of labour and low representation of women in legislatures are problems; reservation in local bodies helps.",
+   "Communalism treats one religion as superior or as a political community; India is a secular state with no official religion.",
+   "Caste inequalities still exist; the constitution bans untouchability, and caste can affect voting, though no caste decides elections alone.",
+   "Feminist movements push for equal rights; secularism, equal rights and reservation help build a fairer society."
+  ],
+  "quiz": [
+   "Why is India called a secular state?",
+   "What is the sexual division of labour?"
+  ],
+  "labels": [
+   "Gender",
+   "Religion and communalism",
+   "Caste",
+   "Working for equality"
+  ],
+  "visuals": [
+   "women in local bodies:\none-third seats",
+   "secular state:\nno official religion",
+   "untouchability banned\n(Article 17)",
+   "equal rights for all"
+  ]
+ },
+ "10-jess4-4": {
+  "summary": "Political parties are groups of people who come together to contest elections and run government. India has a multi-party system with national and state parties, and parties face challenges like lack of internal democracy, dynastic rule, money power and few meaningful choices, which reforms try to fix.",
+  "ideas": [
+   "A party has leaders, active members and followers; it contests elections, puts forward policies, makes laws, forms governments or acts as opposition.",
+   "Party systems: one-party, two-party and multi-party; India has a multi-party system with coalitions.",
+   "The Election Commission recognises national and state parties; each party gets a symbol.",
+   "Challenges: lack of internal democracy, dynastic succession, money and muscle power; reforms include the anti-defection law and affidavits on assets and criminal cases."
+  ],
+  "quiz": [
+   "Why do we need political parties?",
+   "What is a coalition government?"
+  ],
+  "labels": [
+   "What parties do",
+   "Party systems",
+   "National and state parties",
+   "Challenges and reforms"
+  ],
+  "visuals": [
+   "contest elections, form\ngovernment or opposition",
+   "one | two | multi-party",
+   "Election Commission\nrecognises parties",
+   "anti-defection law\naffidavits by candidates"
+  ]
+ },
+ "10-jess4-5": {
+  "summary": "How do we judge democracy? It does not solve every problem, but it produces accountable, responsive and legitimate government, protects dignity and freedom, and handles social differences better than other systems, even if economic growth and equality remain uneven.",
+  "ideas": [
+   "Democracy is better because it gives accountable, responsive and legitimate government with transparency in decision making.",
+   "Economic growth in democracies is not always faster than in dictatorships, but democracy is still preferred.",
+   "Economic inequality still exists in democracies; the poor are a majority yet their needs are not always met.",
+   "Democracy accommodates social diversity and promotes the dignity and freedom of citizens, especially women and disadvantaged groups."
+  ],
+  "quiz": [
+   "Why is democracy called a legitimate government?",
+   "How does democracy reduce conflicts between groups?"
+  ],
+  "labels": [
+   "Accountable government",
+   "Economic growth",
+   "Inequality",
+   "Dignity and diversity"
+  ],
+  "visuals": [
+   "citizens can question\nthe government",
+   "growth: not always faster",
+   "rich few, poor many",
+   "respect for women\nand all groups"
+  ]
+ },
+ "10-jess2-1": {
+  "summary": "Development means different things to different people, but we usually compare countries by average income and by things like health and education. The Human Development Index combines these, and sustainable development makes sure growth today doesn't harm the future.",
+  "ideas": [
+   "Different people have different goals; development also includes equal treatment, freedom, security and respect.",
+   "Per capita income = total national income ÷ total population; the World Bank uses it to compare countries.",
+   "Other measures: infant mortality rate, literacy rate, net attendance ratio; the UNDP's Human Development Index uses health, education and income.",
+   "Sustainable development: resources like groundwater and crude oil can run out, so we must use them carefully."
+  ],
+  "quiz": [
+   "Why is average income not enough to compare countries?",
+   "Why did Kerala do better than Punjab on health?"
+  ],
+  "labels": [
+   "Goals of development",
+   "Per capita income",
+   "Human development",
+   "Sustainability"
+  ],
+  "visuals": [
+   "people want income,\nsafety, respect",
+   "national income ÷\npopulation",
+   "HDI: health + education\n+ income",
+   "groundwater, oil\nmust last"
+  ]
+ },
+ "10-jess2-2": {
+  "summary": "Economic activities are grouped into primary (natural products), secondary (manufacturing) and tertiary (services) sectors. In India the tertiary sector produces the most, but agriculture still employs the most people, with much hidden unemployment, so creating jobs and protecting workers in the unorganised sector matter.",
+  "ideas": [
+   "Primary: farming, fishing, mining; secondary: manufacturing; tertiary: services like transport, banking and trade.",
+   "GDP is the value of all final goods and services produced in a year; counting only final goods avoids double counting.",
+   "Disguised (hidden) unemployment: more people work on a farm than are needed; MGNREGA 2005 guarantees 100 days of work in rural areas.",
+   "Organised sector jobs are regular with rules and benefits; unorganised sector jobs are low-paid and insecure. Public sector is owned by government, private by individuals."
+  ],
+  "quiz": [
+   "Why is the tertiary sector growing in India?",
+   "What is double counting?"
+  ],
+  "labels": [
+   "Three sectors",
+   "GDP",
+   "Hidden unemployment",
+   "Organised and unorganised"
+  ],
+  "visuals": [
+   "primary → secondary\n→ tertiary",
+   "value of final goods\nand services",
+   "5 people do work\nmeant for 3",
+   "organised: secure job\nunorganised: no security"
+  ]
+ },
+ "10-jess2-3": {
+  "summary": "Money is a medium of exchange that removes the need for barter. Banks take deposits and give loans, and credit can help people grow or trap them in debt; formal sources like banks and cooperatives are safer than informal moneylenders, and self-help groups bring credit to poor women.",
+  "ideas": [
+   "Barter needs a double coincidence of wants; money solves this as a medium of exchange.",
+   "Modern money: currency (issued by the RBI) and demand deposits in banks, used through cheques.",
+   "Credit terms include interest rate, collateral, documents and mode of repayment; credit can be productive or lead to a debt trap.",
+   "Formal sources (banks, cooperatives) are supervised by the RBI; informal sources often charge high interest. Self-help groups of 15–20 women save and lend."
+  ],
+  "quiz": [
+   "Why should cheaper credit reach the poor?",
+   "What is collateral?"
+  ],
+  "labels": [
+   "Double coincidence",
+   "Modern money",
+   "Credit",
+   "Formal and informal"
+  ],
+  "visuals": [
+   "barter: both must want\nwhat the other has",
+   "₹ notes by RBI\n+ bank deposits",
+   "loan + interest\ncollateral",
+   "bank ✓ (RBI checks)\nmoneylender ✗ high interest"
+  ]
+ },
+ "10-jess2-4": {
+  "summary": "Globalisation is the fast linking of countries through trade, investment, technology and the movement of people. Multinational companies spread production across countries, India liberalised its economy in 1991, and while globalisation brought more choice and jobs for some, it also brought tough competition for small producers.",
+  "ideas": [
+   "A multinational corporation (MNC) owns or controls production in more than one country.",
+   "Foreign trade and foreign investment link markets; technology like the internet speeds this up.",
+   "Liberalisation: in 1991 India removed many trade barriers; the WTO aims to liberalise world trade.",
+   "Effects: better choices for consumers and growth for some firms, but small producers and workers face competition and insecure jobs. Fair globalisation is the goal."
+  ],
+  "quiz": [
+   "How does a trade barrier work?",
+   "What is fair globalisation?"
+  ],
+  "labels": [
+   "MNCs",
+   "Trade and technology",
+   "Liberalisation",
+   "Effects"
+  ],
+  "visuals": [
+   "one company,\nfactories in many countries",
+   "foreign trade + investment\n+ internet",
+   "1991 reforms\nWTO",
+   "more choice\nbut more competition"
+  ]
+ },
+ "10-jess2-5": {
+  "summary": "Consumers can be cheated through underweight goods, bad quality, high prices or false information. The Consumer Protection Act gives consumers rights to safety, information, choice, to be heard and to seek redressal, and consumer courts at district, state and national levels settle complaints.",
+  "ideas": [
+   "Consumers are exploited by underweighing, adulteration, false claims and high prices; consumer awareness helps.",
+   "Consumer rights: right to safety, to be informed, to choose, to be heard, to seek redressal and to consumer education.",
+   "The Consumer Protection Act was passed in 1986 (COPRA) and renewed in 2019; 24 December is National Consumer Day.",
+   "Standardisation marks like ISI, Agmark and Hallmark show quality; three-tier consumer courts handle cases by value."
+  ],
+  "quiz": [
+   "Why is consumer awareness important?",
+   "What does the Hallmark show?"
+  ],
+  "labels": [
+   "Exploitation",
+   "Consumer rights",
+   "COPRA",
+   "Quality marks and courts"
+  ],
+  "visuals": [
+   "under-weight, fake goods,\nhigh prices",
+   "safety, information,\nchoice, redressal",
+   "COPRA 1986\n24 Dec: Consumer Day",
+   "ISI | Agmark | Hallmark\ndistrict → state → national"
+  ]
  }
 }

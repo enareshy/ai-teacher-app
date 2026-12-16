@@ -144,7 +144,10 @@ void main() {
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 100));
 
-    final qs = {for (final x in cat.questions[r.chapter.id]!) x.q: x};
+    // The warm-up asks questions from the chapter before, so both are in play.
+    final qs = {
+      for (final x in [...?cat.questions['10-jemh1-3'], ...cat.questions[r.chapter.id]!]) x.q: x,
+    };
     var missedOne = false;
     var doubts = 0;
     for (var guard = 0; guard < 40; guard++) {

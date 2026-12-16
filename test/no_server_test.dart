@@ -67,11 +67,12 @@ void main() {
     },
   );
 
-  testWidgets('a Class 10 Science chapter shows notes made from its ready answers', (tester) async {
+  testWidgets('a Class 10 Science chapter shows its written notes at once', (tester) async {
     await start(tester);
     await show(tester, '10-jesc1-1');
-    expect(find.text('About these notes'), findsOneWidget);
-    expect(find.textContaining('ready answers saved in the app'), findsOneWidget);
+    expect(find.textContaining('balanced chemical equation'), findsWidgets);
+    expect(find.textContaining('ready answers saved in the app'), findsNothing);
+    expect(find.byType(CircularProgressIndicator), findsNothing);
     await tester.tap(find.text('List'));
     await tester.pumpAndSettle();
     expect(find.text('Key ideas'), findsOneWidget);

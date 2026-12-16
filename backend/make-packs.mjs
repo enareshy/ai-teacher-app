@@ -15,7 +15,12 @@
 // Options: --catalogue <file> (required), --class <n>, --subject <name>,
 // --limit <n>, --skip-answers, --yes (start), --export <file> (write the ready
 // answers already made for this selection, in the app's answers.json format, so
-// they can also be shipped inside the app).
+// they can also be shipped inside the app), --export-app <folder> (write the
+// notes, practice questions and ready answers already made for this selection
+// as notes.json, questions.json and answers.json in the app's formats; then run
+// tool/merge_content.py to add them to app/assets/data).
+//
+//   npm run make-packs -- --catalogue ../app/assets/data/catalogue.json --export-app made
 import fs from "node:fs/promises";
 import { MOCK, cacheFile, makeAnswers, makeNotes, makeQuiz, Chapter } from "./server.mjs";
 
@@ -91,6 +96,35 @@ const exists = (f) => fs.access(f).then(
   () => true,
   () => false,
 );
+
+const exportApp = arg("export-app");
+if (exportApp) {
+  /** @param {string} file */
+  const read = (file) => fs.readFile(file, "utf8").then(JSON.parse, () => null);
+  /** @type {Record<string, any>} */ const notes = {};
+  /** @type {Record<string, any>} */ const questions = {};
+  /** @type {Record<string, any>} */ const answers = {};
+  for (const { c } of selected) {
+    const n = await read(cacheFile(c, "notes"));
+    if (n) notes[c.chapterId] = n;
+    const q = await read(cacheFile(c, "quiz"));
+    if (Array.isArray(q) && q.length) {
+      questions[c.chapterId] = q.map((x, i) => ({ id: `${c.chapterId}.q${i + 1}`, ...x }));
+    }
+    const a = await read(cacheFile(c, "answers"));
+    if (a) answers[c.chapterId] = a;
+  }
+  await fs.mkdir(exportApp, { recursive: true });
+  for (const [name, data] of Object.entries({ notes, questions, answers })) {
+    await fs.writeFile(`${exportApp}/${name}.json`, JSON.stringify(data, null, 1));
+  }
+  console.log(
+    `Of ${selected.length} chapters: notes for ${Object.keys(notes).length}, questions for ${Object.keys(questions).length}, ` +
+      `ready answers for ${Object.keys(answers).length}. Written to ${exportApp}/.`,
+  );
+  console.log(`To ship them inside the app: python3 ../tool/merge_content.py ${exportApp}`);
+  process.exit(0);
+}
 
 const exportTo = arg("export");
 if (exportTo) {

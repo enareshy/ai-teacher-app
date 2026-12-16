@@ -194,5 +194,24 @@ void main() {
     diag('NOTES QUICK WIN: ${seen()}');
     final err = tester.takeException();
     if (err != null) diag('NOTES EXCEPTION $err');
+
+    // Chapters whose notes and questions were added for every Class 10 core subject.
+    for (final id in ['10-jesc1-11', '10-jess2-3']) {
+      await tester.pumpWidget(MultiProvider(
+        providers: providers,
+        child: MaterialApp(
+          key: ValueKey(id),
+          theme: buildTheme(Brightness.light),
+          home: ChapterScreen(chapterRef: cat.chapterById(id)!, initialTab: 1),
+        ),
+      ));
+      await wait(4);
+      diag('NOTES $id: ${seen()}');
+      await tap(find.text('Mind map'), 'Mind map button');
+      await tap(find.text('Quick win'), 'Quick win button');
+      diag('QUICK WIN $id: ${seen()}');
+    }
+    final err2 = tester.takeException();
+    if (err2 != null) diag('NOTES EXCEPTION $err2');
   });
 }

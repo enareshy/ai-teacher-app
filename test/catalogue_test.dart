@@ -31,6 +31,31 @@ void main() {
     expect(cat.search('photosynthesis'), isNotEmpty);
   });
 
+  test('every Class 10 Maths, Science and Social Science chapter has notes and 5 checked questions', () async {
+    final cat = await Catalogue.load();
+    final ten = cat.classes.firstWhere((c) => c.number == 10);
+    var covered = 0;
+    for (final s in ten.subjects.where((s) => const ['Mathematics', 'Science', 'Social Science'].contains(s.name))) {
+      for (final b in s.books) {
+        for (final ch in b.chapters) {
+          final n = cat.notes[ch.id];
+          expect(n, isNotNull, reason: 'notes for ${ch.id}');
+          expect(n!.summary, isNotEmpty, reason: ch.id);
+          expect(n.ideas.length, greaterThanOrEqualTo(4), reason: ch.id);
+          final qs = cat.questions[ch.id];
+          expect(qs, isNotNull, reason: 'questions for ${ch.id}');
+          expect(qs!.length, greaterThanOrEqualTo(5), reason: ch.id);
+          for (final q in qs) {
+            expect(q.options.toSet().length, 4, reason: q.id);
+            expect(q.answer, inInclusiveRange(0, 3), reason: q.id);
+          }
+          covered++;
+        }
+      }
+    }
+    expect(covered, 49);
+  });
+
   test('US STEM has grades 1 to 12, with OpenStax books credited', () async {
     final cat = await Catalogue.load();
     expect([for (final c in cat.usClasses) c.number], List.generate(12, (i) => i + 1));

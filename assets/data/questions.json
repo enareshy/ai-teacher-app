@@ -790,5 +790,3245 @@
    "explain": "20 × 4 = 80 and 3 × 4 = 12, so 23 × 4 = 92.",
    "topic": "Multiplication"
   }
+ ],
+ "10-jemh1-2": [
+  {
+   "id": "10-jemh1-2.q1",
+   "q": "What is the degree of 4x³ − 2x + 7?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "hint": "Look for the highest power of x.",
+   "explain": "The highest power of x is 3, so the degree is 3.",
+   "topic": "Degree"
+  },
+  {
+   "id": "10-jemh1-2.q2",
+   "q": "Which number is a zero of p(x) = x² − 9?",
+   "options": [
+    "9",
+    "3",
+    "−9",
+    "0"
+   ],
+   "answer": 1,
+   "hint": "Find x so that x² = 9.",
+   "explain": "p(3) = 9 − 9 = 0, so 3 is a zero (−3 is the other).",
+   "topic": "Zeroes"
+  },
+  {
+   "id": "10-jemh1-2.q3",
+   "q": "For x² − 7x + 12, what is the sum of the zeroes?",
+   "options": [
+    "−7",
+    "12",
+    "7",
+    "−12"
+   ],
+   "answer": 2,
+   "hint": "Sum = −b/a.",
+   "explain": "Here a = 1, b = −7, so the sum is −(−7)/1 = 7.",
+   "topic": "Sum and product"
+  },
+  {
+   "id": "10-jemh1-2.q4",
+   "q": "A parabola y = ax² + bx + c touches the x-axis at exactly one point. How many zeroes does it have?",
+   "options": [
+    "None",
+    "One",
+    "Two",
+    "Three"
+   ],
+   "answer": 1,
+   "hint": "Zeroes are where the graph meets the x-axis.",
+   "explain": "It meets the x-axis once, so it has one (repeated) zero.",
+   "topic": "Graph and zeroes"
+  },
+  {
+   "id": "10-jemh1-2.q5",
+   "q": "Which quadratic has zeroes 2 and −3?",
+   "options": [
+    "x² + x − 6",
+    "x² − x − 6",
+    "x² + 5x + 6",
+    "x² − 5x − 6"
+   ],
+   "answer": 0,
+   "hint": "Use x² − (sum)x + product.",
+   "explain": "Sum = −1 and product = −6, so x² − (−1)x − 6 = x² + x − 6.",
+   "topic": "Sum and product"
+  }
+ ],
+ "10-jemh1-3": [
+  {
+   "id": "10-jemh1-3.q1",
+   "q": "Solve x + y = 10 and x − y = 4.",
+   "options": [
+    "x = 7, y = 3",
+    "x = 6, y = 4",
+    "x = 3, y = 7",
+    "x = 5, y = 5"
+   ],
+   "answer": 0,
+   "hint": "Add the two equations.",
+   "explain": "Adding gives 2x = 14, so x = 7 and y = 3.",
+   "topic": "Substitution and elimination"
+  },
+  {
+   "id": "10-jemh1-3.q2",
+   "q": "If the two lines of a pair are parallel, the pair has:",
+   "options": [
+    "one solution",
+    "no solution",
+    "two solutions",
+    "infinitely many solutions"
+   ],
+   "answer": 1,
+   "hint": "Parallel lines never meet.",
+   "explain": "Parallel lines never cross, so there is no common solution.",
+   "topic": "Three cases"
+  },
+  {
+   "id": "10-jemh1-3.q3",
+   "q": "For 2x + 3y = 5 and 4x + 6y = 10, the pair has:",
+   "options": [
+    "no solution",
+    "one solution",
+    "infinitely many solutions",
+    "exactly two solutions"
+   ],
+   "answer": 2,
+   "hint": "Compare all three ratios.",
+   "explain": "a₁/a₂ = b₁/b₂ = c₁/c₂ = 1/2, so the lines coincide.",
+   "topic": "Ratio test"
+  },
+  {
+   "id": "10-jemh1-3.q4",
+   "q": "Which pair has exactly one solution?",
+   "options": [
+    "x + y = 2, 2x + 2y = 4",
+    "x + y = 2, x + y = 5",
+    "x + y = 2, x − y = 0",
+    "2x + y = 1, 4x + 2y = 3"
+   ],
+   "answer": 2,
+   "hint": "Look for a₁/a₂ ≠ b₁/b₂.",
+   "explain": "For x + y = 2 and x − y = 0, 1/1 ≠ 1/(−1), so the lines cross once at (1, 1).",
+   "topic": "Ratio test"
+  },
+  {
+   "id": "10-jemh1-3.q5",
+   "q": "5 pens and 3 pencils cost ₹41; 2 pens and 3 pencils cost ₹20. A pen costs:",
+   "options": [
+    "₹5",
+    "₹6",
+    "₹7",
+    "₹8"
+   ],
+   "answer": 2,
+   "hint": "Subtract the second equation from the first.",
+   "explain": "3 pens cost 41 − 20 = ₹21, so one pen costs ₹7.",
+   "topic": "Substitution and elimination"
+  }
+ ],
+ "10-jemh1-6": [
+  {
+   "id": "10-jemh1-6.q1",
+   "q": "In △ABC, DE ∥ BC, AD = 3, DB = 6 and AE = 4. What is EC?",
+   "options": [
+    "6",
+    "8",
+    "2",
+    "12"
+   ],
+   "answer": 1,
+   "hint": "AD/DB = AE/EC.",
+   "explain": "3/6 = 4/EC, so EC = 8.",
+   "topic": "Thales theorem"
+  },
+  {
+   "id": "10-jemh1-6.q2",
+   "q": "Two triangles have angles 50°, 60°, 70° and 60°, 70°, 50°. They are:",
+   "options": [
+    "congruent",
+    "similar",
+    "neither",
+    "right-angled"
+   ],
+   "answer": 1,
+   "hint": "Check the angles.",
+   "explain": "All three angles match, so they are similar by AAA.",
+   "topic": "AA, SSS, SAS"
+  },
+  {
+   "id": "10-jemh1-6.q3",
+   "q": "Which is always similar?",
+   "options": [
+    "Any two rectangles",
+    "Any two rhombuses",
+    "Any two squares",
+    "Any two triangles"
+   ],
+   "answer": 2,
+   "hint": "Similar needs equal angles and proportional sides.",
+   "explain": "Two squares always have 90° angles and sides in one ratio.",
+   "topic": "Similar figures"
+  },
+  {
+   "id": "10-jemh1-6.q4",
+   "q": "Sides 3, 4, 5 and 6, 8, 10: the triangles are similar by:",
+   "options": [
+    "AAA",
+    "SAS",
+    "SSS",
+    "RHS"
+   ],
+   "answer": 2,
+   "hint": "Compare the ratios of all three sides.",
+   "explain": "6/3 = 8/4 = 10/5 = 2, so they are similar by SSS.",
+   "topic": "AA, SSS, SAS"
+  },
+  {
+   "id": "10-jemh1-6.q5",
+   "q": "A 1.5 m girl casts a 2 m shadow when a pole casts a 6 m shadow. The pole is:",
+   "options": [
+    "3 m",
+    "4 m",
+    "4.5 m",
+    "8 m"
+   ],
+   "answer": 2,
+   "hint": "The two triangles are similar.",
+   "explain": "1.5/2 = h/6, so h = 4.5 m.",
+   "topic": "Using similarity"
+  }
+ ],
+ "10-jemh1-7": [
+  {
+   "id": "10-jemh1-7.q1",
+   "q": "Distance between (0, 0) and (6, 8) is:",
+   "options": [
+    "10",
+    "14",
+    "7",
+    "48"
+   ],
+   "answer": 0,
+   "hint": "Use √(x² + y²).",
+   "explain": "√(36 + 64) = √100 = 10.",
+   "topic": "Distance formula"
+  },
+  {
+   "id": "10-jemh1-7.q2",
+   "q": "The midpoint of (2, 3) and (8, 7) is:",
+   "options": [
+    "(10, 10)",
+    "(5, 5)",
+    "(3, 2)",
+    "(6, 4)"
+   ],
+   "answer": 1,
+   "hint": "Average the x's and the y's.",
+   "explain": "((2 + 8)/2, (3 + 7)/2) = (5, 5).",
+   "topic": "Midpoint"
+  },
+  {
+   "id": "10-jemh1-7.q3",
+   "q": "A point on the x-axis always has:",
+   "options": [
+    "x = 0",
+    "y = 0",
+    "x = y",
+    "x + y = 0"
+   ],
+   "answer": 1,
+   "hint": "On the x-axis you have not moved up or down.",
+   "explain": "Points on the x-axis have y-coordinate 0.",
+   "topic": "Coordinates"
+  },
+  {
+   "id": "10-jemh1-7.q4",
+   "q": "The point dividing (0, 0) and (6, 9) in the ratio 1 : 2 is:",
+   "options": [
+    "(2, 3)",
+    "(4, 6)",
+    "(3, 4.5)",
+    "(1, 2)"
+   ],
+   "answer": 0,
+   "hint": "Use the section formula with m = 1, n = 2.",
+   "explain": "((1·6 + 2·0)/3, (1·9 + 2·0)/3) = (2, 3).",
+   "topic": "Section formula"
+  },
+  {
+   "id": "10-jemh1-7.q5",
+   "q": "In which quadrant is (−3, 5)?",
+   "options": [
+    "First",
+    "Second",
+    "Third",
+    "Fourth"
+   ],
+   "answer": 1,
+   "hint": "x is negative, y is positive.",
+   "explain": "x < 0 and y > 0 places the point in the second quadrant.",
+   "topic": "Coordinates"
+  }
+ ],
+ "10-jemh1-9": [
+  {
+   "id": "10-jemh1-9.q1",
+   "q": "From 30 m away, the top of a tower is at an angle of elevation of 45°. The tower is:",
+   "options": [
+    "15 m",
+    "30 m",
+    "30√3 m",
+    "60 m"
+   ],
+   "answer": 1,
+   "hint": "tan 45° = 1.",
+   "explain": "h/30 = tan 45° = 1, so h = 30 m.",
+   "topic": "Using tan"
+  },
+  {
+   "id": "10-jemh1-9.q2",
+   "q": "The angle of depression is measured:",
+   "options": [
+    "above the horizontal",
+    "below the horizontal",
+    "from the vertical",
+    "from the ground"
+   ],
+   "answer": 1,
+   "hint": "Depression means looking down.",
+   "explain": "It is the angle below the horizontal line through the eye.",
+   "topic": "Elevation and depression"
+  },
+  {
+   "id": "10-jemh1-9.q3",
+   "q": "A kite string is 60 m long at 30° to the ground. The kite's height is:",
+   "options": [
+    "30 m",
+    "60 m",
+    "30√3 m",
+    "20√3 m"
+   ],
+   "answer": 0,
+   "hint": "Use sin 30° = 1/2.",
+   "explain": "h = 60 × sin 30° = 30 m.",
+   "topic": "Using tan"
+  },
+  {
+   "id": "10-jemh1-9.q4",
+   "q": "tan 60° equals:",
+   "options": [
+    "1/√3",
+    "1",
+    "√3",
+    "1/2"
+   ],
+   "answer": 2,
+   "hint": "Remember the standard values.",
+   "explain": "tan 60° = √3.",
+   "topic": "Using tan"
+  },
+  {
+   "id": "10-jemh1-9.q5",
+   "q": "The angle of elevation of A from B is 35°. The angle of depression of B from A is:",
+   "options": [
+    "35°",
+    "55°",
+    "145°",
+    "90°"
+   ],
+   "answer": 0,
+   "hint": "They are alternate angles.",
+   "explain": "Alternate angles between parallel horizontals are equal, so it is 35°.",
+   "topic": "Equal angles"
+  }
+ ],
+ "10-jemh1-10": [
+  {
+   "id": "10-jemh1-10.q1",
+   "q": "The angle between a tangent and the radius at the point of contact is:",
+   "options": [
+    "45°",
+    "60°",
+    "90°",
+    "180°"
+   ],
+   "answer": 2,
+   "hint": "Think of the theorem about tangents.",
+   "explain": "The tangent is perpendicular to the radius, so the angle is 90°.",
+   "topic": "Tangent ⊥ radius"
+  },
+  {
+   "id": "10-jemh1-10.q2",
+   "q": "How many tangents can be drawn from a point outside a circle?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "Infinitely many"
+   ],
+   "answer": 2,
+   "hint": "Picture two lines just touching the circle.",
+   "explain": "Exactly two tangents can be drawn from an external point.",
+   "topic": "Number of tangents"
+  },
+  {
+   "id": "10-jemh1-10.q3",
+   "q": "Radius 3 cm, point 5 cm from the centre. Tangent length is:",
+   "options": [
+    "2 cm",
+    "4 cm",
+    "8 cm",
+    "√34 cm"
+   ],
+   "answer": 1,
+   "hint": "Use Pythagoras with the right angle at the point of contact.",
+   "explain": "√(5² − 3²) = √16 = 4 cm.",
+   "topic": "Tangent ⊥ radius"
+  },
+  {
+   "id": "10-jemh1-10.q4",
+   "q": "PA and PB are tangents from P with PA = 7 cm. PB is:",
+   "options": [
+    "3.5 cm",
+    "7 cm",
+    "14 cm",
+    "Cannot say"
+   ],
+   "answer": 1,
+   "hint": "Tangents from one point are equal.",
+   "explain": "PB = PA = 7 cm.",
+   "topic": "Equal tangents"
+  },
+  {
+   "id": "10-jemh1-10.q5",
+   "q": "A line meeting a circle at two points is a:",
+   "options": [
+    "tangent",
+    "chord",
+    "secant",
+    "radius"
+   ],
+   "answer": 2,
+   "hint": "A chord is only the segment inside.",
+   "explain": "A line through two points of the circle is a secant.",
+   "topic": "Tangent and secant"
+  }
+ ],
+ "10-jemh1-11": [
+  {
+   "id": "10-jemh1-11.q1",
+   "q": "Area of a sector of angle 90° in a circle of radius 14 cm (π = 22/7):",
+   "options": [
+    "154 cm²",
+    "616 cm²",
+    "44 cm²",
+    "308 cm²"
+   ],
+   "answer": 0,
+   "hint": "Use (90/360) × πr².",
+   "explain": "¼ × 22/7 × 196 = 154 cm².",
+   "topic": "Sector"
+  },
+  {
+   "id": "10-jemh1-11.q2",
+   "q": "Arc length for angle 60° and radius 21 cm (π = 22/7):",
+   "options": [
+    "22 cm",
+    "44 cm",
+    "66 cm",
+    "11 cm"
+   ],
+   "answer": 0,
+   "hint": "Use (θ/360) × 2πr.",
+   "explain": "(60/360) × 2 × 22/7 × 21 = 22 cm.",
+   "topic": "Sector"
+  },
+  {
+   "id": "10-jemh1-11.q3",
+   "q": "Minor segment area equals:",
+   "options": [
+    "sector + triangle",
+    "sector − triangle",
+    "circle − sector",
+    "triangle − sector"
+   ],
+   "answer": 1,
+   "hint": "The segment is the sector without the triangle.",
+   "explain": "Area of segment = area of sector − area of the triangle.",
+   "topic": "Segment"
+  },
+  {
+   "id": "10-jemh1-11.q4",
+   "q": "If the minor sector is 1/6 of the circle, the major sector is:",
+   "options": [
+    "1/6",
+    "1/2",
+    "5/6",
+    "1/3"
+   ],
+   "answer": 2,
+   "hint": "The two sectors make the whole circle.",
+   "explain": "1 − 1/6 = 5/6 of the circle.",
+   "topic": "Major parts"
+  },
+  {
+   "id": "10-jemh1-11.q5",
+   "q": "The area of a circle with radius 7 cm is (π = 22/7):",
+   "options": [
+    "44 cm²",
+    "154 cm²",
+    "49 cm²",
+    "22 cm²"
+   ],
+   "answer": 1,
+   "hint": "πr².",
+   "explain": "22/7 × 49 = 154 cm².",
+   "topic": "Circle formulas"
+  }
+ ],
+ "10-jemh1-12": [
+  {
+   "id": "10-jemh1-12.q1",
+   "q": "The volume of a cone is what part of a cylinder with the same base and height?",
+   "options": [
+    "½",
+    "⅓",
+    "⅔",
+    "¼"
+   ],
+   "answer": 1,
+   "hint": "Remember the ⅓ in the cone formula.",
+   "explain": "V(cone) = ⅓πr²h, a third of the cylinder.",
+   "topic": "Key formulas"
+  },
+  {
+   "id": "10-jemh1-12.q2",
+   "q": "Volume of a sphere of radius r:",
+   "options": [
+    "4πr²",
+    "⁴⁄₃πr³",
+    "⅔πr³",
+    "πr²h"
+   ],
+   "answer": 1,
+   "hint": "Sphere volume has r³.",
+   "explain": "V = ⁴⁄₃πr³.",
+   "topic": "Key formulas"
+  },
+  {
+   "id": "10-jemh1-12.q3",
+   "q": "A cone stands on a hemisphere. Which surface is NOT counted in the total surface area?",
+   "options": [
+    "Cone's curved surface",
+    "Hemisphere's curved surface",
+    "The flat circle where they join",
+    "None of these"
+   ],
+   "answer": 2,
+   "hint": "Count only what you can touch from outside.",
+   "explain": "The joined circular face is hidden, so it is not counted.",
+   "topic": "Combined surface"
+  },
+  {
+   "id": "10-jemh1-12.q4",
+   "q": "Curved surface area of a hemisphere of radius r:",
+   "options": [
+    "πr²",
+    "2πr²",
+    "3πr²",
+    "4πr²"
+   ],
+   "answer": 1,
+   "hint": "It is half of a sphere's 4πr².",
+   "explain": "Curved surface of a hemisphere = 2πr².",
+   "topic": "Basic solids"
+  },
+  {
+   "id": "10-jemh1-12.q5",
+   "q": "A solid is a cylinder with a hemisphere at each end. Its volume is:",
+   "options": [
+    "cylinder + one hemisphere",
+    "cylinder + one sphere",
+    "cylinder − sphere",
+    "two cylinders"
+   ],
+   "answer": 1,
+   "hint": "Two hemispheres make one sphere.",
+   "explain": "Two hemispheres make a sphere, so V = cylinder + sphere.",
+   "topic": "Combined volume"
+  }
+ ],
+ "10-jemh1-13": [
+  {
+   "id": "10-jemh1-13.q1",
+   "q": "The class mark of the class 20–30 is:",
+   "options": [
+    "20",
+    "25",
+    "30",
+    "10"
+   ],
+   "answer": 1,
+   "hint": "Average the limits.",
+   "explain": "(20 + 30)/2 = 25.",
+   "topic": "Mean"
+  },
+  {
+   "id": "10-jemh1-13.q2",
+   "q": "The modal class is the class with the:",
+   "options": [
+    "highest frequency",
+    "lowest frequency",
+    "middle position",
+    "highest class mark"
+   ],
+   "answer": 0,
+   "hint": "Mode means most frequent.",
+   "explain": "The modal class has the highest frequency.",
+   "topic": "Mode"
+  },
+  {
+   "id": "10-jemh1-13.q3",
+   "q": "If mode = 24 and mean = 27, the median is about:",
+   "options": [
+    "25",
+    "26",
+    "27",
+    "28"
+   ],
+   "answer": 1,
+   "hint": "Use 3 median = mode + 2 mean.",
+   "explain": "3 median = 24 + 54 = 78, so median = 26.",
+   "topic": "Empirical relation"
+  },
+  {
+   "id": "10-jemh1-13.q4",
+   "q": "To find the median class we use the:",
+   "options": [
+    "class marks",
+    "cumulative frequency",
+    "highest frequency",
+    "class width"
+   ],
+   "answer": 1,
+   "hint": "Look for where n/2 falls.",
+   "explain": "The median class is where the cumulative frequency first reaches n/2.",
+   "topic": "Median"
+  },
+  {
+   "id": "10-jemh1-13.q5",
+   "q": "Which measure is best for 'the most common shoe size'?",
+   "options": [
+    "Mean",
+    "Median",
+    "Mode",
+    "Range"
+   ],
+   "answer": 2,
+   "hint": "Most common = most frequent.",
+   "explain": "The mode is the most frequent value.",
+   "topic": "Mode"
+  }
+ ],
+ "10-jemh1-14": [
+  {
+   "id": "10-jemh1-14.q1",
+   "q": "P(getting a number greater than 4 on a die):",
+   "options": [
+    "1/6",
+    "1/3",
+    "1/2",
+    "2/3"
+   ],
+   "answer": 1,
+   "hint": "Which numbers are greater than 4?",
+   "explain": "5 and 6 are favourable: 2/6 = 1/3.",
+   "topic": "P(E) formula"
+  },
+  {
+   "id": "10-jemh1-14.q2",
+   "q": "If P(E) = 0.35, then P(not E) is:",
+   "options": [
+    "0.35",
+    "0.65",
+    "1.35",
+    "0"
+   ],
+   "answer": 1,
+   "hint": "Use 1 − P(E).",
+   "explain": "1 − 0.35 = 0.65.",
+   "topic": "Complement"
+  },
+  {
+   "id": "10-jemh1-14.q3",
+   "q": "Which cannot be a probability?",
+   "options": [
+    "0",
+    "0.7",
+    "1",
+    "1.2"
+   ],
+   "answer": 3,
+   "hint": "Probability is between 0 and 1.",
+   "explain": "1.2 is more than 1, so it cannot be a probability.",
+   "topic": "0 to 1"
+  },
+  {
+   "id": "10-jemh1-14.q4",
+   "q": "P(drawing an ace from a deck of 52 cards):",
+   "options": [
+    "1/52",
+    "1/13",
+    "1/4",
+    "4/13"
+   ],
+   "answer": 1,
+   "hint": "There are 4 aces.",
+   "explain": "4/52 = 1/13.",
+   "topic": "Coins, dice, cards"
+  },
+  {
+   "id": "10-jemh1-14.q5",
+   "q": "Two coins are tossed. P(at least one head):",
+   "options": [
+    "1/4",
+    "1/2",
+    "3/4",
+    "1"
+   ],
+   "answer": 2,
+   "hint": "List HH, HT, TH, TT.",
+   "explain": "3 of the 4 outcomes have a head: 3/4.",
+   "topic": "Coins, dice, cards"
+  }
+ ],
+ "10-jesc1-1": [
+  {
+   "id": "10-jesc1-1.q1",
+   "q": "Which is a decomposition reaction?",
+   "options": [
+    "CaO + H₂O → Ca(OH)₂",
+    "2H₂O → 2H₂ + O₂",
+    "Fe + CuSO₄ → FeSO₄ + Cu",
+    "NaOH + HCl → NaCl + H₂O"
+   ],
+   "answer": 1,
+   "hint": "One substance breaks into two or more.",
+   "explain": "Water splits into hydrogen and oxygen.",
+   "topic": "Types of reaction"
+  },
+  {
+   "id": "10-jesc1-1.q2",
+   "q": "Fe + CuSO₄ → FeSO₄ + Cu is a:",
+   "options": [
+    "combination reaction",
+    "decomposition reaction",
+    "displacement reaction",
+    "double displacement reaction"
+   ],
+   "answer": 2,
+   "hint": "Iron takes copper's place.",
+   "explain": "More reactive iron displaces copper from its salt.",
+   "topic": "Types of reaction"
+  },
+  {
+   "id": "10-jesc1-1.q3",
+   "q": "Why are chemical equations balanced?",
+   "options": [
+    "To make them look neat",
+    "Because mass is conserved",
+    "To show the speed",
+    "To show colour change"
+   ],
+   "answer": 1,
+   "hint": "Atoms are neither made nor destroyed.",
+   "explain": "The law of conservation of mass needs equal atoms on both sides.",
+   "topic": "Balancing"
+  },
+  {
+   "id": "10-jesc1-1.q4",
+   "q": "In CuO + H₂ → Cu + H₂O, the substance oxidised is:",
+   "options": [
+    "CuO",
+    "H₂",
+    "Cu",
+    "H₂O"
+   ],
+   "answer": 1,
+   "hint": "Which one gains oxygen?",
+   "explain": "Hydrogen gains oxygen to form water, so H₂ is oxidised.",
+   "topic": "Oxidation and reduction"
+  },
+  {
+   "id": "10-jesc1-1.q5",
+   "q": "Chips packets are filled with nitrogen to prevent:",
+   "options": [
+    "corrosion",
+    "rancidity",
+    "precipitation",
+    "displacement"
+   ],
+   "answer": 1,
+   "hint": "Fats go stale by oxidation.",
+   "explain": "Nitrogen keeps oxygen out and stops rancidity.",
+   "topic": "Oxidation and reduction"
+  }
+ ],
+ "10-jesc1-2": [
+  {
+   "id": "10-jesc1-2.q1",
+   "q": "A solution turns red litmus blue. It is:",
+   "options": [
+    "acidic",
+    "basic",
+    "neutral",
+    "a salt"
+   ],
+   "answer": 1,
+   "hint": "Bases turn red litmus blue.",
+   "explain": "Turning red litmus blue shows a base.",
+   "topic": "Indicators"
+  },
+  {
+   "id": "10-jesc1-2.q2",
+   "q": "The gas given off when zinc reacts with dilute HCl is:",
+   "options": [
+    "oxygen",
+    "carbon dioxide",
+    "hydrogen",
+    "chlorine"
+   ],
+   "answer": 2,
+   "hint": "Acid + metal gives a salt and a gas.",
+   "explain": "Zn + 2HCl → ZnCl₂ + H₂.",
+   "topic": "Acid reactions"
+  },
+  {
+   "id": "10-jesc1-2.q3",
+   "q": "pH of a neutral solution is:",
+   "options": [
+    "0",
+    "5",
+    "7",
+    "14"
+   ],
+   "answer": 2,
+   "hint": "The middle of the scale.",
+   "explain": "Neutral solutions such as pure water have pH 7.",
+   "topic": "pH scale"
+  },
+  {
+   "id": "10-jesc1-2.q4",
+   "q": "The chemical name of baking soda is:",
+   "options": [
+    "sodium carbonate",
+    "sodium hydrogencarbonate",
+    "calcium oxychloride",
+    "sodium chloride"
+   ],
+   "answer": 1,
+   "hint": "It is NaHCO₃.",
+   "explain": "Baking soda is sodium hydrogencarbonate, NaHCO₃.",
+   "topic": "Neutralisation"
+  },
+  {
+   "id": "10-jesc1-2.q5",
+   "q": "For acidity in the stomach, a person takes:",
+   "options": [
+    "vinegar",
+    "an antacid like milk of magnesia",
+    "lemon juice",
+    "salt"
+   ],
+   "answer": 1,
+   "hint": "A mild base neutralises extra acid.",
+   "explain": "Antacids are mild bases that neutralise excess stomach acid.",
+   "topic": "Neutralisation"
+  }
+ ],
+ "10-jesc1-3": [
+  {
+   "id": "10-jesc1-3.q1",
+   "q": "Which metal is a liquid at room temperature?",
+   "options": [
+    "Sodium",
+    "Mercury",
+    "Gallium",
+    "Aluminium"
+   ],
+   "answer": 1,
+   "hint": "It is used in old thermometers.",
+   "explain": "Mercury is a liquid at room temperature.",
+   "topic": "Properties"
+  },
+  {
+   "id": "10-jesc1-3.q2",
+   "q": "Metal oxides are generally:",
+   "options": [
+    "acidic",
+    "basic",
+    "neutral",
+    "none of these"
+   ],
+   "answer": 1,
+   "hint": "Think of CaO and Na₂O in water.",
+   "explain": "Metal oxides are basic; they form bases with water.",
+   "topic": "Oxides"
+  },
+  {
+   "id": "10-jesc1-3.q3",
+   "q": "Which metal can displace copper from copper sulphate solution?",
+   "options": [
+    "Silver",
+    "Gold",
+    "Zinc",
+    "Mercury"
+   ],
+   "answer": 2,
+   "hint": "It must be higher in the reactivity series.",
+   "explain": "Zinc is more reactive than copper, so it displaces it.",
+   "topic": "Reactivity series"
+  },
+  {
+   "id": "10-jesc1-3.q4",
+   "q": "Galvanising means coating iron with:",
+   "options": [
+    "tin",
+    "zinc",
+    "chromium",
+    "paint"
+   ],
+   "answer": 1,
+   "hint": "It protects iron from rust.",
+   "explain": "Galvanising is a zinc coating on iron or steel.",
+   "topic": "Ionic compounds and corrosion"
+  },
+  {
+   "id": "10-jesc1-3.q5",
+   "q": "Ionic compounds usually have:",
+   "options": [
+    "low melting points",
+    "high melting points",
+    "no charges",
+    "only covalent bonds"
+   ],
+   "answer": 1,
+   "hint": "Strong forces hold ions together.",
+   "explain": "Strong attraction between ions gives high melting points.",
+   "topic": "Ionic compounds and corrosion"
+  }
+ ],
+ "10-jesc1-4": [
+  {
+   "id": "10-jesc1-4.q1",
+   "q": "Carbon forms bonds mainly by:",
+   "options": [
+    "losing electrons",
+    "gaining electrons",
+    "sharing electrons",
+    "none of these"
+   ],
+   "answer": 2,
+   "hint": "It is hard to lose or gain 4 electrons.",
+   "explain": "Carbon shares electrons to form covalent bonds.",
+   "topic": "Covalent bonds"
+  },
+  {
+   "id": "10-jesc1-4.q2",
+   "q": "The property of carbon to link with itself is called:",
+   "options": [
+    "isomerism",
+    "catenation",
+    "tetravalency",
+    "oxidation"
+   ],
+   "answer": 1,
+   "hint": "Think of chains of carbon atoms.",
+   "explain": "Self-linking of carbon atoms is catenation.",
+   "topic": "Catenation"
+  },
+  {
+   "id": "10-jesc1-4.q3",
+   "q": "The functional group in ethanoic acid is:",
+   "options": [
+    "–OH",
+    "–CHO",
+    "–COOH",
+    "–CO–"
+   ],
+   "answer": 2,
+   "hint": "It is a carboxylic acid.",
+   "explain": "Ethanoic acid contains the carboxylic acid group –COOH.",
+   "topic": "Functional groups"
+  },
+  {
+   "id": "10-jesc1-4.q4",
+   "q": "Successive members of a homologous series differ by:",
+   "options": [
+    "CH",
+    "CH₂",
+    "CH₃",
+    "C₂H₄"
+   ],
+   "answer": 1,
+   "hint": "Compare CH₄ and C₂H₆.",
+   "explain": "Each next member has one more –CH₂– unit.",
+   "topic": "Functional groups"
+  },
+  {
+   "id": "10-jesc1-4.q5",
+   "q": "An acid and an alcohol react to give a sweet-smelling:",
+   "options": [
+    "soap",
+    "ester",
+    "salt",
+    "alkane"
+   ],
+   "answer": 1,
+   "hint": "This reaction is esterification.",
+   "explain": "An acid and an alcohol form an ester.",
+   "topic": "Ethanol, acid and soaps"
+  }
+ ],
+ "10-jesc1-5": [
+  {
+   "id": "10-jesc1-5.q1",
+   "q": "Photosynthesis needs all of these EXCEPT:",
+   "options": [
+    "sunlight",
+    "chlorophyll",
+    "carbon dioxide",
+    "oxygen"
+   ],
+   "answer": 3,
+   "hint": "Which one is given out?",
+   "explain": "Oxygen is a product, not something photosynthesis needs.",
+   "topic": "Nutrition"
+  },
+  {
+   "id": "10-jesc1-5.q2",
+   "q": "Digestion of food is completed in the:",
+   "options": [
+    "mouth",
+    "stomach",
+    "small intestine",
+    "large intestine"
+   ],
+   "answer": 2,
+   "hint": "Villi absorb the food here.",
+   "explain": "Digestion is completed and food absorbed in the small intestine.",
+   "topic": "Digestion"
+  },
+  {
+   "id": "10-jesc1-5.q3",
+   "q": "Anaerobic respiration in muscles makes:",
+   "options": [
+    "ethanol",
+    "lactic acid",
+    "glucose",
+    "oxygen"
+   ],
+   "answer": 1,
+   "hint": "It causes cramps.",
+   "explain": "Muscle cells make lactic acid without oxygen.",
+   "topic": "Respiration"
+  },
+  {
+   "id": "10-jesc1-5.q4",
+   "q": "The basic filtering unit of the kidney is the:",
+   "options": [
+    "neuron",
+    "nephron",
+    "alveolus",
+    "villus"
+   ],
+   "answer": 1,
+   "hint": "It sounds like 'neuron' but is in the kidney.",
+   "explain": "Nephrons filter blood in the kidneys.",
+   "topic": "Transport and excretion"
+  },
+  {
+   "id": "10-jesc1-5.q5",
+   "q": "Blood vessels that carry blood away from the heart are:",
+   "options": [
+    "veins",
+    "arteries",
+    "capillaries",
+    "lymph"
+   ],
+   "answer": 1,
+   "hint": "A for away.",
+   "explain": "Arteries carry blood away from the heart.",
+   "topic": "Transport and excretion"
+  }
+ ],
+ "10-jesc1-6": [
+  {
+   "id": "10-jesc1-6.q1",
+   "q": "The gap between two neurons is called a:",
+   "options": [
+    "dendrite",
+    "synapse",
+    "axon",
+    "nerve"
+   ],
+   "answer": 1,
+   "hint": "Signals cross it as chemicals.",
+   "explain": "The junction between neurons is a synapse.",
+   "topic": "Neurons"
+  },
+  {
+   "id": "10-jesc1-6.q2",
+   "q": "Reflex actions are controlled mainly by the:",
+   "options": [
+    "forebrain",
+    "spinal cord",
+    "heart",
+    "pancreas"
+   ],
+   "answer": 1,
+   "hint": "They happen before you think.",
+   "explain": "The spinal cord controls reflex actions.",
+   "topic": "Reflex action"
+  },
+  {
+   "id": "10-jesc1-6.q3",
+   "q": "Balance and posture are kept by the:",
+   "options": [
+    "cerebrum",
+    "cerebellum",
+    "medulla",
+    "pons"
+   ],
+   "answer": 1,
+   "hint": "It is in the hindbrain.",
+   "explain": "The cerebellum controls balance and posture.",
+   "topic": "Brain"
+  },
+  {
+   "id": "10-jesc1-6.q4",
+   "q": "Insulin is made by the:",
+   "options": [
+    "thyroid",
+    "pancreas",
+    "adrenal gland",
+    "pituitary"
+   ],
+   "answer": 1,
+   "hint": "It controls blood sugar.",
+   "explain": "The pancreas secretes insulin.",
+   "topic": "Hormones"
+  },
+  {
+   "id": "10-jesc1-6.q5",
+   "q": "A shoot bending towards light is caused by:",
+   "options": [
+    "abscisic acid",
+    "auxin",
+    "insulin",
+    "adrenaline"
+   ],
+   "answer": 1,
+   "hint": "It collects on the shaded side.",
+   "explain": "Auxin makes cells on the shaded side grow longer, bending the shoot.",
+   "topic": "Hormones"
+  }
+ ],
+ "10-jesc1-7": [
+  {
+   "id": "10-jesc1-7.q1",
+   "q": "Hydra reproduces asexually by:",
+   "options": [
+    "fission",
+    "budding",
+    "spores",
+    "fragmentation"
+   ],
+   "answer": 1,
+   "hint": "A small outgrowth forms.",
+   "explain": "Hydra grows a bud that becomes a new individual.",
+   "topic": "Asexual reproduction"
+  },
+  {
+   "id": "10-jesc1-7.q2",
+   "q": "Transfer of pollen to the stigma is called:",
+   "options": [
+    "fertilisation",
+    "pollination",
+    "germination",
+    "budding"
+   ],
+   "answer": 1,
+   "hint": "It comes before fertilisation.",
+   "explain": "Pollination moves pollen to the stigma.",
+   "topic": "Flowers and seeds"
+  },
+  {
+   "id": "10-jesc1-7.q3",
+   "q": "Sexual reproduction gives more:",
+   "options": [
+    "identical young",
+    "variation",
+    "speed",
+    "fission"
+   ],
+   "answer": 1,
+   "hint": "Two parents mix their DNA.",
+   "explain": "Combining gametes from two parents gives variation.",
+   "topic": "Variation"
+  },
+  {
+   "id": "10-jesc1-7.q4",
+   "q": "After fertilisation, the ovule becomes the:",
+   "options": [
+    "fruit",
+    "seed",
+    "flower",
+    "pollen"
+   ],
+   "answer": 1,
+   "hint": "The ovary becomes the fruit.",
+   "explain": "The ovule develops into the seed.",
+   "topic": "Flowers and seeds"
+  },
+  {
+   "id": "10-jesc1-7.q5",
+   "q": "Bryophyllum is grown from its:",
+   "options": [
+    "seeds",
+    "leaf buds",
+    "spores",
+    "roots only"
+   ],
+   "answer": 1,
+   "hint": "Notches on its leaves grow plants.",
+   "explain": "Buds on Bryophyllum leaves grow into new plants.",
+   "topic": "Asexual reproduction"
+  }
+ ],
+ "10-jesc1-8": [
+  {
+   "id": "10-jesc1-8.q1",
+   "q": "In Mendel's F2 generation, tall to dwarf was:",
+   "options": [
+    "1 : 1",
+    "2 : 1",
+    "3 : 1",
+    "1 : 3"
+   ],
+   "answer": 2,
+   "hint": "Cross Tt × Tt.",
+   "explain": "TT, Tt, Tt, tt gives 3 tall to 1 dwarf.",
+   "topic": "Mendel's peas"
+  },
+  {
+   "id": "10-jesc1-8.q2",
+   "q": "A trait that shows even with one copy is:",
+   "options": [
+    "recessive",
+    "dominant",
+    "acquired",
+    "neutral"
+   ],
+   "answer": 1,
+   "hint": "It hides the other form.",
+   "explain": "A dominant trait shows with just one copy of the gene.",
+   "topic": "Dominant and recessive"
+  },
+  {
+   "id": "10-jesc1-8.q3",
+   "q": "A boy gets his Y chromosome from his:",
+   "options": [
+    "mother",
+    "father",
+    "either parent",
+    "grandmother only"
+   ],
+   "answer": 1,
+   "hint": "Mothers have only X.",
+   "explain": "Only fathers have a Y chromosome to pass on.",
+   "topic": "Sex determination"
+  },
+  {
+   "id": "10-jesc1-8.q4",
+   "q": "Genes are found on:",
+   "options": [
+    "chromosomes",
+    "ribosomes",
+    "the cell wall",
+    "mitochondria only"
+   ],
+   "answer": 0,
+   "hint": "They are made of DNA in the nucleus.",
+   "explain": "Genes are segments of DNA on chromosomes.",
+   "topic": "Dominant and recessive"
+  },
+  {
+   "id": "10-jesc1-8.q5",
+   "q": "Mendel worked on:",
+   "options": [
+    "fruit flies",
+    "garden peas",
+    "mice",
+    "bacteria"
+   ],
+   "answer": 1,
+   "hint": "Tall and dwarf plants.",
+   "explain": "Mendel used garden pea plants.",
+   "topic": "Mendel's peas"
+  }
+ ],
+ "10-jesc1-9": [
+  {
+   "id": "10-jesc1-9.q1",
+   "q": "Rear-view mirrors in cars are:",
+   "options": [
+    "plane",
+    "concave",
+    "convex",
+    "cylindrical"
+   ],
+   "answer": 2,
+   "hint": "They show a wide area.",
+   "explain": "Convex mirrors give an upright, small, wide view.",
+   "topic": "Concave and convex"
+  },
+  {
+   "id": "10-jesc1-9.q2",
+   "q": "Power of a lens of focal length 0.25 m:",
+   "options": [
+    "+0.25 D",
+    "+2 D",
+    "+4 D",
+    "−4 D"
+   ],
+   "answer": 2,
+   "hint": "P = 1/f in metres.",
+   "explain": "1/0.25 = +4 D.",
+   "topic": "Refraction and power"
+  },
+  {
+   "id": "10-jesc1-9.q3",
+   "q": "The refractive index of a medium is:",
+   "options": [
+    "c × v",
+    "c / v",
+    "v / c",
+    "c + v"
+   ],
+   "answer": 1,
+   "hint": "Speed in vacuum over speed in the medium.",
+   "explain": "n = c/v.",
+   "topic": "Refraction and power"
+  },
+  {
+   "id": "10-jesc1-9.q4",
+   "q": "Angle of incidence 30° on a plane mirror gives angle of reflection:",
+   "options": [
+    "15°",
+    "30°",
+    "60°",
+    "90°"
+   ],
+   "answer": 1,
+   "hint": "First law of reflection.",
+   "explain": "Angle of reflection equals angle of incidence: 30°.",
+   "topic": "Reflection"
+  },
+  {
+   "id": "10-jesc1-9.q5",
+   "q": "A convex lens is also called a:",
+   "options": [
+    "diverging lens",
+    "converging lens",
+    "plane lens",
+    "mirror"
+   ],
+   "answer": 1,
+   "hint": "It brings parallel rays together.",
+   "explain": "A convex lens converges light.",
+   "topic": "Refraction and power"
+  }
+ ],
+ "10-jesc1-10": [
+  {
+   "id": "10-jesc1-10.q1",
+   "q": "Myopia is corrected using a:",
+   "options": [
+    "convex lens",
+    "concave lens",
+    "bifocal mirror",
+    "plane glass"
+   ],
+   "answer": 1,
+   "hint": "The image forms in front of the retina.",
+   "explain": "A concave (diverging) lens corrects myopia.",
+   "topic": "Defects and lenses"
+  },
+  {
+   "id": "10-jesc1-10.q2",
+   "q": "The ability of the eye to change its focal length is called:",
+   "options": [
+    "dispersion",
+    "accommodation",
+    "refraction",
+    "scattering"
+   ],
+   "answer": 1,
+   "hint": "Ciliary muscles do this.",
+   "explain": "Changing the lens's focal length is accommodation.",
+   "topic": "The eye"
+  },
+  {
+   "id": "10-jesc1-10.q3",
+   "q": "Splitting of white light into colours is:",
+   "options": [
+    "reflection",
+    "dispersion",
+    "scattering",
+    "absorption"
+   ],
+   "answer": 1,
+   "hint": "A prism does this.",
+   "explain": "It is called dispersion.",
+   "topic": "Dispersion"
+  },
+  {
+   "id": "10-jesc1-10.q4",
+   "q": "The sky looks blue because blue light is:",
+   "options": [
+    "absorbed",
+    "scattered most",
+    "reflected by the sea",
+    "refracted least"
+   ],
+   "answer": 1,
+   "hint": "Shorter wavelengths scatter more.",
+   "explain": "Air molecules scatter blue light more than red.",
+   "topic": "Refraction and scattering"
+  },
+  {
+   "id": "10-jesc1-10.q5",
+   "q": "Stars twinkle due to:",
+   "options": [
+    "reflection",
+    "atmospheric refraction",
+    "dispersion",
+    "the eye lens"
+   ],
+   "answer": 1,
+   "hint": "The air layers keep changing.",
+   "explain": "Changing atmospheric refraction makes starlight flicker.",
+   "topic": "Refraction and scattering"
+  }
+ ],
+ "10-jesc1-11": [
+  {
+   "id": "10-jesc1-11.q1",
+   "q": "SI unit of resistance:",
+   "options": [
+    "volt",
+    "ampere",
+    "ohm",
+    "watt"
+   ],
+   "answer": 2,
+   "hint": "Symbol Ω.",
+   "explain": "Resistance is measured in ohms.",
+   "topic": "Ohm's law"
+  },
+  {
+   "id": "10-jesc1-11.q2",
+   "q": "A 12 V battery drives 3 A. The resistance is:",
+   "options": [
+    "4 Ω",
+    "36 Ω",
+    "15 Ω",
+    "0.25 Ω"
+   ],
+   "answer": 0,
+   "hint": "R = V / I.",
+   "explain": "12/3 = 4 Ω.",
+   "topic": "Ohm's law"
+  },
+  {
+   "id": "10-jesc1-11.q3",
+   "q": "Two 4 Ω resistors in parallel give:",
+   "options": [
+    "8 Ω",
+    "2 Ω",
+    "4 Ω",
+    "16 Ω"
+   ],
+   "answer": 1,
+   "hint": "1/R = 1/4 + 1/4.",
+   "explain": "1/R = 1/2, so R = 2 Ω.",
+   "topic": "Series and parallel"
+  },
+  {
+   "id": "10-jesc1-11.q4",
+   "q": "1 kWh equals:",
+   "options": [
+    "1000 J",
+    "3.6 × 10⁶ J",
+    "3600 J",
+    "3.6 × 10³ J"
+   ],
+   "answer": 1,
+   "hint": "1000 W for 3600 s.",
+   "explain": "1000 × 3600 = 3.6 × 10⁶ J.",
+   "topic": "Heating and power"
+  },
+  {
+   "id": "10-jesc1-11.q5",
+   "q": "Household appliances are connected in:",
+   "options": [
+    "series",
+    "parallel",
+    "either way",
+    "a single loop"
+   ],
+   "answer": 1,
+   "hint": "Each should work on its own.",
+   "explain": "Parallel wiring gives each appliance full voltage and lets them work separately.",
+   "topic": "Series and parallel"
+  }
+ ],
+ "10-jesc1-12": [
+  {
+   "id": "10-jesc1-12.q1",
+   "q": "Magnetic field lines outside a magnet go from:",
+   "options": [
+    "S to N",
+    "N to S",
+    "centre outwards",
+    "they cross each other"
+   ],
+   "answer": 1,
+   "hint": "Think of a compass needle.",
+   "explain": "Outside a magnet the field lines go from north to south.",
+   "topic": "Field lines"
+  },
+  {
+   "id": "10-jesc1-12.q2",
+   "q": "The rule for the direction of the field around a straight wire is the:",
+   "options": [
+    "left-hand rule",
+    "right-hand thumb rule",
+    "Ohm's rule",
+    "mirror rule"
+   ],
+   "answer": 1,
+   "hint": "Point the thumb along the current.",
+   "explain": "The right-hand thumb rule gives the field direction.",
+   "topic": "Thumb rule"
+  },
+  {
+   "id": "10-jesc1-12.q3",
+   "q": "A solenoid with a soft iron core is a:",
+   "options": [
+    "permanent magnet",
+    "electromagnet",
+    "fuse",
+    "resistor"
+   ],
+   "answer": 1,
+   "hint": "It is magnetic only while current flows.",
+   "explain": "It is an electromagnet.",
+   "topic": "Solenoid"
+  },
+  {
+   "id": "10-jesc1-12.q4",
+   "q": "The force on a current-carrying wire in a field is found by:",
+   "options": [
+    "Fleming's left-hand rule",
+    "the right-hand thumb rule",
+    "Snell's law",
+    "Ohm's law"
+   ],
+   "answer": 0,
+   "hint": "Motors use this force.",
+   "explain": "Fleming's left-hand rule gives the force direction.",
+   "topic": "Force and safety"
+  },
+  {
+   "id": "10-jesc1-12.q5",
+   "q": "The earth wire in a home circuit:",
+   "options": [
+    "carries the main current",
+    "protects from electric shocks",
+    "makes lights brighter",
+    "is not needed"
+   ],
+   "answer": 1,
+   "hint": "It gives a safe path for leaking current.",
+   "explain": "Earthing sends leaking current to the ground so we are not shocked.",
+   "topic": "Force and safety"
+  }
+ ],
+ "10-jesc1-13": [
+  {
+   "id": "10-jesc1-13.q1",
+   "q": "Green plants in a food chain are:",
+   "options": [
+    "consumers",
+    "producers",
+    "decomposers",
+    "carnivores"
+   ],
+   "answer": 1,
+   "hint": "They make food from sunlight.",
+   "explain": "Plants produce food, so they are producers.",
+   "topic": "Food chains"
+  },
+  {
+   "id": "10-jesc1-13.q2",
+   "q": "If producers have 10,000 J, herbivores get about:",
+   "options": [
+    "10,000 J",
+    "1,000 J",
+    "100 J",
+    "10 J"
+   ],
+   "answer": 1,
+   "hint": "Use the 10% law.",
+   "explain": "About 10% of 10,000 J = 1,000 J.",
+   "topic": "10% law"
+  },
+  {
+   "id": "10-jesc1-13.q3",
+   "q": "Which is non-biodegradable?",
+   "options": [
+    "paper",
+    "vegetable peel",
+    "plastic bag",
+    "cotton cloth"
+   ],
+   "answer": 2,
+   "hint": "It does not rot.",
+   "explain": "Plastic is not broken down by microbes.",
+   "topic": "Ozone and waste"
+  },
+  {
+   "id": "10-jesc1-13.q4",
+   "q": "The ozone layer protects us from:",
+   "options": [
+    "infrared rays",
+    "UV rays",
+    "visible light",
+    "sound"
+   ],
+   "answer": 1,
+   "hint": "It absorbs harmful radiation.",
+   "explain": "Ozone absorbs harmful ultraviolet rays.",
+   "topic": "Ozone and waste"
+  },
+  {
+   "id": "10-jesc1-13.q5",
+   "q": "Increasing pesticide levels along a food chain is called:",
+   "options": [
+    "decomposition",
+    "biological magnification",
+    "photosynthesis",
+    "pollination"
+   ],
+   "answer": 1,
+   "hint": "Top predators get the most.",
+   "explain": "Harmful chemicals build up level by level: biological magnification.",
+   "topic": "10% law"
+  }
+ ],
+ "10-jess3-1": [
+  {
+   "id": "10-jess3-1.q1",
+   "q": "Germany was unified in 1871 under the leadership of:",
+   "options": [
+    "Garibaldi",
+    "Bismarck",
+    "Mazzini",
+    "Napoleon"
+   ],
+   "answer": 1,
+   "hint": "He was the Prussian chief minister.",
+   "explain": "Otto von Bismarck led Prussia to unify Germany in 1871.",
+   "topic": "Unification"
+  },
+  {
+   "id": "10-jess3-1.q2",
+   "q": "The female figure that stood for France was:",
+   "options": [
+    "Germania",
+    "Marianne",
+    "Britannia",
+    "Bharat Mata"
+   ],
+   "answer": 1,
+   "hint": "Her name was a popular Christian name.",
+   "explain": "Marianne was the allegory of the French nation.",
+   "topic": "Symbols and Balkans"
+  },
+  {
+   "id": "10-jess3-1.q3",
+   "q": "The Treaty of Vienna (1815) aimed to:",
+   "options": [
+    "spread democracy",
+    "undo changes made in the Napoleonic wars",
+    "unify Italy",
+    "free Greece"
+   ],
+   "answer": 1,
+   "hint": "Conservatives wanted the old order back.",
+   "explain": "The congress tried to restore monarchies removed by Napoleon.",
+   "topic": "Liberalism"
+  },
+  {
+   "id": "10-jess3-1.q4",
+   "q": "Young Italy was a secret society founded by:",
+   "options": [
+    "Cavour",
+    "Garibaldi",
+    "Mazzini",
+    "Victor Emmanuel II"
+   ],
+   "answer": 2,
+   "hint": "He was a revolutionary from Genoa.",
+   "explain": "Giuseppe Mazzini founded Young Italy.",
+   "topic": "Unification"
+  },
+  {
+   "id": "10-jess3-1.q5",
+   "q": "The French Revolution's idea of 'la patrie' means:",
+   "options": [
+    "the king",
+    "the fatherland",
+    "the church",
+    "the army"
+   ],
+   "answer": 1,
+   "hint": "It is about belonging to the nation.",
+   "explain": "La patrie means the fatherland.",
+   "topic": "French Revolution"
+  }
+ ],
+ "10-jess3-2": [
+  {
+   "id": "10-jess3-2.q1",
+   "q": "The Non-Cooperation Movement was called off after the incident at:",
+   "options": [
+    "Dandi",
+    "Chauri Chaura",
+    "Champaran",
+    "Amritsar"
+   ],
+   "answer": 1,
+   "hint": "A police station was set on fire in 1922.",
+   "explain": "Gandhiji withdrew it after the violence at Chauri Chaura.",
+   "topic": "Non-Cooperation"
+  },
+  {
+   "id": "10-jess3-2.q2",
+   "q": "The Dandi March started in:",
+   "options": [
+    "1919",
+    "1920",
+    "1930",
+    "1942"
+   ],
+   "answer": 2,
+   "hint": "It began the Civil Disobedience Movement.",
+   "explain": "The Salt March began on 12 March 1930.",
+   "topic": "Salt March"
+  },
+  {
+   "id": "10-jess3-2.q3",
+   "q": "Gandhiji's first satyagraha in India was at:",
+   "options": [
+    "Kheda",
+    "Champaran",
+    "Ahmedabad",
+    "Bardoli"
+   ],
+   "answer": 1,
+   "hint": "It was for indigo farmers in Bihar.",
+   "explain": "Champaran (1917) supported indigo cultivators.",
+   "topic": "Satyagraha"
+  },
+  {
+   "id": "10-jess3-2.q4",
+   "q": "The Jallianwala Bagh massacre took place in:",
+   "options": [
+    "Delhi",
+    "Lahore",
+    "Amritsar",
+    "Calcutta"
+   ],
+   "answer": 2,
+   "hint": "It was on Baisakhi day, 1919.",
+   "explain": "General Dyer fired on a crowd in Amritsar on 13 April 1919.",
+   "topic": "Non-Cooperation"
+  },
+  {
+   "id": "10-jess3-2.q5",
+   "q": "'Vande Mataram' was written by:",
+   "options": [
+    "Rabindranath Tagore",
+    "Bankim Chandra Chattopadhyay",
+    "Abanindranath Tagore",
+    "Mahatma Gandhi"
+   ],
+   "answer": 1,
+   "hint": "It appears in his novel Anandamath.",
+   "explain": "Bankim Chandra wrote it in the 1870s.",
+   "topic": "A sense of belonging"
+  }
+ ],
+ "10-jess3-3": [
+  {
+   "id": "10-jess3-3.q1",
+   "q": "The Great Depression began in:",
+   "options": [
+    "1914",
+    "1929",
+    "1939",
+    "1945"
+   ],
+   "answer": 1,
+   "hint": "It started with a stock market crash.",
+   "explain": "It began with the US crash in 1929.",
+   "topic": "Depression and Bretton Woods"
+  },
+  {
+   "id": "10-jess3-3.q2",
+   "q": "The IMF and World Bank came from the:",
+   "options": [
+    "Treaty of Versailles",
+    "Bretton Woods conference",
+    "Vienna congress",
+    "Dandi March"
+   ],
+   "answer": 1,
+   "hint": "It was held in New Hampshire, USA in 1944.",
+   "explain": "The Bretton Woods conference set them up.",
+   "topic": "Depression and Bretton Woods"
+  },
+  {
+   "id": "10-jess3-3.q3",
+   "q": "Rinderpest was a disease of:",
+   "options": [
+    "humans",
+    "cattle",
+    "plants",
+    "fish"
+   ],
+   "answer": 1,
+   "hint": "It struck Africa in the 1890s.",
+   "explain": "Rinderpest killed most cattle in Africa.",
+   "topic": "Colonialism"
+  },
+  {
+   "id": "10-jess3-3.q4",
+   "q": "Which food came to Europe from the Americas?",
+   "options": [
+    "wheat",
+    "potato",
+    "rice",
+    "tea"
+   ],
+   "answer": 1,
+   "hint": "The Irish came to depend on it.",
+   "explain": "The potato came from the Americas.",
+   "topic": "Silk routes and food"
+  },
+  {
+   "id": "10-jess3-3.q5",
+   "q": "Indian workers who went abroad on contracts were called:",
+   "options": [
+    "sepoys",
+    "indentured labourers",
+    "zamindars",
+    "jobbers"
+   ],
+   "answer": 1,
+   "hint": "They signed an agreement to work for years.",
+   "explain": "Indentured labourers were bound by a contract to work for a set time.",
+   "topic": "19th century flows"
+  }
+ ],
+ "10-jess3-4": [
+  {
+   "id": "10-jess3-4.q1",
+   "q": "Production by rural workers for merchants before factories is called:",
+   "options": [
+    "mass production",
+    "proto-industrialisation",
+    "globalisation",
+    "indenture"
+   ],
+   "answer": 1,
+   "hint": "'Proto' means early.",
+   "explain": "It is proto-industrialisation.",
+   "topic": "Proto-industry"
+  },
+  {
+   "id": "10-jess3-4.q2",
+   "q": "A gomastha was:",
+   "options": [
+    "a weaver",
+    "a paid servant who supervised weavers",
+    "a factory owner",
+    "a merchant ship"
+   ],
+   "answer": 1,
+   "hint": "The East India Company appointed them.",
+   "explain": "Gomasthas collected cloth and supervised weavers.",
+   "topic": "Indian weavers"
+  },
+  {
+   "id": "10-jess3-4.q3",
+   "q": "Jamsetjee Tata set up the first iron and steel plant at Jamshedpur in:",
+   "options": [
+    "1854",
+    "1912",
+    "1947",
+    "1874"
+   ],
+   "answer": 1,
+   "hint": "It was before World War I.",
+   "explain": "The Tata steel plant began in 1912.",
+   "topic": "Indian industrialists"
+  },
+  {
+   "id": "10-jess3-4.q4",
+   "q": "The person who recruited workers for factories in India was the:",
+   "options": [
+    "jobber",
+    "gomastha",
+    "stapler",
+    "fuller"
+   ],
+   "answer": 0,
+   "hint": "Often an old, trusted worker.",
+   "explain": "Industrialists used jobbers to find workers.",
+   "topic": "Indian industrialists"
+  },
+  {
+   "id": "10-jess3-4.q5",
+   "q": "Which industry led the early factory age in Britain?",
+   "options": [
+    "cotton",
+    "electronics",
+    "cars",
+    "plastics"
+   ],
+   "answer": 0,
+   "hint": "Think of spinning and weaving mills.",
+   "explain": "Cotton was the leading industry.",
+   "topic": "Factories"
+  }
+ ],
+ "10-jess3-5": [
+  {
+   "id": "10-jess3-5.q1",
+   "q": "The first printing press in Europe was made by:",
+   "options": [
+    "Martin Luther",
+    "Johann Gutenberg",
+    "Marco Polo",
+    "Erasmus"
+   ],
+   "answer": 1,
+   "hint": "He was a German goldsmith.",
+   "explain": "Gutenberg developed the printing press.",
+   "topic": "Gutenberg"
+  },
+  {
+   "id": "10-jess3-5.q2",
+   "q": "The oldest Japanese printed book is the:",
+   "options": [
+    "Bible",
+    "Diamond Sutra",
+    "Ninety-five Theses",
+    "Gita"
+   ],
+   "answer": 1,
+   "hint": "It was printed in 868 CE.",
+   "explain": "The Buddhist Diamond Sutra is the oldest.",
+   "topic": "Print in East Asia"
+  },
+  {
+   "id": "10-jess3-5.q3",
+   "q": "The Vernacular Press Act was passed in:",
+   "options": [
+    "1857",
+    "1878",
+    "1905",
+    "1919"
+   ],
+   "answer": 1,
+   "hint": "It copied the Irish Press Laws.",
+   "explain": "It came in 1878 to control Indian-language papers.",
+   "topic": "Print in India"
+  },
+  {
+   "id": "10-jess3-5.q4",
+   "q": "Martin Luther's Ninety-Five Theses criticised:",
+   "options": [
+    "the printing press",
+    "practices of the Roman Catholic Church",
+    "the French king",
+    "Indian rulers"
+   ],
+   "answer": 1,
+   "hint": "It started the Reformation.",
+   "explain": "Luther criticised church practices such as selling indulgences.",
+   "topic": "Print and new ideas"
+  },
+  {
+   "id": "10-jess3-5.q5",
+   "q": "Print first came to India with:",
+   "options": [
+    "the Mughals",
+    "Portuguese missionaries",
+    "the British East India Company",
+    "Chinese traders"
+   ],
+   "answer": 1,
+   "hint": "It arrived in Goa in the 1550s.",
+   "explain": "Portuguese missionaries brought the printing press to Goa.",
+   "topic": "Print in India"
+  }
+ ],
+ "10-jess1-1": [
+  {
+   "id": "10-jess1-1.q1",
+   "q": "The most widespread soil in India is:",
+   "options": [
+    "black soil",
+    "alluvial soil",
+    "laterite soil",
+    "arid soil"
+   ],
+   "answer": 1,
+   "hint": "It is found in the northern plains.",
+   "explain": "Alluvial soil covers the northern plains and is very fertile.",
+   "topic": "Soil types"
+  },
+  {
+   "id": "10-jess1-1.q2",
+   "q": "Black soil is best suited for growing:",
+   "options": [
+    "tea",
+    "cotton",
+    "rice",
+    "coffee"
+   ],
+   "answer": 1,
+   "hint": "It is also called regur.",
+   "explain": "Black soil holds moisture and suits cotton.",
+   "topic": "Soil types"
+  },
+  {
+   "id": "10-jess1-1.q3",
+   "q": "Agenda 21 was signed at the Earth Summit held in:",
+   "options": [
+    "Kyoto",
+    "Rio de Janeiro",
+    "New Delhi",
+    "Paris"
+   ],
+   "answer": 1,
+   "hint": "It was in Brazil in 1992.",
+   "explain": "The Rio de Janeiro Earth Summit of 1992 adopted Agenda 21.",
+   "topic": "Sustainable development"
+  },
+  {
+   "id": "10-jess1-1.q4",
+   "q": "Coal and petroleum are:",
+   "options": [
+    "renewable resources",
+    "non-renewable resources",
+    "biotic resources",
+    "potential resources only"
+   ],
+   "answer": 1,
+   "hint": "They take millions of years to form.",
+   "explain": "They cannot be replaced quickly, so they are non-renewable.",
+   "topic": "Types of resources"
+  },
+  {
+   "id": "10-jess1-1.q5",
+   "q": "Planting rows of trees to stop wind erosion is called:",
+   "options": [
+    "terrace farming",
+    "shelter belts",
+    "contour ploughing",
+    "shifting cultivation"
+   ],
+   "answer": 1,
+   "hint": "Trees act as a wall against wind.",
+   "explain": "Shelter belts break the force of wind.",
+   "topic": "Soil conservation"
+  }
+ ],
+ "10-jess1-2": [
+  {
+   "id": "10-jess1-2.q1",
+   "q": "Project Tiger was launched in:",
+   "options": [
+    "1952",
+    "1973",
+    "1988",
+    "2002"
+   ],
+   "answer": 1,
+   "hint": "Soon after the 1972 Wildlife Act.",
+   "explain": "Project Tiger began in 1973.",
+   "topic": "Laws and projects"
+  },
+  {
+   "id": "10-jess1-2.q2",
+   "q": "The Chipko movement started in the:",
+   "options": [
+    "Himalayas",
+    "Thar desert",
+    "Western Ghats",
+    "Sundarbans"
+   ],
+   "answer": 0,
+   "hint": "People hugged trees in Uttarakhand.",
+   "explain": "It began in the Himalayan region of Uttarakhand.",
+   "topic": "Community conservation"
+  },
+  {
+   "id": "10-jess1-2.q3",
+   "q": "A species found only in one particular area is:",
+   "options": [
+    "extinct",
+    "endemic",
+    "normal",
+    "vulnerable"
+   ],
+   "answer": 1,
+   "hint": "Like the Andaman teal.",
+   "explain": "Endemic species live only in one region.",
+   "topic": "Kinds of species"
+  },
+  {
+   "id": "10-jess1-2.q4",
+   "q": "Joint Forest Management involves:",
+   "options": [
+    "only the army",
+    "local communities with the forest department",
+    "foreign companies",
+    "private owners only"
+   ],
+   "answer": 1,
+   "hint": "It started in Odisha in 1988.",
+   "explain": "Villages work with the forest department to restore forests.",
+   "topic": "Community conservation"
+  },
+  {
+   "id": "10-jess1-2.q5",
+   "q": "Forests that are most protected for conserving timber and wildlife are:",
+   "options": [
+    "reserved forests",
+    "unclassed forests",
+    "plantations",
+    "orchards"
+   ],
+   "answer": 0,
+   "hint": "More than half of India's forests are in this group.",
+   "explain": "Reserved forests have the strongest protection.",
+   "topic": "Laws and projects"
+  }
+ ],
+ "10-jess1-3": [
+  {
+   "id": "10-jess1-3.q1",
+   "q": "Narmada Bachao Andolan opposed the:",
+   "options": [
+    "Hirakud dam",
+    "Sardar Sarovar dam",
+    "Bhakra Nangal dam",
+    "Tehri dam only"
+   ],
+   "answer": 1,
+   "hint": "It is on the Narmada river in Gujarat.",
+   "explain": "The movement opposed the Sardar Sarovar project.",
+   "topic": "Problems of dams"
+  },
+  {
+   "id": "10-jess1-3.q2",
+   "q": "Hirakud dam is on the river:",
+   "options": [
+    "Sutlej",
+    "Mahanadi",
+    "Krishna",
+    "Narmada"
+   ],
+   "answer": 1,
+   "hint": "It is in Odisha.",
+   "explain": "Hirakud dam is on the Mahanadi.",
+   "topic": "Multi-purpose projects"
+  },
+  {
+   "id": "10-jess1-3.q3",
+   "q": "Underground tanks to store rainwater in Rajasthan are:",
+   "options": [
+    "kuls",
+    "tankas",
+    "guls",
+    "khadins only"
+   ],
+   "answer": 1,
+   "hint": "They are built inside houses.",
+   "explain": "Tankas store rainwater for drinking.",
+   "topic": "Rainwater harvesting"
+  },
+  {
+   "id": "10-jess1-3.q4",
+   "q": "Making rooftop rainwater harvesting compulsory was done by the state of:",
+   "options": [
+    "Kerala",
+    "Tamil Nadu",
+    "Punjab",
+    "Bihar"
+   ],
+   "answer": 1,
+   "hint": "A southern state did this for all houses.",
+   "explain": "Tamil Nadu made it compulsory for all houses.",
+   "topic": "Rainwater harvesting"
+  },
+  {
+   "id": "10-jess1-3.q5",
+   "q": "A main cause of water scarcity is:",
+   "options": [
+    "too few rivers",
+    "over-use and unequal access",
+    "too much forest",
+    "cold weather"
+   ],
+   "answer": 1,
+   "hint": "Demand is rising fast.",
+   "explain": "Over-use, pollution and unequal access cause scarcity.",
+   "topic": "Water scarcity"
+  }
+ ],
+ "10-jess1-4": [
+  {
+   "id": "10-jess1-4.q1",
+   "q": "Wheat is mainly a:",
+   "options": [
+    "kharif crop",
+    "rabi crop",
+    "zaid crop",
+    "plantation crop"
+   ],
+   "answer": 1,
+   "hint": "It is sown in winter.",
+   "explain": "Wheat is sown in winter and harvested in spring: rabi.",
+   "topic": "Cropping seasons"
+  },
+  {
+   "id": "10-jess1-4.q2",
+   "q": "Slash and burn farming is also called 'jhumming' in:",
+   "options": [
+    "Punjab",
+    "north-eastern states",
+    "Kerala",
+    "Gujarat"
+   ],
+   "answer": 1,
+   "hint": "Assam, Meghalaya, Mizoram, Nagaland.",
+   "explain": "It is called jhumming in the north-east.",
+   "topic": "Types of farming"
+  },
+  {
+   "id": "10-jess1-4.q3",
+   "q": "The 'golden fibre' is:",
+   "options": [
+    "cotton",
+    "jute",
+    "silk",
+    "wool"
+   ],
+   "answer": 1,
+   "hint": "West Bengal grows the most.",
+   "explain": "Jute is called the golden fibre.",
+   "topic": "Major crops"
+  },
+  {
+   "id": "10-jess1-4.q4",
+   "q": "The Bhoodan movement was started by:",
+   "options": [
+    "Mahatma Gandhi",
+    "Vinoba Bhave",
+    "Jawaharlal Nehru",
+    "M.S. Swaminathan"
+   ],
+   "answer": 1,
+   "hint": "He asked landowners to donate land.",
+   "explain": "Vinoba Bhave led the Bhoodan-Gramdan movement.",
+   "topic": "Reforms"
+  },
+  {
+   "id": "10-jess1-4.q5",
+   "q": "Tea is an example of:",
+   "options": [
+    "subsistence farming",
+    "plantation agriculture",
+    "shifting cultivation",
+    "zaid crop"
+   ],
+   "answer": 1,
+   "hint": "Large estates grow one crop for sale.",
+   "explain": "Tea is grown on plantations for sale.",
+   "topic": "Types of farming"
+  }
+ ],
+ "10-jess1-5": [
+  {
+   "id": "10-jess1-5.q1",
+   "q": "Bauxite is the ore of:",
+   "options": [
+    "iron",
+    "copper",
+    "aluminium",
+    "gold"
+   ],
+   "answer": 2,
+   "hint": "It is a light metal used in planes.",
+   "explain": "Aluminium is obtained from bauxite.",
+   "topic": "Metallic minerals"
+  },
+  {
+   "id": "10-jess1-5.q2",
+   "q": "The best quality iron ore with up to 70% iron is:",
+   "options": [
+    "haematite",
+    "magnetite",
+    "limonite",
+    "siderite"
+   ],
+   "answer": 1,
+   "hint": "It has magnetic qualities.",
+   "explain": "Magnetite has up to 70% iron.",
+   "topic": "Metallic minerals"
+  },
+  {
+   "id": "10-jess1-5.q3",
+   "q": "The most abundant fossil fuel in India is:",
+   "options": [
+    "petroleum",
+    "natural gas",
+    "coal",
+    "uranium"
+   ],
+   "answer": 2,
+   "hint": "It runs thermal power plants.",
+   "explain": "Coal is India's most abundant fossil fuel.",
+   "topic": "Conventional energy"
+  },
+  {
+   "id": "10-jess1-5.q4",
+   "q": "Which is a non-conventional source of energy?",
+   "options": [
+    "coal",
+    "petroleum",
+    "wind",
+    "natural gas"
+   ],
+   "answer": 2,
+   "hint": "It never runs out.",
+   "explain": "Wind is renewable and non-conventional.",
+   "topic": "Non-conventional energy"
+  },
+  {
+   "id": "10-jess1-5.q5",
+   "q": "Mica is used mainly in the:",
+   "options": [
+    "electrical and electronics industry",
+    "food industry",
+    "textile industry",
+    "sugar industry"
+   ],
+   "answer": 0,
+   "hint": "It is a good insulator.",
+   "explain": "Mica's insulating property suits electrical uses.",
+   "topic": "Minerals and ores"
+  }
+ ],
+ "10-jess1-6": [
+  {
+   "id": "10-jess1-6.q1",
+   "q": "The cotton textile industry is an example of a:",
+   "options": [
+    "mineral-based industry",
+    "agro-based industry",
+    "basic industry only",
+    "service industry"
+   ],
+   "answer": 1,
+   "hint": "Its raw material comes from farms.",
+   "explain": "Cotton comes from agriculture, so it is agro-based.",
+   "topic": "Kinds of industry"
+  },
+  {
+   "id": "10-jess1-6.q2",
+   "q": "Bengaluru is famous as a centre for:",
+   "options": [
+    "jute",
+    "electronics and software",
+    "sugar",
+    "iron and steel"
+   ],
+   "answer": 1,
+   "hint": "Called the Silicon Valley of India.",
+   "explain": "Bengaluru is India's electronics capital.",
+   "topic": "Kinds of industry"
+  },
+  {
+   "id": "10-jess1-6.q3",
+   "q": "The iron and steel industry is called basic because:",
+   "options": [
+    "it is very old",
+    "other industries depend on it",
+    "it is small",
+    "it uses no machines"
+   ],
+   "answer": 1,
+   "hint": "Machines and tools are made from its products.",
+   "explain": "Many industries depend on steel for machinery.",
+   "topic": "Kinds of industry"
+  },
+  {
+   "id": "10-jess1-6.q4",
+   "q": "Manufacturing belongs to the:",
+   "options": [
+    "primary sector",
+    "secondary sector",
+    "tertiary sector",
+    "quaternary sector only"
+   ],
+   "answer": 1,
+   "hint": "It changes raw materials into goods.",
+   "explain": "Manufacturing is in the secondary sector.",
+   "topic": "Why manufacturing matters"
+  },
+  {
+   "id": "10-jess1-6.q5",
+   "q": "Most jute mills in India are along the river:",
+   "options": [
+    "Ganga in Bihar",
+    "Hugli in West Bengal",
+    "Yamuna",
+    "Narmada"
+   ],
+   "answer": 1,
+   "hint": "Near Kolkata.",
+   "explain": "Jute mills cluster along the Hugli river.",
+   "topic": "Location factors"
+  }
+ ],
+ "10-jess1-7": [
+  {
+   "id": "10-jess1-7.q1",
+   "q": "The Golden Quadrilateral links Delhi, Mumbai, Chennai and:",
+   "options": [
+    "Hyderabad",
+    "Kolkata",
+    "Bengaluru",
+    "Pune"
+   ],
+   "answer": 1,
+   "hint": "It joins the four big metros.",
+   "explain": "It links the four metros, with Kolkata as the fourth.",
+   "topic": "Roads"
+  },
+  {
+   "id": "10-jess1-7.q2",
+   "q": "The main way to carry goods and passengers over long distances in India is:",
+   "options": [
+    "airways",
+    "railways",
+    "waterways",
+    "pipelines"
+   ],
+   "answer": 1,
+   "hint": "It carries millions of people daily.",
+   "explain": "Indian Railways is the main long-distance carrier.",
+   "topic": "Railways and pipelines"
+  },
+  {
+   "id": "10-jess1-7.q3",
+   "q": "Balance of trade is favourable when:",
+   "options": [
+    "imports are more than exports",
+    "exports are more than imports",
+    "both are zero",
+    "there is no trade"
+   ],
+   "answer": 1,
+   "hint": "We earn more than we spend.",
+   "explain": "More exports than imports gives a favourable balance.",
+   "topic": "Trade"
+  },
+  {
+   "id": "10-jess1-7.q4",
+   "q": "Kandla port is in:",
+   "options": [
+    "Maharashtra",
+    "Gujarat",
+    "Tamil Nadu",
+    "Odisha"
+   ],
+   "answer": 1,
+   "hint": "It was built after Partition.",
+   "explain": "Kandla (Deendayal port) is in Gujarat.",
+   "topic": "Waterways and airways"
+  },
+  {
+   "id": "10-jess1-7.q5",
+   "q": "Pipelines are best for moving:",
+   "options": [
+    "passengers",
+    "oil and gas",
+    "vegetables",
+    "letters"
+   ],
+   "answer": 1,
+   "hint": "Liquids and gases flow through them.",
+   "explain": "Pipelines carry crude oil, petroleum products and gas.",
+   "topic": "Railways and pipelines"
+  }
+ ],
+ "10-jess4-1": [
+  {
+   "id": "10-jess4-1.q1",
+   "q": "In Sri Lanka, the 1956 Act made which language the only official one?",
+   "options": [
+    "Tamil",
+    "Sinhala",
+    "English",
+    "Hindi"
+   ],
+   "answer": 1,
+   "hint": "The majority community's language.",
+   "explain": "The 1956 Act recognised Sinhala alone.",
+   "topic": "Sri Lanka"
+  },
+  {
+   "id": "10-jess4-1.q2",
+   "q": "Sharing power among the legislature, executive and judiciary is:",
+   "options": [
+    "vertical sharing",
+    "horizontal sharing",
+    "community government",
+    "coalition"
+   ],
+   "answer": 1,
+   "hint": "It is at the same level.",
+   "explain": "Organs at the same level share power horizontally.",
+   "topic": "Forms of sharing"
+  },
+  {
+   "id": "10-jess4-1.q3",
+   "q": "The largest language group in Belgium speaks:",
+   "options": [
+    "French",
+    "German",
+    "Dutch",
+    "English"
+   ],
+   "answer": 2,
+   "hint": "Most live in Flanders.",
+   "explain": "About 59% of Belgians speak Dutch.",
+   "topic": "Belgium"
+  },
+  {
+   "id": "10-jess4-1.q4",
+   "q": "Power sharing between central, state and local governments is:",
+   "options": [
+    "horizontal",
+    "vertical",
+    "social",
+    "party-based"
+   ],
+   "answer": 1,
+   "hint": "Different levels of government.",
+   "explain": "Levels of government share power vertically.",
+   "topic": "Forms of sharing"
+  },
+  {
+   "id": "10-jess4-1.q5",
+   "q": "A prudential reason for power sharing is that it:",
+   "options": [
+    "is the spirit of democracy",
+    "reduces conflict between groups",
+    "makes one group strong",
+    "stops elections"
+   ],
+   "answer": 1,
+   "hint": "Prudential means careful about results.",
+   "explain": "It brings better outcomes by reducing conflict.",
+   "topic": "Why share power"
+  }
+ ],
+ "10-jess4-2": [
+  {
+   "id": "10-jess4-2.q1",
+   "q": "Defence is in the:",
+   "options": [
+    "State List",
+    "Union List",
+    "Concurrent List",
+    "residuary list only"
+   ],
+   "answer": 1,
+   "hint": "It concerns the whole country.",
+   "explain": "Defence is a Union List subject.",
+   "topic": "Three lists"
+  },
+  {
+   "id": "10-jess4-2.q2",
+   "q": "Education is in the:",
+   "options": [
+    "Union List",
+    "State List",
+    "Concurrent List",
+    "none"
+   ],
+   "answer": 2,
+   "hint": "Both centre and states can make laws on it.",
+   "explain": "Education is a Concurrent List subject.",
+   "topic": "Three lists"
+  },
+  {
+   "id": "10-jess4-2.q3",
+   "q": "Local self-government became a constitutional third tier in:",
+   "options": [
+    "1950",
+    "1956",
+    "1992",
+    "2005"
+   ],
+   "answer": 2,
+   "hint": "The 73rd and 74th amendments.",
+   "explain": "The 1992 amendments made local bodies a third tier.",
+   "topic": "Local government"
+  },
+  {
+   "id": "10-jess4-2.q4",
+   "q": "Police is a subject in the:",
+   "options": [
+    "Union List",
+    "State List",
+    "Concurrent List",
+    "residuary list"
+   ],
+   "answer": 1,
+   "hint": "States keep law and order.",
+   "explain": "Police is in the State List.",
+   "topic": "Three lists"
+  },
+  {
+   "id": "10-jess4-2.q5",
+   "q": "The head of a gram panchayat is the:",
+   "options": [
+    "mayor",
+    "sarpanch",
+    "collector",
+    "governor"
+   ],
+   "answer": 1,
+   "hint": "Elected by the gram sabha members.",
+   "explain": "The sarpanch heads the gram panchayat.",
+   "topic": "Local government"
+  }
+ ],
+ "10-jess4-3": [
+  {
+   "id": "10-jess4-3.q1",
+   "q": "India's constitution has:",
+   "options": [
+    "an official religion",
+    "no official religion",
+    "two official religions",
+    "a state church"
+   ],
+   "answer": 1,
+   "hint": "It treats all religions equally.",
+   "explain": "India is secular with no official religion.",
+   "topic": "Religion and communalism"
+  },
+  {
+   "id": "10-jess4-3.q2",
+   "q": "In panchayats and municipalities, the seats reserved for women are at least:",
+   "options": [
+    "one-tenth",
+    "one-fourth",
+    "one-third",
+    "one-half"
+   ],
+   "answer": 2,
+   "hint": "It started with the 1992 amendment.",
+   "explain": "At least one-third of seats are reserved for women.",
+   "topic": "Gender"
+  },
+  {
+   "id": "10-jess4-3.q3",
+   "q": "Treating one religion as superior and others as enemies is:",
+   "options": [
+    "secularism",
+    "communalism",
+    "federalism",
+    "feminism"
+   ],
+   "answer": 1,
+   "hint": "It divides people by religion.",
+   "explain": "That belief is communalism.",
+   "topic": "Religion and communalism"
+  },
+  {
+   "id": "10-jess4-3.q4",
+   "q": "A movement for equal rights for women is a:",
+   "options": [
+    "communal movement",
+    "feminist movement",
+    "caste movement",
+    "trade union"
+   ],
+   "answer": 1,
+   "hint": "It fights sexual inequality.",
+   "explain": "Feminist movements seek equality for women.",
+   "topic": "Working for equality"
+  },
+  {
+   "id": "10-jess4-3.q5",
+   "q": "Untouchability is banned by the Indian constitution in:",
+   "options": [
+    "Article 14",
+    "Article 17",
+    "Article 21",
+    "Article 370"
+   ],
+   "answer": 1,
+   "hint": "It is a fundamental right against discrimination.",
+   "explain": "Article 17 abolishes untouchability.",
+   "topic": "Caste"
+  }
+ ],
+ "10-jess4-4": [
+  {
+   "id": "10-jess4-4.q1",
+   "q": "Parties are recognised by the:",
+   "options": [
+    "Supreme Court",
+    "Election Commission",
+    "Parliament",
+    "President"
+   ],
+   "answer": 1,
+   "hint": "It also gives them symbols.",
+   "explain": "The Election Commission recognises parties.",
+   "topic": "National and state parties"
+  },
+  {
+   "id": "10-jess4-4.q2",
+   "q": "India has a:",
+   "options": [
+    "one-party system",
+    "two-party system",
+    "multi-party system",
+    "no-party system"
+   ],
+   "answer": 2,
+   "hint": "Many parties compete and form coalitions.",
+   "explain": "India has many parties: a multi-party system.",
+   "topic": "Party systems"
+  },
+  {
+   "id": "10-jess4-4.q3",
+   "q": "The law stopping MLAs and MPs from switching parties is the:",
+   "options": [
+    "anti-defection law",
+    "right to information law",
+    "consumer law",
+    "citizenship law"
+   ],
+   "answer": 0,
+   "hint": "Defection means leaving your party.",
+   "explain": "The anti-defection law stops members from changing parties after election.",
+   "topic": "Challenges and reforms"
+  },
+  {
+   "id": "10-jess4-4.q4",
+   "q": "When several parties join to form a government it is called a:",
+   "options": [
+    "dictatorship",
+    "coalition government",
+    "monarchy",
+    "federation"
+   ],
+   "answer": 1,
+   "hint": "No single party has a majority.",
+   "explain": "A government of several parties is a coalition.",
+   "topic": "Party systems"
+  },
+  {
+   "id": "10-jess4-4.q5",
+   "q": "One challenge parties face is:",
+   "options": [
+    "too much internal democracy",
+    "dynastic succession",
+    "no members",
+    "no elections"
+   ],
+   "answer": 1,
+   "hint": "Leaders pass posts to family members.",
+   "explain": "Dynastic succession is a major challenge.",
+   "topic": "Challenges and reforms"
+  }
+ ],
+ "10-jess4-5": [
+  {
+   "id": "10-jess4-5.q1",
+   "q": "A democratic government is legitimate because it is:",
+   "options": [
+    "rich",
+    "the people's own government",
+    "run by the army",
+    "always fast"
+   ],
+   "answer": 1,
+   "hint": "People choose it.",
+   "explain": "It is chosen by and answerable to the people.",
+   "topic": "Accountable government"
+  },
+  {
+   "id": "10-jess4-5.q2",
+   "q": "Compared with dictatorships, democracies' economic growth is:",
+   "options": [
+    "always much faster",
+    "not necessarily faster",
+    "always zero",
+    "always slower"
+   ],
+   "answer": 1,
+   "hint": "The evidence is mixed.",
+   "explain": "Democracies do not always grow faster, but they have other strengths.",
+   "topic": "Economic growth"
+  },
+  {
+   "id": "10-jess4-5.q3",
+   "q": "Transparency in democracy means:",
+   "options": [
+    "secret decisions",
+    "citizens can check how decisions are made",
+    "no elections",
+    "only rich people vote"
+   ],
+   "answer": 1,
+   "hint": "Decisions follow rules people can see.",
+   "explain": "Citizens can examine the process of decision making.",
+   "topic": "Accountable government"
+  },
+  {
+   "id": "10-jess4-5.q4",
+   "q": "Democracy deals with social differences by:",
+   "options": [
+    "ignoring them",
+    "negotiating and respecting all groups",
+    "banning minorities",
+    "majority rule only"
+   ],
+   "answer": 1,
+   "hint": "Minorities matter too.",
+   "explain": "It accommodates diversity and respects minorities.",
+   "topic": "Dignity and diversity"
+  },
+  {
+   "id": "10-jess4-5.q5",
+   "q": "A problem that still exists in many democracies is:",
+   "options": [
+    "no elections",
+    "economic inequality",
+    "no freedom",
+    "no rights for anyone"
+   ],
+   "answer": 1,
+   "hint": "Rich and poor differ a lot.",
+   "explain": "Economic inequality remains a challenge.",
+   "topic": "Inequality"
+  }
+ ],
+ "10-jess2-1": [
+  {
+   "id": "10-jess2-1.q1",
+   "q": "Per capita income is:",
+   "options": [
+    "total income of the country",
+    "average income per person",
+    "income of the government",
+    "income of the rich"
+   ],
+   "answer": 1,
+   "hint": "Divide by population.",
+   "explain": "It is national income divided by population.",
+   "topic": "Per capita income"
+  },
+  {
+   "id": "10-jess2-1.q2",
+   "q": "The Human Development Report is published by:",
+   "options": [
+    "World Bank",
+    "UNDP",
+    "RBI",
+    "IMF"
+   ],
+   "answer": 1,
+   "hint": "A United Nations agency.",
+   "explain": "The UNDP publishes the Human Development Report.",
+   "topic": "Human development"
+  },
+  {
+   "id": "10-jess2-1.q3",
+   "q": "Infant mortality rate shows the number of children who die before age one per:",
+   "options": [
+    "100 live births",
+    "1,000 live births",
+    "10,000 people",
+    "million people"
+   ],
+   "answer": 1,
+   "hint": "It is a per-thousand figure.",
+   "explain": "IMR is deaths before age one per 1,000 live births.",
+   "topic": "Human development"
+  },
+  {
+   "id": "10-jess2-1.q4",
+   "q": "Development that does not harm future generations is:",
+   "options": [
+    "fast development",
+    "sustainable development",
+    "rural development",
+    "industrial development"
+   ],
+   "answer": 1,
+   "hint": "It must last.",
+   "explain": "Sustainable development keeps resources for the future.",
+   "topic": "Sustainability"
+  },
+  {
+   "id": "10-jess2-1.q5",
+   "q": "Which state has a low infant mortality rate due to good health and education?",
+   "options": [
+    "Bihar",
+    "Kerala",
+    "Uttar Pradesh",
+    "Madhya Pradesh"
+   ],
+   "answer": 1,
+   "hint": "A southern state.",
+   "explain": "Kerala has good basic health and education.",
+   "topic": "Human development"
+  }
+ ],
+ "10-jess2-2": [
+  {
+   "id": "10-jess2-2.q1",
+   "q": "Banking is part of the:",
+   "options": [
+    "primary sector",
+    "secondary sector",
+    "tertiary sector",
+    "unorganised sector only"
+   ],
+   "answer": 2,
+   "hint": "It is a service.",
+   "explain": "Banking is a service: tertiary sector.",
+   "topic": "Three sectors"
+  },
+  {
+   "id": "10-jess2-2.q2",
+   "q": "MGNREGA guarantees rural households:",
+   "options": [
+    "50 days of work",
+    "100 days of work",
+    "200 days of work",
+    "a free house"
+   ],
+   "answer": 1,
+   "hint": "It is a right to work.",
+   "explain": "It guarantees 100 days of paid work a year.",
+   "topic": "Hidden unemployment"
+  },
+  {
+   "id": "10-jess2-2.q3",
+   "q": "More people working on a farm than needed is:",
+   "options": [
+    "seasonal unemployment",
+    "disguised unemployment",
+    "open unemployment",
+    "full employment"
+   ],
+   "answer": 1,
+   "hint": "Their work adds nothing extra.",
+   "explain": "This is disguised (hidden) unemployment.",
+   "topic": "Hidden unemployment"
+  },
+  {
+   "id": "10-jess2-2.q4",
+   "q": "To avoid double counting, GDP counts only:",
+   "options": [
+    "intermediate goods",
+    "final goods and services",
+    "raw materials",
+    "exports"
+   ],
+   "answer": 1,
+   "hint": "Count each value once.",
+   "explain": "Only final goods and services are counted.",
+   "topic": "GDP"
+  },
+  {
+   "id": "10-jess2-2.q5",
+   "q": "Railways in India belong mainly to the:",
+   "options": [
+    "private sector",
+    "public sector",
+    "unorganised sector",
+    "primary sector"
+   ],
+   "answer": 1,
+   "hint": "The government runs them.",
+   "explain": "Indian Railways is in the public sector.",
+   "topic": "Organised and unorganised"
+  }
+ ],
+ "10-jess2-3": [
+  {
+   "id": "10-jess2-3.q1",
+   "q": "Indian currency notes are issued by the:",
+   "options": [
+    "State Bank of India",
+    "Reserve Bank of India",
+    "Government of each state",
+    "World Bank"
+   ],
+   "answer": 1,
+   "hint": "It is India's central bank.",
+   "explain": "The RBI issues currency on behalf of the government.",
+   "topic": "Modern money"
+  },
+  {
+   "id": "10-jess2-3.q2",
+   "q": "An asset given to a lender as security for a loan is:",
+   "options": [
+    "interest",
+    "collateral",
+    "deposit",
+    "cheque"
+   ],
+   "answer": 1,
+   "hint": "The lender can sell it if the loan isn't paid.",
+   "explain": "It is called collateral.",
+   "topic": "Credit"
+  },
+  {
+   "id": "10-jess2-3.q3",
+   "q": "Barter needs:",
+   "options": [
+    "paper money",
+    "a double coincidence of wants",
+    "a bank",
+    "credit cards"
+   ],
+   "answer": 1,
+   "hint": "Both people must want each other's goods.",
+   "explain": "Barter works only when wants match both ways.",
+   "topic": "Double coincidence"
+  },
+  {
+   "id": "10-jess2-3.q4",
+   "q": "Self-help groups usually have:",
+   "options": [
+    "2–3 members",
+    "15–20 members",
+    "100 members",
+    "1,000 members"
+   ],
+   "answer": 1,
+   "hint": "Small groups of rural women.",
+   "explain": "A typical SHG has 15–20 members.",
+   "topic": "Formal and informal"
+  },
+  {
+   "id": "10-jess2-3.q5",
+   "q": "Formal sources of credit are supervised by the:",
+   "options": [
+    "moneylenders",
+    "RBI",
+    "traders",
+    "landlords"
+   ],
+   "answer": 1,
+   "hint": "It checks banks.",
+   "explain": "The RBI supervises formal lenders.",
+   "topic": "Formal and informal"
+  }
+ ],
+ "10-jess2-4": [
+  {
+   "id": "10-jess2-4.q1",
+   "q": "A company that controls production in more than one country is a:",
+   "options": [
+    "cooperative",
+    "multinational corporation",
+    "public sector unit",
+    "self-help group"
+   ],
+   "answer": 1,
+   "hint": "'Multi' means many.",
+   "explain": "It is a multinational corporation.",
+   "topic": "MNCs"
+  },
+  {
+   "id": "10-jess2-4.q2",
+   "q": "India began economic liberalisation in:",
+   "options": [
+    "1947",
+    "1975",
+    "1991",
+    "2005"
+   ],
+   "answer": 2,
+   "hint": "New economic policy.",
+   "explain": "Liberalisation began in 1991.",
+   "topic": "Liberalisation"
+  },
+  {
+   "id": "10-jess2-4.q3",
+   "q": "The WTO aims to:",
+   "options": [
+    "stop trade",
+    "liberalise international trade",
+    "print money",
+    "run Indian banks"
+   ],
+   "answer": 1,
+   "hint": "World Trade Organisation.",
+   "explain": "It works to make world trade freer.",
+   "topic": "Liberalisation"
+  },
+  {
+   "id": "10-jess2-4.q4",
+   "q": "A tax on imports is an example of a:",
+   "options": [
+    "subsidy",
+    "trade barrier",
+    "loan",
+    "investment"
+   ],
+   "answer": 1,
+   "hint": "It makes foreign goods costlier.",
+   "explain": "An import tax is a trade barrier.",
+   "topic": "Trade and technology"
+  },
+  {
+   "id": "10-jess2-4.q5",
+   "q": "Special Economic Zones are set up to:",
+   "options": [
+    "stop industry",
+    "attract foreign companies to invest",
+    "grow only crops",
+    "close ports"
+   ],
+   "answer": 1,
+   "hint": "They have good facilities and tax breaks.",
+   "explain": "SEZs attract foreign investment.",
+   "topic": "Effects"
+  }
+ ],
+ "10-jess2-5": [
+  {
+   "id": "10-jess2-5.q1",
+   "q": "National Consumer Day is on:",
+   "options": [
+    "15 March",
+    "24 December",
+    "26 January",
+    "5 June"
+   ],
+   "answer": 1,
+   "hint": "COPRA was passed on this day in 1986.",
+   "explain": "24 December is National Consumer Day.",
+   "topic": "COPRA"
+  },
+  {
+   "id": "10-jess2-5.q2",
+   "q": "The quality mark for jewellery is:",
+   "options": [
+    "ISI",
+    "Agmark",
+    "Hallmark",
+    "FPO"
+   ],
+   "answer": 2,
+   "hint": "It certifies gold purity.",
+   "explain": "Hallmark certifies jewellery.",
+   "topic": "Quality marks and courts"
+  },
+  {
+   "id": "10-jess2-5.q3",
+   "q": "Agmark is used for:",
+   "options": [
+    "electrical goods",
+    "agricultural products",
+    "jewellery",
+    "medicines"
+   ],
+   "answer": 1,
+   "hint": "'Ag' for agriculture.",
+   "explain": "Agmark certifies agricultural products.",
+   "topic": "Quality marks and courts"
+  },
+  {
+   "id": "10-jess2-5.q4",
+   "q": "A consumer who gets compensation for a faulty product uses the right to:",
+   "options": [
+    "choose",
+    "seek redressal",
+    "safety",
+    "be heard only"
+   ],
+   "answer": 1,
+   "hint": "Redress means making things right.",
+   "explain": "Compensation comes under the right to seek redressal.",
+   "topic": "Consumer rights"
+  },
+  {
+   "id": "10-jess2-5.q5",
+   "q": "The Consumer Protection Act was first passed in:",
+   "options": [
+    "1950",
+    "1986",
+    "1991",
+    "2005"
+   ],
+   "answer": 1,
+   "hint": "It is known as COPRA.",
+   "explain": "COPRA was passed in 1986.",
+   "topic": "COPRA"
+  }
  ]
 }

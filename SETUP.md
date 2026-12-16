@@ -149,11 +149,27 @@ Two ways to make them:
 
 `--export answers-10.json` writes the cached answers for the chosen chapters in the app's
 `assets/data/answers.json` format, so you can also ship them inside the app.
+
+To ship everything the server has made inside the app (so it works offline and in test
+builds with no server), export notes, practice questions and ready answers together, then
+merge them into the app's data:
+
+    npm run make-packs -- --catalogue ../app/assets/data/catalogue.json --export-app made
+    python3 ../app/tool/merge_content.py made
+
+The merge keeps chapters the app already has (add `--replace` to overwrite them) and
+drops any question without four different options and a valid answer. Rough costs for
+making content for every chapter, from the estimate: on `claude-haiku-5-5`, all 1,475
+NCERT chapters about $28 with ready answers ($16 without), all 362 US STEM chapters about
+$8 ($5 without). On the default model it is about forty times that.
 Keep the cache on lasting storage (`CACHE_DIR` on a disk or volume), because Cloud Run's
 `/tmp` is wiped on restart; progress backups and consent records are kept there too.
 
-The app already carries a pilot set written by hand: 812 answers for all 27 chapters of
-Class 10 Maths and Science (about 30 per chapter). They were written from the syllabus,
+The app already carries content written by hand: study notes (summary, four key ideas
+with mind-map labels and worked examples, and self-check questions) and five checked
+practice questions for all 49 chapters of Class 10 Maths, Science and Social Science, plus
+a few other chapters; and 812 ready answers for all 27 chapters of Class 10 Maths and
+Science (about 30 per chapter). They were written from the syllabus,
 not checked line by line against the latest books, so have a teacher look them over.
 
 **Offline on the phone.** Offline voice questions use Android's on-device speech
