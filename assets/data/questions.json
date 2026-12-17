@@ -73870,5 +73870,6557 @@
    "explain": "प्रेरणार्थक।",
    "topic": "अन्य उदाहरण"
   }
+ ],
+ "1-aemr1-1": [
+  {
+   "id": "1-aemr1-1.q1",
+   "q": "Two little hands go…",
+   "options": [
+    "clap, clap, clap",
+    "tap, tap, tap",
+    "side to side",
+    "moo, moo"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Hands clap.",
+   "topic": "Action song"
+  },
+  {
+   "id": "1-aemr1-1.q2",
+   "q": "Two little legs go…",
+   "options": [
+    "tap, tap, tap",
+    "clap, clap",
+    "jump high",
+    "round"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Legs tap.",
+   "topic": "Action song"
+  },
+  {
+   "id": "1-aemr1-1.q3",
+   "q": "We see with our…",
+   "options": [
+    "eyes",
+    "ears",
+    "nose",
+    "hands"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Eyes see.",
+   "topic": "What each part does"
+  },
+  {
+   "id": "1-aemr1-1.q4",
+   "q": "We smell with our…",
+   "options": [
+    "nose",
+    "mouth",
+    "legs",
+    "hands"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nose smells.",
+   "topic": "What each part does"
+  },
+  {
+   "id": "1-aemr1-1.q5",
+   "q": "Which song names head, shoulders, knees and toes?",
+   "options": [
+    "Head, Shoulders, Knees and Toes",
+    "Two Little Hands",
+    "A Farm",
+    "Fruits for all"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The body song.",
+   "topic": "Head, shoulders, knees and toes"
+  }
+ ],
+ "1-aemr1-2": [
+  {
+   "id": "1-aemr1-2.q1",
+   "q": "In the morning we say…",
+   "options": [
+    "Good morning",
+    "Good night",
+    "Good evening",
+    "Goodbye"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Morning greeting.",
+   "topic": "Greetings"
+  },
+  {
+   "id": "1-aemr1-2.q2",
+   "q": "When we go to bed we say…",
+   "options": [
+    "Good night",
+    "Good morning",
+    "Good afternoon",
+    "Hello"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bedtime greeting.",
+   "topic": "Greetings"
+  },
+  {
+   "id": "1-aemr1-2.q3",
+   "q": "'Vanakkam' is a…",
+   "options": [
+    "greeting",
+    "fruit",
+    "colour",
+    "number"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A greeting.",
+   "topic": "Time of day"
+  },
+  {
+   "id": "1-aemr1-2.q4",
+   "q": "'I comb my…'",
+   "options": [
+    "hair",
+    "food",
+    "bell",
+    "ball"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Comb your hair.",
+   "topic": "Action words"
+  },
+  {
+   "id": "1-aemr1-2.q5",
+   "q": "'f' is for…",
+   "options": [
+    "fox",
+    "goat",
+    "jug",
+    "hut"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fox starts with f.",
+   "topic": "Letters and sounds"
+  }
+ ],
+ "1-aemr1-3": [
+  {
+   "id": "1-aemr1-3.q1",
+   "q": "'Once I caught a fish…'",
+   "options": [
+    "alive",
+    "red",
+    "small",
+    "blue"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "From the number song.",
+   "topic": "Number song"
+  },
+  {
+   "id": "1-aemr1-3.q2",
+   "q": "How many monkeys are there at the start?",
+   "options": [
+    "five",
+    "two",
+    "ten",
+    "one"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Five little monkeys.",
+   "topic": "Five Little Monkeys"
+  },
+  {
+   "id": "1-aemr1-3.q3",
+   "q": "What happened to the monkey who fell?",
+   "options": [
+    "bumped his knee",
+    "ate a banana",
+    "went to sleep",
+    "sang a song"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "He bumped his knee.",
+   "topic": "Five Little Monkeys"
+  },
+  {
+   "id": "1-aemr1-3.q4",
+   "q": "After 'three' comes…",
+   "options": [
+    "four",
+    "two",
+    "six",
+    "ten"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Counting order.",
+   "topic": "Number song"
+  },
+  {
+   "id": "1-aemr1-3.q5",
+   "q": "'Then I let it go…'",
+   "options": [
+    "again",
+    "home",
+    "up",
+    "fast"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The song line.",
+   "topic": "Number song"
+  }
+ ],
+ "1-aemr1-4": [
+  {
+   "id": "1-aemr1-4.q1",
+   "q": "Where did the cap-seller sleep?",
+   "options": [
+    "under a tree",
+    "in a house",
+    "on a bus",
+    "by the river"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Under a tree.",
+   "topic": "The problem"
+  },
+  {
+   "id": "1-aemr1-4.q2",
+   "q": "Who took the caps?",
+   "options": [
+    "monkeys",
+    "birds",
+    "children",
+    "dogs"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The monkeys.",
+   "topic": "The problem"
+  },
+  {
+   "id": "1-aemr1-4.q3",
+   "q": "What did the monkeys do when he shook his fist?",
+   "options": [
+    "the same",
+    "ran away",
+    "slept",
+    "laughed"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They copied him.",
+   "topic": "Monkeys copy"
+  },
+  {
+   "id": "1-aemr1-4.q4",
+   "q": "What did the cap-seller throw into the basket?",
+   "options": [
+    "his own cap",
+    "a stone",
+    "a banana",
+    "his shoe"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "His cap.",
+   "topic": "The clever idea"
+  },
+  {
+   "id": "1-aemr1-4.q5",
+   "q": "At the end the cap-seller was…",
+   "options": [
+    "happy",
+    "angry",
+    "sad",
+    "hungry"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "He went away happily.",
+   "topic": "The clever idea"
+  }
+ ],
+ "1-aemr1-5": [
+  {
+   "id": "1-aemr1-5.q1",
+   "q": "What does the cow say?",
+   "options": [
+    "moo-moo",
+    "cluck-cluck",
+    "miaow",
+    "woof"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Cow sound.",
+   "topic": "Farm song"
+  },
+  {
+   "id": "1-aemr1-5.q2",
+   "q": "What does the hen say?",
+   "options": [
+    "cluck-cluck",
+    "moo-moo",
+    "quack",
+    "oink"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Hen sound.",
+   "topic": "Farm song"
+  },
+  {
+   "id": "1-aemr1-5.q3",
+   "q": "Where does Jaggu live?",
+   "options": [
+    "Nagpur",
+    "Shimla",
+    "Hyderabad",
+    "Delhi"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nagpur.",
+   "topic": "Jaggu's animals"
+  },
+  {
+   "id": "1-aemr1-5.q4",
+   "q": "The cat chases the…",
+   "options": [
+    "rat",
+    "cow",
+    "dog",
+    "monkey"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Cat and rat.",
+   "topic": "Who chases whom"
+  },
+  {
+   "id": "1-aemr1-5.q5",
+   "q": "The cow eats…",
+   "options": [
+    "grass",
+    "fish",
+    "rats",
+    "bananas only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Grass.",
+   "topic": "Jaggu's animals"
+  }
+ ],
+ "1-aemr1-6": [
+  {
+   "id": "1-aemr1-6.q1",
+   "q": "In the song, how many yellow mangoes are on the tree?",
+   "options": [
+    "five",
+    "two",
+    "ten",
+    "one"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Five mangoes.",
+   "topic": "Sharing song"
+  },
+  {
+   "id": "1-aemr1-6.q2",
+   "q": "One mango is for the bird who…",
+   "options": [
+    "nests on the tree",
+    "swims in the pond",
+    "sleeps in a house",
+    "drives a car"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The bird nests there.",
+   "topic": "Sharing song"
+  },
+  {
+   "id": "1-aemr1-6.q3",
+   "q": "The song teaches us to…",
+   "options": [
+    "share",
+    "fight",
+    "hide food",
+    "waste food"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sharing.",
+   "topic": "Colours"
+  },
+  {
+   "id": "1-aemr1-6.q4",
+   "q": "Which is a vegetable?",
+   "options": [
+    "carrot",
+    "mango",
+    "apple",
+    "banana"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Carrot.",
+   "topic": "Fruits and vegetables"
+  },
+  {
+   "id": "1-aemr1-6.q5",
+   "q": "Which fruit is red?",
+   "options": [
+    "apple",
+    "banana",
+    "mango",
+    "grapes (green)"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Apple.",
+   "topic": "Why we eat them"
+  }
+ ],
+ "1-aemr1-7": [
+  {
+   "id": "1-aemr1-7.q1",
+   "q": "Why did one child have no lunch?",
+   "options": [
+    "Mother was sick",
+    "Forgot it",
+    "Did not like food",
+    "It was a holiday"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mother was sick.",
+   "topic": "Saying thank you"
+  },
+  {
+   "id": "1-aemr1-7.q2",
+   "q": "What did the friends do?",
+   "options": [
+    "shared their food",
+    "laughed",
+    "went home",
+    "ate alone"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They shared.",
+   "topic": "Saying thank you"
+  },
+  {
+   "id": "1-aemr1-7.q3",
+   "q": "What do we say when someone helps us?",
+   "options": [
+    "Thank you",
+    "Go away",
+    "Good night",
+    "No"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Thank you.",
+   "topic": "Saying thank you"
+  },
+  {
+   "id": "1-aemr1-7.q4",
+   "q": "Idli is eaten with…",
+   "options": [
+    "chutney",
+    "jam",
+    "milk",
+    "honey"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Idli with chutney.",
+   "topic": "Many foods"
+  },
+  {
+   "id": "1-aemr1-7.q5",
+   "q": "We get honey from…",
+   "options": [
+    "bees",
+    "cows",
+    "hens",
+    "goats"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bees.",
+   "topic": "Where food comes from"
+  }
+ ],
+ "1-aemr1-8": [
+  {
+   "id": "1-aemr1-8.q1",
+   "q": "In which season do flowers bloom?",
+   "options": [
+    "spring",
+    "winter",
+    "night",
+    "none"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Spring.",
+   "topic": "Four seasons"
+  },
+  {
+   "id": "1-aemr1-8.q2",
+   "q": "Summer is…",
+   "options": [
+    "hot",
+    "cold",
+    "snowy",
+    "dark"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Hot.",
+   "topic": "Summer"
+  },
+  {
+   "id": "1-aemr1-8.q3",
+   "q": "Brinda's grandparents live in…",
+   "options": [
+    "Hyderabad",
+    "Shimla",
+    "Nagpur",
+    "Mumbai"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Hyderabad.",
+   "topic": "Summer"
+  },
+  {
+   "id": "1-aemr1-8.q4",
+   "q": "Prithvi went to cold…",
+   "options": [
+    "Shimla",
+    "Hyderabad",
+    "Chennai",
+    "Goa"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shimla.",
+   "topic": "Winter"
+  },
+  {
+   "id": "1-aemr1-8.q5",
+   "q": "We use an umbrella in the…",
+   "options": [
+    "monsoon",
+    "summer night",
+    "winter only",
+    "never"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rain.",
+   "topic": "Monsoon"
+  }
+ ],
+ "1-aemr1-9": [
+  {
+   "id": "1-aemr1-9.q1",
+   "q": "What was Anandi dreaming of?",
+   "options": [
+    "rainbows",
+    "cats",
+    "mangoes",
+    "the sea"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rainbows.",
+   "topic": "The rainbow"
+  },
+  {
+   "id": "1-aemr1-9.q2",
+   "q": "Who is Milli?",
+   "options": [
+    "Anandi's cat",
+    "her sister",
+    "her teacher",
+    "a bird"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Her cat.",
+   "topic": "Anandi paints"
+  },
+  {
+   "id": "1-aemr1-9.q3",
+   "q": "Which colour did she leave for the Sun?",
+   "options": [
+    "yellow",
+    "red",
+    "blue",
+    "green"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Yellow.",
+   "topic": "Yellow for the Sun"
+  },
+  {
+   "id": "1-aemr1-9.q4",
+   "q": "When can we see a rainbow?",
+   "options": [
+    "after rain when the sun shines",
+    "at midnight",
+    "in a dark room",
+    "never"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "After rain.",
+   "topic": "Watching the sky"
+  },
+  {
+   "id": "1-aemr1-9.q5",
+   "q": "Anandi painted the…",
+   "options": [
+    "flowers in her garden",
+    "walls of school",
+    "car",
+    "sky"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Flowers.",
+   "topic": "Yellow for the Sun"
+  }
+ ],
+ "1-aejm1-1": [
+  {
+   "id": "1-aejm1-1.q1",
+   "q": "The cat was hiding … the mat.",
+   "options": [
+    "below",
+    "above",
+    "inside",
+    "on top of the car"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Below the mat.",
+   "topic": "Where is it?"
+  },
+  {
+   "id": "1-aejm1-1.q2",
+   "q": "The cat was hopping … the hat.",
+   "options": [
+    "above",
+    "under",
+    "inside",
+    "below"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Above the hat.",
+   "topic": "Where is it?"
+  },
+  {
+   "id": "1-aejm1-1.q3",
+   "q": "If the ball is in the bag, it is…",
+   "options": [
+    "inside",
+    "outside",
+    "above",
+    "below"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Inside.",
+   "topic": "Under and on"
+  },
+  {
+   "id": "1-aejm1-1.q4",
+   "q": "The opposite of 'top' is…",
+   "options": [
+    "bottom",
+    "inside",
+    "near",
+    "on"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bottom.",
+   "topic": "Inside and outside"
+  },
+  {
+   "id": "1-aejm1-1.q5",
+   "q": "The opposite of 'under' is…",
+   "options": [
+    "on / above",
+    "below",
+    "inside",
+    "bottom"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Above.",
+   "topic": "Top, bottom, above, below"
+  }
+ ],
+ "1-aejm1-2": [
+  {
+   "id": "1-aejm1-2.q1",
+   "q": "Which is round?",
+   "options": [
+    "ball",
+    "pencil box",
+    "ruler",
+    "stick"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A ball.",
+   "topic": "Long things"
+  },
+  {
+   "id": "1-aejm1-2.q2",
+   "q": "Which is long?",
+   "options": [
+    "ruler",
+    "ball",
+    "bangle",
+    "coin"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A ruler.",
+   "topic": "Long things"
+  },
+  {
+   "id": "1-aejm1-2.q3",
+   "q": "A plate is…",
+   "options": [
+    "round",
+    "long and thin",
+    "square only",
+    "a line"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Round.",
+   "topic": "Round things"
+  },
+  {
+   "id": "1-aejm1-2.q4",
+   "q": "In the game, the children sat in a…",
+   "options": [
+    "circle",
+    "line",
+    "car",
+    "tree"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A circle.",
+   "topic": "Look around game"
+  },
+  {
+   "id": "1-aejm1-2.q5",
+   "q": "A bangle is…",
+   "options": [
+    "round",
+    "long",
+    "square",
+    "flat line"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Round.",
+   "topic": "Different views"
+  }
+ ],
+ "1-aejm1-3": [
+  {
+   "id": "1-aejm1-3.q1",
+   "q": "Who was eating the mango first?",
+   "options": [
+    "a squirrel",
+    "a cat",
+    "a cow",
+    "a fish"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The squirrel.",
+   "topic": "Counting"
+  },
+  {
+   "id": "1-aejm1-3.q2",
+   "q": "4 and one more makes…",
+   "options": [
+    "5",
+    "3",
+    "6",
+    "4"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "5.",
+   "topic": "One more"
+  },
+  {
+   "id": "1-aejm1-3.q3",
+   "q": "How many ate the mango at the end?",
+   "options": [
+    "9",
+    "5",
+    "2",
+    "10"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "9.",
+   "topic": "Order of numbers"
+  },
+  {
+   "id": "1-aejm1-3.q4",
+   "q": "Which number comes after 7?",
+   "options": [
+    "8",
+    "6",
+    "9",
+    "5"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "8.",
+   "topic": "One more"
+  },
+  {
+   "id": "1-aejm1-3.q5",
+   "q": "Which number comes before 3?",
+   "options": [
+    "2",
+    "4",
+    "1",
+    "5"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "2.",
+   "topic": "Order of numbers"
+  }
+ ],
+ "1-aejm1-4": [
+  {
+   "id": "1-aejm1-4.q1",
+   "q": "6 and … make 10",
+   "options": [
+    "4",
+    "3",
+    "5",
+    "2"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "6+4=10.",
+   "topic": "Making 10"
+  },
+  {
+   "id": "1-aejm1-4.q2",
+   "q": "7 and … make 10",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "7+3=10.",
+   "topic": "Making 10"
+  },
+  {
+   "id": "1-aejm1-4.q3",
+   "q": "A dice shows how many dots at most?",
+   "options": [
+    "6",
+    "10",
+    "5",
+    "3"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Six.",
+   "topic": "Dice game"
+  },
+  {
+   "id": "1-aejm1-4.q4",
+   "q": "5 and 5 make…",
+   "options": [
+    "10",
+    "9",
+    "11",
+    "8"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "10.",
+   "topic": "Making 10"
+  },
+  {
+   "id": "1-aejm1-4.q5",
+   "q": "Which animal is Dotty?",
+   "options": [
+    "a ladybug",
+    "a cat",
+    "a fish",
+    "a dog"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A ladybug.",
+   "topic": "Counting dots"
+  }
+ ],
+ "1-aejm1-5": [
+  {
+   "id": "1-aejm1-5.q1",
+   "q": "4 + 2 =",
+   "options": [
+    "6",
+    "5",
+    "7",
+    "8"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "6.",
+   "topic": "Plus sign"
+  },
+  {
+   "id": "1-aejm1-5.q2",
+   "q": "3 tops and 1 top make…",
+   "options": [
+    "4",
+    "3",
+    "5",
+    "2"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "4.",
+   "topic": "Plus sign"
+  },
+  {
+   "id": "1-aejm1-5.q3",
+   "q": "3 + 2 =",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "1"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "5.",
+   "topic": "Plus sign"
+  },
+  {
+   "id": "1-aejm1-5.q4",
+   "q": "4 pencils and 3 pencils make…",
+   "options": [
+    "7",
+    "6",
+    "8",
+    "1"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "7.",
+   "topic": "Count on"
+  },
+  {
+   "id": "1-aejm1-5.q5",
+   "q": "'Altogether' means…",
+   "options": [
+    "add the groups",
+    "take away",
+    "divide",
+    "nothing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Add.",
+   "topic": "Putting together"
+  }
+ ],
+ "1-aejm1-6": [
+  {
+   "id": "1-aejm1-6.q1",
+   "q": "7 + 5 =",
+   "options": [
+    "12",
+    "11",
+    "13",
+    "10"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "12.",
+   "topic": "Make 10 first"
+  },
+  {
+   "id": "1-aejm1-6.q2",
+   "q": "9 + 4 =",
+   "options": [
+    "13",
+    "12",
+    "14",
+    "11"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "13.",
+   "topic": "Make 10 first"
+  },
+  {
+   "id": "1-aejm1-6.q3",
+   "q": "8 + 8 =",
+   "options": [
+    "16",
+    "15",
+    "18",
+    "14"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "16.",
+   "topic": "Doubles"
+  },
+  {
+   "id": "1-aejm1-6.q4",
+   "q": "Rumi and Shami picked vegetables from a…",
+   "options": [
+    "field",
+    "shop",
+    "school",
+    "river"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Field.",
+   "topic": "Adding baskets"
+  },
+  {
+   "id": "1-aejm1-6.q5",
+   "q": "6 + 6 =",
+   "options": [
+    "12",
+    "11",
+    "13",
+    "10"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "12.",
+   "topic": "Doubles"
+  }
+ ],
+ "1-aejm1-7": [
+  {
+   "id": "1-aejm1-7.q1",
+   "q": "Lina's brother is…",
+   "options": [
+    "Shanbor",
+    "Pihu",
+    "Munna",
+    "Sahil"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shanbor.",
+   "topic": "Tall and short"
+  },
+  {
+   "id": "1-aejm1-7.q2",
+   "q": "Lina stands on a stool because she likes to be…",
+   "options": [
+    "tall",
+    "short",
+    "fast",
+    "quiet"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tall.",
+   "topic": "Tall and short"
+  },
+  {
+   "id": "1-aejm1-7.q3",
+   "q": "The person taller than everyone is the…",
+   "options": [
+    "tallest",
+    "shortest",
+    "smallest",
+    "youngest"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tallest.",
+   "topic": "Tallest and shortest"
+  },
+  {
+   "id": "1-aejm1-7.q4",
+   "q": "If A is taller than B, then B is … than A.",
+   "options": [
+    "shorter",
+    "taller",
+    "older",
+    "heavier"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shorter.",
+   "topic": "Between"
+  },
+  {
+   "id": "1-aejm1-7.q5",
+   "q": "Lina lives in a…",
+   "options": [
+    "village",
+    "big city flat",
+    "ship",
+    "forest hut"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Village.",
+   "topic": "Family"
+  }
+ ],
+ "1-aejm1-8": [
+  {
+   "id": "1-aejm1-8.q1",
+   "q": "Each box holds … oranges",
+   "options": [
+    "10",
+    "5",
+    "20",
+    "2"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "10.",
+   "topic": "Groups of 10"
+  },
+  {
+   "id": "1-aejm1-8.q2",
+   "q": "After 29 comes…",
+   "options": [
+    "30",
+    "28",
+    "31",
+    "20"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "30.",
+   "topic": "21 to 30"
+  },
+  {
+   "id": "1-aejm1-8.q3",
+   "q": "Thirty-four is…",
+   "options": [
+    "34",
+    "43",
+    "30",
+    "24"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "34.",
+   "topic": "31 to 50"
+  },
+  {
+   "id": "1-aejm1-8.q4",
+   "q": "2 full boxes and 3 more oranges make…",
+   "options": [
+    "23",
+    "32",
+    "5",
+    "20"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "23.",
+   "topic": "Tens and ones"
+  },
+  {
+   "id": "1-aejm1-8.q5",
+   "q": "Which is bigger?",
+   "options": [
+    "45",
+    "38",
+    "29",
+    "40"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "45.",
+   "topic": "31 to 50"
+  }
+ ],
+ "1-aejm1-9": [
+  {
+   "id": "1-aejm1-9.q1",
+   "q": "Which is a harvest festival?",
+   "options": [
+    "Pongal",
+    "Teachers' Day",
+    "Republic Day",
+    "Children's Day"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pongal.",
+   "topic": "Harvest festivals"
+  },
+  {
+   "id": "1-aejm1-9.q2",
+   "q": "Red, blue, red, blue, … next?",
+   "options": [
+    "red",
+    "green",
+    "yellow",
+    "blue"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Red.",
+   "topic": "Extend a pattern"
+  },
+  {
+   "id": "1-aejm1-9.q3",
+   "q": "A pattern is something that…",
+   "options": [
+    "repeats",
+    "stops",
+    "breaks",
+    "is random"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Repeats.",
+   "topic": "Patterns"
+  },
+  {
+   "id": "1-aejm1-9.q4",
+   "q": "Lohri marks the change from winter to…",
+   "options": [
+    "summer",
+    "night",
+    "autumn",
+    "monsoon"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Summer.",
+   "topic": "Harvest festivals"
+  },
+  {
+   "id": "1-aejm1-9.q5",
+   "q": "Circle, square, circle, square, … next?",
+   "options": [
+    "circle",
+    "triangle",
+    "star",
+    "square"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Circle.",
+   "topic": "Make patterns"
+  }
+ ],
+ "1-aejm1-10": [
+  {
+   "id": "1-aejm1-10.q1",
+   "q": "Pihu is … years old.",
+   "options": [
+    "6",
+    "8",
+    "5",
+    "10"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "6.",
+   "topic": "Morning"
+  },
+  {
+   "id": "1-aejm1-10.q2",
+   "q": "When the sun rises it is…",
+   "options": [
+    "morning",
+    "night",
+    "evening",
+    "afternoon"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Morning.",
+   "topic": "Afternoon"
+  },
+  {
+   "id": "1-aejm1-10.q3",
+   "q": "When the sun is high it is…",
+   "options": [
+    "afternoon",
+    "morning",
+    "night",
+    "evening"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Afternoon.",
+   "topic": "Afternoon"
+  },
+  {
+   "id": "1-aejm1-10.q4",
+   "q": "When the sun sets it is…",
+   "options": [
+    "evening",
+    "morning",
+    "noon",
+    "afternoon"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Evening.",
+   "topic": "Evening"
+  },
+  {
+   "id": "1-aejm1-10.q5",
+   "q": "What does Pihu do before lunch?",
+   "options": [
+    "washes her hands",
+    "sleeps",
+    "goes to bed",
+    "watches TV"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Washes hands.",
+   "topic": "Night"
+  }
+ ],
+ "1-aejm1-11": [
+  {
+   "id": "1-aejm1-11.q1",
+   "q": "2 + 2 + 2 + 2 =",
+   "options": [
+    "8",
+    "6",
+    "4",
+    "10"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "8.",
+   "topic": "Repeated addition"
+  },
+  {
+   "id": "1-aejm1-11.q2",
+   "q": "3 + 3 + 3 =",
+   "options": [
+    "9",
+    "6",
+    "12",
+    "3"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "9.",
+   "topic": "Repeated addition"
+  },
+  {
+   "id": "1-aejm1-11.q3",
+   "q": "6 plates with 3 jalebis each make…",
+   "options": [
+    "18",
+    "9",
+    "12",
+    "15"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "18.",
+   "topic": "Times"
+  },
+  {
+   "id": "1-aejm1-11.q4",
+   "q": "5 compartments with 4 children each hold…",
+   "options": [
+    "20",
+    "9",
+    "15",
+    "10"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "20.",
+   "topic": "Times"
+  },
+  {
+   "id": "1-aejm1-11.q5",
+   "q": "3 groups of 2 is…",
+   "options": [
+    "6",
+    "5",
+    "3",
+    "2"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "6.",
+   "topic": "Fair"
+  }
+ ],
+ "1-aejm1-12": [
+  {
+   "id": "1-aejm1-12.q1",
+   "q": "How many ₹5 coins make ₹20?",
+   "options": [
+    "4",
+    "2",
+    "5",
+    "10"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "4.",
+   "topic": "Paying"
+  },
+  {
+   "id": "1-aejm1-12.q2",
+   "q": "Riya has ₹10; a car costs ₹14. She needs…",
+   "options": [
+    "₹4",
+    "₹2",
+    "₹10",
+    "₹24"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "₹4.",
+   "topic": "How much more?"
+  },
+  {
+   "id": "1-aejm1-12.q3",
+   "q": "Two ₹10 notes make…",
+   "options": [
+    "₹20",
+    "₹10",
+    "₹30",
+    "₹12"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "₹20.",
+   "topic": "Paying"
+  },
+  {
+   "id": "1-aejm1-12.q4",
+   "q": "Who sells toys?",
+   "options": [
+    "Rahim Kaka",
+    "Vidya didi",
+    "Lina",
+    "Pihu"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rahim Kaka.",
+   "topic": "Budget"
+  },
+  {
+   "id": "1-aejm1-12.q5",
+   "q": "₹5 + ₹2 + ₹1 =",
+   "options": [
+    "₹8",
+    "₹7",
+    "₹6",
+    "₹9"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "₹8.",
+   "topic": "How much more?"
+  }
+ ],
+ "1-aejm1-13": [
+  {
+   "id": "1-aejm1-13.q1",
+   "q": "If there are 5 cars and 3 dolls, cars are … dolls.",
+   "options": [
+    "more than",
+    "less than",
+    "equal to",
+    "same as"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "5 > 3.",
+   "topic": "More than"
+  },
+  {
+   "id": "1-aejm1-13.q2",
+   "q": "4 teddies and 4 elephants are…",
+   "options": [
+    "equal",
+    "more",
+    "less",
+    "none"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Equal.",
+   "topic": "Less than and equal"
+  },
+  {
+   "id": "1-aejm1-13.q3",
+   "q": "2 is … 6",
+   "options": [
+    "less than",
+    "more than",
+    "equal to",
+    "bigger than"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "2 < 6.",
+   "topic": "More than"
+  },
+  {
+   "id": "1-aejm1-13.q4",
+   "q": "Sorting means…",
+   "options": [
+    "putting the same kind together",
+    "throwing away",
+    "adding",
+    "mixing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Grouping.",
+   "topic": "Count and sort"
+  },
+  {
+   "id": "1-aejm1-13.q5",
+   "q": "The colour seen most has the…",
+   "options": [
+    "biggest count",
+    "smallest count",
+    "no count",
+    "zero"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Most.",
+   "topic": "Most"
+  }
+ ],
+ "1-ahsr1-1": [
+  {
+   "id": "1-ahsr1-1.q1",
+   "q": "मीना के परिवार में कितने लोग हैं?",
+   "options": [
+    "पाँच",
+    "छह",
+    "सात",
+    "आठ"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सात लोग।",
+   "topic": "मीना का परिवार"
+  },
+  {
+   "id": "1-ahsr1-1.q2",
+   "q": "मीना के छोटे भाई का नाम क्या है?",
+   "options": [
+    "दिवाकर",
+    "राजू",
+    "मोहन",
+    "अमन"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दिवाकर।",
+   "topic": "मीना का परिवार"
+  },
+  {
+   "id": "1-ahsr1-1.q3",
+   "q": "पोस्टर में बच्चे क्या बना रहे हैं?",
+   "options": [
+    "रंगोली",
+    "पतंग",
+    "नाव",
+    "घर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "रंगोली।",
+   "topic": "चित्र-बातचीत"
+  },
+  {
+   "id": "1-ahsr1-1.q4",
+   "q": "हथेली पर क्या चलाया जा रहा है?",
+   "options": [
+    "लट्टू",
+    "गाड़ी",
+    "गेंद",
+    "पहिया"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "लट्टू।",
+   "topic": "चित्र-बातचीत"
+  },
+  {
+   "id": "1-ahsr1-1.q5",
+   "q": "मीना के परिवार में इनमें से कौन है?",
+   "options": [
+    "चाचा",
+    "मामा",
+    "मौसी",
+    "बुआ"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चाचा।",
+   "topic": "परिवार"
+  }
+ ],
+ "1-ahsr1-2": [
+  {
+   "id": "1-ahsr1-2.q1",
+   "q": "‘दादा-दादी’ कविता किसने लिखी?",
+   "options": [
+    "श्रीप्रसाद",
+    "चंदन यादव",
+    "श्याम सुशील",
+    "रमेश तैलंग"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "श्रीप्रसाद।",
+   "topic": "कविता"
+  },
+  {
+   "id": "1-ahsr1-2.q2",
+   "q": "दादा-दादी कैसे कपड़े पहनते हैं?",
+   "options": [
+    "भूरी खादी",
+    "लाल रेशम",
+    "नीली जींस",
+    "सफ़ेद ऊन"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "भूरी खादी।",
+   "topic": "खादी"
+  },
+  {
+   "id": "1-ahsr1-2.q3",
+   "q": "कविता में गाना कौन गाती हैं?",
+   "options": [
+    "दादी",
+    "माँ",
+    "दीदी",
+    "मौसी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दादी गाना गातीं।",
+   "topic": "गाना"
+  },
+  {
+   "id": "1-ahsr1-2.q4",
+   "q": "दादी के गाने पर दादाजी क्या करते हैं?",
+   "options": [
+    "मुस्काते हैं",
+    "सो जाते हैं",
+    "रोते हैं",
+    "चले जाते हैं"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दादाजी मुस्काते।",
+   "topic": "गाना"
+  },
+  {
+   "id": "1-ahsr1-2.q5",
+   "q": "‘अप्पू के अप्पा अप्पम लेने’ किस खेल का हिस्सा है?",
+   "options": [
+    "झटपट कहिए",
+    "चित्रकारी",
+    "गिनती",
+    "दौड़"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "झटपट कहिए।",
+   "topic": "झटपट कहिए"
+  }
+ ],
+ "1-ahsr1-3": [
+  {
+   "id": "1-ahsr1-3.q1",
+   "q": "रीना किससे दाँत साफ़ करती है?",
+   "options": [
+    "नीम की दातुन",
+    "कोयले",
+    "नमक",
+    "पत्ते"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "नीम की दातुन।",
+   "topic": "साफ़-सफ़ाई"
+  },
+  {
+   "id": "1-ahsr1-3.q2",
+   "q": "रीना नाश्ते में क्या खाती है?",
+   "options": [
+    "पराठे और सब्ज़ी",
+    "चावल",
+    "केक",
+    "नूडल्स"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पराठे और सब्ज़ी।",
+   "topic": "नाश्ता"
+  },
+  {
+   "id": "1-ahsr1-3.q3",
+   "q": "रास्ते में रीना किससे मिलती है?",
+   "options": [
+    "दीपा",
+    "मीना",
+    "रानी",
+    "नीना"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सहेली दीपा।",
+   "topic": "सुप्रभात"
+  },
+  {
+   "id": "1-ahsr1-3.q4",
+   "q": "रीना और दीपा एक-दूसरे से क्या कहती हैं?",
+   "options": [
+    "सुप्रभात",
+    "शुभ रात्रि",
+    "अलविदा",
+    "धन्यवाद"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सुप्रभात।",
+   "topic": "सुप्रभात"
+  },
+  {
+   "id": "1-ahsr1-3.q5",
+   "q": "उठकर सबसे पहले रीना क्या करती है?",
+   "options": [
+    "बिस्तर ठीक से लगाती है",
+    "टीवी देखती है",
+    "खेलने जाती है",
+    "सो जाती है"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बिस्तर ठीक करना।",
+   "topic": "जल्दी उठना"
+  }
+ ],
+ "1-ahsr1-4": [
+  {
+   "id": "1-ahsr1-4.q1",
+   "q": "रमा और रानी कौन हैं?",
+   "options": [
+    "दो बहनें",
+    "दो सहेलियाँ",
+    "माँ-बेटी",
+    "पड़ोसी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दो बहनें।",
+   "topic": "दो बहनें"
+  },
+  {
+   "id": "1-ahsr1-4.q2",
+   "q": "रमा ने बस्ता उठाया तो रानी ने क्या उठाया?",
+   "options": [
+    "झोला",
+    "किताब",
+    "गेंद",
+    "छाता"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "झोला।",
+   "topic": "झोला"
+  },
+  {
+   "id": "1-ahsr1-4.q3",
+   "q": "रानी को स्कूल जाने से किसने रोका?",
+   "options": [
+    "माँ ने",
+    "रमा ने",
+    "दादी ने",
+    "अध्यापिका ने"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "माँ ने।",
+   "topic": "माँ की बात"
+  },
+  {
+   "id": "1-ahsr1-4.q4",
+   "q": "रानी स्कूल क्यों नहीं गई?",
+   "options": [
+    "वह अभी बहुत छोटी है",
+    "वह बीमार थी",
+    "छुट्टी थी",
+    "बारिश थी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "वह अभी छोटी है।",
+   "topic": "माँ की बात"
+  },
+  {
+   "id": "1-ahsr1-4.q5",
+   "q": "रानी किसकी नकल करती है?",
+   "options": [
+    "रमा की",
+    "माँ की",
+    "दादी की",
+    "दीपा की"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "रमा की।",
+   "topic": "नकल"
+  }
+ ],
+ "1-ahsr1-5": [
+  {
+   "id": "1-ahsr1-5.q1",
+   "q": "कुत्ता कैसे बोलता है?",
+   "options": [
+    "भौं-भौं",
+    "म्याऊँ",
+    "में-में",
+    "कुकड़ू-कूँ"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "भौं-भौं।",
+   "topic": "खेल गीत"
+  },
+  {
+   "id": "1-ahsr1-5.q2",
+   "q": "‘मिठाई’ कहानी में किसका मन मिठाई खाने का हुआ?",
+   "options": [
+    "गधे का",
+    "भालू का",
+    "हाथी का",
+    "बिल्ली का"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "गधे का।",
+   "topic": "गधे का मन"
+  },
+  {
+   "id": "1-ahsr1-5.q3",
+   "q": "भालू ने गधे से क्या खाने को कहा?",
+   "options": [
+    "शहद",
+    "गाजर",
+    "गन्ना",
+    "आम"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शहद।",
+   "topic": "मित्रों के सुझाव"
+  },
+  {
+   "id": "1-ahsr1-5.q4",
+   "q": "हाथी ने क्या खाने को कहा?",
+   "options": [
+    "गन्ना",
+    "गुड़",
+    "शहद",
+    "आम"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "गन्ना।",
+   "topic": "मित्रों के सुझाव"
+  },
+  {
+   "id": "1-ahsr1-5.q5",
+   "q": "गधे को किसकी बात पसंद आई?",
+   "options": [
+    "बिल्ली की",
+    "खरगोश की",
+    "चींटे की",
+    "गिलहरी की"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "हलवाई की दुकान चलने की बात।",
+   "topic": "बिल्ली की बात"
+  }
+ ],
+ "1-ahsr1-6": [
+  {
+   "id": "1-ahsr1-6.q1",
+   "q": "तालाब के पास किसका पेड़ था?",
+   "options": [
+    "बेर का",
+    "आम का",
+    "नीम का",
+    "पीपल का"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बेर का पेड़।",
+   "topic": "हाथी"
+  },
+  {
+   "id": "1-ahsr1-6.q2",
+   "q": "पानी में कौन गिरा?",
+   "options": [
+    "चिड़िया का बच्चा",
+    "हाथी",
+    "बंदर",
+    "खरगोश"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चिड़िया का बच्चा।",
+   "topic": "बचाव"
+  },
+  {
+   "id": "1-ahsr1-6.q3",
+   "q": "डूबते हुए दोनों को किसने बचाया?",
+   "options": [
+    "हाथी ने",
+    "शेर ने",
+    "बंदर ने",
+    "मछली ने"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "हाथी ने।",
+   "topic": "बचाव"
+  },
+  {
+   "id": "1-ahsr1-6.q4",
+   "q": "बड़ी होकर चिड़िया क्या पता लगाती थी?",
+   "options": [
+    "कहाँ-कहाँ फल लगे हैं",
+    "कहाँ पानी है",
+    "कहाँ शेर है",
+    "कहाँ मेला है"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "फल कहाँ लगे हैं।",
+   "topic": "चिड़िया"
+  },
+  {
+   "id": "1-ahsr1-6.q5",
+   "q": "कहानी के तीन साथी कौन हैं?",
+   "options": [
+    "हाथी, बकरी, चिड़िया",
+    "शेर, भालू, बंदर",
+    "गाय, कुत्ता, बिल्ली",
+    "मुर्गी, बत्तख, गधा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "हाथी, बकरी और चिड़िया।",
+   "topic": "दोस्ती"
+  }
+ ],
+ "1-ahsr1-7": [
+  {
+   "id": "1-ahsr1-7.q1",
+   "q": "‘वाह, मेरे घोड़े!’ कविता किसकी है?",
+   "options": [
+    "रमेश तैलंग",
+    "श्रीप्रसाद",
+    "राजा चौरसिया",
+    "शिवचरण सरोहा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "रमेश तैलंग।",
+   "topic": "कवि"
+  },
+  {
+   "id": "1-ahsr1-7.q2",
+   "q": "बच्चा घोड़े को कहाँ चलने को कहता है?",
+   "options": [
+    "नैनीताल",
+    "दिल्ली",
+    "मुंबई",
+    "जयपुर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "नैनीताल।",
+   "topic": "नैनीताल"
+  },
+  {
+   "id": "1-ahsr1-7.q3",
+   "q": "घोड़े को क्या खाने को दिया?",
+   "options": [
+    "चने की दाल",
+    "घास",
+    "रोटी",
+    "केला"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चने की दाल।",
+   "topic": "नैनीताल"
+  },
+  {
+   "id": "1-ahsr1-7.q4",
+   "q": "‘ताल’ से तुक मिलाने वाला शब्द कौन-सा है?",
+   "options": [
+    "चाल",
+    "घोड़ा",
+    "कदम",
+    "भाग"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "ताल-चाल।",
+   "topic": "तुक"
+  },
+  {
+   "id": "1-ahsr1-7.q5",
+   "q": "कविता में कितने कदम गिने गए हैं?",
+   "options": [
+    "तीन",
+    "पाँच",
+    "दस",
+    "दो"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "एक, दो, तीन कदम।",
+   "topic": "ताल"
+  }
+ ],
+ "1-ahsr1-8": [
+  {
+   "id": "1-ahsr1-8.q1",
+   "q": "‘सावधान’ कहानी के लेखक कौन हैं?",
+   "options": [
+    "चंदन यादव",
+    "श्रीप्रसाद",
+    "रमेश तैलंग",
+    "श्याम सुशील"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चंदन यादव।",
+   "topic": "जानवरों की सभा"
+  },
+  {
+   "id": "1-ahsr1-8.q2",
+   "q": "सबको किसकी सलाह ठीक लगी?",
+   "options": [
+    "बंदर की",
+    "शेर की",
+    "हाथी की",
+    "भालू की"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बंदर की।",
+   "topic": "बंदर की सलाह"
+  },
+  {
+   "id": "1-ahsr1-8.q3",
+   "q": "‘सिर पर पैर रखकर भागना’ का अर्थ है:",
+   "options": [
+    "बहुत तेज़ भागना",
+    "धीरे चलना",
+    "उल्टा चलना",
+    "सो जाना"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "तेज़ भागना।",
+   "topic": "मुहावरा"
+  },
+  {
+   "id": "1-ahsr1-8.q4",
+   "q": "कौन वहीं बैठे रह गए?",
+   "options": [
+    "साँप",
+    "बंदर",
+    "हिरन",
+    "खरगोश"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "साँप।",
+   "topic": "साँप"
+  },
+  {
+   "id": "1-ahsr1-8.q5",
+   "q": "जानवर किस बारे में बात कर रहे थे?",
+   "options": [
+    "खतरे में जान कैसे बचाएँ",
+    "खाना कहाँ मिले",
+    "मेला कब लगे",
+    "नदी कैसे पार करें"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "खतरे से बचना।",
+   "topic": "जानवरों की सभा"
+  }
+ ],
+ "1-ahsr1-9": [
+  {
+   "id": "1-ahsr1-9.q1",
+   "q": "भालू कहाँ जा रहा था?",
+   "options": [
+    "नानी के घर",
+    "स्कूल",
+    "मेले",
+    "बाज़ार"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "नानी के घर।",
+   "topic": "भालू की यात्रा"
+  },
+  {
+   "id": "1-ahsr1-9.q2",
+   "q": "भालू ने बोरे में क्या रखा था?",
+   "options": [
+    "आलू",
+    "आम",
+    "गाजर",
+    "शहद"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "आलू।",
+   "topic": "भालू की यात्रा"
+  },
+  {
+   "id": "1-ahsr1-9.q3",
+   "q": "आलू क्यों गिर रहे थे?",
+   "options": [
+    "बोरे में छेद था",
+    "भालू ने फेंके",
+    "बंदर ने गिराए",
+    "बारिश थी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "छेद था।",
+   "topic": "छेद वाला बोरा"
+  },
+  {
+   "id": "1-ahsr1-9.q4",
+   "q": "आलू गिरने की आवाज़ कैसी थी?",
+   "options": [
+    "टप्प-टप्प",
+    "भौं-भौं",
+    "पौं-पौं",
+    "साँय-साँय"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "टप्प, टप्प।",
+   "topic": "ध्वनि-शब्द"
+  },
+  {
+   "id": "1-ahsr1-9.q5",
+   "q": "बंदर किस पेड़ पर बैठा था?",
+   "options": [
+    "पीपल",
+    "बेर",
+    "आम",
+    "नीम"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पीपल का पेड़।",
+   "topic": "बंदर की चतुराई"
+  }
+ ],
+ "1-ahsr1-10": [
+  {
+   "id": "1-ahsr1-10.q1",
+   "q": "‘झूलम-झूली’ कविता किसकी है?",
+   "options": [
+    "श्याम सुशील",
+    "रमेश तैलंग",
+    "राजा चौरसिया",
+    "चंदन यादव"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "श्याम सुशील।",
+   "topic": "कवि"
+  },
+  {
+   "id": "1-ahsr1-10.q2",
+   "q": "‘खेल किसानी’ में बच्चे धरती में क्या बोते हैं?",
+   "options": [
+    "बीज",
+    "पत्थर",
+    "पानी",
+    "खिलौने"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बीज।",
+   "topic": "खेल किसानी"
+  },
+  {
+   "id": "1-ahsr1-10.q3",
+   "q": "पकड़म-पकड़ी बच्चे कहाँ चढ़कर खेलते हैं?",
+   "options": [
+    "पेड़ पर",
+    "छत पर",
+    "पहाड़ पर",
+    "बस में"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पेड़ पर।",
+   "topic": "खेलों के नाम"
+  },
+  {
+   "id": "1-ahsr1-10.q4",
+   "q": "इनमें से कौन-सा खेल कविता में है?",
+   "options": [
+    "छुप्पम-छुप्पी",
+    "क्रिकेट",
+    "शतरंज",
+    "फ़ुटबॉल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "छुप्पम-छुप्पी।",
+   "topic": "खेलों के नाम"
+  },
+  {
+   "id": "1-ahsr1-10.q5",
+   "q": "कविता में किस-किस से खेलने की बात है?",
+   "options": [
+    "माटी और पानी",
+    "मोबाइल और टीवी",
+    "कार और बस",
+    "कागज़ और कलम"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "माटी-पानी।",
+   "topic": "मिट्टी-पानी"
+  }
+ ],
+ "1-ahsr1-11": [
+  {
+   "id": "1-ahsr1-11.q1",
+   "q": "भुट्टे कौन लाया?",
+   "options": [
+    "नीना के नाना",
+    "नीना की माँ",
+    "नीना का भाई",
+    "दुकानदार"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "नाना।",
+   "topic": "नाना"
+  },
+  {
+   "id": "1-ahsr1-11.q2",
+   "q": "नाना ने भुट्टे कैसे बनाए?",
+   "options": [
+    "भूने",
+    "उबाले",
+    "तले",
+    "काटे"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "भूने।",
+   "topic": "भूने भुट्टे"
+  },
+  {
+   "id": "1-ahsr1-11.q3",
+   "q": "नानी ने भुट्टे कैसे बनाए?",
+   "options": [
+    "उबाले",
+    "भूने",
+    "सुखाए",
+    "पीसे"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "उबाले।",
+   "topic": "उबले भुट्टे"
+  },
+  {
+   "id": "1-ahsr1-11.q4",
+   "q": "नीना ने कितने भुट्टे खाए?",
+   "options": [
+    "जी भरकर",
+    "एक भी नहीं",
+    "आधा",
+    "दस"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "जी भरकर।",
+   "topic": "भूने भुट्टे"
+  },
+  {
+   "id": "1-ahsr1-11.q5",
+   "q": "नाना भुट्टे कहाँ से लाए?",
+   "options": [
+    "बाज़ार से",
+    "खेत से",
+    "स्कूल से",
+    "मेले से"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बाज़ार से।",
+   "topic": "कहानी बनाओ"
+  }
+ ],
+ "1-ahsr1-12": [
+  {
+   "id": "1-ahsr1-12.q1",
+   "q": "जमाल ने माँ से क्या माँगा?",
+   "options": [
+    "आटा",
+    "चीनी",
+    "दूध",
+    "पानी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "आटा— छोटी लोई।",
+   "topic": "लोई"
+  },
+  {
+   "id": "1-ahsr1-12.q2",
+   "q": "जमाल के दोस्त का नाम क्या है?",
+   "options": [
+    "जय",
+    "राजू",
+    "अमन",
+    "दिवाकर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "जय।",
+   "topic": "मिलकर काम"
+  },
+  {
+   "id": "1-ahsr1-12.q3",
+   "q": "रोटी गोल करने के लिए जय ने क्या दिया?",
+   "options": [
+    "कटोरी",
+    "चम्मच",
+    "थाली",
+    "गिलास"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कटोरी।",
+   "topic": "कटोरी का उपाय"
+  },
+  {
+   "id": "1-ahsr1-12.q4",
+   "q": "रोटी किसने सेंकी?",
+   "options": [
+    "माँ ने",
+    "जय ने",
+    "दादी ने",
+    "पिता ने"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "माँ ने।",
+   "topic": "मिलकर काम"
+  },
+  {
+   "id": "1-ahsr1-12.q5",
+   "q": "रोटी बेलने से पहले उस पर क्या लगाया?",
+   "options": [
+    "सूखा आटा",
+    "घी",
+    "पानी",
+    "नमक"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सूखा आटा।",
+   "topic": "रोटी बेलना"
+  }
+ ],
+ "1-ahsr1-13": [
+  {
+   "id": "1-ahsr1-13.q1",
+   "q": "मेला कहाँ लगा था?",
+   "options": [
+    "घर के पास",
+    "स्कूल में",
+    "शहर से दूर",
+    "नदी में"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "घर के पास।",
+   "topic": "मेला"
+  },
+  {
+   "id": "1-ahsr1-13.q2",
+   "q": "मेले में किसका ठेला आया?",
+   "options": [
+    "चाट का",
+    "फल का",
+    "कपड़ों का",
+    "किताबों का"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चाट का ठेला।",
+   "topic": "चाट"
+  },
+  {
+   "id": "1-ahsr1-13.q3",
+   "q": "बच्चे कितने खिलौने लाए?",
+   "options": [
+    "चार",
+    "दो",
+    "दस",
+    "एक"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चार खिलौने।",
+   "topic": "खिलौने"
+  },
+  {
+   "id": "1-ahsr1-13.q4",
+   "q": "झूलेवाले के आने पर बच्चों ने क्या किया?",
+   "options": [
+    "झूले झूले",
+    "चाट खाई",
+    "घर गए",
+    "सो गए"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "झूले झूले।",
+   "topic": "झूले"
+  },
+  {
+   "id": "1-ahsr1-13.q5",
+   "q": "छोटू ने क्या पकड़ा था?",
+   "options": [
+    "हाथ",
+    "गुब्बारा",
+    "झूला",
+    "थैला"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "हाथ।",
+   "topic": "मेला"
+  }
+ ],
+ "1-ahsr1-14": [
+  {
+   "id": "1-ahsr1-14.q1",
+   "q": "मुर्गी का नाम क्या था?",
+   "options": [
+    "मेघा",
+    "बरखा",
+    "रानी",
+    "मीना"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मेघा।",
+   "topic": "दो सहेलियाँ"
+  },
+  {
+   "id": "1-ahsr1-14.q2",
+   "q": "बत्तख का नाम क्या था?",
+   "options": [
+    "बरखा",
+    "मेघा",
+    "नीना",
+    "दीपा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बरखा।",
+   "topic": "दो सहेलियाँ"
+  },
+  {
+   "id": "1-ahsr1-14.q3",
+   "q": "दोनों के कितने-कितने बच्चे थे?",
+   "options": [
+    "तीन-तीन",
+    "दो-दो",
+    "चार-चार",
+    "एक-एक"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "तीन-तीन।",
+   "topic": "मेले की यात्रा"
+  },
+  {
+   "id": "1-ahsr1-14.q4",
+   "q": "रास्ते में क्या आ गया?",
+   "options": [
+    "नदी",
+    "पहाड़",
+    "जंगल",
+    "शेर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "नदी।",
+   "topic": "नदी"
+  },
+  {
+   "id": "1-ahsr1-14.q5",
+   "q": "नदी पार करने की जुगत किसने बताई?",
+   "options": [
+    "बरखा ने",
+    "मेघा ने",
+    "बच्चों ने",
+    "मछली ने"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बत्तख बरखा ने।",
+   "topic": "जुगत"
+  }
+ ],
+ "1-ahsr1-15": [
+  {
+   "id": "1-ahsr1-15.q1",
+   "q": "होली पर पिचकारी से क्या उड़ाते हैं?",
+   "options": [
+    "रंग",
+    "पानी के गुब्बारे",
+    "पतंग",
+    "कागज़"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "रंग।",
+   "topic": "गुलाल-पिचकारी"
+  },
+  {
+   "id": "1-ahsr1-15.q2",
+   "q": "कविता में कौन-सा पकवान है?",
+   "options": [
+    "पुए",
+    "इडली",
+    "पिज़्ज़ा",
+    "डोसा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पुए।",
+   "topic": "पकवान"
+  },
+  {
+   "id": "1-ahsr1-15.q3",
+   "q": "होली गाते समय क्या बजाते हैं?",
+   "options": [
+    "ढोल",
+    "सीटी",
+    "घंटी",
+    "पियानो"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "ढोल।",
+   "topic": "होली"
+  },
+  {
+   "id": "1-ahsr1-15.q4",
+   "q": "कविता में कौन-से रंग का गुलाल है?",
+   "options": [
+    "लाल",
+    "काला",
+    "भूरा",
+    "सफ़ेद"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "लाल गुलाल।",
+   "topic": "गुलाल-पिचकारी"
+  },
+  {
+   "id": "1-ahsr1-15.q5",
+   "q": "होली का संदेश क्या है?",
+   "options": [
+    "सबको गले लगाना",
+    "अकेले रहना",
+    "झगड़ना",
+    "घर में रहना"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सबको गले लगाएँ।",
+   "topic": "संदेश"
+  }
+ ],
+ "1-ahsr1-16": [
+  {
+   "id": "1-ahsr1-16.q1",
+   "q": "कविता किसकी है?",
+   "options": [
+    "राजा चौरसिया",
+    "मधुर अथैया",
+    "श्रीप्रसाद",
+    "शिवचरण सरोहा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "राजा चौरसिया।",
+   "topic": "कवि"
+  },
+  {
+   "id": "1-ahsr1-16.q2",
+   "q": "कविता जन्मदिन पर क्या करने को कहती है?",
+   "options": [
+    "पेड़ लगाना",
+    "केक काटना",
+    "गुब्बारे फोड़ना",
+    "सोना"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पेड़ लगाना।",
+   "topic": "जन्मदिन पर पेड़"
+  },
+  {
+   "id": "1-ahsr1-16.q3",
+   "q": "हरियाली से क्या आती है?",
+   "options": [
+    "खुशहाली",
+    "बीमारी",
+    "गर्मी",
+    "धूल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "खुशहाली।",
+   "topic": "हरियाली"
+  },
+  {
+   "id": "1-ahsr1-16.q4",
+   "q": "पेड़ों और प्रकृति का नाता किसके जैसा है?",
+   "options": [
+    "बच्चों की माता",
+    "दुकानदार",
+    "सिपाही",
+    "राजा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "माँ जैसा।",
+   "topic": "प्रकृति माँ"
+  },
+  {
+   "id": "1-ahsr1-16.q5",
+   "q": "पेड़ लगाने पर हमें क्या मिलता है?",
+   "options": [
+    "फूल और फल",
+    "खिलौने",
+    "पैसे",
+    "किताबें"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "फूल और फल।",
+   "topic": "प्रकृति माँ"
+  }
+ ],
+ "1-ahsr1-17": [
+  {
+   "id": "1-ahsr1-17.q1",
+   "q": "‘हवा’ कविता किसकी है?",
+   "options": [
+    "शिवचरण सरोहा",
+    "राजा चौरसिया",
+    "श्याम सुशील",
+    "जयंती मनोकरन"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शिवचरण सरोहा।",
+   "topic": "हवा"
+  },
+  {
+   "id": "1-ahsr1-17.q2",
+   "q": "हवा कैसी आवाज़ करती है?",
+   "options": [
+    "साँय-साँय",
+    "टप्प-टप्प",
+    "पौं-पौं",
+    "भौं-भौं"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "साँय-साँय।",
+   "topic": "हवा"
+  },
+  {
+   "id": "1-ahsr1-17.q3",
+   "q": "हवा किसे छेड़कर पेड़ पर चढ़ी?",
+   "options": [
+    "मुन्नी को",
+    "नीना को",
+    "रीना को",
+    "रानी को"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मुन्नी को।",
+   "topic": "मुन्नी"
+  },
+  {
+   "id": "1-ahsr1-17.q4",
+   "q": "मुन्नी हवा को किसमें ले जाना चाहती है?",
+   "options": [
+    "फुग्गे में",
+    "डिब्बे में",
+    "थैले में",
+    "बोतल में"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "फुग्गे में।",
+   "topic": "फुग्गा"
+  },
+  {
+   "id": "1-ahsr1-17.q5",
+   "q": "‘दाएँ’ का उल्टा क्या है?",
+   "options": [
+    "बाएँ",
+    "ऊपर",
+    "नीचे",
+    "आगे"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दाएँ-बाएँ।",
+   "topic": "दिशाएँ"
+  }
+ ],
+ "1-ahsr1-18": [
+  {
+   "id": "1-ahsr1-18.q1",
+   "q": "यह पाठ किसने लिखा?",
+   "options": [
+    "जयंती मनोकरन",
+    "श्रीप्रसाद",
+    "मधुर अथैया",
+    "चंदन यादव"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "जयंती मनोकरन।",
+   "topic": "प्रकृति"
+  },
+  {
+   "id": "1-ahsr1-18.q2",
+   "q": "पाठ में कौन-सी चीज़ प्यारी लगती है?",
+   "options": [
+    "हवा",
+    "धुआँ",
+    "शोर",
+    "कचरा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "हवा, सूरज और बारिश।",
+   "topic": "प्रकृति"
+  },
+  {
+   "id": "1-ahsr1-18.q3",
+   "q": "धरती के साथ और क्या प्यारे हैं?",
+   "options": [
+    "समुद्र और आसमान",
+    "सड़क और गाड़ी",
+    "मोबाइल",
+    "पैसा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "समुद्र और आसमान।",
+   "topic": "प्रकृति"
+  },
+  {
+   "id": "1-ahsr1-18.q4",
+   "q": "जानवरों के साथ कौन प्यारी लगती हैं?",
+   "options": [
+    "मछलियाँ",
+    "मक्खियाँ",
+    "मकड़ियाँ",
+    "चींटियाँ"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चिड़ियाँ, जानवर, मछलियाँ।",
+   "topic": "जीव"
+  },
+  {
+   "id": "1-ahsr1-18.q5",
+   "q": "अंत में क्या प्यारी लगती है?",
+   "options": [
+    "सारी दुनिया",
+    "सिर्फ़ खिलौने",
+    "सिर्फ़ किताबें",
+    "कुछ नहीं"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सारी दुनिया।",
+   "topic": "परिवार"
+  }
+ ],
+ "1-ahsr1-19": [
+  {
+   "id": "1-ahsr1-19.q1",
+   "q": "‘चाँद का बच्चा’ कविता किसकी है?",
+   "options": [
+    "अफ़सर मेरठी",
+    "श्रीप्रसाद",
+    "रमेश तैलंग",
+    "राजा चौरसिया"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अफ़सर मेरठी।",
+   "topic": "पतला चाँद"
+  },
+  {
+   "id": "1-ahsr1-19.q2",
+   "q": "आज का चाँद कैसा है?",
+   "options": [
+    "छोटा और पतला",
+    "गोल और बड़ा",
+    "चौकोर",
+    "लाल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दुबला-पतला।",
+   "topic": "पतला चाँद"
+  },
+  {
+   "id": "1-ahsr1-19.q3",
+   "q": "उस दिन वाला चाँद कैसा था?",
+   "options": [
+    "गोल बड़ा-सा",
+    "पतला",
+    "टूटा",
+    "नीला"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "गोल बड़ा-सा।",
+   "topic": "गोल चाँद"
+  },
+  {
+   "id": "1-ahsr1-19.q4",
+   "q": "चाँद किसके साथ खेल रहा था?",
+   "options": [
+    "बादलों के",
+    "तारों के",
+    "सूरज के",
+    "पक्षियों के"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बादलों से।",
+   "topic": "बादलों से खेल"
+  },
+  {
+   "id": "1-ahsr1-19.q5",
+   "q": "चाँद हमें हर रात:",
+   "options": [
+    "अलग आकार का दिखता है",
+    "एक जैसा दिखता है",
+    "नहीं दिखता",
+    "दिन में दिखता है"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "आकार बदलता दिखता है।",
+   "topic": "चाँद का बदलना"
+  }
+ ],
+ "2-bemr1-1": [
+  {
+   "id": "2-bemr1-1.q1",
+   "q": "What colour is the bicycle?",
+   "options": [
+    "red",
+    "blue",
+    "green",
+    "black"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "'I have a red bicycle.'",
+   "topic": "My red bicycle"
+  },
+  {
+   "id": "2-bemr1-1.q2",
+   "q": "What colour is the seat?",
+   "options": [
+    "blue",
+    "red",
+    "yellow",
+    "white"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "'The seat is blue in colour.'",
+   "topic": "My red bicycle"
+  },
+  {
+   "id": "2-bemr1-1.q3",
+   "q": "What sound does the bell make?",
+   "options": [
+    "trin trin",
+    "ding dong",
+    "beep beep",
+    "tick tock"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Trin… trin… trin…",
+   "topic": "The bell"
+  },
+  {
+   "id": "2-bemr1-1.q4",
+   "q": "What does the bicycle need to keep moving?",
+   "options": [
+    "some air",
+    "petrol",
+    "water",
+    "a battery"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "All I need is some air.",
+   "topic": "Air in the tyres"
+  },
+  {
+   "id": "2-bemr1-1.q5",
+   "q": "What does the child wear to ride?",
+   "options": [
+    "a little helmet",
+    "a cap",
+    "a crown",
+    "goggles"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "I put on my little helmet.",
+   "topic": "Safety"
+  }
+ ],
+ "2-bemr1-2": [
+  {
+   "id": "2-bemr1-2.q1",
+   "q": "Who were playing in the story?",
+   "options": [
+    "Jeet and Babli",
+    "Ravi and Unni",
+    "Anju and Farida",
+    "Rama and Rani"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Jeet and Babli.",
+   "topic": "Holiday games"
+  },
+  {
+   "id": "2-bemr1-2.q2",
+   "q": "Where did the ball go?",
+   "options": [
+    "into Mohit's garden",
+    "into the river",
+    "onto the roof",
+    "into a well"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mohit's garden.",
+   "topic": "The lost ball"
+  },
+  {
+   "id": "2-bemr1-2.q3",
+   "q": "Why could they not get the ball back?",
+   "options": [
+    "Mohit's house was locked",
+    "a dog was there",
+    "it rained",
+    "it was night"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "His house was locked.",
+   "topic": "The lost ball"
+  },
+  {
+   "id": "2-bemr1-2.q4",
+   "q": "What did Babli use to make a ball?",
+   "options": [
+    "rags, paper, wool and string",
+    "plastic",
+    "rubber",
+    "leaves only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "She rolled rags, paper and wool.",
+   "topic": "A home-made ball"
+  },
+  {
+   "id": "2-bemr1-2.q5",
+   "q": "Why did Babli shout 'Out! Out!'?",
+   "options": [
+    "she caught a piece of the ball",
+    "Jeet fell",
+    "it was late",
+    "the bat broke"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "She caught a piece of rag.",
+   "topic": "Out!"
+  }
+ ],
+ "2-bemr1-3": [
+  {
+   "id": "2-bemr1-3.q1",
+   "q": "In the poem, a lamb likes to:",
+   "options": [
+    "leap",
+    "swim",
+    "fly",
+    "trot"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "To leap like a lamb.",
+   "topic": "Leap like a lamb"
+  },
+  {
+   "id": "2-bemr1-3.q2",
+   "q": "Which animal climbs?",
+   "options": [
+    "cat",
+    "fish",
+    "frog",
+    "horse"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "To climb like a cat.",
+   "topic": "Leap like a lamb"
+  },
+  {
+   "id": "2-bemr1-3.q3",
+   "q": "A frog likes to:",
+   "options": [
+    "hop",
+    "fly",
+    "trot",
+    "climb"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "To hop like a frog.",
+   "topic": "Hop and swim"
+  },
+  {
+   "id": "2-bemr1-3.q4",
+   "q": "A horse likes to:",
+   "options": [
+    "trot",
+    "swim",
+    "hop",
+    "leap"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "To trot like a horse.",
+   "topic": "Trot and fly"
+  },
+  {
+   "id": "2-bemr1-3.q5",
+   "q": "Who flies in the poem?",
+   "options": [
+    "a bird",
+    "a fish",
+    "a cat",
+    "a lamb"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "To fly like a bird.",
+   "topic": "Trot and fly"
+  }
+ ],
+ "2-bemr1-4": [
+  {
+   "id": "2-bemr1-4.q1",
+   "q": "Who is Ava?",
+   "options": [
+    "Onshangla's mother",
+    "her teacher",
+    "her sister",
+    "the new boy"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ava is her mother.",
+   "topic": "A new friend"
+  },
+  {
+   "id": "2-bemr1-4.q2",
+   "q": "The new boy in class:",
+   "options": [
+    "cannot see",
+    "cannot walk",
+    "cannot speak",
+    "is very tall"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "He wears black glasses and cannot see.",
+   "topic": "A new friend"
+  },
+  {
+   "id": "2-bemr1-4.q3",
+   "q": "How did Onshangla know it was a rose?",
+   "options": [
+    "by touching and smelling",
+    "by seeing",
+    "by tasting",
+    "by hearing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "She touched and sniffed it.",
+   "topic": "Touch and smell"
+  },
+  {
+   "id": "2-bemr1-4.q4",
+   "q": "How did she know the bell?",
+   "options": [
+    "by its sound",
+    "by its colour",
+    "by its smell",
+    "by its taste"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Trin… trin…",
+   "topic": "Hearing"
+  },
+  {
+   "id": "2-bemr1-4.q5",
+   "q": "What was in the glass?",
+   "options": [
+    "orange juice",
+    "water",
+    "milk",
+    "tea"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "She tasted it.",
+   "topic": "Taste"
+  }
+ ],
+ "2-bemr1-5": [
+  {
+   "id": "2-bemr1-5.q1",
+   "q": "Which goes on water?",
+   "options": [
+    "a boat",
+    "a train",
+    "a taxi",
+    "a car"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Take a boat.",
+   "topic": "Rail, water, air"
+  },
+  {
+   "id": "2-bemr1-5.q2",
+   "q": "What can take us to the moon in the poem?",
+   "options": [
+    "a rocket",
+    "a bus",
+    "a bicycle",
+    "a horse"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Take a rocket to the moon.",
+   "topic": "Rocket"
+  },
+  {
+   "id": "2-bemr1-5.q3",
+   "q": "Which flies in the air?",
+   "options": [
+    "a plane",
+    "a taxi",
+    "a boat",
+    "a train"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Take a plane.",
+   "topic": "Rail, water, air"
+  },
+  {
+   "id": "2-bemr1-5.q4",
+   "q": "What does the poem ask us to do?",
+   "options": [
+    "come back soon",
+    "stay away",
+    "never travel",
+    "walk only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Be sure to come back soon.",
+   "topic": "Rocket"
+  },
+  {
+   "id": "2-bemr1-5.q5",
+   "q": "A trip can be:",
+   "options": [
+    "near or far",
+    "only near",
+    "only far",
+    "never"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Maybe near or maybe far.",
+   "topic": "Near and far"
+  }
+ ],
+ "2-bemr1-6": [
+  {
+   "id": "2-bemr1-6.q1",
+   "q": "How does Ravi go to school?",
+   "options": [
+    "on foot",
+    "by bus",
+    "by car",
+    "by boat"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "On foot.",
+   "topic": "Ravi"
+  },
+  {
+   "id": "2-bemr1-6.q2",
+   "q": "What do they pass first?",
+   "options": [
+    "paddy fields",
+    "a market",
+    "a river",
+    "a zoo"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Paddy fields, then the mango grove.",
+   "topic": "The route"
+  },
+  {
+   "id": "2-bemr1-6.q3",
+   "q": "What trees are in the grove?",
+   "options": [
+    "mango",
+    "coconut",
+    "apple",
+    "pine"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The mango grove.",
+   "topic": "The route"
+  },
+  {
+   "id": "2-bemr1-6.q4",
+   "q": "What animals do they watch?",
+   "options": [
+    "garden lizards",
+    "tigers",
+    "camels",
+    "whales"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Garden lizards.",
+   "topic": "Fun on the way"
+  },
+  {
+   "id": "2-bemr1-6.q5",
+   "q": "Do they reach school late?",
+   "options": [
+    "No, they reach on time",
+    "Yes, always",
+    "Only on Monday",
+    "They never reach"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Yet we reach school on time.",
+   "topic": "On time"
+  }
+ ],
+ "2-bemr1-7": [
+  {
+   "id": "2-bemr1-7.q1",
+   "q": "In my street, there are:",
+   "options": [
+    "houses",
+    "rivers",
+    "mountains",
+    "ships"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "In my street there are houses.",
+   "topic": "Town and street"
+  },
+  {
+   "id": "2-bemr1-7.q2",
+   "q": "What is on the bed?",
+   "options": [
+    "a basket",
+    "a cat",
+    "a book",
+    "a lamp"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "On the bed there is a basket.",
+   "topic": "Basket of flowers"
+  },
+  {
+   "id": "2-bemr1-7.q3",
+   "q": "What is in the basket?",
+   "options": [
+    "some flowers",
+    "eggs",
+    "toys",
+    "fruits"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Some flowers.",
+   "topic": "Basket of flowers"
+  },
+  {
+   "id": "2-bemr1-7.q4",
+   "q": "In my house, there are:",
+   "options": [
+    "rooms",
+    "streets",
+    "towns",
+    "fields"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "There are rooms.",
+   "topic": "House and room"
+  },
+  {
+   "id": "2-bemr1-7.q5",
+   "q": "The street is in the:",
+   "options": [
+    "town",
+    "basket",
+    "room",
+    "bed"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Street in the town.",
+   "topic": "Going back"
+  }
+ ],
+ "2-bemr1-8": [
+  {
+   "id": "2-bemr1-8.q1",
+   "q": "What big animal does the child see first?",
+   "options": [
+    "a white bear",
+    "a lion",
+    "a dog",
+    "a cow"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A big white bear.",
+   "topic": "Cloud shapes"
+  },
+  {
+   "id": "2-bemr1-8.q2",
+   "q": "The ship sails on a:",
+   "options": [
+    "white sea",
+    "blue river",
+    "green field",
+    "red road"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "On a white sea.",
+   "topic": "Cloud shapes"
+  },
+  {
+   "id": "2-bemr1-8.q3",
+   "q": "The elephant is waving its:",
+   "options": [
+    "trunk",
+    "tail",
+    "ear",
+    "leg"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Waving its trunk.",
+   "topic": "Cloud shapes"
+  },
+  {
+   "id": "2-bemr1-8.q4",
+   "q": "Where is the child looking?",
+   "options": [
+    "up at the sky",
+    "down at the ground",
+    "into a book",
+    "at the TV"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Looking up at the sky.",
+   "topic": "Lying on my back"
+  },
+  {
+   "id": "2-bemr1-8.q5",
+   "q": "Grey or black clouds often mean:",
+   "options": [
+    "rain may come",
+    "it is midnight",
+    "snow always",
+    "nothing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dark clouds bring rain.",
+   "topic": "Colours of clouds"
+  }
+ ],
+ "2-bemr1-9": [
+  {
+   "id": "2-bemr1-9.q1",
+   "q": "Whom did the fly ask first?",
+   "options": [
+    "an ant",
+    "a cow",
+    "a tree",
+    "the wind"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "An ant.",
+   "topic": "Asking around"
+  },
+  {
+   "id": "2-bemr1-9.q2",
+   "q": "The cow was sleeping in the shade of the:",
+   "options": [
+    "tree",
+    "house",
+    "grass",
+    "leaf"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The cow sleeping in my shade.",
+   "topic": "Asking around"
+  },
+  {
+   "id": "2-bemr1-9.q3",
+   "q": "What does the cow eat?",
+   "options": [
+    "grass",
+    "leaves",
+    "ants",
+    "flies"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ask the grass I eat.",
+   "topic": "Asking around"
+  },
+  {
+   "id": "2-bemr1-9.q4",
+   "q": "What happened when the wind blew?",
+   "options": [
+    "the leaf began to fly",
+    "the tree fell",
+    "the cow woke",
+    "it rained"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The leaf began to fly.",
+   "topic": "The wind"
+  },
+  {
+   "id": "2-bemr1-9.q5",
+   "q": "What is the fly's name?",
+   "options": [
+    "Fly",
+    "Bee",
+    "Ant",
+    "Leaf"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "My name is Fly!",
+   "topic": "Remembering"
+  }
+ ],
+ "2-bemr1-10": [
+  {
+   "id": "2-bemr1-10.q1",
+   "q": "What colour is the crow?",
+   "options": [
+    "black",
+    "white",
+    "green",
+    "blue"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "He was black.",
+   "topic": "Wanting to change"
+  },
+  {
+   "id": "2-bemr1-10.q2",
+   "q": "Whose feathers did he find?",
+   "options": [
+    "a peacock's",
+    "a parrot's",
+    "a hen's",
+    "a duck's"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "One peacock feather.",
+   "topic": "Peacock feathers"
+  },
+  {
+   "id": "2-bemr1-10.q3",
+   "q": "Where did he NOT put feathers?",
+   "options": [
+    "on his feet",
+    "in his tail",
+    "in his wings",
+    "on his head"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tail, wings, head.",
+   "topic": "Peacock feathers"
+  },
+  {
+   "id": "2-bemr1-10.q4",
+   "q": "What did the other crows say?",
+   "options": [
+    "You are beautiful in black",
+    "Go away",
+    "Fly higher",
+    "Be a peacock"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "We love you for what you are.",
+   "topic": "The other crows"
+  },
+  {
+   "id": "2-bemr1-10.q5",
+   "q": "The poem teaches that real beauty is in:",
+   "options": [
+    "good qualities",
+    "colourful feathers",
+    "fair skin",
+    "costly clothes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Good qualities.",
+   "topic": "Real beauty"
+  }
+ ],
+ "2-bemr1-11": [
+  {
+   "id": "2-bemr1-11.q1",
+   "q": "What did Anju buy?",
+   "options": [
+    "a bag",
+    "a bottle",
+    "a toy",
+    "a book"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Anju bought a bag.",
+   "topic": "Shopping"
+  },
+  {
+   "id": "2-bemr1-11.q2",
+   "q": "Where did the girls sit to rest?",
+   "options": [
+    "on a bench under a tree",
+    "on a bus",
+    "on the grass",
+    "at home"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A bench under a tree.",
+   "topic": "Shopping"
+  },
+  {
+   "id": "2-bemr1-11.q3",
+   "q": "What did the monkey eat?",
+   "options": [
+    "a banana",
+    "groundnuts",
+    "an apple",
+    "bread"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The monkey had a banana.",
+   "topic": "The smart monkey"
+  },
+  {
+   "id": "2-bemr1-11.q4",
+   "q": "Where did the monkey throw the peel?",
+   "options": [
+    "into the dustbin",
+    "on the road",
+    "at the girls",
+    "into the tree"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Into the dustbin.",
+   "topic": "The smart monkey"
+  },
+  {
+   "id": "2-bemr1-11.q5",
+   "q": "How did the girls feel?",
+   "options": [
+    "ashamed",
+    "angry",
+    "sleepy",
+    "scared"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They felt ashamed.",
+   "topic": "Lesson"
+  }
+ ],
+ "2-bemr1-12": [
+  {
+   "id": "2-bemr1-12.q1",
+   "q": "Little drops of water make the:",
+   "options": [
+    "mighty ocean",
+    "sky",
+    "sun",
+    "moon"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The mighty ocean.",
+   "topic": "Little things add up"
+  },
+  {
+   "id": "2-bemr1-12.q2",
+   "q": "Little grains of sand make the:",
+   "options": [
+    "pleasant land",
+    "river",
+    "rain",
+    "clouds"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The pleasant land.",
+   "topic": "Little things add up"
+  },
+  {
+   "id": "2-bemr1-12.q3",
+   "q": "Little acts of kindness spread:",
+   "options": [
+    "smiles and happiness",
+    "anger",
+    "noise",
+    "dirt"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Smiles and happiness.",
+   "topic": "Kindness"
+  },
+  {
+   "id": "2-bemr1-12.q4",
+   "q": "Which is a use of water?",
+   "options": [
+    "drinking",
+    "reading",
+    "singing",
+    "flying"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "We drink water.",
+   "topic": "Uses of water"
+  },
+  {
+   "id": "2-bemr1-12.q5",
+   "q": "'Mighty' means:",
+   "options": [
+    "very big and strong",
+    "tiny",
+    "weak",
+    "slow"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The mighty ocean.",
+   "topic": "Little things add up"
+  }
+ ],
+ "2-bemr1-13": [
+  {
+   "id": "2-bemr1-13.q1",
+   "q": "Meenakshi's favourite festival is:",
+   "options": [
+    "Pongal",
+    "Diwali",
+    "Holi",
+    "Onam"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pongal.",
+   "topic": "Festivals and dances"
+  },
+  {
+   "id": "2-bemr1-13.q2",
+   "q": "Ramu comes from:",
+   "options": [
+    "Gujarat",
+    "Punjab",
+    "Bengal",
+    "Manipur"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Gujarat; he dances Garba.",
+   "topic": "Many languages"
+  },
+  {
+   "id": "2-bemr1-13.q3",
+   "q": "Gulabo travels by:",
+   "options": [
+    "camel",
+    "boat",
+    "train",
+    "plane"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "I travel by camel.",
+   "topic": "Places"
+  },
+  {
+   "id": "2-bemr1-13.q4",
+   "q": "Badal studies at:",
+   "options": [
+    "Santiniketan",
+    "Ajanta",
+    "Delhi",
+    "Agra"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Santiniketan.",
+   "topic": "Places"
+  },
+  {
+   "id": "2-bemr1-13.q5",
+   "q": "Nonglik speaks:",
+   "options": [
+    "Manipuri",
+    "Tamil",
+    "Marathi",
+    "Punjabi"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "From Manipur.",
+   "topic": "Many languages"
+  }
+ ],
+ "2-bhsr1-1": [
+  {
+   "id": "2-bhsr1-1.q1",
+   "q": "नीमा स्कूल से कितने बजे लौटती है?",
+   "options": [
+    "दो बजे",
+    "पाँच बजे",
+    "दस बजे",
+    "आठ बजे"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दोपहर दो बजे।",
+   "topic": "नीमा"
+  },
+  {
+   "id": "2-bhsr1-1.q2",
+   "q": "उस समय घर पर कौन होता है?",
+   "options": [
+    "दादी",
+    "माँ",
+    "पापा",
+    "चाचा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सिर्फ़ दादी।",
+   "topic": "नीमा"
+  },
+  {
+   "id": "2-bhsr1-1.q3",
+   "q": "दादी के कहाँ दर्द रहता है?",
+   "options": [
+    "घुटनों में",
+    "सिर में",
+    "दाँत में",
+    "पेट में"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "घुटनों में दर्द।",
+   "topic": "दादी"
+  },
+  {
+   "id": "2-bhsr1-1.q4",
+   "q": "दादी ने नीमा से रुकने को क्यों कहा?",
+   "options": [
+    "उनका समय नहीं कटता",
+    "उन्हें भूख लगी",
+    "बारिश थी",
+    "रात हो गई"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मेरा समय नहीं कटता।",
+   "topic": "अकेलापन"
+  },
+  {
+   "id": "2-bhsr1-1.q5",
+   "q": "नीमा दादी के लिए क्या लेकर आई?",
+   "options": [
+    "चप्पलें",
+    "दवाई",
+    "चाय",
+    "किताब"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दादी की चप्पलें।",
+   "topic": "साथ खेलना"
+  }
+ ],
+ "2-bhsr1-2": [
+  {
+   "id": "2-bhsr1-2.q1",
+   "q": "कविता के कवि कौन हैं?",
+   "options": [
+    "दिविक रमेश",
+    "श्रीप्रसाद",
+    "श्याम सुशील",
+    "नरेश सक्सेना"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दिविक रमेश।",
+   "topic": "कवि"
+  },
+  {
+   "id": "2-bhsr1-2.q2",
+   "q": "घर किसकी गोदी-सा लगता है?",
+   "options": [
+    "माँ की",
+    "दादी की",
+    "पेड़ की",
+    "राजा की"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "माँ की गोदी-सा।",
+   "topic": "माँ की गोदी-सा"
+  },
+  {
+   "id": "2-bhsr1-2.q3",
+   "q": "थककर लौटने पर घर क्या देता है?",
+   "options": [
+    "आराम और ताज़गी",
+    "थकान",
+    "डर",
+    "गुस्सा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "नई ताज़गी देता घर।",
+   "topic": "घर की याद"
+  },
+  {
+   "id": "2-bhsr1-2.q4",
+   "q": "माँ की बहन को क्या कहते हैं?",
+   "options": [
+    "मौसी",
+    "बुआ",
+    "चाची",
+    "मामी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मौसी।",
+   "topic": "रिश्ते"
+  },
+  {
+   "id": "2-bhsr1-2.q5",
+   "q": "पिता की बहन को क्या कहते हैं?",
+   "options": [
+    "बुआ",
+    "मौसी",
+    "मामी",
+    "नानी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बुआ।",
+   "topic": "रिश्ते"
+  }
+ ],
+ "2-bhsr1-3": [
+  {
+   "id": "2-bhsr1-3.q1",
+   "q": "कहानी किसकी है?",
+   "options": [
+    "ऐनी बेसंट",
+    "दिविक रमेश",
+    "श्रीप्रसाद",
+    "जगदीश जोशी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "ऐनी बेसंट।",
+   "topic": "डराने का खेल"
+  },
+  {
+   "id": "2-bhsr1-3.q2",
+   "q": "माला की माँ ने उसे क्या दिया?",
+   "options": [
+    "चाँदी की पायल",
+    "गुड़िया",
+    "किताब",
+    "घड़ी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चाँदी की पायल।",
+   "topic": "उपहार"
+  },
+  {
+   "id": "2-bhsr1-3.q3",
+   "q": "पायल किस रंग के कागज़ में लिपटी थी?",
+   "options": [
+    "नीले",
+    "लाल",
+    "पीले",
+    "हरे"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "नीले कागज़ में।",
+   "topic": "उपहार"
+  },
+  {
+   "id": "2-bhsr1-3.q4",
+   "q": "पायल की आवाज़ कैसी थी?",
+   "options": [
+    "छिक-छिक-छम",
+    "टप-टप",
+    "पौं-पौं",
+    "भौं-भौं"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "छिक-छिक-छम।",
+   "topic": "छिक-छिक-छम"
+  },
+  {
+   "id": "2-bhsr1-3.q5",
+   "q": "अंत में माला ने क्या किया?",
+   "options": [
+    "पायल उतार दी",
+    "पायल तोड़ दी",
+    "सबको डरा दिया",
+    "घर से भाग गई"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पायल उतार दी।",
+   "topic": "माला का उपाय"
+  }
+ ],
+ "2-bhsr1-4": [
+  {
+   "id": "2-bhsr1-4.q1",
+   "q": "कविता किसने लिखी?",
+   "options": [
+    "अनुभव राज",
+    "दिविक रमेश",
+    "ऐनी बेसंट",
+    "इंदु हरिकुमार"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अनुभव राज।",
+   "topic": "कवि"
+  },
+  {
+   "id": "2-bhsr1-4.q2",
+   "q": "माँ दिल से किसके जैसी सच्ची है?",
+   "options": [
+    "मिसरी",
+    "नमक",
+    "पत्थर",
+    "पानी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मिसरी जैसी।",
+   "topic": "माँ का प्यार"
+  },
+  {
+   "id": "2-bhsr1-4.q3",
+   "q": "बच्चे में साहस कहाँ से आता है?",
+   "options": [
+    "माँ से",
+    "टीवी से",
+    "पैसों से",
+    "खिलौनों से"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "तुमसे ही साहस।",
+   "topic": "माँ से शक्ति"
+  },
+  {
+   "id": "2-bhsr1-4.q4",
+   "q": "‘मा’ पर चंद्रबिंदु लगाने से क्या बनता है?",
+   "options": [
+    "माँ",
+    "मा",
+    "मां",
+    "मौ"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "माँ।",
+   "topic": "चंद्रबिंदु"
+  },
+  {
+   "id": "2-bhsr1-4.q5",
+   "q": "इनमें चंद्रबिंदु वाला शब्द कौन-सा है?",
+   "options": [
+    "साँप",
+    "कमल",
+    "घर",
+    "नदी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "साँप।",
+   "topic": "चंद्रबिंदु"
+  }
+ ],
+ "2-bhsr1-5": [
+  {
+   "id": "2-bhsr1-5.q1",
+   "q": "बच्ची किसके साथ रहती है?",
+   "options": [
+    "दादाजी के साथ",
+    "मौसी के साथ",
+    "दोस्त के साथ",
+    "टीचर के साथ"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दादाजी।",
+   "topic": "थाथा-थाथू"
+  },
+  {
+   "id": "2-bhsr1-5.q2",
+   "q": "प्यार आने पर वह उन्हें क्या कहती है?",
+   "options": [
+    "थाथू",
+    "बाबा",
+    "नाना",
+    "चाचू"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "थाथू।",
+   "topic": "थाथा-थाथू"
+  },
+  {
+   "id": "2-bhsr1-5.q3",
+   "q": "गाड़ी में बच्ची क्या बजाती है?",
+   "options": [
+    "हॉर्न",
+    "घंटी",
+    "ढोल",
+    "सीटी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पॉम! पॉम!",
+   "topic": "सिनेमा की सैर"
+  },
+  {
+   "id": "2-bhsr1-5.q4",
+   "q": "थाथा के क्या नहीं हैं?",
+   "options": [
+    "दाँत",
+    "बाल",
+    "चश्मा",
+    "जूते"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दाँत नहीं हैं।",
+   "topic": "बिना दाँत की हँसी"
+  },
+  {
+   "id": "2-bhsr1-5.q5",
+   "q": "दोनों कहाँ घूमने जाते हैं?",
+   "options": [
+    "समुद्र तट पर",
+    "पहाड़ पर",
+    "मेले में",
+    "चिड़ियाघर में"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "समुद्र तट।",
+   "topic": "समुद्र तट"
+  }
+ ],
+ "2-bhsr1-6": [
+  {
+   "id": "2-bhsr1-6.q1",
+   "q": "दूध लाकर चींटा क्या जमाता है?",
+   "options": [
+    "दही",
+    "बर्फ़",
+    "मक्खन",
+    "पनीर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दही जमा।",
+   "topic": "दूध से दही"
+  },
+  {
+   "id": "2-bhsr1-6.q2",
+   "q": "शक्कर किससे बनती है?",
+   "options": [
+    "गन्ने से",
+    "आलू से",
+    "दूध से",
+    "चावल से"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "गन्ना लाकर शक्कर।",
+   "topic": "गन्ने से शक्कर"
+  },
+  {
+   "id": "2-bhsr1-6.q3",
+   "q": "प्यासी चींटी क्या पिएगी?",
+   "options": [
+    "शरबत",
+    "चाय",
+    "दूध",
+    "सूप"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शरबत।",
+   "topic": "गन्ने से शक्कर"
+  },
+  {
+   "id": "2-bhsr1-6.q4",
+   "q": "चींटी कहाँ से लौटकर आएगी?",
+   "options": [
+    "धूप से",
+    "स्कूल से",
+    "नदी से",
+    "बादल से"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "धूप से आएगी।",
+   "topic": "घर बनाना"
+  },
+  {
+   "id": "2-bhsr1-6.q5",
+   "q": "गीत किसके सौजन्य से है?",
+   "options": [
+    "एकलव्य",
+    "बरखा",
+    "फिरकी",
+    "यू.पी. बोर्ड"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "साभार, एकलव्य।",
+   "topic": "बाज़ार"
+  }
+ ],
+ "2-bhsr1-7": [
+  {
+   "id": "2-bhsr1-7.q1",
+   "q": "टिल्लू जी घर पर क्या भूल गए?",
+   "options": [
+    "बस्ता",
+    "टिफ़िन",
+    "जूते",
+    "छाता"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बस्ता घर पर भूल गए।",
+   "topic": "टिल्लू जी"
+  },
+  {
+   "id": "2-bhsr1-7.q2",
+   "q": "गेट पर क्या चिपका था?",
+   "options": [
+    "छुट्टी का नोटिस",
+    "पोस्टर",
+    "टिकट",
+    "चित्र"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "छुट्टी का नोटिस।",
+   "topic": "टिल्लू जी"
+  },
+  {
+   "id": "2-bhsr1-7.q3",
+   "q": "दिवाकर कितने वर्ष का है?",
+   "options": [
+    "पाँच",
+    "सात",
+    "दस",
+    "तीन"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाँच वर्ष।",
+   "topic": "दिवाकर"
+  },
+  {
+   "id": "2-bhsr1-7.q4",
+   "q": "कुल्फ़ी के लिए बरफ़ कौन लाए?",
+   "options": [
+    "चाचाजी",
+    "दादाजी",
+    "मीना",
+    "माँ"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चाचाजी बरफ़ लाए।",
+   "topic": "कुल्फ़ी बनाना"
+  },
+  {
+   "id": "2-bhsr1-7.q5",
+   "q": "कुल्फ़ी कितने बजे तक बनेगी?",
+   "options": [
+    "5 बजे",
+    "1 बजे",
+    "9 बजे",
+    "11 बजे"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "5 बजे तक।",
+   "topic": "समय"
+  }
+ ],
+ "2-bhsr1-8": [
+  {
+   "id": "2-bhsr1-8.q1",
+   "q": "कहानी की लेखिका कौन हैं?",
+   "options": [
+    "इंदु हरिकुमार",
+    "ऐनी बेसंट",
+    "देविका रंगाचारी",
+    "दीपा बलसावर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "इंदु हरिकुमार।",
+   "topic": "तीन मूल रंग"
+  },
+  {
+   "id": "2-bhsr1-8.q2",
+   "q": "लाल और पीला मिलकर क्या बनाते हैं?",
+   "options": [
+    "नारंगी",
+    "हरा",
+    "बैंगनी",
+    "भूरा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "नारंगी।",
+   "topic": "लाल + पीला"
+  },
+  {
+   "id": "2-bhsr1-8.q3",
+   "q": "पीला और नीला मिलकर क्या बनाते हैं?",
+   "options": [
+    "हरा",
+    "नारंगी",
+    "लाल",
+    "गुलाबी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "हरा।",
+   "topic": "पीला + नीला"
+  },
+  {
+   "id": "2-bhsr1-8.q4",
+   "q": "लाल और नीला मिलकर क्या बनाते हैं?",
+   "options": [
+    "बैंगनी",
+    "हरा",
+    "पीला",
+    "सफ़ेद"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बैंगनी।",
+   "topic": "लाल + नीला"
+  },
+  {
+   "id": "2-bhsr1-8.q5",
+   "q": "सूरज को चमकदार किस रंग ने बनाया?",
+   "options": [
+    "पीले ने",
+    "लाल ने",
+    "नीले ने",
+    "हरे ने"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पीले ने।",
+   "topic": "तीन मूल रंग"
+  }
+ ],
+ "2-bhsr1-9": [
+  {
+   "id": "2-bhsr1-9.q1",
+   "q": "कविता किसकी है?",
+   "options": [
+    "देविका रंगाचारी",
+    "इंदु हरिकुमार",
+    "श्रीप्रसाद",
+    "राजेश जोशी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "देविका रंगाचारी।",
+   "topic": "नीला"
+  },
+  {
+   "id": "2-bhsr1-9.q2",
+   "q": "कविता में नीले रंग की चीज़ कौन-सी है?",
+   "options": [
+    "खुला आकाश",
+    "केला",
+    "टमाटर",
+    "घास"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "नीला आकाश।",
+   "topic": "नीला"
+  },
+  {
+   "id": "2-bhsr1-9.q3",
+   "q": "सूरजमुखी किस रंग में आता है?",
+   "options": [
+    "पीला",
+    "लाल",
+    "हरा",
+    "नीला"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पीला।",
+   "topic": "पीला"
+  },
+  {
+   "id": "2-bhsr1-9.q4",
+   "q": "कविता में नाक पर क्या लाल है?",
+   "options": [
+    "फुंसी",
+    "चश्मा",
+    "रंग",
+    "तिल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मेरी नाक पर फुंसी।",
+   "topic": "लाल"
+  },
+  {
+   "id": "2-bhsr1-9.q5",
+   "q": "पालक और बंदगोभी किस रंग के हैं?",
+   "options": [
+    "हरे",
+    "लाल",
+    "पीले",
+    "नीले"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "हरा।",
+   "topic": "हरा"
+  }
+ ],
+ "2-bhsr1-10": [
+  {
+   "id": "2-bhsr1-10.q1",
+   "q": "कविता किसने लिखी?",
+   "options": [
+    "बालस्वरूप राही",
+    "श्रीप्रसाद",
+    "राजेश जोशी",
+    "श्याम सुशील"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बालस्वरूप राही।",
+   "topic": "प्रश्नवाचक शब्द"
+  },
+  {
+   "id": "2-bhsr1-10.q2",
+   "q": "रात में दिशा कौन दिखाता है?",
+   "options": [
+    "चाँद",
+    "सूरज",
+    "पेड़",
+    "फूल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चाँद।",
+   "topic": "प्रकृति के काम"
+  },
+  {
+   "id": "2-bhsr1-10.q3",
+   "q": "जग की प्यास कौन बुझाती हैं?",
+   "options": [
+    "नदियाँ",
+    "पर्वत",
+    "बादल",
+    "फूल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "निर्मल नदियाँ।",
+   "topic": "प्रकृति के काम"
+  },
+  {
+   "id": "2-bhsr1-10.q4",
+   "q": "झरने कौन बहाता है?",
+   "options": [
+    "पर्वत",
+    "पेड़",
+    "चाँद",
+    "फूल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पर्वत।",
+   "topic": "प्रकृति के काम"
+  },
+  {
+   "id": "2-bhsr1-10.q5",
+   "q": "इंद्रधनुष किससे बनता है?",
+   "options": [
+    "बादल (बारिश) और धूप",
+    "पेड़",
+    "नदी",
+    "पत्थर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अगर न होते बादल...",
+   "topic": "इंद्रधनुष"
+  }
+ ],
+ "2-bhsr1-11": [
+  {
+   "id": "2-bhsr1-11.q1",
+   "q": "जोजो किस रंग का कुत्ता था?",
+   "options": [
+    "सफ़ेद",
+    "काला",
+    "भूरा",
+    "बैंगनी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सफ़ेद कुत्ता।",
+   "topic": "जोजो"
+  },
+  {
+   "id": "2-bhsr1-11.q2",
+   "q": "जोजो पर किस रंग के धब्बे थे?",
+   "options": [
+    "बैंगनी",
+    "लाल",
+    "हरे",
+    "पीले"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बैंगनी धब्बे।",
+   "topic": "बैंगनी धब्बे"
+  },
+  {
+   "id": "2-bhsr1-11.q3",
+   "q": "कौए ने क्या कहा?",
+   "options": [
+    "मैं तो काला हूँ",
+    "मैं पीला हूँ",
+    "मैं हरा हूँ",
+    "मैं लाल हूँ"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मैं काला हूँ।",
+   "topic": "सवाल-जवाब"
+  },
+  {
+   "id": "2-bhsr1-11.q4",
+   "q": "गुब्बारा किस रंग का था?",
+   "options": [
+    "लाल",
+    "हरा",
+    "नीला",
+    "सफ़ेद"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मैं लाल हूँ।",
+   "topic": "सवाल-जवाब"
+  },
+  {
+   "id": "2-bhsr1-11.q5",
+   "q": "धब्बे किसने दिए?",
+   "options": [
+    "जामुन के पेड़ ने",
+    "बादल ने",
+    "सूरज ने",
+    "घास ने"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "जामुन का पेड़।",
+   "topic": "जामुन"
+  }
+ ],
+ "2-bhsr1-12": [
+  {
+   "id": "2-bhsr1-12.q1",
+   "q": "तोसिया ने सपने में क्या देखा?",
+   "options": [
+    "सारे रंग उड़ गए",
+    "बारिश हुई",
+    "मेला लगा",
+    "चाँद गिरा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सब सफ़ेद हो गया।",
+   "topic": "सपना"
+  },
+  {
+   "id": "2-bhsr1-12.q2",
+   "q": "रसोई में पीला मसाला कौन-सा था?",
+   "options": [
+    "हल्दी",
+    "जीरा",
+    "मेथी",
+    "धनिया"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "हल्दी।",
+   "topic": "रसोई के रंग"
+  },
+  {
+   "id": "2-bhsr1-12.q3",
+   "q": "बगीचे में कौन-सा फूल था?",
+   "options": [
+    "गेंदा",
+    "कमल",
+    "ट्यूलिप",
+    "कुमुद"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "गेंदा, गुलाब...",
+   "topic": "बगीचे के रंग"
+  },
+  {
+   "id": "2-bhsr1-12.q4",
+   "q": "तोसिया बाज़ार किसके साथ गई?",
+   "options": [
+    "मम्मी के",
+    "पापा के",
+    "दादी के",
+    "दोस्त के"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मम्मी के साथ।",
+   "topic": "बाज़ार के रंग"
+  },
+  {
+   "id": "2-bhsr1-12.q5",
+   "q": "बाज़ार में किस चीज़ की दुकान थी?",
+   "options": [
+    "पतंग की",
+    "खिलौनों की",
+    "जूतों की",
+    "घड़ी की"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पतंग की दुकान।",
+   "topic": "बाज़ार के रंग"
+  }
+ ],
+ "2-bhsr1-13": [
+  {
+   "id": "2-bhsr1-13.q1",
+   "q": "तालाब का नाम क्या है?",
+   "options": [
+    "छोटा तालाब",
+    "बड़ा तालाब",
+    "नीला तालाब",
+    "कमल ताल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "छोटा तालाब।",
+   "topic": "तालाब"
+  },
+  {
+   "id": "2-bhsr1-13.q2",
+   "q": "तालाब में कितने कछुए थे?",
+   "options": [
+    "दो",
+    "चार",
+    "एक",
+    "दस"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दो कछुए।",
+   "topic": "पानी के जीव"
+  },
+  {
+   "id": "2-bhsr1-13.q3",
+   "q": "सर्दियों में कौन-से पक्षी आए?",
+   "options": [
+    "सारस",
+    "मोर",
+    "चील",
+    "शुतुरमुर्ग"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सारस।",
+   "topic": "सारस"
+  },
+  {
+   "id": "2-bhsr1-13.q4",
+   "q": "पेड़ पर किसके जाले हैं?",
+   "options": [
+    "मकड़ियों के",
+    "चींटियों के",
+    "मधुमक्खियों के",
+    "तितलियों के"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मकड़ियों के जाले।",
+   "topic": "पेड़ के पक्षी"
+  },
+  {
+   "id": "2-bhsr1-13.q5",
+   "q": "चित्र में एक बच्चे ने क्या पहना है?",
+   "options": [
+    "श्रवण-यंत्र",
+    "मुकुट",
+    "हेलमेट",
+    "टोपी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "श्रवण-यंत्र।",
+   "topic": "तालाब"
+  }
+ ],
+ "2-bhsr1-14": [
+  {
+   "id": "2-bhsr1-14.q1",
+   "q": "कविता किसकी है?",
+   "options": [
+    "दीपा बलसावर",
+    "देविका रंगाचारी",
+    "इंदु हरिकुमार",
+    "स्नेहलता शुक्ला"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दीपा बलसावर।",
+   "topic": "बीज बोना"
+  },
+  {
+   "id": "2-bhsr1-14.q2",
+   "q": "बच्चे ने बीज कहाँ डाला?",
+   "options": [
+    "गमले में",
+    "नदी में",
+    "जेब में",
+    "डिब्बे में"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "गमले में।",
+   "topic": "बीज बोना"
+  },
+  {
+   "id": "2-bhsr1-14.q3",
+   "q": "बीज को उगने के लिए क्या चाहिए?",
+   "options": [
+    "मिट्टी, पानी और धूप",
+    "सिर्फ़ अँधेरा",
+    "बर्फ़",
+    "धुआँ"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पानी और धूप।",
+   "topic": "ज़रूरतें"
+  },
+  {
+   "id": "2-bhsr1-14.q4",
+   "q": "बच्चा अंत में क्या कहता है?",
+   "options": [
+    "कोई फ़र्क नहीं पड़ता",
+    "पेड़ ही होगा",
+    "फल ही होंगे",
+    "बीज फेंक दो"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कोई फ़र्क नहीं पड़ता!",
+   "topic": "अंदाज़ा"
+  },
+  {
+   "id": "2-bhsr1-14.q5",
+   "q": "गतिविधि में कौन-से बीज बोने हैं?",
+   "options": [
+    "काले चने",
+    "आम",
+    "नारियल",
+    "सेब"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "काले चने।",
+   "topic": "काले चने"
+  }
+ ],
+ "2-bhsr1-15": [
+  {
+   "id": "2-bhsr1-15.q1",
+   "q": "कविता किसने लिखी?",
+   "options": [
+    "सत्यनारायण लाल",
+    "श्रीप्रसाद",
+    "दीपा बलसावर",
+    "राजेश जोशी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सत्यनारायण लाल।",
+   "topic": "जल्दी उठना"
+  },
+  {
+   "id": "2-bhsr1-15.q2",
+   "q": "किसान कब उठता है?",
+   "options": [
+    "चिड़ियों के जगने से पहले",
+    "दोपहर में",
+    "रात को",
+    "शाम को"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चिड़ियों से पहले।",
+   "topic": "जल्दी उठना"
+  },
+  {
+   "id": "2-bhsr1-15.q3",
+   "q": "किसान किन्हें खिला-पिलाकर खेत ले जाता है?",
+   "options": [
+    "बैलों को",
+    "बकरियों को",
+    "मुर्गियों को",
+    "बिल्लियों को"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बैलों को।",
+   "topic": "जल्दी उठना"
+  },
+  {
+   "id": "2-bhsr1-15.q4",
+   "q": "लू में धरती किसके समान जलती है?",
+   "options": [
+    "तवे",
+    "बर्फ़",
+    "पानी",
+    "बादल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "तवे समान।",
+   "topic": "गर्मी"
+  },
+  {
+   "id": "2-bhsr1-15.q5",
+   "q": "सर्दी में किसान रखवाली के लिए क्या करता है?",
+   "options": [
+    "आग जलाता है",
+    "सो जाता है",
+    "घर चला जाता है",
+    "गाना गाता है"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "आग जला...",
+   "topic": "बारिश और सर्दी"
+  }
+ ],
+ "2-bhsr1-16": [
+  {
+   "id": "2-bhsr1-16.q1",
+   "q": "कहानी किसकी है?",
+   "options": [
+    "स्नेहलता शुक्ला",
+    "दीपा बलसावर",
+    "जगदीश जोशी",
+    "ऐनी बेसंट"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "स्नेहलता शुक्ला।",
+   "topic": "बोना"
+  },
+  {
+   "id": "2-bhsr1-16.q2",
+   "q": "मूली किसने बोई?",
+   "options": [
+    "नानाजी ने",
+    "नानी ने",
+    "नातिन ने",
+    "माली ने"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "नानाजी।",
+   "topic": "बोना"
+  },
+  {
+   "id": "2-bhsr1-16.q3",
+   "q": "नानाजी के बाद किसने मदद की?",
+   "options": [
+    "नानी ने",
+    "कुत्ते ने",
+    "बिल्ली ने",
+    "पड़ोसी ने"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "नानी।",
+   "topic": "एक के पीछे एक"
+  },
+  {
+   "id": "2-bhsr1-16.q4",
+   "q": "नातिन ने किसे बुलाया?",
+   "options": [
+    "अपने कुत्ते को",
+    "दोस्त को",
+    "मामा को",
+    "गाय को"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कुत्ते को।",
+   "topic": "एक के पीछे एक"
+  },
+  {
+   "id": "2-bhsr1-16.q5",
+   "q": "कहानी हमें क्या सिखाती है?",
+   "options": [
+    "मिलकर काम करने से सफलता मिलती है",
+    "अकेले काम करो",
+    "मूली मत खाओ",
+    "काम छोड़ दो"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मिलकर निकाली।",
+   "topic": "मिलकर काम"
+  }
+ ],
+ "2-bhsr1-17": [
+  {
+   "id": "2-bhsr1-17.q1",
+   "q": "सोमारू और कमली कहाँ घूमने गए?",
+   "options": [
+    "जंगल",
+    "मेला",
+    "शहर",
+    "स्कूल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "जंगल घूमने।",
+   "topic": "कड़ी"
+  },
+  {
+   "id": "2-bhsr1-17.q2",
+   "q": "गाय ने दूध के बदले क्या माँगा?",
+   "options": [
+    "हरी घास",
+    "पानी",
+    "रोटी",
+    "गुड़"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "हरी घास।",
+   "topic": "कड़ी"
+  },
+  {
+   "id": "2-bhsr1-17.q3",
+   "q": "बादल कब बरसेंगे?",
+   "options": [
+    "जब मेंढक टर्र-टर्र बोलें",
+    "जब सूरज डूबे",
+    "जब गाय बोले",
+    "जब हवा रुके"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मेंढक बोलें तब।",
+   "topic": "सूखा"
+  },
+  {
+   "id": "2-bhsr1-17.q4",
+   "q": "मेंढक बाहर क्यों नहीं आते थे?",
+   "options": [
+    "बच्चे पत्थर मारते थे",
+    "ठंड थी",
+    "भूख थी",
+    "नींद आती थी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बच्चे पत्थर मारते।",
+   "topic": "माफ़ी"
+  },
+  {
+   "id": "2-bhsr1-17.q5",
+   "q": "अंत में क्या हुआ?",
+   "options": [
+    "बादल बरसे और नदी बहने लगी",
+    "सूखा और बढ़ा",
+    "गाय भाग गई",
+    "मेंढक चले गए"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बादल झूमकर बरसे।",
+   "topic": "जीवों का सम्मान"
+  }
+ ],
+ "2-bhsr1-18": [
+  {
+   "id": "2-bhsr1-18.q1",
+   "q": "कहानी के लेखक कौन हैं?",
+   "options": [
+    "जगदीश जोशी",
+    "स्नेहलता शुक्ला",
+    "ऐनी बेसंट",
+    "इंदु हरिकुमार"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "जगदीश जोशी।",
+   "topic": "दया"
+  },
+  {
+   "id": "2-bhsr1-18.q2",
+   "q": "शेर के पंजे के नीचे क्या आ गया?",
+   "options": [
+    "चूहे की पूँछ",
+    "पत्ता",
+    "पत्थर",
+    "जाल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चूहे की पूँछ।",
+   "topic": "दया"
+  },
+  {
+   "id": "2-bhsr1-18.q3",
+   "q": "शेर कहाँ फँस गया?",
+   "options": [
+    "शिकारी के जाल में",
+    "गड्ढे में",
+    "पिंजरे में",
+    "नदी में"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "जाल में।",
+   "topic": "मुसीबत"
+  },
+  {
+   "id": "2-bhsr1-18.q4",
+   "q": "शेर की मदद किसने की?",
+   "options": [
+    "चूहे ने",
+    "हाथी ने",
+    "भालू ने",
+    "लोमड़ी ने"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चूहा।",
+   "topic": "छोटा दोस्त"
+  },
+  {
+   "id": "2-bhsr1-18.q5",
+   "q": "चूहे ने जाल कैसे काटा?",
+   "options": [
+    "पैने दाँतों से",
+    "चाकू से",
+    "पंजों से",
+    "सींग से"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पैने दाँतों से।",
+   "topic": "छोटा दोस्त"
+  }
+ ],
+ "2-bhsr1-19": [
+  {
+   "id": "2-bhsr1-19.q1",
+   "q": "कहानी में कौन खेल रहे थे?",
+   "options": [
+    "जीत और बबली",
+    "मोहित और मारिया",
+    "रमा और रानी",
+    "सोमारू और कमली"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "जीत और बबली।",
+   "topic": "खेल"
+  },
+  {
+   "id": "2-bhsr1-19.q2",
+   "q": "गेंद कहाँ चली गई?",
+   "options": [
+    "मोहित के आँगन में",
+    "नदी में",
+    "छत पर",
+    "कुएँ में"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मोहित के आँगन।",
+   "topic": "गेंद खोई"
+  },
+  {
+   "id": "2-bhsr1-19.q3",
+   "q": "गेंद क्यों नहीं मिली?",
+   "options": [
+    "मोहित के घर ताला था",
+    "कुत्ता ले गया",
+    "बारिश थी",
+    "रात थी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "ताला लगा था।",
+   "topic": "गेंद खोई"
+  },
+  {
+   "id": "2-bhsr1-19.q4",
+   "q": "गेंद को किससे कसा गया?",
+   "options": [
+    "सुतली से",
+    "रबर से",
+    "टेप से",
+    "तार से"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सुतली से।",
+   "topic": "घर की बनी गेंद"
+  },
+  {
+   "id": "2-bhsr1-19.q5",
+   "q": "बबली ने आउट क्यों कहा?",
+   "options": [
+    "उसने उड़ता कपड़ा पकड़ लिया",
+    "जीत गिर गया",
+    "बल्ला टूटा",
+    "शाम हो गई"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कपड़ा लपका।",
+   "topic": "आउट"
+  }
+ ],
+ "2-bhsr1-20": [
+  {
+   "id": "2-bhsr1-20.q1",
+   "q": "जीत ने कितने तक गिनती गिनी?",
+   "options": [
+    "सौ",
+    "दस",
+    "पचास",
+    "बीस"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सौ तक।",
+   "topic": "बारी"
+  },
+  {
+   "id": "2-bhsr1-20.q2",
+   "q": "मोहित कहाँ मिला?",
+   "options": [
+    "दरवाज़े के पीछे",
+    "पलंग के नीचे",
+    "अलमारी के पीछे",
+    "पेड़ पर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दरवाज़े के पीछे।",
+   "topic": "छिपने की जगहें"
+  },
+  {
+   "id": "2-bhsr1-20.q3",
+   "q": "मारिया कहाँ मिली?",
+   "options": [
+    "पलंग के नीचे",
+    "दादी के पीछे",
+    "दरवाज़े के पीछे",
+    "आँगन में"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पलंग के नीचे।",
+   "topic": "छिपने की जगहें"
+  },
+  {
+   "id": "2-bhsr1-20.q4",
+   "q": "सिमरन किसके पीछे छिपी थी?",
+   "options": [
+    "दादी के",
+    "पेड़ के",
+    "चादर के",
+    "बबली के"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दादी के पीछे।",
+   "topic": "छिपने की जगहें"
+  },
+  {
+   "id": "2-bhsr1-20.q5",
+   "q": "जीत को धप्पा किसने दिया?",
+   "options": [
+    "नाज़िया ने",
+    "बबली ने",
+    "मोहित ने",
+    "मारिया ने"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "नाज़िया ने ऊपर से कूदकर।",
+   "topic": "धप्पा"
+  }
+ ],
+ "2-bhsr1-21": [
+  {
+   "id": "2-bhsr1-21.q1",
+   "q": "कविता किसकी है?",
+   "options": [
+    "श्याम सुशील",
+    "श्रीप्रसाद",
+    "राजेश जोशी",
+    "नरेश सक्सेना"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "श्याम सुशील।",
+   "topic": "उल्टा-पुल्टा"
+  },
+  {
+   "id": "2-bhsr1-21.q2",
+   "q": "साइकिल कौन चला रहा था?",
+   "options": [
+    "हाथी",
+    "चींटी",
+    "शेर",
+    "चूहा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "हाथी।",
+   "topic": "उल्टा-पुल्टा"
+  },
+  {
+   "id": "2-bhsr1-21.q3",
+   "q": "पीछे कौन बैठा था?",
+   "options": [
+    "चींटी",
+    "बंदर",
+    "मेंढक",
+    "चिड़िया"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चींटी।",
+   "topic": "उल्टा-पुल्टा"
+  },
+  {
+   "id": "2-bhsr1-21.q4",
+   "q": "हाथी कब हाँफने लगा?",
+   "options": [
+    "चढ़ाई आने पर",
+    "उतराई पर",
+    "बारिश में",
+    "रात में"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सीधी चढ़ाई।",
+   "topic": "चढ़ाई"
+  },
+  {
+   "id": "2-bhsr1-21.q5",
+   "q": "चींटी ने क्या किया?",
+   "options": [
+    "धक्का दिया",
+    "सो गई",
+    "भाग गई",
+    "रोने लगी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "देती हूँ धक्का!",
+   "topic": "चींटी का साहस"
+  }
+ ],
+ "2-bhsr1-22": [
+  {
+   "id": "2-bhsr1-22.q1",
+   "q": "सूरज किस दिशा में उगता है?",
+   "options": [
+    "पूरब",
+    "पश्चिम",
+    "उत्तर",
+    "दक्षिण"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "उगता सूरज— पूरब।",
+   "topic": "पूरब"
+  },
+  {
+   "id": "2-bhsr1-22.q2",
+   "q": "उगते सूरज की ओर मुँह करें तो पीठ पीछे कौन-सी दिशा है?",
+   "options": [
+    "पश्चिम",
+    "पूरब",
+    "उत्तर",
+    "दक्षिण"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पीठ पीछे पश्चिम।",
+   "topic": "पश्चिम"
+  },
+  {
+   "id": "2-bhsr1-22.q3",
+   "q": "उगते सूरज की ओर मुँह करें तो बायीं ओर कौन-सी दिशा है?",
+   "options": [
+    "उत्तर",
+    "दक्षिण",
+    "पश्चिम",
+    "पूरब"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बायीं ओर उत्तर।",
+   "topic": "उत्तर-दक्षिण"
+  },
+  {
+   "id": "2-bhsr1-22.q4",
+   "q": "दायीं ओर कौन-सी दिशा होगी?",
+   "options": [
+    "दक्षिण",
+    "उत्तर",
+    "पूरब",
+    "पश्चिम"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दायीं ओर दक्षिण।",
+   "topic": "उत्तर-दक्षिण"
+  },
+  {
+   "id": "2-bhsr1-22.q5",
+   "q": "कुल कितनी मुख्य दिशाएँ हैं?",
+   "options": [
+    "चार",
+    "दो",
+    "छह",
+    "आठ"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चार दिशाएँ।",
+   "topic": "दिशा का अनुमान"
+  }
+ ],
+ "2-bhsr1-23": [
+  {
+   "id": "2-bhsr1-23.q1",
+   "q": "कहानी की मूल लेखिका कौन हैं?",
+   "options": [
+    "आकिको हायाशी",
+    "मंजुला माथुर",
+    "दीपा बलसावर",
+    "इंदु हरिकुमार"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "आकिको हायाशी।",
+   "topic": "अनुवाद"
+  },
+  {
+   "id": "2-bhsr1-23.q2",
+   "q": "हिंदी अनुवाद किसने किया?",
+   "options": [
+    "मंजुला माथुर",
+    "आकिको हायाशी",
+    "राजेश जोशी",
+    "श्रीप्रसाद"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मंजुला माथुर।",
+   "topic": "अनुवाद"
+  },
+  {
+   "id": "2-bhsr1-23.q3",
+   "q": "चाँद को किसने ढक लिया?",
+   "options": [
+    "बादल ने",
+    "पेड़ ने",
+    "धुएँ ने",
+    "छत ने"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बादल जी।",
+   "topic": "बादल"
+  },
+  {
+   "id": "2-bhsr1-23.q4",
+   "q": "बादल क्या कर रहा था?",
+   "options": [
+    "चंदा से गपशप",
+    "सो रहा था",
+    "बरस रहा था",
+    "नाच रहा था"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दो मिनट गपशप।",
+   "topic": "बादल"
+  },
+  {
+   "id": "2-bhsr1-23.q5",
+   "q": "बादल हटने पर चंदा मामा क्या कर रहे थे?",
+   "options": [
+    "मुस्करा रहे थे",
+    "रो रहे थे",
+    "छिप रहे थे",
+    "सो रहे थे"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मुस्करा रहे हैं।",
+   "topic": "चाँदनी"
+  }
+ ],
+ "2-bhsr1-24": [
+  {
+   "id": "2-bhsr1-24.q1",
+   "q": "कविता किसकी है?",
+   "options": [
+    "राजेश जोशी",
+    "श्रीप्रसाद",
+    "बालस्वरूप राही",
+    "श्याम सुशील"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "राजेश जोशी।",
+   "topic": "ताल में चाँद"
+  },
+  {
+   "id": "2-bhsr1-24.q2",
+   "q": "चंदा मामा कहाँ गिरे?",
+   "options": [
+    "ताल में",
+    "कुएँ में",
+    "खेत में",
+    "छत पर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "गिरे ताल में।",
+   "topic": "ताल में चाँद"
+  },
+  {
+   "id": "2-bhsr1-24.q3",
+   "q": "जाल किसने समेटा?",
+   "options": [
+    "मछुआरे ने",
+    "किसान ने",
+    "बच्चे ने",
+    "बंदर ने"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मछुआरे ने।",
+   "topic": "जाल"
+  },
+  {
+   "id": "2-bhsr1-24.q4",
+   "q": "‘अचंभा’ का अर्थ है:",
+   "options": [
+    "हैरानी",
+    "खुशी",
+    "डर",
+    "नींद"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अचंभा = हैरानी।",
+   "topic": "अचंभा"
+  },
+  {
+   "id": "2-bhsr1-24.q5",
+   "q": "‘चाँद की रोटी’ किसे कहा गया है?",
+   "options": [
+    "पानी में चाँद की परछाईं",
+    "गेहूँ की रोटी",
+    "बादल",
+    "सूरज"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पानी में आई चाँद की रोटी।",
+   "topic": "चाँद की रोटी"
+  }
+ ],
+ "2-bhsr1-25": [
+  {
+   "id": "2-bhsr1-25.q1",
+   "q": "बारिश में घर में कैसी आवाज़ थी?",
+   "options": [
+    "टप-टप",
+    "धप्प-धप्प",
+    "पौं-पौं",
+    "भौं-भौं"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "घर में टप-टप।",
+   "topic": "बारिश"
+  },
+  {
+   "id": "2-bhsr1-25.q2",
+   "q": "पहले छाते में बच्चे के साथ कौन था?",
+   "options": [
+    "सलीम",
+    "मोनू",
+    "हरमीत",
+    "लता"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मैं और सलीम।",
+   "topic": "बढ़ते दोस्त"
+  },
+  {
+   "id": "2-bhsr1-25.q3",
+   "q": "बड़े छाते कौन देता था?",
+   "options": [
+    "दयाल चाचू",
+    "अम्मा",
+    "दादी",
+    "टिल्लू"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दयाल चाचू।",
+   "topic": "दयाल चाचू"
+  },
+  {
+   "id": "2-bhsr1-25.q4",
+   "q": "बहुत बड़ा छाता छोटा क्यों पड़ा?",
+   "options": [
+    "और बच्चे आ गए",
+    "छाता फट गया",
+    "हवा तेज़ थी",
+    "बारिश रुकी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सोनू, हामिद, हरमीत आ गए।",
+   "topic": "दयाल चाचू"
+  },
+  {
+   "id": "2-bhsr1-25.q5",
+   "q": "बच्चा बड़ा होकर क्या बनाना चाहता है?",
+   "options": [
+    "दुनिया का सबसे बड़ा छाता",
+    "घर",
+    "नाव",
+    "पतंग"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सबसे बड़ा छाता।",
+   "topic": "सपना"
+  }
+ ],
+ "2-bhsr1-26": [
+  {
+   "id": "2-bhsr1-26.q1",
+   "q": "‘बादल’ कविता किसकी है?",
+   "options": [
+    "श्रीप्रसाद",
+    "राजेश जोशी",
+    "बालस्वरूप राही",
+    "सत्यनारायण लाल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "श्रीप्रसाद।",
+   "topic": "बादल कैसे बनते हैं"
+  },
+  {
+   "id": "2-bhsr1-26.q2",
+   "q": "बादल किसकी तरह छाए?",
+   "options": [
+    "काले कंबल",
+    "सफ़ेद चादर",
+    "लाल दुपट्टा",
+    "हरी घास"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "काले कंबल जैसे।",
+   "topic": "बादलों के आकार"
+  },
+  {
+   "id": "2-bhsr1-26.q3",
+   "q": "भाप ठंडक पाकर क्या बनती है?",
+   "options": [
+    "बादल और बारिश",
+    "बर्फ़ का पहाड़",
+    "धुआँ",
+    "धूल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "भाप ने ठंडक पाई, बादल बरसे।",
+   "topic": "बादल कैसे बनते हैं"
+  },
+  {
+   "id": "2-bhsr1-26.q4",
+   "q": "बारिश में कौन नाचता है?",
+   "options": [
+    "मोर",
+    "मुर्गा",
+    "कौआ",
+    "गैया"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मोर छूम छननछन।",
+   "topic": "गरज-चमक"
+  },
+  {
+   "id": "2-bhsr1-26.q5",
+   "q": "बारिश में क्या तैर चली?",
+   "options": [
+    "कागज़ की नैया",
+    "पत्थर",
+    "गेंद",
+    "पतंग"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कागज़ की नैया।",
+   "topic": "बारिश का आनंद"
+  }
+ ],
+ "2-bejm1-1": [
+  {
+   "id": "2-bejm1-1.q1",
+   "q": "How many shells are in one necklace in the picture?",
+   "options": [
+    "10",
+    "5",
+    "2",
+    "100"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "10 shells in each necklace.",
+   "topic": "Tens and ones"
+  },
+  {
+   "id": "2-bejm1-1.q2",
+   "q": "4 tens and 6 ones make:",
+   "options": [
+    "46",
+    "64",
+    "10",
+    "406"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "40 + 6 = 46.",
+   "topic": "Tens and ones"
+  },
+  {
+   "id": "2-bejm1-1.q3",
+   "q": "How many tens make 100?",
+   "options": [
+    "10",
+    "100",
+    "5",
+    "20"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "10 tens = 100.",
+   "topic": "Making 100"
+  },
+  {
+   "id": "2-bejm1-1.q4",
+   "q": "3 bunches of 10 bananas and 5 loose bananas make:",
+   "options": [
+    "35",
+    "53",
+    "15",
+    "8"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "30 + 5 = 35.",
+   "topic": "Loose items"
+  },
+  {
+   "id": "2-bejm1-1.q5",
+   "q": "Counting in groups helps us count:",
+   "options": [
+    "faster",
+    "slower",
+    "never",
+    "only to 5"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Groups make counting quick.",
+   "topic": "Counting in groups"
+  }
+ ],
+ "2-bejm1-2": [
+  {
+   "id": "2-bejm1-2.q1",
+   "q": "How many faces does a gift box (cuboid) have?",
+   "options": [
+    "6",
+    "4",
+    "8",
+    "12"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "6 faces, 6 stars.",
+   "topic": "Faces, edges, corners"
+  },
+  {
+   "id": "2-bejm1-2.q2",
+   "q": "How many edges does a cuboid have?",
+   "options": [
+    "12",
+    "6",
+    "8",
+    "4"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "12 ribbons for 12 edges.",
+   "topic": "Faces, edges, corners"
+  },
+  {
+   "id": "2-bejm1-2.q3",
+   "q": "How many corners does a cube have?",
+   "options": [
+    "8",
+    "6",
+    "12",
+    "0"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "8 pompom balls.",
+   "topic": "Faces, edges, corners"
+  },
+  {
+   "id": "2-bejm1-2.q4",
+   "q": "A drum looks most like a:",
+   "options": [
+    "cylinder",
+    "cone",
+    "sphere",
+    "cube"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Round faces and a curved side.",
+   "topic": "Instruments"
+  },
+  {
+   "id": "2-bejm1-2.q5",
+   "q": "Which shape has no corners?",
+   "options": [
+    "sphere",
+    "cube",
+    "cuboid",
+    "cone with base"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A ball is round all over.",
+   "topic": "Sphere"
+  }
+ ],
+ "2-bejm1-3": [
+  {
+   "id": "2-bejm1-3.q1",
+   "q": "Which number comes just after 58?",
+   "options": [
+    "59",
+    "57",
+    "60",
+    "68"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "58 + 1 = 59.",
+   "topic": "Before, after, between"
+  },
+  {
+   "id": "2-bejm1-3.q2",
+   "q": "A squirrel at 10 jumps 5 steps forward. Where is it?",
+   "options": [
+    "15",
+    "5",
+    "10",
+    "50"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "10 + 5 = 15.",
+   "topic": "Number strip"
+  },
+  {
+   "id": "2-bejm1-3.q3",
+   "q": "A frog at 20 jumps 7 steps backward. Where is it?",
+   "options": [
+    "13",
+    "27",
+    "17",
+    "3"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "20 − 7 = 13.",
+   "topic": "Number strip"
+  },
+  {
+   "id": "2-bejm1-3.q4",
+   "q": "Which is more than 50?",
+   "options": [
+    "65",
+    "44",
+    "38",
+    "49"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "65 > 50.",
+   "topic": "Guess my Number"
+  },
+  {
+   "id": "2-bejm1-3.q5",
+   "q": "In 'Guess my Number' you can ask at most:",
+   "options": [
+    "10 questions",
+    "1 question",
+    "100 questions",
+    "no questions"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Maximum 10 questions.",
+   "topic": "Guess my Number"
+  }
+ ],
+ "2-bejm1-4": [
+  {
+   "id": "2-bejm1-4.q1",
+   "q": "Togalu Gombeyaata is from:",
+   "options": [
+    "Karnataka",
+    "Punjab",
+    "Assam",
+    "Gujarat"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A puppetry art of Karnataka.",
+   "topic": "Togalu Gombeyaata"
+  },
+  {
+   "id": "2-bejm1-4.q2",
+   "q": "What did Nakul and his friends use to make shadows on the wall?",
+   "options": [
+    "their fingers",
+    "paint",
+    "chalk",
+    "water"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Animal shadows with fingers.",
+   "topic": "Making shadows"
+  },
+  {
+   "id": "2-bejm1-4.q3",
+   "q": "We need ___ to make a shadow.",
+   "options": [
+    "light",
+    "water",
+    "sound",
+    "wind"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "No light, no shadow.",
+   "topic": "Making shadows"
+  },
+  {
+   "id": "2-bejm1-4.q4",
+   "q": "A shadow shows an object's:",
+   "options": [
+    "outline shape",
+    "colour",
+    "smell",
+    "weight"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shadows are dark outlines.",
+   "topic": "Shape"
+  },
+  {
+   "id": "2-bejm1-4.q5",
+   "q": "In a dark room with no light, a shadow:",
+   "options": [
+    "vanishes",
+    "grows",
+    "turns red",
+    "moves away"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shadows need light.",
+   "topic": "Size"
+  }
+ ],
+ "2-bejm1-5": [
+  {
+   "id": "2-bejm1-5.q1",
+   "q": "A standing line is also called:",
+   "options": [
+    "vertical",
+    "horizontal",
+    "curved",
+    "slanting"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Standing = vertical.",
+   "topic": "Vertical line"
+  },
+  {
+   "id": "2-bejm1-5.q2",
+   "q": "A sleeping line is also called:",
+   "options": [
+    "horizontal",
+    "vertical",
+    "curved",
+    "zigzag"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sleeping = horizontal.",
+   "topic": "Horizontal line"
+  },
+  {
+   "id": "2-bejm1-5.q3",
+   "q": "A loose thread makes a:",
+   "options": [
+    "curved line",
+    "straight line",
+    "dot",
+    "square"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bring hands closer: it curves.",
+   "topic": "Curved line"
+  },
+  {
+   "id": "2-bejm1-5.q4",
+   "q": "Which yoga is described in Patanjali's Yoga Sutras?",
+   "options": [
+    "Ashtanga Yoga",
+    "Hatha only",
+    "Power yoga",
+    "None"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ashtanga Yoga.",
+   "topic": "Vertical line"
+  },
+  {
+   "id": "2-bejm1-5.q5",
+   "q": "Vertical, horizontal and slanting lines are all:",
+   "options": [
+    "straight",
+    "curved",
+    "circles",
+    "dots"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They are straight lines.",
+   "topic": "Slanting line"
+  }
+ ],
+ "2-bejm1-6": [
+  {
+   "id": "2-bejm1-6.q1",
+   "q": "Rohan has 1 garland and 2 loose flowers. How many flowers?",
+   "options": [
+    "12",
+    "3",
+    "21",
+    "10"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "10 + 2 = 12.",
+   "topic": "Garlands of ten"
+  },
+  {
+   "id": "2-bejm1-6.q2",
+   "q": "Rohan (12) and Suwali (53) together have:",
+   "options": [
+    "65",
+    "56",
+    "41",
+    "75"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "12 + 53 = 65.",
+   "topic": "Tens and ones addition"
+  },
+  {
+   "id": "2-bejm1-6.q3",
+   "q": "Zoha (20) and Javed (43) together have:",
+   "options": [
+    "63",
+    "23",
+    "36",
+    "60"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "20 + 43 = 63.",
+   "topic": "Tens and ones addition"
+  },
+  {
+   "id": "2-bejm1-6.q4",
+   "q": "75 diyas, 25 used. How many left?",
+   "options": [
+    "50",
+    "100",
+    "45",
+    "55"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "75 − 25 = 50.",
+   "topic": "Subtraction"
+  },
+  {
+   "id": "2-bejm1-6.q5",
+   "q": "43 − 0 =",
+   "options": [
+    "43",
+    "0",
+    "4",
+    "3"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Subtracting zero changes nothing.",
+   "topic": "Zero"
+  }
+ ],
+ "2-bejm1-7": [
+  {
+   "id": "2-bejm1-7.q1",
+   "q": "Raja Jagdeep wanted a bed of how many handspans?",
+   "options": [
+    "10",
+    "8",
+    "14",
+    "20"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "10 handspans long.",
+   "topic": "Handspan"
+  },
+  {
+   "id": "2-bejm1-7.q2",
+   "q": "Why was the bed's length confusing?",
+   "options": [
+    "different people's handspans differ",
+    "the wood broke",
+    "the queen grew",
+    "it rained"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Each handspan is different.",
+   "topic": "Same unit"
+  },
+  {
+   "id": "2-bejm1-7.q3",
+   "q": "Who solved the confusion?",
+   "options": [
+    "the Mantri",
+    "the queen",
+    "the carpenter",
+    "a soldier"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The Mantri had a solution.",
+   "topic": "Same unit"
+  },
+  {
+   "id": "2-bejm1-7.q4",
+   "q": "To reach school fast, Kavita should take the:",
+   "options": [
+    "shortest path",
+    "longest path",
+    "path with most turns",
+    "no path"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shortest path.",
+   "topic": "Shortest path"
+  },
+  {
+   "id": "2-bejm1-7.q5",
+   "q": "A pumpkin compared with a tomato is:",
+   "options": [
+    "heavier",
+    "lighter",
+    "the same",
+    "longer only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bigger and heavier.",
+   "topic": "Heavier, lighter"
+  }
+ ],
+ "2-bejm1-8": [
+  {
+   "id": "2-bejm1-8.q1",
+   "q": "4 bicycles have how many wheels?",
+   "options": [
+    "8",
+    "6",
+    "4",
+    "10"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "4 × 2 = 8.",
+   "topic": "Times (×)"
+  },
+  {
+   "id": "2-bejm1-8.q2",
+   "q": "2 autorickshaws have how many wheels?",
+   "options": [
+    "6",
+    "4",
+    "5",
+    "8"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "2 × 3 = 6.",
+   "topic": "Wheels"
+  },
+  {
+   "id": "2-bejm1-8.q3",
+   "q": "7 cars with 4 wheels each have:",
+   "options": [
+    "28",
+    "11",
+    "24",
+    "74"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "7 × 4 = 28.",
+   "topic": "Wheels"
+  },
+  {
+   "id": "2-bejm1-8.q4",
+   "q": "3 + 3 + 3 + 3 can be written as:",
+   "options": [
+    "4 × 3",
+    "3 × 3",
+    "3 + 4",
+    "4 + 4"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "4 groups of 3.",
+   "topic": "Times (×)"
+  },
+  {
+   "id": "2-bejm1-8.q5",
+   "q": "12 laddoos shared equally by 3 children: each gets",
+   "options": [
+    "4",
+    "3",
+    "6",
+    "9"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "3 groups of 4 = 12.",
+   "topic": "Sharing"
+  }
+ ],
+ "2-bejm1-9": [
+  {
+   "id": "2-bejm1-9.q1",
+   "q": "How many seasons does the poem name?",
+   "options": [
+    "5",
+    "4",
+    "3",
+    "12"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Five seasons in a year.",
+   "topic": "Seasons"
+  },
+  {
+   "id": "2-bejm1-9.q2",
+   "q": "In which season does the peacock dance?",
+   "options": [
+    "rainy season",
+    "winter",
+    "summer",
+    "autumn"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Peacock dances in the rain.",
+   "topic": "Season signs"
+  },
+  {
+   "id": "2-bejm1-9.q3",
+   "q": "Leaves fall in:",
+   "options": [
+    "autumn",
+    "spring",
+    "rainy season",
+    "summer"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Autumn.",
+   "topic": "Season signs"
+  },
+  {
+   "id": "2-bejm1-9.q4",
+   "q": "Lohri is celebrated in:",
+   "options": [
+    "winter",
+    "summer",
+    "rainy season",
+    "autumn"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Lohri in winter.",
+   "topic": "Festivals"
+  },
+  {
+   "id": "2-bejm1-9.q5",
+   "q": "How many days does January have?",
+   "options": [
+    "31",
+    "30",
+    "28",
+    "29"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "January has 31 days.",
+   "topic": "Calendar"
+  }
+ ],
+ "2-bejm1-10": [
+  {
+   "id": "2-bejm1-10.q1",
+   "q": "How much did Rupal's mother give her?",
+   "options": [
+    "₹50",
+    "₹100",
+    "₹20",
+    "₹10"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "₹50.",
+   "topic": "Money left"
+  },
+  {
+   "id": "2-bejm1-10.q2",
+   "q": "The friend had ₹8 left out of ₹50. She spent:",
+   "options": [
+    "₹42",
+    "₹58",
+    "₹8",
+    "₹50"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "50 − 8 = 42.",
+   "topic": "Counting up"
+  },
+  {
+   "id": "2-bejm1-10.q3",
+   "q": "2 ride tickets of ₹20 each cost:",
+   "options": [
+    "₹40",
+    "₹22",
+    "₹20",
+    "₹10"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "20 + 20 = 40.",
+   "topic": "Tickets"
+  },
+  {
+   "id": "2-bejm1-10.q4",
+   "q": "If you had ₹40 and ₹3 is left, you spent:",
+   "options": [
+    "₹37",
+    "₹43",
+    "₹3",
+    "₹40"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "40 − 3 = 37.",
+   "topic": "Counting up"
+  },
+  {
+   "id": "2-bejm1-10.q5",
+   "q": "Which is an Indian note?",
+   "options": [
+    "₹500",
+    "₹3",
+    "₹7",
+    "₹15"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "₹500 note.",
+   "topic": "Indian currency"
+  }
+ ],
+ "2-bejm1-11": [
+  {
+   "id": "2-bejm1-11.q1",
+   "q": "Information we collect and count is called:",
+   "options": [
+    "data",
+    "a story",
+    "a poem",
+    "a shape"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Data.",
+   "topic": "Data"
+  },
+  {
+   "id": "2-bejm1-11.q2",
+   "q": "If 8 like red and 3 like green, the most liked is:",
+   "options": [
+    "red",
+    "green",
+    "both",
+    "neither"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "8 > 3.",
+   "topic": "Most and least"
+  },
+  {
+   "id": "2-bejm1-11.q3",
+   "q": "If 5 like apple and 5 like guava, they are:",
+   "options": [
+    "equal",
+    "more",
+    "less",
+    "none"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Equal to.",
+   "topic": "Most and least"
+  },
+  {
+   "id": "2-bejm1-11.q4",
+   "q": "A table helps us:",
+   "options": [
+    "read counts easily",
+    "draw pictures",
+    "sing",
+    "measure length"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Organised data.",
+   "topic": "Table"
+  },
+  {
+   "id": "2-bejm1-11.q5",
+   "q": "If 2 like kiwi and 6 like orange, kiwi is liked:",
+   "options": [
+    "less than orange",
+    "more than orange",
+    "equal",
+    "most"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "2 < 6.",
+   "topic": "Tally"
+  }
  ]
 }
