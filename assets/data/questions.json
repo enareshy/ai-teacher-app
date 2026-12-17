@@ -42550,5 +42550,8429 @@
    "explain": "Tool.",
    "topic": "Tools"
   }
+ ],
+ "11-keww1-1": [
+  {
+   "id": "11-keww1-1.q1",
+   "q": "Iona Potapov is a:",
+   "options": [
+    "Cab-driver (sledge driver)",
+    "Doctor",
+    "Soldier",
+    "Teacher"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Job.",
+   "topic": "Iona's grief"
+  },
+  {
+   "id": "11-keww1-1.q2",
+   "q": "Iona wants to talk about:",
+   "options": [
+    "His son's death",
+    "Money",
+    "Politics",
+    "Weather"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Grief.",
+   "topic": "Iona's grief"
+  },
+  {
+   "id": "11-keww1-1.q3",
+   "q": "The passengers mostly:",
+   "options": [
+    "Ignore his grief",
+    "Comfort him",
+    "Pay extra",
+    "Cry with him"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Indifference.",
+   "topic": "No listeners"
+  },
+  {
+   "id": "11-keww1-1.q4",
+   "q": "Finally he tells his story to:",
+   "options": [
+    "His mare",
+    "His wife",
+    "A priest",
+    "A policeman"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Horse.",
+   "topic": "The mare"
+  },
+  {
+   "id": "11-keww1-1.q5",
+   "q": "The story was written by:",
+   "options": [
+    "Anton Chekhov",
+    "Tolstoy",
+    "Gogol",
+    "Pushkin"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Russian.",
+   "topic": "Loneliness"
+  }
+ ],
+ "11-keww1-2": [
+  {
+   "id": "11-keww1-2.q1",
+   "q": "The Khan's moustache was the:",
+   "options": [
+    "Tiger moustache",
+    "Goat moustache",
+    "Mouse moustache",
+    "No moustache"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Proud style.",
+   "topic": "Moustache as status"
+  },
+  {
+   "id": "11-keww1-2.q2",
+   "q": "Ramanand is a:",
+   "options": [
+    "Grocer",
+    "Soldier",
+    "Teacher",
+    "Priest"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shop.",
+   "topic": "Ramanand's trick"
+  },
+  {
+   "id": "11-keww1-2.q3",
+   "q": "The Khan finally gives away:",
+   "options": [
+    "Everything he owns",
+    "Nothing",
+    "Only money",
+    "His house only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pride.",
+   "topic": "Khan's pride"
+  },
+  {
+   "id": "11-keww1-2.q4",
+   "q": "The story satirises:",
+   "options": [
+    "Pride in false symbols",
+    "Hard work",
+    "Education",
+    "Farming"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Theme.",
+   "topic": "Satire"
+  },
+  {
+   "id": "11-keww1-2.q5",
+   "q": "The author is:",
+   "options": [
+    "Mulk Raj Anand",
+    "R.K. Narayan",
+    "Premchand",
+    "Ruskin Bond"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Indian English.",
+   "topic": "Satire"
+  }
+ ],
+ "11-keww1-3": [
+  {
+   "id": "11-keww1-3.q1",
+   "q": "The house seems to whisper:",
+   "options": [
+    "There must be more money",
+    "Go to sleep",
+    "Be happy",
+    "Study hard"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Greed.",
+   "topic": "Greed in the house"
+  },
+  {
+   "id": "11-keww1-3.q2",
+   "q": "Paul thinks luck means:",
+   "options": [
+    "Money",
+    "Love",
+    "Health",
+    "Friends"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mother's word.",
+   "topic": "Luck"
+  },
+  {
+   "id": "11-keww1-3.q3",
+   "q": "Paul learns the winners by:",
+   "options": [
+    "Riding his rocking horse",
+    "Reading papers",
+    "Asking a gardener",
+    "Dreaming"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Frenzy.",
+   "topic": "Rocking horse"
+  },
+  {
+   "id": "11-keww1-3.q4",
+   "q": "At the end Paul:",
+   "options": [
+    "Dies",
+    "Becomes rich and happy",
+    "Runs away",
+    "Sells the horse"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tragedy.",
+   "topic": "Tragedy"
+  },
+  {
+   "id": "11-keww1-3.q5",
+   "q": "The author is:",
+   "options": [
+    "D.H. Lawrence",
+    "Dickens",
+    "Hardy",
+    "Orwell"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Writer.",
+   "topic": "Tragedy"
+  }
+ ],
+ "11-keww1-4": [
+  {
+   "id": "11-keww1-4.q1",
+   "q": "The detective is:",
+   "options": [
+    "Sherlock Holmes",
+    "Poirot",
+    "Byomkesh",
+    "Feluda"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Famous.",
+   "topic": "Holmes's reasoning"
+  },
+  {
+   "id": "11-keww1-4.q2",
+   "q": "The criminal is:",
+   "options": [
+    "Killer Evans",
+    "Moriarty",
+    "Garrideb",
+    "Lestrade"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Villain.",
+   "topic": "The real aim"
+  },
+  {
+   "id": "11-keww1-4.q3",
+   "q": "The fake story was to get Nathan:",
+   "options": [
+    "Out of his house",
+    "Married",
+    "Rich",
+    "Arrested"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Aim.",
+   "topic": "The real aim"
+  },
+  {
+   "id": "11-keww1-4.q4",
+   "q": "In the cellar was a:",
+   "options": [
+    "Counterfeiting press",
+    "Treasure chest",
+    "Dead body",
+    "Horse"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Forgery.",
+   "topic": "Climax"
+  },
+  {
+   "id": "11-keww1-4.q5",
+   "q": "Holmes shows his love for Watson when:",
+   "options": [
+    "Watson is wounded",
+    "Watson leaves",
+    "Watson writes",
+    "Watson marries"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Care.",
+   "topic": "Climax"
+  }
+ ],
+ "11-keww1-5": [
+  {
+   "id": "11-keww1-5.q1",
+   "q": "Pappachi was an:",
+   "options": [
+    "Entomologist",
+    "Doctor",
+    "Lawyer",
+    "Farmer"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Insects.",
+   "topic": "The moth"
+  },
+  {
+   "id": "11-keww1-5.q2",
+   "q": "His moth was named after:",
+   "options": [
+    "Someone else",
+    "Him",
+    "His wife",
+    "His son"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Lost credit.",
+   "topic": "The moth"
+  },
+  {
+   "id": "11-keww1-5.q3",
+   "q": "Pappachi treated his wife:",
+   "options": [
+    "Cruelly",
+    "Kindly",
+    "Fairly",
+    "Indifferently"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Abuse.",
+   "topic": "Family cruelty"
+  },
+  {
+   "id": "11-keww1-5.q4",
+   "q": "The extract is from the novel:",
+   "options": [
+    "The God of Small Things",
+    "Midnight's Children",
+    "The Guide",
+    "A Suitable Boy"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Roy.",
+   "topic": "Child's view"
+  },
+  {
+   "id": "11-keww1-5.q5",
+   "q": "The author won the:",
+   "options": [
+    "Booker Prize",
+    "Nobel Prize",
+    "Oscar",
+    "Grammy"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1997.",
+   "topic": "Child's view"
+  }
+ ],
+ "11-keww1-6": [
+  {
+   "id": "11-keww1-6.q1",
+   "q": "Mrs Croft was about:",
+   "options": [
+    "103 years old",
+    "50 years old",
+    "70 years old",
+    "90 years old"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Age.",
+   "topic": "Mrs Croft"
+  },
+  {
+   "id": "11-keww1-6.q2",
+   "q": "Mrs Croft liked to say:",
+   "options": [
+    "'Splendid!'",
+    "'Goodbye!'",
+    "'Hurry!'",
+    "'No!'"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Moon landing.",
+   "topic": "Mrs Croft"
+  },
+  {
+   "id": "11-keww1-6.q3",
+   "q": "The narrator's wife is:",
+   "options": [
+    "Mala",
+    "Helen",
+    "Rani",
+    "Sita"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Wife.",
+   "topic": "Marriage"
+  },
+  {
+   "id": "11-keww1-6.q4",
+   "q": "The third continent is:",
+   "options": [
+    "North America",
+    "Europe",
+    "Asia",
+    "Africa"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "USA.",
+   "topic": "Migration"
+  },
+  {
+   "id": "11-keww1-6.q5",
+   "q": "The author is:",
+   "options": [
+    "Jhumpa Lahiri",
+    "Arundhati Roy",
+    "Kiran Desai",
+    "Anita Desai"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Writer.",
+   "topic": "Belonging"
+  }
+ ],
+ "11-keww1-8": [
+  {
+   "id": "11-keww1-8.q1",
+   "q": "The restaurant was:",
+   "options": [
+    "Foyot's",
+    "Taj",
+    "Ritz",
+    "Savoy"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Paris.",
+   "topic": "The invitation"
+  },
+  {
+   "id": "11-keww1-8.q2",
+   "q": "She kept saying she never eats more than:",
+   "options": [
+    "One thing",
+    "Two things",
+    "Nothing",
+    "Three things"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Irony.",
+   "topic": "Irony"
+  },
+  {
+   "id": "11-keww1-8.q3",
+   "q": "The narrator was left with money for:",
+   "options": [
+    "Nothing more for the month",
+    "A holiday",
+    "A house",
+    "A car"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Broke.",
+   "topic": "His worry"
+  },
+  {
+   "id": "11-keww1-8.q4",
+   "q": "His revenge was that she now weighed:",
+   "options": [
+    "Twenty-one stone",
+    "Very little",
+    "Normal",
+    "Unknown"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Humour.",
+   "topic": "Revenge"
+  },
+  {
+   "id": "11-keww1-8.q5",
+   "q": "The author is:",
+   "options": [
+    "Somerset Maugham",
+    "O. Henry",
+    "Saki",
+    "Wodehouse"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Writer.",
+   "topic": "Revenge"
+  }
+ ],
+ "11-keww1-10": [
+  {
+   "id": "11-keww1-10.q1",
+   "q": "The poem is a:",
+   "options": [
+    "Sonnet",
+    "Ode",
+    "Ballad",
+    "Elegy"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "14 lines.",
+   "topic": "Couplet"
+  },
+  {
+   "id": "11-keww1-10.q2",
+   "q": "True love is compared to an:",
+   "options": [
+    "Ever-fixed mark",
+    "Ocean wave",
+    "Falling leaf",
+    "Storm"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Lighthouse.",
+   "topic": "Ever-fixed mark"
+  },
+  {
+   "id": "11-keww1-10.q3",
+   "q": "Love is not Time's:",
+   "options": [
+    "Fool",
+    "Friend",
+    "Child",
+    "Servant"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Lasting.",
+   "topic": "Time"
+  },
+  {
+   "id": "11-keww1-10.q4",
+   "q": "A Shakespearean sonnet ends with a:",
+   "options": [
+    "Couplet",
+    "Sestet",
+    "Quatrain",
+    "Refrain"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Two lines.",
+   "topic": "Couplet"
+  },
+  {
+   "id": "11-keww1-10.q5",
+   "q": "This is Shakespeare's sonnet number:",
+   "options": [
+    "116",
+    "18",
+    "130",
+    "73"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Number.",
+   "topic": "True love"
+  }
+ ],
+ "11-keww1-11": [
+  {
+   "id": "11-keww1-11.q1",
+   "q": "The bird in the poem:",
+   "options": [
+    "Thrush",
+    "Crow",
+    "Eagle",
+    "Parrot"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Singer.",
+   "topic": "Thrush's song"
+  },
+  {
+   "id": "11-keww1-11.q2",
+   "q": "The season arriving is:",
+   "options": [
+    "Spring",
+    "Winter",
+    "Autumn",
+    "Monsoon"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Coming.",
+   "topic": "Spring"
+  },
+  {
+   "id": "11-keww1-11.q3",
+   "q": "His childhood was:",
+   "options": [
+    "A forgotten boredom",
+    "Joyful",
+    "Busy",
+    "Famous"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dull.",
+   "topic": "Childhood"
+  },
+  {
+   "id": "11-keww1-11.q4",
+   "q": "He feels like a child who:",
+   "options": [
+    "Laughs without knowing why",
+    "Cries",
+    "Sleeps",
+    "Runs away"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Joy.",
+   "topic": "Joy"
+  },
+  {
+   "id": "11-keww1-11.q5",
+   "q": "The poet is:",
+   "options": [
+    "Philip Larkin",
+    "Ted Hughes",
+    "Wordsworth",
+    "Keats"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "British.",
+   "topic": "Spring"
+  }
+ ],
+ "11-keww1-12": [
+  {
+   "id": "11-keww1-12.q1",
+   "q": "The landlady asks how:",
+   "options": [
+    "Dark he is",
+    "Rich he is",
+    "Old he is",
+    "Tall he is"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Colour.",
+   "topic": "Racism"
+  },
+  {
+   "id": "11-keww1-12.q2",
+   "q": "He calls himself:",
+   "options": [
+    "West African sepia",
+    "Brown sugar",
+    "Plain white",
+    "Pale yellow"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Humour.",
+   "topic": "Satire"
+  },
+  {
+   "id": "11-keww1-12.q3",
+   "q": "The main theme is:",
+   "options": [
+    "Racial prejudice",
+    "Friendship",
+    "Nature",
+    "War"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Theme.",
+   "topic": "Racism"
+  },
+  {
+   "id": "11-keww1-12.q4",
+   "q": "The poet is from:",
+   "options": [
+    "Nigeria",
+    "India",
+    "USA",
+    "England"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Soyinka.",
+   "topic": "Ending"
+  },
+  {
+   "id": "11-keww1-12.q5",
+   "q": "Soyinka won the:",
+   "options": [
+    "Nobel Prize in Literature",
+    "Booker Prize",
+    "Pulitzer",
+    "Oscar"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1986.",
+   "topic": "Ending"
+  }
+ ],
+ "11-keww1-13": [
+  {
+   "id": "11-keww1-13.q1",
+   "q": "We lay waste our powers by:",
+   "options": [
+    "Getting and spending",
+    "Sleeping",
+    "Reading",
+    "Praying"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Line.",
+   "topic": "Materialism"
+  },
+  {
+   "id": "11-keww1-13.q2",
+   "q": "The poet wishes he were a:",
+   "options": [
+    "Pagan",
+    "King",
+    "Sailor",
+    "Child"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Belief.",
+   "topic": "Pagan wish"
+  },
+  {
+   "id": "11-keww1-13.q3",
+   "q": "Proteus and Triton are:",
+   "options": [
+    "Sea gods",
+    "Kings",
+    "Poets",
+    "Birds"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Myth.",
+   "topic": "Proteus and Triton"
+  },
+  {
+   "id": "11-keww1-13.q4",
+   "q": "The poem is a:",
+   "options": [
+    "Sonnet",
+    "Ballad",
+    "Epic",
+    "Limerick"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Form.",
+   "topic": "Lost bond"
+  },
+  {
+   "id": "11-keww1-13.q5",
+   "q": "The poet is a:",
+   "options": [
+    "Romantic poet",
+    "Modern poet",
+    "Metaphysical poet",
+    "War poet"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Wordsworth.",
+   "topic": "Lost bond"
+  }
+ ],
+ "11-keww1-15": [
+  {
+   "id": "11-keww1-15.q1",
+   "q": "The poem is spoken by:",
+   "options": [
+    "The hawk",
+    "The poet",
+    "A farmer",
+    "A tree"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Monologue.",
+   "topic": "Speaker"
+  },
+  {
+   "id": "11-keww1-15.q2",
+   "q": "The hawk's manners are:",
+   "options": [
+    "Tearing off heads",
+    "Gentle",
+    "Polite",
+    "Shy"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Violence.",
+   "topic": "Violence"
+  },
+  {
+   "id": "11-keww1-15.q3",
+   "q": "The hawk wants:",
+   "options": [
+    "Things to stay the same",
+    "Change",
+    "Peace",
+    "Friends"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Control.",
+   "topic": "Changeless will"
+  },
+  {
+   "id": "11-keww1-15.q4",
+   "q": "The poet is:",
+   "options": [
+    "Ted Hughes",
+    "Philip Larkin",
+    "Seamus Heaney",
+    "T.S. Eliot"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "British.",
+   "topic": "Speaker"
+  },
+  {
+   "id": "11-keww1-15.q5",
+   "q": "The hawk's tone is:",
+   "options": [
+    "Arrogant",
+    "Humble",
+    "Fearful",
+    "Sad"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pride.",
+   "topic": "Arrogance"
+  }
+ ],
+ "11-keww1-17": [
+  {
+   "id": "11-keww1-17.q1",
+   "q": "The refugees are:",
+   "options": [
+    "German Jews",
+    "Indian farmers",
+    "Chinese traders",
+    "Soldiers"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1930s.",
+   "topic": "Refugees"
+  },
+  {
+   "id": "11-keww1-17.q2",
+   "q": "The poem's form follows the:",
+   "options": [
+    "Blues",
+    "Sonnet",
+    "Ode",
+    "Epic"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Music.",
+   "topic": "Refrain"
+  },
+  {
+   "id": "11-keww1-17.q3",
+   "q": "The speaker contrasts refugees with free:",
+   "options": [
+    "Birds and fish",
+    "Kings",
+    "Soldiers",
+    "Children"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Contrast.",
+   "topic": "Contrast"
+  },
+  {
+   "id": "11-keww1-17.q4",
+   "q": "The leader threatening them is:",
+   "options": [
+    "Hitler",
+    "Napoleon",
+    "Stalin",
+    "Mussolini"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nazi.",
+   "topic": "Rejection"
+  },
+  {
+   "id": "11-keww1-17.q5",
+   "q": "The poet is:",
+   "options": [
+    "W.H. Auden",
+    "Wilfred Owen",
+    "Keats",
+    "Frost"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Writer.",
+   "topic": "Refugees"
+  }
+ ],
+ "11-keww1-18": [
+  {
+   "id": "11-keww1-18.q1",
+   "q": "The father ordered the trees to be:",
+   "options": [
+    "Cut down",
+    "Watered",
+    "Painted",
+    "Sold"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Felling.",
+   "topic": "Father's decision"
+  },
+  {
+   "id": "11-keww1-18.q2",
+   "q": "The family moved to:",
+   "options": [
+    "Bombay",
+    "Delhi",
+    "Pune",
+    "Goa"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "City.",
+   "topic": "Migration"
+  },
+  {
+   "id": "11-keww1-18.q3",
+   "q": "The banyan was:",
+   "options": [
+    "Ancient and huge",
+    "Young and small",
+    "Dead",
+    "Plastic"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Old.",
+   "topic": "The banyan"
+  },
+  {
+   "id": "11-keww1-18.q4",
+   "q": "The poem expresses:",
+   "options": [
+    "Loss and pain",
+    "Joy",
+    "Anger only",
+    "Pride"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Theme.",
+   "topic": "Loss"
+  },
+  {
+   "id": "11-keww1-18.q5",
+   "q": "The poet is:",
+   "options": [
+    "Dilip Chitre",
+    "Nissim Ezekiel",
+    "A.K. Ramanujan",
+    "Jayanta Mahapatra"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Marathi-English.",
+   "topic": "Father's decision"
+  }
+ ],
+ "11-keww1-19": [
+  {
+   "id": "11-keww1-19.q1",
+   "q": "The bird is called:",
+   "options": [
+    "Immortal",
+    "Ugly",
+    "Silent",
+    "Lost"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Song.",
+   "topic": "Immortal bird"
+  },
+  {
+   "id": "11-keww1-19.q2",
+   "q": "The poet wishes to escape:",
+   "options": [
+    "Human suffering",
+    "Nature",
+    "Music",
+    "Birds"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pain.",
+   "topic": "Human suffering"
+  },
+  {
+   "id": "11-keww1-19.q3",
+   "q": "The word that brings him back:",
+   "options": [
+    "Forlorn",
+    "Adieu",
+    "Fancy",
+    "Dream"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bell.",
+   "topic": "Return"
+  },
+  {
+   "id": "11-keww1-19.q4",
+   "q": "Keats was a:",
+   "options": [
+    "Romantic poet",
+    "Victorian poet",
+    "Modern poet",
+    "War poet"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Era.",
+   "topic": "Escape"
+  },
+  {
+   "id": "11-keww1-19.q5",
+   "q": "The poem is an:",
+   "options": [
+    "Ode",
+    "Sonnet",
+    "Ballad",
+    "Elegy"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Form.",
+   "topic": "Escape"
+  }
+ ],
+ "11-keww1-21": [
+  {
+   "id": "11-keww1-21.q1",
+   "q": "The watch was ruined by:",
+   "options": [
+    "Watchmakers",
+    "Children",
+    "Rain",
+    "Thieves"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Repairs.",
+   "topic": "Watchmakers"
+  },
+  {
+   "id": "11-keww1-21.q2",
+   "q": "Before repairs the watch was:",
+   "options": [
+    "Perfect",
+    "Broken",
+    "Slow",
+    "Fast"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Good.",
+   "topic": "Good watch"
+  },
+  {
+   "id": "11-keww1-21.q3",
+   "q": "The essay uses:",
+   "options": [
+    "Exaggeration and irony",
+    "Tragedy",
+    "Science",
+    "Statistics"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Humour.",
+   "topic": "Humour"
+  },
+  {
+   "id": "11-keww1-21.q4",
+   "q": "The author is:",
+   "options": [
+    "Mark Twain",
+    "Charles Lamb",
+    "Jerome K. Jerome",
+    "Wodehouse"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "American.",
+   "topic": "Humour"
+  },
+  {
+   "id": "11-keww1-21.q5",
+   "q": "The lesson is to beware of:",
+   "options": [
+    "Careless experts",
+    "Clocks",
+    "Time",
+    "Friends"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Moral.",
+   "topic": "Lesson"
+  }
+ ],
+ "11-keww1-22": [
+  {
+   "id": "11-keww1-22.q1",
+   "q": "Russell's first passion is longing for:",
+   "options": [
+    "Love",
+    "Money",
+    "Power",
+    "Fame"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "First.",
+   "topic": "Love"
+  },
+  {
+   "id": "11-keww1-22.q2",
+   "q": "His second passion is search for:",
+   "options": [
+    "Knowledge",
+    "Wealth",
+    "Land",
+    "Medals"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Second.",
+   "topic": "Knowledge"
+  },
+  {
+   "id": "11-keww1-22.q3",
+   "q": "His third passion is pity for:",
+   "options": [
+    "Human suffering",
+    "Animals only",
+    "Kings",
+    "Himself"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Third.",
+   "topic": "Pity"
+  },
+  {
+   "id": "11-keww1-22.q4",
+   "q": "Russell says he would:",
+   "options": [
+    "Gladly live his life again",
+    "Never live again",
+    "Hate life",
+    "Leave early"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Worth.",
+   "topic": "Worth living"
+  },
+  {
+   "id": "11-keww1-22.q5",
+   "q": "Russell was a:",
+   "options": [
+    "Philosopher",
+    "Painter",
+    "Actor",
+    "Athlete"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nobel 1950.",
+   "topic": "Knowledge"
+  }
+ ],
+ "11-keww1-23": [
+  {
+   "id": "11-keww1-23.q1",
+   "q": "The author is a:",
+   "options": [
+    "Nobel physicist",
+    "Poet",
+    "Painter",
+    "Novelist"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Chandrasekhar.",
+   "topic": "Scientists"
+  },
+  {
+   "id": "11-keww1-23.q2",
+   "q": "Scientists often do best work:",
+   "options": [
+    "When young",
+    "When very old",
+    "Never",
+    "After retiring"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pattern.",
+   "topic": "Scientists"
+  },
+  {
+   "id": "11-keww1-23.q3",
+   "q": "Artists like Beethoven grew:",
+   "options": [
+    "Greater with age",
+    "Weaker",
+    "Silent",
+    "Unknown"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Late.",
+   "topic": "Artists"
+  },
+  {
+   "id": "11-keww1-23.q4",
+   "q": "The essay compares creativity in:",
+   "options": [
+    "Science and art",
+    "Sport and music",
+    "Food and farming",
+    "War and peace"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Theme.",
+   "topic": "Comparison"
+  },
+  {
+   "id": "11-keww1-23.q5",
+   "q": "Chandrasekhar won the Nobel in:",
+   "options": [
+    "Physics",
+    "Chemistry",
+    "Literature",
+    "Peace"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1983.",
+   "topic": "Scientists"
+  }
+ ],
+ "11-keww1-24": [
+  {
+   "id": "11-keww1-24.q1",
+   "q": "Tribal verse is mainly:",
+   "options": [
+    "Oral",
+    "Printed",
+    "Digital",
+    "Painted"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Spoken.",
+   "topic": "Oral tradition"
+  },
+  {
+   "id": "11-keww1-24.q2",
+   "q": "Tribal poems link humans with:",
+   "options": [
+    "Nature and spirits",
+    "Machines",
+    "Cities",
+    "Markets"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "World view.",
+   "topic": "Nature and spirit"
+  },
+  {
+   "id": "11-keww1-24.q3",
+   "q": "The author is:",
+   "options": [
+    "G.N. Devy",
+    "Ruskin Bond",
+    "R.K. Narayan",
+    "Vikram Seth"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Critic.",
+   "topic": "Value"
+  },
+  {
+   "id": "11-keww1-24.q4",
+   "q": "Repetition in tribal verse comes from:",
+   "options": [
+    "Song and performance",
+    "Typing",
+    "Printing",
+    "Translation only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Music.",
+   "topic": "Form"
+  },
+  {
+   "id": "11-keww1-24.q5",
+   "q": "The essay asks us to:",
+   "options": [
+    "Respect tribal literature",
+    "Ignore it",
+    "Replace it",
+    "Ban it"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Message.",
+   "topic": "Value"
+  }
+ ],
+ "11-keww1-25": [
+  {
+   "id": "11-keww1-25.q1",
+   "q": "Ruskin divides books into books of the hour and books of:",
+   "options": [
+    "All time",
+    "The day",
+    "The year",
+    "Children"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Two kinds.",
+   "topic": "Books of the hour"
+  },
+  {
+   "id": "11-keww1-25.q2",
+   "q": "A newspaper is a book of:",
+   "options": [
+    "The hour",
+    "All time",
+    "Poetry",
+    "History"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Moment.",
+   "topic": "Books of the hour"
+  },
+  {
+   "id": "11-keww1-25.q3",
+   "q": "Reading a good book is like digging for:",
+   "options": [
+    "Gold",
+    "Water",
+    "Coal",
+    "Bones"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Effort.",
+   "topic": "Careful reading"
+  },
+  {
+   "id": "11-keww1-25.q4",
+   "q": "Good books carry the author's:",
+   "options": [
+    "Deepest truth",
+    "Gossip",
+    "Advertisement",
+    "Bills"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Purpose.",
+   "topic": "Author's purpose"
+  },
+  {
+   "id": "11-keww1-25.q5",
+   "q": "The author is:",
+   "options": [
+    "John Ruskin",
+    "Francis Bacon",
+    "Charles Lamb",
+    "Addison"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Victorian.",
+   "topic": "Books of all time"
+  }
+ ],
+ "12-lekl1-1": [
+  {
+   "id": "12-lekl1-1.q1",
+   "q": "Frau Frieda sold her:",
+   "options": [
+    "Dreams",
+    "Paintings",
+    "Songs",
+    "Books"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Trade.",
+   "topic": "Dream seller"
+  },
+  {
+   "id": "12-lekl1-1.q2",
+   "q": "The poet in the story is:",
+   "options": [
+    "Pablo Neruda",
+    "Tagore",
+    "Keats",
+    "Lorca"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Chile.",
+   "topic": "Neruda"
+  },
+  {
+   "id": "12-lekl1-1.q3",
+   "q": "The author is:",
+   "options": [
+    "Gabriel García Márquez",
+    "Borges",
+    "Neruda",
+    "Allende"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Colombia.",
+   "topic": "Magic realism"
+  },
+  {
+   "id": "12-lekl1-1.q4",
+   "q": "Márquez is known for:",
+   "options": [
+    "Magic realism",
+    "Science fiction",
+    "Detective stories",
+    "Westerns"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Style.",
+   "topic": "Magic realism"
+  },
+  {
+   "id": "12-lekl1-1.q5",
+   "q": "She first met the narrator in:",
+   "options": [
+    "Vienna",
+    "London",
+    "Paris",
+    "Rome"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "City.",
+   "topic": "The narrator"
+  }
+ ],
+ "12-lekl1-2": [
+  {
+   "id": "12-lekl1-2.q1",
+   "q": "Eveline lives in:",
+   "options": [
+    "Dublin",
+    "London",
+    "Paris",
+    "New York"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ireland.",
+   "topic": "Dull life"
+  },
+  {
+   "id": "12-lekl1-2.q2",
+   "q": "Frank plans to take her to:",
+   "options": [
+    "Buenos Aires",
+    "Bombay",
+    "Boston",
+    "Berlin"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "South America.",
+   "topic": "Frank"
+  },
+  {
+   "id": "12-lekl1-2.q3",
+   "q": "At the end Eveline:",
+   "options": [
+    "Does not go",
+    "Leaves happily",
+    "Marries Frank",
+    "Dies"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Freezes.",
+   "topic": "Paralysis"
+  },
+  {
+   "id": "12-lekl1-2.q4",
+   "q": "She promised her dying mother to:",
+   "options": [
+    "Keep the home together",
+    "Leave Dublin",
+    "Become rich",
+    "Marry"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Duty.",
+   "topic": "Promise to mother"
+  },
+  {
+   "id": "12-lekl1-2.q5",
+   "q": "The author is:",
+   "options": [
+    "James Joyce",
+    "Yeats",
+    "Shaw",
+    "Beckett"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Irish.",
+   "topic": "Dull life"
+  }
+ ],
+ "12-lekl1-3": [
+  {
+   "id": "12-lekl1-3.q1",
+   "q": "Margolin is a:",
+   "options": [
+    "Doctor",
+    "Lawyer",
+    "Soldier",
+    "Rabbi"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Job.",
+   "topic": "Margolin"
+  },
+  {
+   "id": "12-lekl1-3.q2",
+   "q": "He meets his old love:",
+   "options": [
+    "Raizel",
+    "Gretl",
+    "Eveline",
+    "Frieda"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Love.",
+   "topic": "Raizel"
+  },
+  {
+   "id": "12-lekl1-3.q3",
+   "q": "At the end we learn he:",
+   "options": [
+    "Died in an accident",
+    "Got married",
+    "Moved away",
+    "Woke up"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Twist.",
+   "topic": "Twist"
+  },
+  {
+   "id": "12-lekl1-3.q4",
+   "q": "The author is:",
+   "options": [
+    "Isaac Bashevis Singer",
+    "Kafka",
+    "Joyce",
+    "Hemingway"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Yiddish.",
+   "topic": "Twist"
+  },
+  {
+   "id": "12-lekl1-3.q5",
+   "q": "The wedding is in:",
+   "options": [
+    "Brownsville",
+    "Boston",
+    "Berlin",
+    "Brooklyn Heights"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Title.",
+   "topic": "The wedding"
+  }
+ ],
+ "12-lekl1-4": [
+  {
+   "id": "12-lekl1-4.q1",
+   "q": "Captain Hagberd waits for his son:",
+   "options": [
+    "Harry",
+    "Frank",
+    "Paul",
+    "John"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Son.",
+   "topic": "Waiting"
+  },
+  {
+   "id": "12-lekl1-4.q2",
+   "q": "He always says his son will come:",
+   "options": [
+    "Tomorrow",
+    "Today",
+    "Never",
+    "Next year"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Title.",
+   "topic": "Waiting"
+  },
+  {
+   "id": "12-lekl1-4.q3",
+   "q": "Bessie looks after her:",
+   "options": [
+    "Blind father",
+    "Brother",
+    "Mother",
+    "Sister"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Duty.",
+   "topic": "Bessie"
+  },
+  {
+   "id": "12-lekl1-4.q4",
+   "q": "When Harry comes, his father:",
+   "options": [
+    "Doesn't recognise him",
+    "Hugs him",
+    "Gives him money",
+    "Cries"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Irony.",
+   "topic": "Harry returns"
+  },
+  {
+   "id": "12-lekl1-4.q5",
+   "q": "The author is:",
+   "options": [
+    "Joseph Conrad",
+    "Joyce",
+    "Hardy",
+    "Kipling"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Writer.",
+   "topic": "Lost hope"
+  }
+ ],
+ "12-lekl1-6": [
+  {
+   "id": "12-lekl1-6.q1",
+   "q": "The poet is:",
+   "options": [
+    "John Donne",
+    "Milton",
+    "Blake",
+    "Coleridge"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Metaphysical.",
+   "topic": "Message"
+  },
+  {
+   "id": "12-lekl1-6.q2",
+   "q": "At noon there are:",
+   "options": [
+    "No shadows",
+    "Long shadows",
+    "Dark clouds",
+    "Stars"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Full love.",
+   "topic": "Noon"
+  },
+  {
+   "id": "12-lekl1-6.q3",
+   "q": "Afternoon shadows stand for:",
+   "options": [
+    "Deceit between lovers",
+    "Joy",
+    "Sleep",
+    "Rain"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Decline.",
+   "topic": "Afternoon"
+  },
+  {
+   "id": "12-lekl1-6.q4",
+   "q": "Donne is a:",
+   "options": [
+    "Metaphysical poet",
+    "Romantic poet",
+    "Modern poet",
+    "War poet"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "School.",
+   "topic": "Message"
+  },
+  {
+   "id": "12-lekl1-6.q5",
+   "q": "Love must stay at its:",
+   "options": [
+    "Noon",
+    "Night",
+    "Morning",
+    "Evening"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Peak.",
+   "topic": "Message"
+  }
+ ],
+ "12-lekl1-9": [
+  {
+   "id": "12-lekl1-9.q1",
+   "q": "The pleasure-dome was in:",
+   "options": [
+    "Xanadu",
+    "Rome",
+    "Delhi",
+    "Babylon"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Place.",
+   "topic": "Xanadu"
+  },
+  {
+   "id": "12-lekl1-9.q2",
+   "q": "The sacred river is:",
+   "options": [
+    "Alph",
+    "Nile",
+    "Ganga",
+    "Thames"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "River.",
+   "topic": "River Alph"
+  },
+  {
+   "id": "12-lekl1-9.q3",
+   "q": "The dome has caves of:",
+   "options": [
+    "Ice",
+    "Gold",
+    "Fire",
+    "Glass"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Contrast.",
+   "topic": "Contrasts"
+  },
+  {
+   "id": "12-lekl1-9.q4",
+   "q": "The poem was interrupted by a:",
+   "options": [
+    "Person from Porlock",
+    "Storm",
+    "Fire",
+    "Bird"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fragment.",
+   "topic": "Poet's vision"
+  },
+  {
+   "id": "12-lekl1-9.q5",
+   "q": "The poet is:",
+   "options": [
+    "S.T. Coleridge",
+    "Wordsworth",
+    "Shelley",
+    "Byron"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Romantic.",
+   "topic": "Poet's vision"
+  }
+ ],
+ "12-lekl1-11": [
+  {
+   "id": "12-lekl1-11.q1",
+   "q": "The poet counts:",
+   "options": [
+    "Fifty-nine swans",
+    "Twenty swans",
+    "Nine swans",
+    "Hundred swans"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Odd number.",
+   "topic": "Unchanging swans"
+  },
+  {
+   "id": "12-lekl1-11.q2",
+   "q": "He first counted them:",
+   "options": [
+    "Nineteen years ago",
+    "Last year",
+    "Forty years ago",
+    "Yesterday"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Time.",
+   "topic": "Nineteen years"
+  },
+  {
+   "id": "12-lekl1-11.q3",
+   "q": "The season is:",
+   "options": [
+    "Autumn",
+    "Spring",
+    "Summer",
+    "Winter"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mood.",
+   "topic": "Autumn scene"
+  },
+  {
+   "id": "12-lekl1-11.q4",
+   "q": "Compared to the swans, the poet feels:",
+   "options": [
+    "Old and sad",
+    "Young",
+    "Rich",
+    "Angry"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Contrast.",
+   "topic": "Poet's change"
+  },
+  {
+   "id": "12-lekl1-11.q5",
+   "q": "The poet is:",
+   "options": [
+    "W.B. Yeats",
+    "Eliot",
+    "Hardy",
+    "Owen"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Irish.",
+   "topic": "Poet's change"
+  }
+ ],
+ "12-lekl1-14": [
+  {
+   "id": "12-lekl1-14.q1",
+   "q": "Shaw says nature makes us slaves through:",
+   "options": [
+    "Basic needs",
+    "Music",
+    "Art",
+    "Sport"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Needs.",
+   "topic": "Nature's slavery"
+  },
+  {
+   "id": "12-lekl1-14.q2",
+   "q": "Real freedom, for Shaw, is:",
+   "options": [
+    "Free time",
+    "Money only",
+    "Power",
+    "Travel"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Leisure.",
+   "topic": "Freedom as leisure"
+  },
+  {
+   "id": "12-lekl1-14.q3",
+   "q": "Laws are often made by:",
+   "options": [
+    "Property owners",
+    "Workers",
+    "Children",
+    "Animals"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Power.",
+   "topic": "Social slavery"
+  },
+  {
+   "id": "12-lekl1-14.q4",
+   "q": "The author is:",
+   "options": [
+    "G.B. Shaw",
+    "Russell",
+    "Orwell",
+    "Huxley"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Irish.",
+   "topic": "Change"
+  },
+  {
+   "id": "12-lekl1-14.q5",
+   "q": "The essay is a:",
+   "options": [
+    "Radio talk",
+    "Novel",
+    "Poem",
+    "Play"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Form.",
+   "topic": "Change"
+  }
+ ],
+ "12-lekl1-15": [
+  {
+   "id": "12-lekl1-15.q1",
+   "q": "The mark turns out to be a:",
+   "options": [
+    "Snail",
+    "Nail",
+    "Crack",
+    "Stain"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ending.",
+   "topic": "Ending"
+  },
+  {
+   "id": "12-lekl1-15.q2",
+   "q": "The writing style is:",
+   "options": [
+    "Stream of consciousness",
+    "Detective story",
+    "Fable",
+    "Epic"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Style.",
+   "topic": "Stream of consciousness"
+  },
+  {
+   "id": "12-lekl1-15.q3",
+   "q": "The author is:",
+   "options": [
+    "Virginia Woolf",
+    "Jane Austen",
+    "George Eliot",
+    "Emily Brontë"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Modernist.",
+   "topic": "Stream of consciousness"
+  },
+  {
+   "id": "12-lekl1-15.q4",
+   "q": "The story has very little:",
+   "options": [
+    "Plot action",
+    "Thought",
+    "Feeling",
+    "Description"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Inner.",
+   "topic": "Reflection"
+  },
+  {
+   "id": "12-lekl1-15.q5",
+   "q": "The story was written around the time of:",
+   "options": [
+    "World War I",
+    "World War II",
+    "The French Revolution",
+    "The Space Age"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1917.",
+   "topic": "Reflection"
+  }
+ ],
+ "12-lekl1-16": [
+  {
+   "id": "12-lekl1-16.q1",
+   "q": "Ray's first film was:",
+   "options": [
+    "Pather Panchali",
+    "Charulata",
+    "Sholay",
+    "Mother India"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1955.",
+   "topic": "Pather Panchali"
+  },
+  {
+   "id": "12-lekl1-16.q2",
+   "q": "Pather Panchali was based on a novel by:",
+   "options": [
+    "Bibhutibhushan Bandyopadhyay",
+    "Tagore",
+    "Premchand",
+    "Sarat Chandra"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Source.",
+   "topic": "Pather Panchali"
+  },
+  {
+   "id": "12-lekl1-16.q3",
+   "q": "Ray's films are known for:",
+   "options": [
+    "Realism",
+    "Fantasy only",
+    "Songs and dances",
+    "Space battles"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Style.",
+   "topic": "Realism"
+  },
+  {
+   "id": "12-lekl1-16.q4",
+   "q": "Ray made films in:",
+   "options": [
+    "Bengali",
+    "Tamil",
+    "Malayalam",
+    "Marathi"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Language.",
+   "topic": "Beginnings"
+  },
+  {
+   "id": "12-lekl1-16.q5",
+   "q": "Ray received an honorary:",
+   "options": [
+    "Oscar",
+    "Booker",
+    "Nobel",
+    "Grammy"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1992.",
+   "topic": "Beginnings"
+  }
+ ],
+ "12-lekl1-17": [
+  {
+   "id": "12-lekl1-17.q1",
+   "q": "Lawrence calls the novel the one bright book of:",
+   "options": [
+    "Life",
+    "Death",
+    "Science",
+    "Law"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Phrase.",
+   "topic": "Novel's power"
+  },
+  {
+   "id": "12-lekl1-17.q2",
+   "q": "He values the:",
+   "options": [
+    "Whole living person",
+    "Mind only",
+    "Soul only",
+    "Body only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Whole.",
+   "topic": "Whole man alive"
+  },
+  {
+   "id": "12-lekl1-17.q3",
+   "q": "He rejects:",
+   "options": [
+    "Absolutes",
+    "Change",
+    "Life",
+    "Feeling"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nothing fixed.",
+   "topic": "Against absolutes"
+  },
+  {
+   "id": "12-lekl1-17.q4",
+   "q": "Lawrence was a:",
+   "options": [
+    "Novelist",
+    "Scientist",
+    "Priest",
+    "Politician"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Writer.",
+   "topic": "Comparison"
+  },
+  {
+   "id": "12-lekl1-17.q5",
+   "q": "He says philosophers and scientists see only:",
+   "options": [
+    "Parts of man",
+    "The whole",
+    "Nothing",
+    "God"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Limit.",
+   "topic": "Comparison"
+  }
+ ],
+ "12-lekl1-18": [
+  {
+   "id": "12-lekl1-18.q1",
+   "q": "The author is:",
+   "options": [
+    "Amartya Sen",
+    "Nehru",
+    "Tagore",
+    "Gandhi"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Economist.",
+   "topic": "Tradition"
+  },
+  {
+   "id": "12-lekl1-18.q2",
+   "q": "Sen says India has a long tradition of:",
+   "options": [
+    "Debate and dialogue",
+    "Silence",
+    "Isolation",
+    "War only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Theme.",
+   "topic": "Tradition"
+  },
+  {
+   "id": "12-lekl1-18.q3",
+   "q": "A Mughal ruler known for inter-faith dialogue:",
+   "options": [
+    "Akbar",
+    "Aurangzeb",
+    "Babur",
+    "Shah Jahan"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ibadat Khana.",
+   "topic": "Akbar"
+  },
+  {
+   "id": "12-lekl1-18.q4",
+   "q": "Public reasoning supports:",
+   "options": [
+    "Democracy",
+    "Dictatorship",
+    "Monarchy",
+    "Colonialism"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Link.",
+   "topic": "Democracy"
+  },
+  {
+   "id": "12-lekl1-18.q5",
+   "q": "Sen won the Nobel Prize in:",
+   "options": [
+    "Economics",
+    "Literature",
+    "Peace",
+    "Physics"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1998.",
+   "topic": "Tradition"
+  }
+ ],
+ "12-lekl1-19": [
+  {
+   "id": "12-lekl1-19.q1",
+   "q": "Asimov links science fiction with:",
+   "options": [
+    "Scientific and technological change",
+    "Magic only",
+    "Ancient history",
+    "Religion"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Definition.",
+   "topic": "Definition"
+  },
+  {
+   "id": "12-lekl1-19.q2",
+   "q": "A pioneer of science fiction:",
+   "options": [
+    "Jules Verne",
+    "Shakespeare",
+    "Chaucer",
+    "Homer"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "French.",
+   "topic": "History"
+  },
+  {
+   "id": "12-lekl1-19.q3",
+   "q": "Science fiction grew in the:",
+   "options": [
+    "Industrial age",
+    "Stone Age",
+    "Middle Ages",
+    "Bronze Age"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Change.",
+   "topic": "Change"
+  },
+  {
+   "id": "12-lekl1-19.q4",
+   "q": "Asimov wrote the:",
+   "options": [
+    "Foundation series",
+    "Harry Potter",
+    "Lord of the Rings",
+    "Sherlock Holmes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Writer.",
+   "topic": "History"
+  },
+  {
+   "id": "12-lekl1-19.q5",
+   "q": "Science fiction helps readers think about:",
+   "options": [
+    "The future",
+    "Only the past",
+    "Nothing",
+    "Cooking"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Value.",
+   "topic": "Value"
+  }
+ ],
+ "12-lekl1-20": [
+  {
+   "id": "12-lekl1-20.q1",
+   "q": "Prakriti belongs to a:",
+   "options": [
+    "Chandal (outcaste) family",
+    "Royal family",
+    "Merchant family",
+    "Priestly family"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Caste.",
+   "topic": "Prakriti"
+  },
+  {
+   "id": "12-lekl1-20.q2",
+   "q": "Ananda asks Prakriti for:",
+   "options": [
+    "Water",
+    "Food",
+    "Money",
+    "Shelter"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dignity.",
+   "topic": "Ananda"
+  },
+  {
+   "id": "12-lekl1-20.q3",
+   "q": "Prakriti's mother uses:",
+   "options": [
+    "Magic",
+    "Poison",
+    "Money",
+    "Force"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Spell.",
+   "topic": "Mother's spell"
+  },
+  {
+   "id": "12-lekl1-20.q4",
+   "q": "At the end Prakriti feels:",
+   "options": [
+    "Regret",
+    "Pride",
+    "Anger",
+    "Joy"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Change.",
+   "topic": "Realisation"
+  },
+  {
+   "id": "12-lekl1-20.q5",
+   "q": "The playwright is:",
+   "options": [
+    "Rabindranath Tagore",
+    "Girish Karnad",
+    "Vijay Tendulkar",
+    "Kalidasa"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bengali.",
+   "topic": "Prakriti"
+  }
+ ],
+ "12-lekl1-21": [
+  {
+   "id": "12-lekl1-21.q1",
+   "q": "Manjula wrote her famous novel in:",
+   "options": [
+    "English",
+    "Kannada",
+    "Hindi",
+    "Tamil"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Language.",
+   "topic": "Themes"
+  },
+  {
+   "id": "12-lekl1-21.q2",
+   "q": "The play is a:",
+   "options": [
+    "One-act monologue",
+    "Five-act tragedy",
+    "Musical",
+    "Epic poem"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Form.",
+   "topic": "Manjula"
+  },
+  {
+   "id": "12-lekl1-21.q3",
+   "q": "The real author of the novel was:",
+   "options": [
+    "Her sister Malini",
+    "Manjula",
+    "Her husband",
+    "Her student"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Truth.",
+   "topic": "Truth"
+  },
+  {
+   "id": "12-lekl1-21.q4",
+   "q": "Manjula argues with:",
+   "options": [
+    "Her image on screen",
+    "A judge",
+    "A crowd",
+    "Her mother"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Image.",
+   "topic": "The image"
+  },
+  {
+   "id": "12-lekl1-21.q5",
+   "q": "The playwright is:",
+   "options": [
+    "Girish Karnad",
+    "Tagore",
+    "Mahesh Dattani",
+    "Badal Sircar"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Kannada.",
+   "topic": "Themes"
+  }
+ ],
+ "12-lekl1-5": [
+  {
+   "id": "12-lekl1-5.q1",
+   "q": "Children below what height enter free?",
+   "options": [
+    "One metre",
+    "Two metres",
+    "Half a metre",
+    "One and a half metres"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rule.",
+   "topic": "One centimetre"
+  },
+  {
+   "id": "12-lekl1-5.q2",
+   "q": "The mother is:",
+   "options": [
+    "Tao Jiahua",
+    "Lin Mei",
+    "Wang Fang",
+    "Chen Li"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Name.",
+   "topic": "The temple trip"
+  },
+  {
+   "id": "12-lekl1-5.q3",
+   "q": "The story is set at a:",
+   "options": [
+    "Temple",
+    "School",
+    "Hospital",
+    "Market"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Place.",
+   "topic": "The temple trip"
+  },
+  {
+   "id": "12-lekl1-5.q4",
+   "q": "The mother worries most about:",
+   "options": [
+    "Her son's respect",
+    "Money only",
+    "The weather",
+    "Food"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dignity.",
+   "topic": "Mother and son"
+  },
+  {
+   "id": "12-lekl1-5.q5",
+   "q": "The author is from:",
+   "options": [
+    "China",
+    "Japan",
+    "Korea",
+    "India"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bi Shu-min.",
+   "topic": "Honesty"
+  }
+ ],
+ "12-lekl1-7": [
+  {
+   "id": "12-lekl1-7.q1",
+   "q": "The poet's problem is:",
+   "options": [
+    "Blindness",
+    "Poverty",
+    "Illness of a child",
+    "Exile"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sight.",
+   "topic": "Lost sight"
+  },
+  {
+   "id": "12-lekl1-7.q2",
+   "q": "Who answers his complaint?",
+   "options": [
+    "Patience",
+    "Hope",
+    "Faith",
+    "Death"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Voice.",
+   "topic": "Patience"
+  },
+  {
+   "id": "12-lekl1-7.q3",
+   "q": "The last line ends with:",
+   "options": [
+    "Stand and wait",
+    "Rise and fight",
+    "Sing and pray",
+    "Run and hide"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Famous.",
+   "topic": "Acceptance"
+  },
+  {
+   "id": "12-lekl1-7.q4",
+   "q": "The talent refers to the parable of the:",
+   "options": [
+    "Talents",
+    "Prodigal Son",
+    "Good Samaritan",
+    "Lost Sheep"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bible.",
+   "topic": "Talent"
+  },
+  {
+   "id": "12-lekl1-7.q5",
+   "q": "The poet is:",
+   "options": [
+    "John Milton",
+    "Donne",
+    "Blake",
+    "Keats"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Paradise Lost.",
+   "topic": "Acceptance"
+  }
+ ],
+ "12-lekl1-8": [
+  {
+   "id": "12-lekl1-8.q1",
+   "q": "The Divine Image names:",
+   "options": [
+    "Mercy, Pity, Peace and Love",
+    "Wealth and power",
+    "War and peace",
+    "Faith alone"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Virtues.",
+   "topic": "Four virtues"
+  },
+  {
+   "id": "12-lekl1-8.q2",
+   "q": "Blake says the divine is in the:",
+   "options": [
+    "Human form",
+    "Sky only",
+    "Temple only",
+    "King"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "God in humans.",
+   "topic": "God in humans"
+  },
+  {
+   "id": "12-lekl1-8.q3",
+   "q": "The Human Abstract shows virtues:",
+   "options": [
+    "Twisted by selfishness",
+    "Growing pure",
+    "Disappearing",
+    "Being rewarded"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Contrast.",
+   "topic": "Twisted virtue"
+  },
+  {
+   "id": "12-lekl1-8.q4",
+   "q": "In the Human Abstract cruelty grows into a:",
+   "options": [
+    "Tree",
+    "River",
+    "Mountain",
+    "Star"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Image.",
+   "topic": "Tree of Mystery"
+  },
+  {
+   "id": "12-lekl1-8.q5",
+   "q": "These poems come from Songs of Innocence and of:",
+   "options": [
+    "Experience",
+    "Joy",
+    "Sorrow",
+    "Life"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Collection.",
+   "topic": "Twisted virtue"
+  }
+ ],
+ "12-lekl1-10": [
+  {
+   "id": "12-lekl1-10.q1",
+   "q": "The trees move from the house to the:",
+   "options": [
+    "Forest",
+    "Sea",
+    "City",
+    "Desert"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Escape.",
+   "topic": "Moving out"
+  },
+  {
+   "id": "12-lekl1-10.q2",
+   "q": "The forest was:",
+   "options": [
+    "Empty of trees",
+    "Full",
+    "Burnt",
+    "Flooded"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Waiting.",
+   "topic": "Empty forest"
+  },
+  {
+   "id": "12-lekl1-10.q3",
+   "q": "The movement happens at:",
+   "options": [
+    "Night",
+    "Noon",
+    "Morning only",
+    "Never"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Time.",
+   "topic": "Moving out"
+  },
+  {
+   "id": "12-lekl1-10.q4",
+   "q": "The poem is often read as about:",
+   "options": [
+    "Freedom",
+    "Cooking",
+    "War",
+    "Money"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Symbol.",
+   "topic": "Freedom"
+  },
+  {
+   "id": "12-lekl1-10.q5",
+   "q": "The poet is:",
+   "options": [
+    "Adrienne Rich",
+    "Emily Dickinson",
+    "Sylvia Plath",
+    "Maya Angelou"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "American.",
+   "topic": "Freedom"
+  }
+ ],
+ "12-lekl1-13": [
+  {
+   "id": "12-lekl1-13.q1",
+   "q": "The poem is about an:",
+   "options": [
+    "Old ancestral house",
+    "New flat",
+    "Office",
+    "School"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Setting.",
+   "topic": "Old house"
+  },
+  {
+   "id": "12-lekl1-13.q2",
+   "q": "The great-grandmother was proud of:",
+   "options": [
+    "The family's noble blood",
+    "Her money",
+    "Her car",
+    "Her books"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pride.",
+   "topic": "Great-grandmother"
+  },
+  {
+   "id": "12-lekl1-13.q3",
+   "q": "The house is slowly:",
+   "options": [
+    "Decaying",
+    "Being painted",
+    "Growing",
+    "Moving"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Time.",
+   "topic": "Decay"
+  },
+  {
+   "id": "12-lekl1-13.q4",
+   "q": "The mood of the poem is:",
+   "options": [
+    "Sad and nostalgic",
+    "Joyful",
+    "Angry",
+    "Funny"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mood.",
+   "topic": "Loss"
+  },
+  {
+   "id": "12-lekl1-13.q5",
+   "q": "The poet is:",
+   "options": [
+    "Kamala Das",
+    "Sarojini Naidu",
+    "Toru Dutt",
+    "Imtiaz Dharker"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Indian.",
+   "topic": "Loss"
+  }
+ ],
+ "11-keww1-20": [
+  {
+   "id": "11-keww1-20.q1",
+   "q": "Ajamil is a:",
+   "options": [
+    "Shepherd",
+    "King",
+    "Hunter",
+    "Merchant"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Job.",
+   "topic": "Raiding tigers"
+  },
+  {
+   "id": "11-keww1-20.q2",
+   "q": "Who catches the tigers?",
+   "options": [
+    "His sheepdog",
+    "Ajamil alone",
+    "The sheep",
+    "A policeman"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dog.",
+   "topic": "The sheepdog"
+  },
+  {
+   "id": "11-keww1-20.q3",
+   "q": "Ajamil makes a:",
+   "options": [
+    "Peace deal",
+    "War plan",
+    "Trap",
+    "Escape"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Deal.",
+   "topic": "The deal"
+  },
+  {
+   "id": "11-keww1-20.q4",
+   "q": "The poem is:",
+   "options": [
+    "Humorous",
+    "Tragic",
+    "Religious hymn",
+    "War song"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tone.",
+   "topic": "Satire"
+  },
+  {
+   "id": "11-keww1-20.q5",
+   "q": "The poet is:",
+   "options": [
+    "Arun Kolatkar",
+    "Nissim Ezekiel",
+    "A.K. Ramanujan",
+    "Dom Moraes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Indian.",
+   "topic": "Satire"
+  }
+ ],
+ "11-khar1-1": [
+  {
+   "id": "11-khar1-1.q1",
+   "q": "कहानी के लेखक हैं:",
+   "options": [
+    "प्रेमचंद",
+    "यशपाल",
+    "जैनेंद्र",
+    "अज्ञेय"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "वंशीधर की ईमानदारी"
+  },
+  {
+   "id": "11-khar1-1.q2",
+   "q": "वंशीधर किस पद पर थे?",
+   "options": [
+    "नमक विभाग के दारोगा",
+    "थानेदार",
+    "वकील",
+    "मुनीम"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पद।",
+   "topic": "वंशीधर की ईमानदारी"
+  },
+  {
+   "id": "11-khar1-1.q3",
+   "q": "अलोपीदीन ने वंशीधर को क्या देना चाहा?",
+   "options": [
+    "रिश्वत",
+    "इनाम",
+    "नौकरी",
+    "ज़मीन"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "धन।",
+   "topic": "अलोपीदीन का धन"
+  },
+  {
+   "id": "11-khar1-1.q4",
+   "q": "अदालत के फ़ैसले के बाद वंशीधर:",
+   "options": [
+    "नौकरी से निकाले गए",
+    "पदोन्नत हुए",
+    "जेल गए",
+    "विदेश गए"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "हार।",
+   "topic": "अदालत"
+  },
+  {
+   "id": "11-khar1-1.q5",
+   "q": "अंत में अलोपीदीन ने वंशीधर को बनाया:",
+   "options": [
+    "जायदाद का मैनेजर",
+    "नौकर",
+    "दामाद",
+    "पुजारी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "सम्मान।",
+   "topic": "सत्य की जीत"
+  }
+ ],
+ "11-khar1-2": [
+  {
+   "id": "11-khar1-2.q1",
+   "q": "मियाँ नसीरुद्दीन किस काम के लिए प्रसिद्ध थे?",
+   "options": [
+    "रोटियाँ बनाना",
+    "कपड़े सिलना",
+    "जूते बनाना",
+    "गाना"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "नानबाई।",
+   "topic": "खानदानी नानबाई"
+  },
+  {
+   "id": "11-khar1-2.q2",
+   "q": "वे कितनी किस्म की रोटियाँ बनाने का दावा करते थे?",
+   "options": [
+    "छप्पन",
+    "दस",
+    "सौ",
+    "बीस"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "संख्या।",
+   "topic": "छप्पन किस्म"
+  },
+  {
+   "id": "11-khar1-2.q3",
+   "q": "पाठ की विधा है:",
+   "options": [
+    "शब्दचित्र",
+    "कविता",
+    "नाटक",
+    "उपन्यास"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विधा।",
+   "topic": "व्यक्तित्व"
+  },
+  {
+   "id": "11-khar1-2.q4",
+   "q": "लेखिका हैं:",
+   "options": [
+    "कृष्णा सोबती",
+    "महादेवी वर्मा",
+    "मन्नू भंडारी",
+    "शिवानी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखिका।",
+   "topic": "व्यक्तित्व"
+  },
+  {
+   "id": "11-khar1-2.q5",
+   "q": "वे काम सीखने को मानते थे:",
+   "options": [
+    "तालीम",
+    "सज़ा",
+    "खेल",
+    "बोझ"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "गौरव।",
+   "topic": "पेशे का गौरव"
+  }
+ ],
+ "11-khar1-3": [
+  {
+   "id": "11-khar1-3.q1",
+   "q": "लेखक की पहली फ़िल्म थी:",
+   "options": [
+    "पथेर पांचाली",
+    "शोले",
+    "चारुलता",
+    "मदर इंडिया"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "फ़िल्म।",
+   "topic": "लगन"
+  },
+  {
+   "id": "11-khar1-3.q2",
+   "q": "फ़िल्म बनने में लगे:",
+   "options": [
+    "ढाई साल",
+    "छह महीने",
+    "दस साल",
+    "एक महीना"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "समय।",
+   "topic": "पैसे की कमी"
+  },
+  {
+   "id": "11-khar1-3.q3",
+   "q": "शूटिंग रुकने का मुख्य कारण था:",
+   "options": [
+    "पैसे की कमी",
+    "बारिश",
+    "बीमारी",
+    "युद्ध"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कठिनाई।",
+   "topic": "पैसे की कमी"
+  },
+  {
+   "id": "11-khar1-3.q4",
+   "q": "काशफूल किसने खा लिए?",
+   "options": [
+    "जानवरों ने",
+    "बच्चों ने",
+    "कीड़ों ने",
+    "किसानों ने"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "दृश्य।",
+   "topic": "काशफूलों का दृश्य"
+  },
+  {
+   "id": "11-khar1-3.q5",
+   "q": "कुत्ते का नाम था:",
+   "options": [
+    "भूलो",
+    "मोती",
+    "शेरू",
+    "टॉमी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पात्र।",
+   "topic": "भूलो कुत्ता"
+  }
+ ],
+ "11-khar1-4": [
+  {
+   "id": "11-khar1-4.q1",
+   "q": "पाठ किस वायसराय पर है?",
+   "options": [
+    "लॉर्ड कर्ज़न",
+    "लॉर्ड माउंटबेटन",
+    "लॉर्ड डलहौज़ी",
+    "लॉर्ड रिपन"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पात्र।",
+   "topic": "कर्ज़न की विदाई"
+  },
+  {
+   "id": "11-khar1-4.q2",
+   "q": "कर्ज़न ने किसका विभाजन किया?",
+   "options": [
+    "बंगाल",
+    "पंजाब",
+    "बिहार",
+    "मद्रास"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "बंग-भंग।",
+   "topic": "बंग-भंग"
+  },
+  {
+   "id": "11-khar1-4.q3",
+   "q": "पाठ की शैली है:",
+   "options": [
+    "व्यंग्य",
+    "कविता",
+    "यात्रा वृत्त",
+    "जीवनी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "शैली।",
+   "topic": "व्यंग्य"
+  },
+  {
+   "id": "11-khar1-4.q4",
+   "q": "लेखक हैं:",
+   "options": [
+    "बालमुकुंद गुप्त",
+    "प्रेमचंद",
+    "भारतेंदु",
+    "रामचंद्र शुक्ल"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "व्यंग्य"
+  },
+  {
+   "id": "11-khar1-4.q5",
+   "q": "ये लेख किस नाम से छपते थे?",
+   "options": [
+    "शिवशंभु के चिट्ठे",
+    "कर्ज़न की डायरी",
+    "भारत पत्र",
+    "जनता की बात"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "शृंखला।",
+   "topic": "कर्ज़न की विदाई"
+  }
+ ],
+ "11-khar1-5": [
+  {
+   "id": "11-khar1-5.q1",
+   "q": "मोहन किस जाति का था?",
+   "options": [
+    "ब्राह्मण",
+    "लोहार",
+    "बढ़ई",
+    "कुम्हार"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पात्र।",
+   "topic": "मोहन"
+  },
+  {
+   "id": "11-khar1-5.q2",
+   "q": "धनराम का पेशा था:",
+   "options": [
+    "लोहार",
+    "दर्ज़ी",
+    "किसान",
+    "दुकानदार"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पात्र।",
+   "topic": "धनराम"
+  },
+  {
+   "id": "11-khar1-5.q3",
+   "q": "मोहन ने भट्ठी पर क्या किया?",
+   "options": [
+    "लोहे की छड़ को गोल किया",
+    "आग बुझाई",
+    "पैसे दिए",
+    "झगड़ा किया"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "दृश्य।",
+   "topic": "भट्ठी का दृश्य"
+  },
+  {
+   "id": "11-khar1-5.q4",
+   "q": "कहानी का संदेश है:",
+   "options": [
+    "जाति-भेद का टूटना",
+    "धन का महत्व",
+    "युद्ध",
+    "विदेश यात्रा"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "संदेश।",
+   "topic": "जाति से ऊपर"
+  },
+  {
+   "id": "11-khar1-5.q5",
+   "q": "लेखक हैं:",
+   "options": [
+    "शेखर जोशी",
+    "कमलेश्वर",
+    "भीष्म साहनी",
+    "मोहन राकेश"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "जाति से ऊपर"
+  }
+ ],
+ "11-khar1-6": [
+  {
+   "id": "11-khar1-6.q1",
+   "q": "पाठ की विधा है:",
+   "options": [
+    "पटकथा",
+    "कविता",
+    "आत्मकथा",
+    "निबंध"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विधा।",
+   "topic": "परिणाम"
+  },
+  {
+   "id": "11-khar1-6.q2",
+   "q": "समस्या किससे जुड़ी है?",
+   "options": [
+    "ट्यूशन के दबाव से",
+    "महँगाई से",
+    "बाढ़ से",
+    "चुनाव से"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विषय।",
+   "topic": "ट्यूशन का दबाव"
+  },
+  {
+   "id": "11-khar1-6.q3",
+   "q": "जिस छात्र के साथ अन्याय हुआ:",
+   "options": [
+    "अमित",
+    "राहुल",
+    "सोनू",
+    "मोहन"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पात्र।",
+   "topic": "ट्यूशन का दबाव"
+  },
+  {
+   "id": "11-khar1-6.q4",
+   "q": "रजनी किसकी मदद लेती है?",
+   "options": [
+    "अख़बार की",
+    "पुलिस की",
+    "सेना की",
+    "डॉक्टर की"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "जनमत।",
+   "topic": "जनमत"
+  },
+  {
+   "id": "11-khar1-6.q5",
+   "q": "लेखिका हैं:",
+   "options": [
+    "मन्नू भंडारी",
+    "कृष्णा सोबती",
+    "शिवानी",
+    "मृदुला गर्ग"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखिका।",
+   "topic": "रजनी का साहस"
+  }
+ ],
+ "11-khar1-7": [
+  {
+   "id": "11-khar1-7.q1",
+   "q": "पेड़ कहाँ गिरा था?",
+   "options": [
+    "सेक्रेटेरिएट के लॉन में",
+    "जंगल में",
+    "स्कूल में",
+    "बाज़ार में"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "स्थान।",
+   "topic": "घटना"
+  },
+  {
+   "id": "11-khar1-7.q2",
+   "q": "पेड़ के नीचे दबा था:",
+   "options": [
+    "एक आदमी",
+    "एक गाय",
+    "एक बच्चा",
+    "एक कार"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "घटना।",
+   "topic": "घटना"
+  },
+  {
+   "id": "11-khar1-7.q3",
+   "q": "कहानी का मुख्य व्यंग्य है:",
+   "options": [
+    "सरकारी लालफ़ीताशाही",
+    "किसानों का जीवन",
+    "खेल",
+    "प्रेम"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "व्यंग्य।",
+   "topic": "व्यंग्य"
+  },
+  {
+   "id": "11-khar1-7.q4",
+   "q": "अंत में दबा आदमी:",
+   "options": [
+    "मर गया",
+    "बच गया",
+    "भाग गया",
+    "अफ़सर बना"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "अंत।",
+   "topic": "अंत"
+  },
+  {
+   "id": "11-khar1-7.q5",
+   "q": "लेखक हैं:",
+   "options": [
+    "कृश्न चंदर",
+    "प्रेमचंद",
+    "यशपाल",
+    "राजेंद्र यादव"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "फ़ाइल घूमना"
+  }
+ ],
+ "11-khar1-8": [
+  {
+   "id": "11-khar1-8.q1",
+   "q": "पाठ किस पुस्तक से है?",
+   "options": [
+    "हिंदुस्तान की कहानी",
+    "गोदान",
+    "गीतांजलि",
+    "कामायनी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "स्रोत।",
+   "topic": "जनसभाएँ"
+  },
+  {
+   "id": "11-khar1-8.q2",
+   "q": "लेखक हैं:",
+   "options": [
+    "जवाहरलाल नेहरू",
+    "गांधी",
+    "पटेल",
+    "तिलक"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "एकता"
+  },
+  {
+   "id": "11-khar1-8.q3",
+   "q": "नेहरू के अनुसार भारत माता है:",
+   "options": [
+    "भारत के करोड़ों लोग",
+    "केवल नदियाँ",
+    "केवल पहाड़",
+    "केवल मंदिर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "अर्थ।",
+   "topic": "जनता"
+  },
+  {
+   "id": "11-khar1-8.q4",
+   "q": "नेहरू लोगों से किस नारे का अर्थ पूछते थे?",
+   "options": [
+    "भारत माता की जय",
+    "जय हिंद",
+    "वंदे मातरम्",
+    "इंक़लाब ज़िंदाबाद"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "नारा।",
+   "topic": "जनसभाएँ"
+  },
+  {
+   "id": "11-khar1-8.q5",
+   "q": "पाठ का भाव है:",
+   "options": [
+    "एकता और जनता का महत्व",
+    "युद्ध",
+    "व्यापार",
+    "यात्रा"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "भाव।",
+   "topic": "एकता"
+  }
+ ],
+ "11-khar1-9": [
+  {
+   "id": "11-khar1-9.q1",
+   "q": "कबीर के अनुसार ईश्वर है:",
+   "options": [
+    "एक",
+    "अनेक",
+    "कोई नहीं",
+    "केवल मंदिर में"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विचार।",
+   "topic": "एक ईश्वर"
+  },
+  {
+   "id": "11-khar1-9.q2",
+   "q": "कबीर किसका विरोध करते हैं?",
+   "options": [
+    "पाखंड का",
+    "प्रेम का",
+    "सत्य का",
+    "श्रम का"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "चोट।",
+   "topic": "पाखंड पर चोट"
+  },
+  {
+   "id": "11-khar1-9.q3",
+   "q": "कबीर किस भक्ति धारा के कवि हैं?",
+   "options": [
+    "निर्गुण",
+    "सगुण",
+    "रीतिकाल",
+    "छायावाद"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "धारा।",
+   "topic": "सच्चा ज्ञान"
+  },
+  {
+   "id": "11-khar1-9.q4",
+   "q": "'जग बौराना' का अर्थ है:",
+   "options": [
+    "दुनिया पागल हो गई",
+    "दुनिया सो गई",
+    "दुनिया अमीर हुई",
+    "दुनिया डर गई"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "अर्थ।",
+   "topic": "पाखंड पर चोट"
+  },
+  {
+   "id": "11-khar1-9.q5",
+   "q": "कुम्हार का उदाहरण दिखाता है:",
+   "options": [
+    "एक मिट्टी, अनेक रूप",
+    "कुम्हार अमीर है",
+    "मिट्टी बुरी है",
+    "बर्तन टूटते हैं"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "उदाहरण।",
+   "topic": "उदाहरण"
+  }
+ ],
+ "11-khar1-10": [
+  {
+   "id": "11-khar1-10.q1",
+   "q": "मीरा के आराध्य हैं:",
+   "options": [
+    "गिरधर गोपाल",
+    "राम",
+    "शिव",
+    "गणेश"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "भक्ति।",
+   "topic": "अनन्य प्रेम"
+  },
+  {
+   "id": "11-khar1-10.q2",
+   "q": "मीरा ने किसकी परवाह छोड़ी?",
+   "options": [
+    "लोक-लाज",
+    "कृष्ण",
+    "संतों",
+    "भक्ति"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "त्याग।",
+   "topic": "लोक-लाज का त्याग"
+  },
+  {
+   "id": "11-khar1-10.q3",
+   "q": "राणा ने मीरा को भेजा:",
+   "options": [
+    "विष का प्याला",
+    "फूल",
+    "मिठाई",
+    "पत्र"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "प्रसंग।",
+   "topic": "विष का प्याला"
+  },
+  {
+   "id": "11-khar1-10.q4",
+   "q": "मीरा ने पैरों में बाँधे:",
+   "options": [
+    "घुँघरू",
+    "कंगन",
+    "धागे",
+    "ज़ंजीर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "नृत्य।",
+   "topic": "घुँघरू"
+  },
+  {
+   "id": "11-khar1-10.q5",
+   "q": "मीरा किस भक्ति की कवयित्री हैं?",
+   "options": [
+    "सगुण कृष्णभक्ति",
+    "निर्गुण",
+    "सूफ़ी",
+    "रीतिकाल"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "धारा।",
+   "topic": "अनन्य प्रेम"
+  }
+ ],
+ "11-khar1-11": [
+  {
+   "id": "11-khar1-11.q1",
+   "q": "कविता कहाँ लिखी गई?",
+   "options": [
+    "जेल में",
+    "पहाड़ पर",
+    "स्कूल में",
+    "रेल में"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "संदर्भ।",
+   "topic": "जेल में सावन"
+  },
+  {
+   "id": "11-khar1-11.q2",
+   "q": "कवि किसके द्वारा संदेश भेजता है?",
+   "options": [
+    "सावन",
+    "चिड़िया",
+    "डाकिया",
+    "मित्र"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "संदेश।",
+   "topic": "संदेश"
+  },
+  {
+   "id": "11-khar1-11.q3",
+   "q": "कवि चाहता है कि पिता को बताया जाए कि वह:",
+   "options": [
+    "मस्त और प्रसन्न है",
+    "बीमार है",
+    "दुखी है",
+    "भूखा है"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "संदेश।",
+   "topic": "संदेश"
+  },
+  {
+   "id": "11-khar1-11.q4",
+   "q": "कवि हैं:",
+   "options": [
+    "भवानीप्रसाद मिश्र",
+    "निराला",
+    "पंत",
+    "दिनकर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कवि।",
+   "topic": "पिता का चित्र"
+  },
+  {
+   "id": "11-khar1-11.q5",
+   "q": "कविता में मुख्य भाव है:",
+   "options": [
+    "घर की याद",
+    "युद्ध",
+    "प्रकृति-चित्रण मात्र",
+    "हास्य"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "भाव।",
+   "topic": "परिवार"
+  }
+ ],
+ "11-khar1-12": [
+  {
+   "id": "11-khar1-12.q1",
+   "q": "चंपा किसकी बेटी है?",
+   "options": [
+    "सुंदर ग्वाले की",
+    "किसान की",
+    "राजा की",
+    "मास्टर की"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पात्र।",
+   "topic": "चंपा"
+  },
+  {
+   "id": "11-khar1-12.q2",
+   "q": "चंपा क्या नहीं पहचानती?",
+   "options": [
+    "काले अक्षर",
+    "गायें",
+    "फूल",
+    "रास्ते"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "शीर्षक।",
+   "topic": "चंपा"
+  },
+  {
+   "id": "11-khar1-12.q3",
+   "q": "चंपा कहती है किस पर बजर गिरे?",
+   "options": [
+    "कलकत्ते",
+    "दिल्ली",
+    "गाँव",
+    "स्कूल"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पलायन।",
+   "topic": "कलकत्ता"
+  },
+  {
+   "id": "11-khar1-12.q4",
+   "q": "कविता का एक विषय है:",
+   "options": [
+    "गाँव से शहर की ओर पलायन",
+    "समुद्र यात्रा",
+    "युद्ध",
+    "खेल"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "भाव।",
+   "topic": "चंपा का तर्क"
+  },
+  {
+   "id": "11-khar1-12.q5",
+   "q": "कवि हैं:",
+   "options": [
+    "त्रिलोचन",
+    "नागार्जुन",
+    "केदारनाथ अग्रवाल",
+    "शमशेर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कवि।",
+   "topic": "कवि का आग्रह"
+  }
+ ],
+ "11-khar1-13": [
+  {
+   "id": "11-khar1-13.q1",
+   "q": "यह रचना किस विधा में है?",
+   "options": [
+    "ग़ज़ल",
+    "दोहा",
+    "सॉनेट",
+    "नाटक"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विधा।",
+   "topic": "ग़ज़ल"
+  },
+  {
+   "id": "11-khar1-13.q2",
+   "q": "तय था हर घर के लिए:",
+   "options": [
+    "चिराग़",
+    "पानी",
+    "सड़क",
+    "स्कूल"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पंक्ति।",
+   "topic": "टूटे वादे"
+  },
+  {
+   "id": "11-khar1-13.q3",
+   "q": "पेड़ों के साये में लगती है:",
+   "options": [
+    "धूप",
+    "ठंड",
+    "बारिश",
+    "आग"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विडंबना।",
+   "topic": "कड़वी सच्चाई"
+  },
+  {
+   "id": "11-khar1-13.q4",
+   "q": "ग़ज़लकार हैं:",
+   "options": [
+    "दुष्यंत कुमार",
+    "फ़ैज़",
+    "ग़ालिब",
+    "बच्चन"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कवि।",
+   "topic": "ग़ज़ल"
+  },
+  {
+   "id": "11-khar1-13.q5",
+   "q": "ग़ज़ल का भाव है:",
+   "options": [
+    "व्यवस्था से असंतोष",
+    "प्रेम",
+    "प्रकृति प्रेम",
+    "भक्ति"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "भाव।",
+   "topic": "साहस"
+  }
+ ],
+ "11-khar1-14": [
+  {
+   "id": "11-khar1-14.q1",
+   "q": "अक्कमहादेवी किस भाषा की कवयित्री हैं?",
+   "options": [
+    "कन्नड़",
+    "तमिल",
+    "तेलुगु",
+    "मराठी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "भाषा।",
+   "topic": "वचन"
+  },
+  {
+   "id": "11-khar1-14.q2",
+   "q": "उनके आराध्य हैं:",
+   "options": [
+    "चन्नमल्लिकार्जुन",
+    "कृष्ण",
+    "राम",
+    "विष्णु"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "शिव।",
+   "topic": "ईश्वर"
+  },
+  {
+   "id": "11-khar1-14.q3",
+   "q": "उनकी रचनाएँ कहलाती हैं:",
+   "options": [
+    "वचन",
+    "दोहे",
+    "पद",
+    "चौपाई"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "वचन।",
+   "topic": "वचन"
+  },
+  {
+   "id": "11-khar1-14.q4",
+   "q": "वे इंद्रियों को कहती हैं:",
+   "options": [
+    "मत मचलो",
+    "और माँगो",
+    "भागो",
+    "सो जाओ"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "नियंत्रण।",
+   "topic": "इंद्रियों पर नियंत्रण"
+  },
+  {
+   "id": "11-khar1-14.q5",
+   "q": "दूसरे वचन का मुख्य भाव है:",
+   "options": [
+    "अहंकार का त्याग",
+    "धन की चाह",
+    "युद्ध",
+    "यश"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "त्याग।",
+   "topic": "अहंकार का त्याग"
+  }
+ ],
+ "11-khar1-15": [
+  {
+   "id": "11-khar1-15.q1",
+   "q": "कवि हैं:",
+   "options": [
+    "पाश",
+    "धूमिल",
+    "मुक्तिबोध",
+    "नागार्जुन"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कवि।",
+   "topic": "चेतना"
+  },
+  {
+   "id": "11-khar1-15.q2",
+   "q": "सबसे खतरनाक है:",
+   "options": [
+    "सपनों का मर जाना",
+    "मेहनत की लूट",
+    "पुलिस की मार",
+    "ग़रीबी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "मुख्य।",
+   "topic": "सपनों का मरना"
+  },
+  {
+   "id": "11-khar1-15.q3",
+   "q": "'मुर्दा शांति' का अर्थ है:",
+   "options": [
+    "अन्याय सहते हुए चुप रहना",
+    "गहरी नींद",
+    "मौत",
+    "छुट्टी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "अर्थ।",
+   "topic": "मुर्दा शांति"
+  },
+  {
+   "id": "11-khar1-15.q4",
+   "q": "पाश मूल रूप से किस भाषा के कवि थे?",
+   "options": [
+    "पंजाबी",
+    "बांग्ला",
+    "हिंदी",
+    "उर्दू"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "भाषा।",
+   "topic": "चेतना"
+  },
+  {
+   "id": "11-khar1-15.q5",
+   "q": "कविता हमें प्रेरित करती है:",
+   "options": [
+    "जागते रहने के लिए",
+    "सोने के लिए",
+    "डरने के लिए",
+    "भागने के लिए"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "संदेश।",
+   "topic": "चेतना"
+  }
+ ],
+ "11-khar1-16": [
+  {
+   "id": "11-khar1-16.q1",
+   "q": "कवयित्री किस समाज से हैं?",
+   "options": [
+    "संथाली आदिवासी",
+    "शहरी व्यापारी",
+    "राजपूत",
+    "मराठी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "परिचय।",
+   "topic": "संस्कृति"
+  },
+  {
+   "id": "11-khar1-16.q2",
+   "q": "कवयित्री हैं:",
+   "options": [
+    "निर्मला पुतुल",
+    "महादेवी वर्मा",
+    "सुभद्रा कुमारी चौहान",
+    "अनामिका"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कवयित्री।",
+   "topic": "उम्मीद"
+  },
+  {
+   "id": "11-khar1-16.q3",
+   "q": "कविता किस बात का आह्वान है?",
+   "options": [
+    "मिलकर बचाने का",
+    "शहर जाने का",
+    "जंगल काटने का",
+    "युद्ध का"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "संदेश।",
+   "topic": "उम्मीद"
+  },
+  {
+   "id": "11-khar1-16.q4",
+   "q": "ख़तरा किससे बताया गया है?",
+   "options": [
+    "शहरी प्रभाव से",
+    "बाढ़ से",
+    "जानवरों से",
+    "बच्चों से"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "शहर।",
+   "topic": "शहरी प्रभाव"
+  },
+  {
+   "id": "11-khar1-16.q5",
+   "q": "कविता में किसकी रक्षा की बात है?",
+   "options": [
+    "जंगल, नदी और संस्कृति",
+    "कारखानों",
+    "मॉल",
+    "सड़कों"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "प्रकृति।",
+   "topic": "प्रकृति"
+  }
+ ],
+ "11-khvt1-1": [
+  {
+   "id": "11-khvt1-1.q1",
+   "q": "लेख के लेखक हैं:",
+   "options": [
+    "कुमार गंधर्व",
+    "भीमसेन जोशी",
+    "बिस्मिल्लाह ख़ाँ",
+    "रविशंकर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "चित्रपट संगीत"
+  },
+  {
+   "id": "11-khvt1-1.q2",
+   "q": "लेख किसके बारे में है?",
+   "options": [
+    "लता मंगेशकर",
+    "आशा भोसले",
+    "नूरजहाँ",
+    "शमशाद बेगम"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विषय।",
+   "topic": "गानपन"
+  },
+  {
+   "id": "11-khvt1-1.q3",
+   "q": "लता की आवाज़ की विशेषता है:",
+   "options": [
+    "निर्मलता और मिठास",
+    "कठोरता",
+    "भारीपन",
+    "अस्पष्टता"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "स्वर।",
+   "topic": "निर्मलता"
+  },
+  {
+   "id": "11-khvt1-1.q4",
+   "q": "लता के गीतों ने संगीत को पहुँचाया:",
+   "options": [
+    "घर-घर",
+    "केवल राजमहलों",
+    "केवल विदेश",
+    "कहीं नहीं"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "प्रभाव।",
+   "topic": "चित्रपट संगीत"
+  },
+  {
+   "id": "11-khvt1-1.q5",
+   "q": "'गानपन' का अर्थ है:",
+   "options": [
+    "गीत का भावपूर्ण मिठास भरा रूप",
+    "शोर",
+    "चुप्पी",
+    "नृत्य"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "अर्थ।",
+   "topic": "गानपन"
+  }
+ ],
+ "11-khvt1-2": [
+  {
+   "id": "11-khvt1-2.q1",
+   "q": "कुंई खोदने वाले कहलाते हैं:",
+   "options": [
+    "चेलवांजी",
+    "माली",
+    "लोहार",
+    "बढ़ई"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कारीगर।",
+   "topic": "चेलवांजी"
+  },
+  {
+   "id": "11-khvt1-2.q2",
+   "q": "रेत के नीचे पानी रोकने वाली परत है:",
+   "options": [
+    "खड़िया पट्टी",
+    "लोहे की परत",
+    "कोयला",
+    "काँच"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "परत।",
+   "topic": "खड़िया पट्टी"
+  },
+  {
+   "id": "11-khvt1-2.q3",
+   "q": "रेजाणी पानी है:",
+   "options": [
+    "रेत में समाई बरसात की नमी",
+    "नदी का पानी",
+    "समुद्र का पानी",
+    "बर्फ़"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "परिभाषा।",
+   "topic": "कुंई"
+  },
+  {
+   "id": "11-khvt1-2.q4",
+   "q": "लेखक हैं:",
+   "options": [
+    "अनुपम मिश्र",
+    "प्रेमचंद",
+    "निर्मल वर्मा",
+    "राहुल सांकृत्यायन"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "सामूहिकता"
+  },
+  {
+   "id": "11-khvt1-2.q5",
+   "q": "कुंई का मुँह होता है:",
+   "options": [
+    "संकरा",
+    "बहुत चौड़ा",
+    "खुला मैदान",
+    "चौकोर तालाब"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "बनावट।",
+   "topic": "कुंई"
+  }
+ ],
+ "11-khvt1-3": [
+  {
+   "id": "11-khvt1-3.q1",
+   "q": "बेबी हालदार का काम था:",
+   "options": [
+    "घरेलू कामगार",
+    "अध्यापिका",
+    "डॉक्टर",
+    "नर्स"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "परिचय।",
+   "topic": "संघर्ष"
+  },
+  {
+   "id": "11-khvt1-3.q2",
+   "q": "बेबी को लिखने के लिए प्रेरित किया:",
+   "options": [
+    "तातुश ने",
+    "पति ने",
+    "पुलिस ने",
+    "पड़ोसी ने"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "तातुश।",
+   "topic": "तातुश"
+  },
+  {
+   "id": "11-khvt1-3.q3",
+   "q": "'आलो-आँधारि' विधा है:",
+   "options": [
+    "आत्मकथा",
+    "कविता",
+    "नाटक",
+    "यात्रा वृत्त"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विधा।",
+   "topic": "लेखन"
+  },
+  {
+   "id": "11-khvt1-3.q4",
+   "q": "बेबी के जीवन को बदला:",
+   "options": [
+    "पढ़ने-लिखने ने",
+    "लॉटरी ने",
+    "शादी ने",
+    "फ़िल्म ने"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "बदलाव।",
+   "topic": "आत्मसम्मान"
+  },
+  {
+   "id": "11-khvt1-3.q5",
+   "q": "बेबी हालदार की मूल भाषा थी:",
+   "options": [
+    "बांग्ला",
+    "हिंदी",
+    "तमिल",
+    "पंजाबी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "भाषा।",
+   "topic": "लेखन"
+  }
+ ],
+ "11-khvt1-4": [
+  {
+   "id": "11-khvt1-4.q1",
+   "q": "मधुबनी चित्रकला किस राज्य की है?",
+   "options": [
+    "बिहार",
+    "राजस्थान",
+    "केरल",
+    "पंजाब"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "चित्र।",
+   "topic": "चित्रकला"
+  },
+  {
+   "id": "11-khvt1-4.q2",
+   "q": "कथक किस प्रकार की कला है?",
+   "options": [
+    "शास्त्रीय नृत्य",
+    "चित्रकला",
+    "वाद्य",
+    "मूर्तिकला"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "नृत्य।",
+   "topic": "नृत्य"
+  },
+  {
+   "id": "11-khvt1-4.q3",
+   "q": "कर्नाटक संगीत किस क्षेत्र से जुड़ा है?",
+   "options": [
+    "दक्षिण भारत",
+    "उत्तर भारत",
+    "पूर्वोत्तर",
+    "पश्चिम"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "संगीत।",
+   "topic": "संगीत"
+  },
+  {
+   "id": "11-khvt1-4.q4",
+   "q": "वारली चित्रकला किससे जुड़ी है?",
+   "options": [
+    "आदिवासी जीवन",
+    "राजमहल",
+    "कारख़ाने",
+    "समुद्र"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लोक।",
+   "topic": "लोककला"
+  },
+  {
+   "id": "11-khvt1-4.q5",
+   "q": "अजंता किसके लिए प्रसिद्ध है?",
+   "options": [
+    "गुफा चित्रों",
+    "किले",
+    "बाँध",
+    "बंदरगाह"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "चित्र।",
+   "topic": "चित्रकला"
+  }
+ ],
+ "11-khat1-1": [
+  {
+   "id": "11-khat1-1.q1",
+   "q": "हामिद ने मेले से क्या ख़रीदा?",
+   "options": [
+    "चिमटा",
+    "खिलौना",
+    "मिठाई",
+    "गेंद"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कथा।",
+   "topic": "चिमटा"
+  },
+  {
+   "id": "11-khat1-1.q2",
+   "q": "हामिद के पास कितने पैसे थे?",
+   "options": [
+    "तीन",
+    "दस",
+    "एक रुपया",
+    "पचास"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "गरीबी।",
+   "topic": "मेला"
+  },
+  {
+   "id": "11-khat1-1.q3",
+   "q": "दादी का नाम है:",
+   "options": [
+    "अमीना",
+    "फ़ातिमा",
+    "सलमा",
+    "रज़िया"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पात्र।",
+   "topic": "अमीना"
+  },
+  {
+   "id": "11-khat1-1.q4",
+   "q": "चिमटे का कारण था:",
+   "options": [
+    "दादी की उँगलियाँ न जलें",
+    "खेलने के लिए",
+    "बेचने के लिए",
+    "दिखाने के लिए"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "त्याग।",
+   "topic": "चिमटा"
+  },
+  {
+   "id": "11-khat1-1.q5",
+   "q": "लेखक हैं:",
+   "options": [
+    "प्रेमचंद",
+    "जयशंकर प्रसाद",
+    "सुदर्शन",
+    "गुलेरी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "हामिद"
+  }
+ ],
+ "11-khat1-2": [
+  {
+   "id": "11-khat1-2.q1",
+   "q": "कहानी की मुख्य पात्र है:",
+   "options": [
+    "सिद्धेश्वरी",
+    "निर्मला",
+    "रजनी",
+    "अमीना"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पात्र।",
+   "topic": "सिद्धेश्वरी"
+  },
+  {
+   "id": "11-khat1-2.q2",
+   "q": "परिवार की मुख्य समस्या है:",
+   "options": [
+    "ग़रीबी",
+    "बीमारी",
+    "झगड़ा",
+    "बाढ़"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "समस्या।",
+   "topic": "ग़रीबी"
+  },
+  {
+   "id": "11-khat1-2.q3",
+   "q": "सिद्धेश्वरी अंत में खाती है:",
+   "options": [
+    "आधी रोटी",
+    "पूरा खाना",
+    "मिठाई",
+    "कुछ नहीं"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "त्याग।",
+   "topic": "सिद्धेश्वरी"
+  },
+  {
+   "id": "11-khat1-2.q4",
+   "q": "वह घर में मेल बनाए रखती है:",
+   "options": [
+    "झूठी बातें कहकर",
+    "डाँटकर",
+    "पैसे देकर",
+    "घर छोड़कर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "झूठ।",
+   "topic": "झूठ"
+  },
+  {
+   "id": "11-khat1-2.q5",
+   "q": "लेखक हैं:",
+   "options": [
+    "अमरकांत",
+    "प्रेमचंद",
+    "यशपाल",
+    "कमलेश्वर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "चुप्पी"
+  }
+ ],
+ "11-khat1-3": [
+  {
+   "id": "11-khat1-3.q1",
+   "q": "लेखक हैं:",
+   "options": [
+    "हरिशंकर परसाई",
+    "शरद जोशी",
+    "प्रेमचंद",
+    "श्रीलाल शुक्ल"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "व्यंग्य"
+  },
+  {
+   "id": "11-khat1-3.q2",
+   "q": "टार्च का नाम था:",
+   "options": [
+    "सूरज छाप",
+    "चाँद छाप",
+    "तारा छाप",
+    "दीया छाप"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "टार्च।",
+   "topic": "टार्च"
+  },
+  {
+   "id": "11-khat1-3.q3",
+   "q": "दूसरा दोस्त क्या करने लगा?",
+   "options": [
+    "प्रवचन",
+    "खेती",
+    "सेना में भर्ती",
+    "पढ़ाई"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "प्रवचन।",
+   "topic": "प्रवचन"
+  },
+  {
+   "id": "11-khat1-3.q4",
+   "q": "व्यंग्य किस पर है?",
+   "options": [
+    "धर्म के व्यवसायीकरण पर",
+    "खेल पर",
+    "विज्ञान पर",
+    "प्रकृति पर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "व्यंग्य।",
+   "topic": "व्यंग्य"
+  },
+  {
+   "id": "11-khat1-3.q5",
+   "q": "दोनों धंधों का आधार है:",
+   "options": [
+    "लोगों का डर",
+    "लोगों की ख़ुशी",
+    "सरकारी मदद",
+    "विज्ञान"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "डर।",
+   "topic": "दो दोस्त"
+  }
+ ],
+ "11-khat1-4": [
+  {
+   "id": "11-khat1-4.q1",
+   "q": "कहानी का मुख्य पात्र है:",
+   "options": [
+    "एक गूँगा-बहरा लड़का",
+    "एक राजा",
+    "एक मास्टर",
+    "एक व्यापारी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पात्र।",
+   "topic": "गूँगा लड़का"
+  },
+  {
+   "id": "11-khat1-4.q2",
+   "q": "लड़का बात करता है:",
+   "options": [
+    "इशारों से",
+    "ज़ोर से बोलकर",
+    "चिट्ठी लिखकर",
+    "गाकर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "इशारे।",
+   "topic": "गूँगा लड़का"
+  },
+  {
+   "id": "11-khat1-4.q3",
+   "q": "वह किसके घर काम करता है?",
+   "options": [
+    "चमेली",
+    "अमीना",
+    "रजनी",
+    "सिद्धेश्वरी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पात्र।",
+   "topic": "चमेली"
+  },
+  {
+   "id": "11-khat1-4.q4",
+   "q": "कहानी का व्यापक संदेश है:",
+   "options": [
+    "अन्याय पर चुप्पी भी गूँगापन है",
+    "धन ही सब कुछ है",
+    "खेल ज़रूरी है",
+    "शहर अच्छा है"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "संदेश।",
+   "topic": "व्यापक अर्थ"
+  },
+  {
+   "id": "11-khat1-4.q5",
+   "q": "लेखक हैं:",
+   "options": [
+    "रांगेय राघव",
+    "अमरकांत",
+    "यशपाल",
+    "भीष्म साहनी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "व्यापक अर्थ"
+  }
+ ],
+ "11-khat1-5": [
+  {
+   "id": "11-khat1-5.q1",
+   "q": "ज्योतिबा फुले ने कौन-सा संगठन बनाया?",
+   "options": [
+    "सत्यशोधक समाज",
+    "आर्य समाज",
+    "ब्रह्म समाज",
+    "प्रार्थना समाज"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "संगठन।",
+   "topic": "जाति-विरोध"
+  },
+  {
+   "id": "11-khat1-5.q2",
+   "q": "लड़कियों का पहला स्कूल खोला गया:",
+   "options": [
+    "पुणे में",
+    "दिल्ली में",
+    "कलकत्ता में",
+    "चेन्नई में"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "स्कूल।",
+   "topic": "स्त्री शिक्षा"
+  },
+  {
+   "id": "11-khat1-5.q3",
+   "q": "सावित्रीबाई फुले थीं:",
+   "options": [
+    "पहली महिला शिक्षिका",
+    "रानी",
+    "डॉक्टर",
+    "वकील"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "सावित्री।",
+   "topic": "सावित्रीबाई"
+  },
+  {
+   "id": "11-khat1-5.q4",
+   "q": "फुले दंपति ने विरोध किया:",
+   "options": [
+    "जाति-भेद का",
+    "शिक्षा का",
+    "महिलाओं का",
+    "किसानों का"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "सुधार।",
+   "topic": "जाति-विरोध"
+  },
+  {
+   "id": "11-khat1-5.q5",
+   "q": "लेख की लेखिका हैं:",
+   "options": [
+    "सुधा अरोड़ा",
+    "मन्नू भंडारी",
+    "कृष्णा सोबती",
+    "मृदुला गर्ग"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखिका।",
+   "topic": "समान साथी"
+  }
+ ],
+ "11-khat1-6": [
+  {
+   "id": "11-khat1-6.q1",
+   "q": "मानो और सुकिया कहाँ काम करते थे?",
+   "options": [
+    "ईंट-भट्ठे पर",
+    "खेत में",
+    "कारख़ाने में",
+    "दुकान पर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "काम।",
+   "topic": "भट्ठा मज़दूर"
+  },
+  {
+   "id": "11-khat1-6.q2",
+   "q": "मानो का सपना था:",
+   "options": [
+    "अपना पक्का घर",
+    "विदेश जाना",
+    "नौकरी छोड़ना",
+    "शहर बसना"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "सपना।",
+   "topic": "भट्ठा मज़दूर"
+  },
+  {
+   "id": "11-khat1-6.q3",
+   "q": "शोषण करने वाला पात्र है:",
+   "options": [
+    "सूबे सिंह",
+    "मुंशी जी",
+    "हामिद",
+    "धनराम"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "शोषण।",
+   "topic": "शोषण"
+  },
+  {
+   "id": "11-khat1-6.q4",
+   "q": "अंत में वे:",
+   "options": [
+    "भट्ठा छोड़कर चले जाते हैं",
+    "अमीर हो जाते हैं",
+    "मालिक बनते हैं",
+    "पढ़ने लगते हैं"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "अंत।",
+   "topic": "खानाबदोश"
+  },
+  {
+   "id": "11-khat1-6.q5",
+   "q": "लेखक हैं:",
+   "options": [
+    "ओमप्रकाश वाल्मीकि",
+    "प्रेमचंद",
+    "अमरकांत",
+    "कमलेश्वर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "खानाबदोश"
+  }
+ ],
+ "11-khat1-7": [
+  {
+   "id": "11-khat1-7.q1",
+   "q": "कहानी के नायक का नाम है:",
+   "options": [
+    "लाल",
+    "हामिद",
+    "मोहन",
+    "वंशीधर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पात्र।",
+   "topic": "लाल"
+  },
+  {
+   "id": "11-khat1-7.q2",
+   "q": "माँ का नाम है:",
+   "options": [
+    "जानकी",
+    "अमीना",
+    "सिद्धेश्वरी",
+    "चमेली"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पात्र।",
+   "topic": "जानकी"
+  },
+  {
+   "id": "11-khat1-7.q3",
+   "q": "लाल किसके विरुद्ध था?",
+   "options": [
+    "अंग्रेज़ी शासन",
+    "किसानों",
+    "गाँव",
+    "शिक्षा"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "संघर्ष।",
+   "topic": "शासन का दमन"
+  },
+  {
+   "id": "11-khat1-7.q4",
+   "q": "लाल और साथियों को मिली:",
+   "options": [
+    "फाँसी",
+    "इनाम",
+    "नौकरी",
+    "छुट्टी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "दमन।",
+   "topic": "शासन का दमन"
+  },
+  {
+   "id": "11-khat1-7.q5",
+   "q": "लेखक का उपनाम है:",
+   "options": [
+    "उग्र",
+    "निराला",
+    "दिनकर",
+    "बच्चन"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "त्याग"
+  }
+ ],
+ "11-khat1-8": [
+  {
+   "id": "11-khat1-8.q1",
+   "q": "यह व्याख्यान कहाँ दिया गया?",
+   "options": [
+    "बलिया",
+    "काशी",
+    "दिल्ली",
+    "प्रयाग"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "स्थान।",
+   "topic": "सुधार"
+  },
+  {
+   "id": "11-khat1-8.q2",
+   "q": "भारतीयों की तुलना की गई है:",
+   "options": [
+    "रेलगाड़ी से",
+    "हवाई जहाज़ से",
+    "नाव से",
+    "घोड़े से"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "उपमा।",
+   "topic": "आलस्य"
+  },
+  {
+   "id": "11-khat1-8.q3",
+   "q": "भारतेंदु मुख्य रूप से छोड़ने को कहते हैं:",
+   "options": [
+    "आलस्य",
+    "मेहनत",
+    "शिक्षा",
+    "देश"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "आलस्य।",
+   "topic": "आलस्य"
+  },
+  {
+   "id": "11-khat1-8.q4",
+   "q": "वे अपनाने को कहते हैं:",
+   "options": [
+    "स्वदेशी वस्तु और भाषा",
+    "विदेशी कपड़े",
+    "केवल अंग्रेज़ी",
+    "जुआ"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "स्वदेशी।",
+   "topic": "स्वदेशी"
+  },
+  {
+   "id": "11-khat1-8.q5",
+   "q": "भारतेंदु को कहा जाता है:",
+   "options": [
+    "आधुनिक हिंदी का जनक",
+    "छायावाद का प्रवर्तक",
+    "भक्ति कवि",
+    "रीति कवि"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "परिचय।",
+   "topic": "सुधार"
+  }
+ ],
+ "11-khat1-9": [
+  {
+   "id": "11-khat1-9.q1",
+   "q": "'इन दोहुन' से कबीर का आशय है:",
+   "options": [
+    "हिंदू और मुसलमान",
+    "राजा और प्रजा",
+    "पति और पत्नी",
+    "गुरु और शिष्य"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "अर्थ।",
+   "topic": "दोनों पर चोट"
+  },
+  {
+   "id": "11-khat1-9.q2",
+   "q": "दूसरे पद में 'बालम' है:",
+   "options": [
+    "ईश्वर",
+    "पति मात्र",
+    "मित्र",
+    "राजा"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "प्रतीक।",
+   "topic": "मिलन की चाह"
+  },
+  {
+   "id": "11-khat1-9.q3",
+   "q": "दूसरे पद का भाव है:",
+   "options": [
+    "विरह",
+    "हास्य",
+    "वीरता",
+    "क्रोध"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "भाव।",
+   "topic": "विरह"
+  },
+  {
+   "id": "11-khat1-9.q4",
+   "q": "कबीर की भाषा कहलाती है:",
+   "options": [
+    "सधुक्कड़ी",
+    "अवधी",
+    "ब्रज",
+    "खड़ी बोली"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "भाषा।",
+   "topic": "सच्ची राह"
+  },
+  {
+   "id": "11-khat1-9.q5",
+   "q": "कबीर किसका विरोध करते हैं?",
+   "options": [
+    "धार्मिक पाखंड",
+    "प्रेम",
+    "भक्ति",
+    "सत्य"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "संदेश।",
+   "topic": "सच्ची राह"
+  }
+ ],
+ "11-khat1-10": [
+  {
+   "id": "11-khat1-10.q1",
+   "q": "'खेलन में को काको गुसैयाँ' का भाव है:",
+   "options": [
+    "खेल में सब बराबर हैं",
+    "खेल ख़तरनाक है",
+    "राजा बड़ा है",
+    "खेल बंद करो"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "अर्थ।",
+   "topic": "खेल में बराबरी"
+  },
+  {
+   "id": "11-khat1-10.q2",
+   "q": "गोपियाँ किससे ईर्ष्या करती हैं?",
+   "options": [
+    "मुरली से",
+    "राधा से",
+    "यशोदा से",
+    "गायों से"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "मुरली।",
+   "topic": "सौतिया डाह"
+  },
+  {
+   "id": "11-khat1-10.q3",
+   "q": "सूरदास किसके भक्त थे?",
+   "options": [
+    "कृष्ण",
+    "राम",
+    "शिव",
+    "दुर्गा"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "भक्ति।",
+   "topic": "बाल स्वभाव"
+  },
+  {
+   "id": "11-khat1-10.q4",
+   "q": "सूरदास की भाषा है:",
+   "options": [
+    "ब्रज",
+    "अवधी",
+    "खड़ी बोली",
+    "मैथिली"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "भाषा।",
+   "topic": "बाल स्वभाव"
+  },
+  {
+   "id": "11-khat1-10.q5",
+   "q": "सूरदास का प्रसिद्ध ग्रंथ है:",
+   "options": [
+    "सूरसागर",
+    "रामचरितमानस",
+    "पद्मावत",
+    "साकेत"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "ग्रंथ।",
+   "topic": "मुरली"
+  }
+ ],
+ "11-khat1-11": [
+  {
+   "id": "11-khat1-11.q1",
+   "q": "देव किस काल के कवि हैं?",
+   "options": [
+    "रीतिकाल",
+    "भक्तिकाल",
+    "आधुनिक काल",
+    "आदिकाल"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "काल।",
+   "topic": "रीतिकाल"
+  },
+  {
+   "id": "11-khat1-11.q2",
+   "q": "'सपना' छंद में मिलन होता है:",
+   "options": [
+    "सपने में",
+    "सचमुच",
+    "मेले में",
+    "युद्ध में"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "सपना।",
+   "topic": "सपना"
+  },
+  {
+   "id": "11-khat1-11.q3",
+   "q": "'दरबार' छंद व्यंग्य करता है:",
+   "options": [
+    "कलाविहीन दरबारों पर",
+    "किसानों पर",
+    "बच्चों पर",
+    "सैनिकों पर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "व्यंग्य।",
+   "topic": "दरबार"
+  },
+  {
+   "id": "11-khat1-11.q4",
+   "q": "'हँसी की चोट' का मुख्य भाव है:",
+   "options": [
+    "विरह",
+    "वीरता",
+    "हास्य",
+    "भक्ति"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "भाव।",
+   "topic": "हँसी की चोट"
+  },
+  {
+   "id": "11-khat1-11.q5",
+   "q": "देव की भाषा है:",
+   "options": [
+    "ब्रज",
+    "अवधी",
+    "खड़ी बोली",
+    "भोजपुरी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "भाषा।",
+   "topic": "रीतिकाल"
+  }
+ ],
+ "11-khat1-12": [
+  {
+   "id": "11-khat1-12.q1",
+   "q": "कवि हैं:",
+   "options": [
+    "सुमित्रानंदन पंत",
+    "निराला",
+    "प्रसाद",
+    "महादेवी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कवि।",
+   "topic": "सामाजिक दृष्टि"
+  },
+  {
+   "id": "11-khat1-12.q2",
+   "q": "कविता में किस नदी का तट है?",
+   "options": [
+    "गंगा",
+    "यमुना",
+    "नर्मदा",
+    "गोदावरी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "दृश्य।",
+   "topic": "संध्या का दृश्य"
+  },
+  {
+   "id": "11-khat1-12.q3",
+   "q": "लाला किस कारण चिंतित है?",
+   "options": [
+    "ग़रीबी",
+    "युद्ध",
+    "प्रेम",
+    "बीमारी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "चिंता।",
+   "topic": "लाला की चिंता"
+  },
+  {
+   "id": "11-khat1-12.q4",
+   "q": "कविता में चित्रित है:",
+   "options": [
+    "गाँव की संध्या",
+    "शहर का सवेरा",
+    "समुद्र का तूफ़ान",
+    "पहाड़ की बर्फ़"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विषय।",
+   "topic": "गाँव का जीवन"
+  },
+  {
+   "id": "11-khat1-12.q5",
+   "q": "पंत को कहा जाता है:",
+   "options": [
+    "प्रकृति के सुकुमार कवि",
+    "वीर कवि",
+    "भक्त कवि",
+    "हास्य कवि"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "परिचय।",
+   "topic": "सामाजिक दृष्टि"
+  }
+ ],
+ "11-khat1-13": [
+  {
+   "id": "11-khat1-13.q1",
+   "q": "कवयित्री हैं:",
+   "options": [
+    "महादेवी वर्मा",
+    "सुभद्रा कुमारी चौहान",
+    "मीरा",
+    "निर्मला पुतुल"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कवयित्री।",
+   "topic": "बलिदान"
+  },
+  {
+   "id": "11-khat1-13.q2",
+   "q": "कविता किसके लिए प्रेरणा है?",
+   "options": [
+    "आगे बढ़ने के लिए",
+    "सोने के लिए",
+    "डरने के लिए",
+    "रोने के लिए"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "संदेश।",
+   "topic": "जागरण"
+  },
+  {
+   "id": "11-khat1-13.q3",
+   "q": "कविता किस समय की भावना से जुड़ी है?",
+   "options": [
+    "स्वतंत्रता आंदोलन",
+    "मुग़ल काल",
+    "वैदिक काल",
+    "आज का खेल"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "संदर्भ।",
+   "topic": "बलिदान"
+  },
+  {
+   "id": "11-khat1-13.q4",
+   "q": "रास्ता रोकने वाले हैं:",
+   "options": [
+    "मोह के बंधन",
+    "मित्र",
+    "पुस्तकें",
+    "पेड़"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "मोह।",
+   "topic": "मोह"
+  },
+  {
+   "id": "11-khat1-13.q5",
+   "q": "महादेवी वर्मा किस धारा की कवयित्री हैं?",
+   "options": [
+    "छायावाद",
+    "रीतिकाल",
+    "भक्तिकाल",
+    "प्रगतिवाद"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "धारा।",
+   "topic": "बलिदान"
+  }
+ ],
+ "11-khat1-14": [
+  {
+   "id": "11-khat1-14.q1",
+   "q": "कवि हैं:",
+   "options": [
+    "नागार्जुन",
+    "त्रिलोचन",
+    "केदारनाथ अग्रवाल",
+    "पंत"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कवि।",
+   "topic": "यथार्थ"
+  },
+  {
+   "id": "11-khat1-14.q2",
+   "q": "कविता में किस पर्वत का वर्णन है?",
+   "options": [
+    "हिमालय",
+    "विंध्य",
+    "अरावली",
+    "नीलगिरि"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "हिमालय।",
+   "topic": "हिमालय"
+  },
+  {
+   "id": "11-khat1-14.q3",
+   "q": "कस्तूरी मृग भटकता है:",
+   "options": [
+    "अपनी ही गंध के पीछे",
+    "पानी के लिए",
+    "शिकारी से डरकर",
+    "रास्ता भूलकर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "मृग।",
+   "topic": "कस्तूरी मृग"
+  },
+  {
+   "id": "11-khat1-14.q4",
+   "q": "रात में बिछड़ने वाले पक्षी हैं:",
+   "options": [
+    "चकवा-चकवी",
+    "कोयल-मोर",
+    "तोता-मैना",
+    "कबूतर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पक्षी।",
+   "topic": "झीलें और हंस"
+  },
+  {
+   "id": "11-khat1-14.q5",
+   "q": "कवि किस कवि की कल्पना पर प्रश्न उठाता है?",
+   "options": [
+    "कालिदास",
+    "तुलसी",
+    "सूर",
+    "कबीर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "यथार्थ।",
+   "topic": "यथार्थ"
+  }
+ ],
+ "11-khat1-15": [
+  {
+   "id": "11-khat1-15.q1",
+   "q": "कविता किस संग्रह से है?",
+   "options": [
+    "मगध",
+    "गीतांजलि",
+    "कामायनी",
+    "यामा"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "स्रोत।",
+   "topic": "मगध"
+  },
+  {
+   "id": "11-khat1-15.q2",
+   "q": "कवि हैं:",
+   "options": [
+    "श्रीकांत वर्मा",
+    "धूमिल",
+    "पाश",
+    "रघुवीर सहाय"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कवि।",
+   "topic": "मुर्दे का प्रश्न"
+  },
+  {
+   "id": "11-khat1-15.q3",
+   "q": "मगध में लोग क्यों चुप हैं?",
+   "options": [
+    "डर से",
+    "ख़ुशी से",
+    "नींद से",
+    "बीमारी से"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "चुप्पी।",
+   "topic": "चुप्पी"
+  },
+  {
+   "id": "11-khat1-15.q4",
+   "q": "कवि किस बात का समर्थन करता है?",
+   "options": [
+    "हस्तक्षेप करने का",
+    "चुप रहने का",
+    "भाग जाने का",
+    "सोने का"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "संदेश।",
+   "topic": "हस्तक्षेप"
+  },
+  {
+   "id": "11-khat1-15.q5",
+   "q": "अंत में प्रश्न पूछता है:",
+   "options": [
+    "मुर्दा",
+    "राजा",
+    "बच्चा",
+    "सैनिक"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "प्रश्न।",
+   "topic": "मुर्दे का प्रश्न"
+  }
+ ],
+ "11-khat1-16": [
+  {
+   "id": "11-khat1-16.q1",
+   "q": "कवि हैं:",
+   "options": [
+    "धूमिल",
+    "नागार्जुन",
+    "पाश",
+    "श्रीकांत वर्मा"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कवि।",
+   "topic": "वापसी"
+  },
+  {
+   "id": "11-khat1-16.q2",
+   "q": "रिश्तों में दूरी का कारण है:",
+   "options": [
+    "ग़रीबी",
+    "झगड़ा",
+    "बीमारी",
+    "यात्रा"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कारण।",
+   "topic": "ग़रीबी"
+  },
+  {
+   "id": "11-khat1-16.q3",
+   "q": "दूरी की तुलना की गई है:",
+   "options": [
+    "ताले से",
+    "दीवार मात्र",
+    "नदी से",
+    "पहाड़ से"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "उपमा।",
+   "topic": "ताला"
+  },
+  {
+   "id": "11-khat1-16.q4",
+   "q": "कवि चाहता है:",
+   "options": [
+    "आत्मीयता लौटे",
+    "घर छोड़ना",
+    "धन कमाना",
+    "शहर जाना"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "वापसी।",
+   "topic": "वापसी"
+  },
+  {
+   "id": "11-khat1-16.q5",
+   "q": "कविता में परिवार के सदस्य हैं:",
+   "options": [
+    "माँ, पिता, पत्नी, बेटी",
+    "राजा, मंत्री",
+    "दोस्त",
+    "सैनिक"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "परिवार।",
+   "topic": "परिवार"
+  }
+ ],
+ "11-khan1-1": [
+  {
+   "id": "11-khan1-1.q1",
+   "q": "हुसैन किस कला के लिए प्रसिद्ध थे?",
+   "options": [
+    "चित्रकला",
+    "संगीत",
+    "नृत्य",
+    "लेखन"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "परिचय।",
+   "topic": "कला की राह"
+  },
+  {
+   "id": "11-khan1-1.q2",
+   "q": "हुसैन का बोर्डिंग स्कूल कहाँ था?",
+   "options": [
+    "बड़ौदा",
+    "दिल्ली",
+    "कलकत्ता",
+    "पुणे"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "स्कूल।",
+   "topic": "बड़ौदा बोर्डिंग"
+  },
+  {
+   "id": "11-khan1-1.q3",
+   "q": "बचपन में हुसैन सबसे क़रीब थे:",
+   "options": [
+    "दादा के",
+    "मामा के",
+    "मास्टर के",
+    "राजा के"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "दादा।",
+   "topic": "दादा"
+  },
+  {
+   "id": "11-khan1-1.q4",
+   "q": "पाठ की विधा है:",
+   "options": [
+    "आत्मकथा",
+    "नाटक",
+    "कविता",
+    "रिपोर्ताज"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विधा।",
+   "topic": "कला की राह"
+  },
+  {
+   "id": "11-khan1-1.q5",
+   "q": "हुसैन को आगे बढ़ने में साथ दिया:",
+   "options": [
+    "पिता ने",
+    "पुलिस ने",
+    "पड़ोसी ने",
+    "किसी ने नहीं"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कला।",
+   "topic": "कला की राह"
+  }
+ ],
+ "11-khan1-2": [
+  {
+   "id": "11-khan1-2.q1",
+   "q": "'आवारा मसीहा' किसकी जीवनी है?",
+   "options": [
+    "शरतचंद्र",
+    "टैगोर",
+    "प्रेमचंद",
+    "बंकिमचंद्र"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विषय।",
+   "topic": "बचपन"
+  },
+  {
+   "id": "11-khan1-2.q2",
+   "q": "लेखक हैं:",
+   "options": [
+    "विष्णु प्रभाकर",
+    "अमृतराय",
+    "रामविलास शर्मा",
+    "यशपाल"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "लेखक बनना"
+  },
+  {
+   "id": "11-khan1-2.q3",
+   "q": "शरतचंद्र किस भाषा के कथाकार थे?",
+   "options": [
+    "बांग्ला",
+    "हिंदी",
+    "उड़िया",
+    "मराठी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "भाषा।",
+   "topic": "लेखक बनना"
+  },
+  {
+   "id": "11-khan1-2.q4",
+   "q": "शरत के बचपन की आदत थी:",
+   "options": [
+    "घूमना और शरारत",
+    "चुप बैठना",
+    "केवल पढ़ना",
+    "सोना"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "बचपन।",
+   "topic": "आवारगी"
+  },
+  {
+   "id": "11-khan1-2.q5",
+   "q": "पाठ की विधा है:",
+   "options": [
+    "जीवनी",
+    "कविता",
+    "नाटक",
+    "निबंध"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विधा।",
+   "topic": "लेखक बनना"
+  }
+ ],
+ "12-lhar1-1": [
+  {
+   "id": "12-lhar1-1.q1",
+   "q": "कवि हैं:",
+   "options": [
+    "हरिवंश राय बच्चन",
+    "निराला",
+    "दिनकर",
+    "पंत"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कवि।",
+   "topic": "आत्मपरिचय"
+  },
+  {
+   "id": "12-lhar1-1.q2",
+   "q": "'एक गीत' की प्रसिद्ध पंक्ति है:",
+   "options": [
+    "दिन जल्दी-जल्दी ढलता है",
+    "सबसे खतरनाक होता है",
+    "मेरे तो गिरधर गोपाल",
+    "जाग तुझको दूर जाना"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पंक्ति।",
+   "topic": "दिन ढलता है"
+  },
+  {
+   "id": "12-lhar1-1.q3",
+   "q": "कवि कहता है वह लिए फिरता है:",
+   "options": [
+    "जग-जीवन का भार",
+    "धन",
+    "तलवार",
+    "किताबें"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "आत्मपरिचय।",
+   "topic": "आत्मपरिचय"
+  },
+  {
+   "id": "12-lhar1-1.q4",
+   "q": "बच्चन की प्रसिद्ध कृति है:",
+   "options": [
+    "मधुशाला",
+    "कामायनी",
+    "यामा",
+    "साकेत"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "परिचय।",
+   "topic": "मस्ती"
+  },
+  {
+   "id": "12-lhar1-1.q5",
+   "q": "पक्षी के बच्चे राह देखते हैं:",
+   "options": [
+    "माता-पिता की",
+    "शिकारी की",
+    "बारिश की",
+    "सूरज की"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "गीत।",
+   "topic": "दिन ढलता है"
+  }
+ ],
+ "12-lhar1-2": [
+  {
+   "id": "12-lhar1-2.q1",
+   "q": "कवि हैं:",
+   "options": [
+    "आलोक धन्वा",
+    "कुँवर नारायण",
+    "रघुवीर सहाय",
+    "शमशेर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कवि।",
+   "topic": "साहस"
+  },
+  {
+   "id": "12-lhar1-2.q2",
+   "q": "कविता में कौन-सी ऋतु आती है?",
+   "options": [
+    "शरद",
+    "ग्रीष्म",
+    "वसंत",
+    "शीत"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "ऋतु।",
+   "topic": "शरद ऋतु"
+  },
+  {
+   "id": "12-lhar1-2.q3",
+   "q": "बच्चे कहाँ दौड़ते हैं?",
+   "options": [
+    "छतों पर",
+    "सड़क पर",
+    "नदी में",
+    "स्कूल में"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "बच्चे।",
+   "topic": "बच्चे"
+  },
+  {
+   "id": "12-lhar1-2.q4",
+   "q": "पतंग का स्वभाव है:",
+   "options": [
+    "हल्की और रंगीन",
+    "भारी",
+    "काली",
+    "टूटी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पतंग।",
+   "topic": "पतंग"
+  },
+  {
+   "id": "12-lhar1-2.q5",
+   "q": "गिरने के बाद बच्चे बनते हैं:",
+   "options": [
+    "और निडर",
+    "डरपोक",
+    "उदास",
+    "बीमार"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "साहस।",
+   "topic": "साहस"
+  }
+ ],
+ "12-lhar1-3": [
+  {
+   "id": "12-lhar1-3.q1",
+   "q": "कवि हैं:",
+   "options": [
+    "कुँवर नारायण",
+    "आलोक धन्वा",
+    "धूमिल",
+    "केदारनाथ सिंह"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कवि।",
+   "topic": "सीधी बात"
+  },
+  {
+   "id": "12-lhar1-3.q2",
+   "q": "कविता की तुलना किससे की गई है?",
+   "options": [
+    "चिड़िया, फूल और बच्चे",
+    "पत्थर",
+    "सागर",
+    "आग"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "तुलना।",
+   "topic": "कविता की उड़ान"
+  },
+  {
+   "id": "12-lhar1-3.q3",
+   "q": "'बात सीधी थी पर' में बात उलझती है:",
+   "options": [
+    "भाषा के चक्कर में",
+    "डर से",
+    "नींद से",
+    "शोर से"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "भाषा।",
+   "topic": "सीधी बात"
+  },
+  {
+   "id": "12-lhar1-3.q4",
+   "q": "उलझी बात की तुलना है:",
+   "options": [
+    "पेंच से",
+    "धागे से",
+    "नदी से",
+    "सड़क से"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "उपमा।",
+   "topic": "सीधी बात"
+  },
+  {
+   "id": "12-lhar1-3.q5",
+   "q": "कविता के लिए कवि कहता है कि वह:",
+   "options": [
+    "सीमाओं में नहीं बंधती",
+    "मुरझा जाती है",
+    "ख़त्म हो जाती है",
+    "बंद रहती है"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "असीम।",
+   "topic": "असीम कविता"
+  }
+ ],
+ "12-lhar1-4": [
+  {
+   "id": "12-lhar1-4.q1",
+   "q": "कविता किस पर व्यंग्य करती है?",
+   "options": [
+    "मीडिया की संवेदनहीनता",
+    "किसानों",
+    "बच्चों",
+    "खेल"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "व्यंग्य।",
+   "topic": "संवेदनहीनता"
+  },
+  {
+   "id": "12-lhar1-4.q2",
+   "q": "कवि हैं:",
+   "options": [
+    "रघुवीर सहाय",
+    "नागार्जुन",
+    "धूमिल",
+    "पाश"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कवि।",
+   "topic": "संवेदनहीनता"
+  },
+  {
+   "id": "12-lhar1-4.q3",
+   "q": "कार्यक्रम का उद्देश्य है:",
+   "options": [
+    "दर्शकों को रुलाना",
+    "अपाहिज की मदद",
+    "शिक्षा",
+    "विज्ञान"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "व्यापार।",
+   "topic": "दुख का व्यापार"
+  },
+  {
+   "id": "12-lhar1-4.q4",
+   "q": "प्रश्न कैसे हैं?",
+   "options": [
+    "बेतुके और दुख देने वाले",
+    "सहानुभूतिपूर्ण",
+    "वैज्ञानिक",
+    "मज़ेदार"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "प्रश्न।",
+   "topic": "बेतुके प्रश्न"
+  },
+  {
+   "id": "12-lhar1-4.q5",
+   "q": "अपाहिज को कहाँ लाया गया?",
+   "options": [
+    "टीवी स्टूडियो में",
+    "अस्पताल में",
+    "स्कूल में",
+    "मंदिर में"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कैमरा।",
+   "topic": "टीवी स्टूडियो"
+  }
+ ],
+ "12-lhar1-5": [
+  {
+   "id": "12-lhar1-5.q1",
+   "q": "कविता का विषय है:",
+   "options": [
+    "भोर का आकाश",
+    "रात का आकाश",
+    "बारिश",
+    "समुद्र"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विषय।",
+   "topic": "भोर का नभ"
+  },
+  {
+   "id": "12-lhar1-5.q2",
+   "q": "भोर का नभ कहा गया है:",
+   "options": [
+    "नीला शंख",
+    "काला कोयला",
+    "सफ़ेद बर्फ़",
+    "पीला सोना"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "उपमा।",
+   "topic": "भोर का नभ"
+  },
+  {
+   "id": "12-lhar1-5.q3",
+   "q": "राख से लीपा हुआ:",
+   "options": [
+    "चौका",
+    "आँगन",
+    "छत",
+    "रास्ता"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "उपमा।",
+   "topic": "ग्रामीण उपमाएँ"
+  },
+  {
+   "id": "12-lhar1-5.q4",
+   "q": "उषा का जादू टूटता है:",
+   "options": [
+    "सूर्योदय होने पर",
+    "रात होने पर",
+    "बारिश में",
+    "आँधी में"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "अंत।",
+   "topic": "जादू टूटना"
+  },
+  {
+   "id": "12-lhar1-5.q5",
+   "q": "कवि हैं:",
+   "options": [
+    "शमशेर बहादुर सिंह",
+    "पंत",
+    "निराला",
+    "अज्ञेय"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कवि।",
+   "topic": "रंग"
+  }
+ ],
+ "12-lhar1-6": [
+  {
+   "id": "12-lhar1-6.q1",
+   "q": "कवि हैं:",
+   "options": [
+    "सूर्यकांत त्रिपाठी 'निराला'",
+    "पंत",
+    "प्रसाद",
+    "महादेवी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कवि।",
+   "topic": "छोटे पौधे"
+  },
+  {
+   "id": "12-lhar1-6.q2",
+   "q": "बादल प्रतीक है:",
+   "options": [
+    "क्रांति का",
+    "डर का",
+    "नींद का",
+    "धन का"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "प्रतीक।",
+   "topic": "क्रांति का दूत"
+  },
+  {
+   "id": "12-lhar1-6.q3",
+   "q": "छोटे पौधे प्रतीक हैं:",
+   "options": [
+    "आम जनता के",
+    "धनी लोगों के",
+    "राजाओं के",
+    "पशुओं के"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पौधे।",
+   "topic": "छोटे पौधे"
+  },
+  {
+   "id": "12-lhar1-6.q4",
+   "q": "अट्टालिकाएँ कही गई हैं:",
+   "options": [
+    "आतंक-भवन",
+    "सुख-भवन",
+    "मंदिर",
+    "स्कूल"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "महल।",
+   "topic": "शोषक का भय"
+  },
+  {
+   "id": "12-lhar1-6.q5",
+   "q": "बादल को पुकारता है:",
+   "options": [
+    "किसान",
+    "व्यापारी",
+    "राजा",
+    "सैनिक"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "किसान।",
+   "topic": "किसान की आशा"
+  }
+ ],
+ "12-lhar1-7": [
+  {
+   "id": "12-lhar1-7.q1",
+   "q": "कवितावली के रचयिता हैं:",
+   "options": [
+    "तुलसीदास",
+    "सूरदास",
+    "कबीर",
+    "जायसी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कवि।",
+   "topic": "समाज का चित्र"
+  },
+  {
+   "id": "12-lhar1-7.q2",
+   "q": "कवितावली के अनुसार पेट की आग बुझाती है:",
+   "options": [
+    "राम-कृपा",
+    "धन",
+    "नौकरी",
+    "सेना"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "भूख।",
+   "topic": "पेट की आग"
+  },
+  {
+   "id": "12-lhar1-7.q3",
+   "q": "लक्ष्मण को लगा था:",
+   "options": [
+    "शक्तिबाण",
+    "तलवार",
+    "पत्थर",
+    "विष"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "प्रसंग।",
+   "topic": "राम का विलाप"
+  },
+  {
+   "id": "12-lhar1-7.q4",
+   "q": "संजीवनी लाते हैं:",
+   "options": [
+    "हनुमान",
+    "सुग्रीव",
+    "विभीषण",
+    "अंगद"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "संजीवनी।",
+   "topic": "हनुमान"
+  },
+  {
+   "id": "12-lhar1-7.q5",
+   "q": "राम के विलाप का भाव है:",
+   "options": [
+    "करुण",
+    "हास्य",
+    "शृंगार",
+    "वीर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "रस।",
+   "topic": "राम का विलाप"
+  }
+ ],
+ "12-lhar1-8": [
+  {
+   "id": "12-lhar1-8.q1",
+   "q": "रुबाई में कितनी पंक्तियाँ होती हैं?",
+   "options": [
+    "चार",
+    "दो",
+    "आठ",
+    "चौदह"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विधा।",
+   "topic": "ग़ज़ल"
+  },
+  {
+   "id": "12-lhar1-8.q2",
+   "q": "शायर हैं:",
+   "options": [
+    "फ़िराक़ गोरखपुरी",
+    "ग़ालिब",
+    "मीर",
+    "इक़बाल"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कवि।",
+   "topic": "ग़ज़ल"
+  },
+  {
+   "id": "12-lhar1-8.q3",
+   "q": "रुबाइयों का मुख्य भाव है:",
+   "options": [
+    "वात्सल्य",
+    "वीरता",
+    "भक्ति",
+    "हास्य"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "भाव।",
+   "topic": "वात्सल्य"
+  },
+  {
+   "id": "12-lhar1-8.q4",
+   "q": "बच्चा किस चीज़ की ज़िद करता है?",
+   "options": [
+    "चाँद",
+    "गेंद",
+    "मिठाई",
+    "कपड़े"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "चाँद।",
+   "topic": "चाँद"
+  },
+  {
+   "id": "12-lhar1-8.q5",
+   "q": "माँ चाँद दिखाती है:",
+   "options": [
+    "दर्पण में",
+    "किताब में",
+    "चित्र में",
+    "पानी में नहीं"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "चाँद।",
+   "topic": "चाँद"
+  }
+ ],
+ "12-lhar1-9": [
+  {
+   "id": "12-lhar1-9.q1",
+   "q": "कवि का खेत है:",
+   "options": [
+    "काग़ज़ का पन्ना",
+    "गाँव का खेत",
+    "बगीचा",
+    "आँगन"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "रूपक।",
+   "topic": "काग़ज़ का खेत"
+  },
+  {
+   "id": "12-lhar1-9.q2",
+   "q": "खेत में बोया जाता है:",
+   "options": [
+    "विचार का बीज",
+    "गेहूँ",
+    "धान",
+    "फूल"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "बीज।",
+   "topic": "बीज"
+  },
+  {
+   "id": "12-lhar1-9.q3",
+   "q": "कविता की फ़सल होती है:",
+   "options": [
+    "अक्षय",
+    "नष्ट",
+    "कड़वी",
+    "छोटी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "फ़सल।",
+   "topic": "अक्षय फ़सल"
+  },
+  {
+   "id": "12-lhar1-9.q4",
+   "q": "कवि मूल रूप से किस भाषा के हैं?",
+   "options": [
+    "गुजराती",
+    "मराठी",
+    "बांग्ला",
+    "हिंदी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "परिचय।",
+   "topic": "बगुलों की पंक्ति"
+  },
+  {
+   "id": "12-lhar1-9.q5",
+   "q": "'बगुलों के पंख' में बगुले उड़ते हैं:",
+   "options": [
+    "काले बादलों में",
+    "पानी में",
+    "जंगल में",
+    "खेत में"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "दृश्य।",
+   "topic": "बगुलों की पंक्ति"
+  }
+ ],
+ "12-lhar1-10": [
+  {
+   "id": "12-lhar1-10.q1",
+   "q": "भक्तिन का असली नाम था:",
+   "options": [
+    "लछमिन",
+    "सावित्री",
+    "जानकी",
+    "चमेली"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पात्र।",
+   "topic": "कठिन जीवन"
+  },
+  {
+   "id": "12-lhar1-10.q2",
+   "q": "पाठ की विधा है:",
+   "options": [
+    "संस्मरण",
+    "कविता",
+    "उपन्यास",
+    "नाटक"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विधा।",
+   "topic": "स्वभाव"
+  },
+  {
+   "id": "12-lhar1-10.q3",
+   "q": "ससुराल में भक्तिन का तिरस्कार हुआ क्योंकि उसकी थीं:",
+   "options": [
+    "तीन बेटियाँ",
+    "कोई संतान नहीं",
+    "दो बेटे",
+    "बहुत संपत्ति"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "दुख।",
+   "topic": "कठिन जीवन"
+  },
+  {
+   "id": "12-lhar1-10.q4",
+   "q": "भक्तिन किसकी सेवा करती थी?",
+   "options": [
+    "महादेवी वर्मा",
+    "प्रेमचंद",
+    "निराला",
+    "पंत"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "सेवा।",
+   "topic": "सेवा"
+  },
+  {
+   "id": "12-lhar1-10.q5",
+   "q": "भक्तिन का मुख्य गुण है:",
+   "options": [
+    "स्वाभिमान और निष्ठा",
+    "आलस्य",
+    "लालच",
+    "डर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "गुण।",
+   "topic": "स्वाभिमान"
+  }
+ ],
+ "12-lhar1-11": [
+  {
+   "id": "12-lhar1-11.q1",
+   "q": "निबंध के लेखक हैं:",
+   "options": [
+    "जैनेंद्र कुमार",
+    "हजारी प्रसाद द्विवेदी",
+    "रामचंद्र शुक्ल",
+    "प्रेमचंद"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "सही उपयोग"
+  },
+  {
+   "id": "12-lhar1-11.q2",
+   "q": "बाज़ार का जादू चलता है जब:",
+   "options": [
+    "मन ख़ाली हो",
+    "मन भरा हो",
+    "जेब ख़ाली हो",
+    "दुकान बंद हो"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "जादू।",
+   "topic": "बाज़ार का जादू"
+  },
+  {
+   "id": "12-lhar1-11.q3",
+   "q": "भगत जी क्या बेचते थे?",
+   "options": [
+    "चूरन",
+    "कपड़ा",
+    "मिठाई",
+    "किताबें"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "भगत जी।",
+   "topic": "भगत जी"
+  },
+  {
+   "id": "12-lhar1-11.q4",
+   "q": "भगत जी दिन में कमाते थे:",
+   "options": [
+    "छह आने से ज़्यादा नहीं",
+    "हज़ार रुपये",
+    "कुछ नहीं",
+    "सोना"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "संतोष।",
+   "topic": "भगत जी"
+  },
+  {
+   "id": "12-lhar1-11.q5",
+   "q": "लेखक के अनुसार बाज़ार जाना चाहिए:",
+   "options": [
+    "ज़रूरत जानकर",
+    "बिना सोचे",
+    "रोज़",
+    "कभी नहीं"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "संदेश।",
+   "topic": "सही उपयोग"
+  }
+ ],
+ "12-lhar1-12": [
+  {
+   "id": "12-lhar1-12.q1",
+   "q": "पानी माँगने वाली टोली कहलाती है:",
+   "options": [
+    "इंदर सेना",
+    "वानर सेना",
+    "राम सेना",
+    "जल सेना"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "टोली।",
+   "topic": "इंदर सेना"
+  },
+  {
+   "id": "12-lhar1-12.q2",
+   "q": "लेखक इसे पहले मानता था:",
+   "options": [
+    "अंधविश्वास",
+    "सही परंपरा",
+    "खेल",
+    "पूजा"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "तर्क।",
+   "topic": "लेखक का तर्क"
+  },
+  {
+   "id": "12-lhar1-12.q3",
+   "q": "जीजी के अनुसार ज़रूरी है:",
+   "options": [
+    "त्याग",
+    "चोरी",
+    "लालच",
+    "आलस्य"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "त्याग।",
+   "topic": "जीजी का तर्क"
+  },
+  {
+   "id": "12-lhar1-12.q4",
+   "q": "लेखक हैं:",
+   "options": [
+    "धर्मवीर भारती",
+    "महादेवी वर्मा",
+    "जैनेंद्र",
+    "फणीश्वरनाथ रेणु"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "देश की हालत"
+  },
+  {
+   "id": "12-lhar1-12.q5",
+   "q": "संस्मरण का संदर्भ है:",
+   "options": [
+    "सूखा",
+    "बाढ़",
+    "भूकंप",
+    "युद्ध"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "सूखा।",
+   "topic": "इंदर सेना"
+  }
+ ],
+ "12-lhar1-13": [
+  {
+   "id": "12-lhar1-13.q1",
+   "q": "कहानी का नायक है:",
+   "options": [
+    "लुट्टन पहलवान",
+    "चाँद सिंह",
+    "हरगोबिन",
+    "भैरों"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पात्र।",
+   "topic": "लुट्टन"
+  },
+  {
+   "id": "12-lhar1-13.q2",
+   "q": "लुट्टन ने किसे हराया?",
+   "options": [
+    "चाँद सिंह",
+    "राजा",
+    "काला ख़ाँ मात्र",
+    "अपने बेटे"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "दरबार।",
+   "topic": "दरबार"
+  },
+  {
+   "id": "12-lhar1-13.q3",
+   "q": "ढोलक की आवाज़ गाँव को देती थी:",
+   "options": [
+    "हिम्मत",
+    "डर",
+    "नींद",
+    "भूख"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "ढोलक।",
+   "topic": "ढोलक"
+  },
+  {
+   "id": "12-lhar1-13.q4",
+   "q": "गाँव पर पड़ी:",
+   "options": [
+    "महामारी",
+    "बाढ़ नहीं, उत्सव",
+    "युद्ध",
+    "बर्फ़"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "संकट।",
+   "topic": "ढोलक"
+  },
+  {
+   "id": "12-lhar1-13.q5",
+   "q": "लेखक हैं:",
+   "options": [
+    "फणीश्वरनाथ रेणु",
+    "प्रेमचंद",
+    "अमरकांत",
+    "शेखर जोशी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "बदलाव"
+  }
+ ],
+ "12-lhar1-14": [
+  {
+   "id": "12-lhar1-14.q1",
+   "q": "शिरीष फूलता है:",
+   "options": [
+    "भीषण गर्मी में",
+    "केवल सर्दी में",
+    "बारिश में",
+    "कभी नहीं"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "शिरीष।",
+   "topic": "जेठ में खिलना"
+  },
+  {
+   "id": "12-lhar1-14.q2",
+   "q": "लेखक शिरीष को कहते हैं:",
+   "options": [
+    "अवधूत",
+    "डरपोक",
+    "आलसी",
+    "राजा"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "अवधूत।",
+   "topic": "अवधूत"
+  },
+  {
+   "id": "12-lhar1-14.q3",
+   "q": "पुराने फलों की तुलना है:",
+   "options": [
+    "कुर्सी न छोड़ने वाले नेताओं से",
+    "बच्चों से",
+    "किसानों से",
+    "पक्षियों से"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "व्यंग्य।",
+   "topic": "पुराने फल"
+  },
+  {
+   "id": "12-lhar1-14.q4",
+   "q": "लेखक ने किस महापुरुष का उदाहरण दिया?",
+   "options": [
+    "गांधी",
+    "नेपोलियन",
+    "अकबर",
+    "हिटलर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "गांधी।",
+   "topic": "गांधी"
+  },
+  {
+   "id": "12-lhar1-14.q5",
+   "q": "लेखक हैं:",
+   "options": [
+    "हजारी प्रसाद द्विवेदी",
+    "रामचंद्र शुक्ल",
+    "जैनेंद्र",
+    "महादेवी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "गांधी"
+  }
+ ],
+ "12-lhar1-15": [
+  {
+   "id": "12-lhar1-15.q1",
+   "q": "लेखक हैं:",
+   "options": [
+    "डॉ. भीमराव आंबेडकर",
+    "गांधी",
+    "नेहरू",
+    "तिलक"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "आदर्श समाज"
+  },
+  {
+   "id": "12-lhar1-15.q2",
+   "q": "आंबेडकर के अनुसार जाति-प्रथा है:",
+   "options": [
+    "श्रमिकों का विभाजन",
+    "श्रम का सही बँटवारा",
+    "शिक्षा व्यवस्था",
+    "खेल"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विभाजन।",
+   "topic": "श्रमिक विभाजन"
+  },
+  {
+   "id": "12-lhar1-15.q3",
+   "q": "जाति-प्रथा पेशा तय करती है:",
+   "options": [
+    "जन्म से",
+    "योग्यता से",
+    "रुचि से",
+    "परीक्षा से"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पेशा।",
+   "topic": "जन्म से पेशा"
+  },
+  {
+   "id": "12-lhar1-15.q4",
+   "q": "जाति-प्रथा का एक दुष्परिणाम है:",
+   "options": [
+    "बेरोज़गारी",
+    "अधिक धन",
+    "शांति",
+    "विज्ञान"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "परिणाम।",
+   "topic": "बेरोज़गारी"
+  },
+  {
+   "id": "12-lhar1-15.q5",
+   "q": "आदर्श समाज के आधार हैं:",
+   "options": [
+    "स्वतंत्रता, समता, भ्रातृता",
+    "धन, बल, पद",
+    "जाति, धर्म, कुल",
+    "युद्ध, विजय, राज्य"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "आदर्श।",
+   "topic": "आदर्श समाज"
+  }
+ ],
+ "12-lhvt1-1": [
+  {
+   "id": "12-lhvt1-1.q1",
+   "q": "कहानी के मुख्य पात्र हैं:",
+   "options": [
+    "यशोधर बाबू",
+    "लुट्टन",
+    "हरगोबिन",
+    "मोहन"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पात्र।",
+   "topic": "यशोधर बाबू"
+  },
+  {
+   "id": "12-lhvt1-1.q2",
+   "q": "यशोधर बाबू के आदर्श थे:",
+   "options": [
+    "किशनदा",
+    "चड्ढा",
+    "भूषण",
+    "गिरीश"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "आदर्श।",
+   "topic": "यशोधर बाबू"
+  },
+  {
+   "id": "12-lhvt1-1.q3",
+   "q": "सिल्वर वैडिंग होती है शादी के:",
+   "options": [
+    "पच्चीस साल पर",
+    "दस साल पर",
+    "पचास साल पर",
+    "एक साल पर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पार्टी।",
+   "topic": "सिल्वर वैडिंग"
+  },
+  {
+   "id": "12-lhvt1-1.q4",
+   "q": "कहानी का मुख्य विषय है:",
+   "options": [
+    "पीढ़ियों का अंतर",
+    "युद्ध",
+    "विज्ञान",
+    "यात्रा"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विषय।",
+   "topic": "नई पीढ़ी"
+  },
+  {
+   "id": "12-lhvt1-1.q5",
+   "q": "लेखक हैं:",
+   "options": [
+    "मनोहर श्याम जोशी",
+    "प्रेमचंद",
+    "कमलेश्वर",
+    "यशपाल"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "अकेलापन"
+  }
+ ],
+ "12-lhvt1-2": [
+  {
+   "id": "12-lhvt1-2.q1",
+   "q": "कथानायक का नाम है:",
+   "options": [
+    "आनंद",
+    "यशोधर",
+    "लुट्टन",
+    "हामिद"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पात्र।",
+   "topic": "पढ़ने की ललक"
+  },
+  {
+   "id": "12-lhvt1-2.q2",
+   "q": "पिता को कहा गया है:",
+   "options": [
+    "दादा",
+    "बाबा",
+    "काका",
+    "मामा"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "दादा।",
+   "topic": "दादा"
+  },
+  {
+   "id": "12-lhvt1-2.q3",
+   "q": "आनंद को स्कूल भेजने में मदद की:",
+   "options": [
+    "दत्ता जी राव देसाई ने",
+    "पुलिस ने",
+    "राजा ने",
+    "दोस्तों ने"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "देसाई।",
+   "topic": "देसाई जी"
+  },
+  {
+   "id": "12-lhvt1-2.q4",
+   "q": "आनंद में कविता-प्रेम जगाया:",
+   "options": [
+    "मास्टर सौंदलगेकर ने",
+    "दादा ने",
+    "माँ ने",
+    "मंत्री ने"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कविता।",
+   "topic": "मास्टर सौंदलगेकर"
+  },
+  {
+   "id": "12-lhvt1-2.q5",
+   "q": "लेखक मूल रूप से किस भाषा के हैं?",
+   "options": [
+    "मराठी",
+    "गुजराती",
+    "बांग्ला",
+    "तमिल"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "परिचय।",
+   "topic": "पढ़ने की ललक"
+  }
+ ],
+ "12-lhvt1-3": [
+  {
+   "id": "12-lhvt1-3.q1",
+   "q": "पाठ किस नगर के बारे में है?",
+   "options": [
+    "मोहनजोदड़ो",
+    "दिल्ली",
+    "पाटलिपुत्र",
+    "काशी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विषय।",
+   "topic": "नगर योजना"
+  },
+  {
+   "id": "12-lhvt1-3.q2",
+   "q": "मोहनजोदड़ो की सड़कें थीं:",
+   "options": [
+    "सीधी और समकोण पर",
+    "टेढ़ी-मेढ़ी",
+    "कच्ची",
+    "नहीं थीं"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "योजना।",
+   "topic": "नगर योजना"
+  },
+  {
+   "id": "12-lhvt1-3.q3",
+   "q": "बड़ा स्नानागार कहलाता है:",
+   "options": [
+    "महाकुंड",
+    "ताल",
+    "झील",
+    "नहर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "महाकुंड।",
+   "topic": "महाकुंड"
+  },
+  {
+   "id": "12-lhvt1-3.q4",
+   "q": "सिंधु सभ्यता में कमी थी:",
+   "options": [
+    "राजसी दिखावे की",
+    "पानी की",
+    "ईंटों की",
+    "नालियों की"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "सादगी।",
+   "topic": "कला और सादगी"
+  },
+  {
+   "id": "12-lhvt1-3.q5",
+   "q": "लेखक हैं:",
+   "options": [
+    "ओम थानवी",
+    "राहुल सांकृत्यायन",
+    "निर्मल वर्मा",
+    "अनुपम मिश्र"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "कला और सादगी"
+  }
+ ],
+ "12-lhat1-1": [
+  {
+   "id": "12-lhat1-1.q1",
+   "q": "'अरुण यह मधुमय देश हमारा' गाती है:",
+   "options": [
+    "कार्नेलिया",
+    "देवसेना",
+    "ध्रुवस्वामिनी",
+    "मल्लिका"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "गीत।",
+   "topic": "कार्नेलिया"
+  },
+  {
+   "id": "12-lhat1-1.q2",
+   "q": "देवसेना का गीत किस नाटक से है?",
+   "options": [
+    "स्कंदगुप्त",
+    "चंद्रगुप्त",
+    "ध्रुवस्वामिनी",
+    "अजातशत्रु"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "स्रोत।",
+   "topic": "देवसेना की वेदना"
+  },
+  {
+   "id": "12-lhat1-1.q3",
+   "q": "कार्नेलिया का गीत किस नाटक से है?",
+   "options": [
+    "चंद्रगुप्त",
+    "स्कंदगुप्त",
+    "कामायनी",
+    "आँसू"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "स्रोत।",
+   "topic": "भारत का गौरव"
+  },
+  {
+   "id": "12-lhat1-1.q4",
+   "q": "देवसेना के गीत का भाव है:",
+   "options": [
+    "वेदना",
+    "उल्लास",
+    "हास्य",
+    "वीरता"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "भाव।",
+   "topic": "देवसेना की वेदना"
+  },
+  {
+   "id": "12-lhat1-1.q5",
+   "q": "प्रसाद किस धारा के कवि हैं?",
+   "options": [
+    "छायावाद",
+    "रीतिकाल",
+    "प्रगतिवाद",
+    "भक्तिकाल"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "परिचय।",
+   "topic": "भारत का गौरव"
+  }
+ ],
+ "12-lhat1-2": [
+  {
+   "id": "12-lhat1-2.q1",
+   "q": "सरोज कवि की थी:",
+   "options": [
+    "बेटी",
+    "बहन",
+    "पत्नी",
+    "माँ"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "परिचय।",
+   "topic": "शोकगीत"
+  },
+  {
+   "id": "12-lhat1-2.q2",
+   "q": "कविता की विधा है:",
+   "options": [
+    "शोकगीत",
+    "हास्य कविता",
+    "वीर कविता",
+    "भजन"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विधा।",
+   "topic": "शोकगीत"
+  },
+  {
+   "id": "12-lhat1-2.q3",
+   "q": "सरोज का विवाह हुआ:",
+   "options": [
+    "सादगी से",
+    "धूमधाम से",
+    "नहीं हुआ",
+    "विदेश में"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विवाह।",
+   "topic": "विवाह"
+  },
+  {
+   "id": "12-lhat1-2.q4",
+   "q": "कवि ने स्वयं को कहा है:",
+   "options": [
+    "भाग्यहीन पिता",
+    "राजा",
+    "धनी",
+    "वीर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "ग्लानि।",
+   "topic": "आत्मग्लानि"
+  },
+  {
+   "id": "12-lhat1-2.q5",
+   "q": "प्रसिद्ध पंक्ति है:",
+   "options": [
+    "दुख ही जीवन की कथा रही",
+    "जाग तुझको दूर जाना",
+    "दिन जल्दी-जल्दी ढलता है",
+    "सबसे खतरनाक"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पंक्ति।",
+   "topic": "संघर्ष"
+  }
+ ],
+ "12-lhat1-3": [
+  {
+   "id": "12-lhat1-3.q1",
+   "q": "दीप प्रतीक है:",
+   "options": [
+    "व्यक्ति का",
+    "समाज का",
+    "सूरज का",
+    "धन का"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "प्रतीक।",
+   "topic": "दीप"
+  },
+  {
+   "id": "12-lhat1-3.q2",
+   "q": "पंक्ति प्रतीक है:",
+   "options": [
+    "समाज का",
+    "व्यक्ति का",
+    "नदी का",
+    "पर्वत का"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पंक्ति।",
+   "topic": "पंक्ति"
+  },
+  {
+   "id": "12-lhat1-3.q3",
+   "q": "बूँद उछलती है:",
+   "options": [
+    "सागर से",
+    "बादल से",
+    "नल से",
+    "आँख से"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "बूँद।",
+   "topic": "बूँद"
+  },
+  {
+   "id": "12-lhat1-3.q4",
+   "q": "बूँद कविता क्षण के बारे में कहती है कि वह:",
+   "options": [
+    "सार्थक हो सकता है",
+    "बेकार है",
+    "लंबा है",
+    "डरावना है"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "क्षण।",
+   "topic": "क्षण का महत्व"
+  },
+  {
+   "id": "12-lhat1-3.q5",
+   "q": "कवि का पूरा नाम है:",
+   "options": [
+    "सच्चिदानंद हीरानंद वात्स्यायन 'अज्ञेय'",
+    "सूर्यकांत त्रिपाठी",
+    "माखनलाल चतुर्वेदी",
+    "रामधारी सिंह"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कवि।",
+   "topic": "क्षण का महत्व"
+  }
+ ],
+ "12-lhat1-4": [
+  {
+   "id": "12-lhat1-4.q1",
+   "q": "कवि हैं:",
+   "options": [
+    "केदारनाथ सिंह",
+    "केदारनाथ अग्रवाल",
+    "कुँवर नारायण",
+    "अज्ञेय"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कवि।",
+   "topic": "दिशा"
+  },
+  {
+   "id": "12-lhat1-4.q2",
+   "q": "बनारस में कौन-सी ऋतु आती है?",
+   "options": [
+    "बसंत",
+    "शीत",
+    "वर्षा",
+    "ग्रीष्म"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "बसंत।",
+   "topic": "बनारस में बसंत"
+  },
+  {
+   "id": "12-lhat1-4.q3",
+   "q": "बनारस की चाल है:",
+   "options": [
+    "धीमी",
+    "बहुत तेज़",
+    "रुकी",
+    "उल्टी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "धीमापन।",
+   "topic": "धीमापन"
+  },
+  {
+   "id": "12-lhat1-4.q4",
+   "q": "'दिशा' में बच्चा हिमालय बताता है:",
+   "options": [
+    "जिधर पतंग उड़ रही है",
+    "नक़्शे में",
+    "किताब में",
+    "पीछे"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पतंग।",
+   "topic": "दिशा"
+  },
+  {
+   "id": "12-lhat1-4.q5",
+   "q": "बनारस किस नदी के किनारे है?",
+   "options": [
+    "गंगा",
+    "यमुना",
+    "सरयू",
+    "नर्मदा"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "घाट।",
+   "topic": "धीमापन"
+  }
+ ],
+ "12-lhat1-5": [
+  {
+   "id": "12-lhat1-5.q1",
+   "q": "कवि को वसंत का पता चलता है:",
+   "options": [
+    "कैलेंडर से",
+    "कोयल से",
+    "फूलों से",
+    "खेतों से"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कैलेंडर।",
+   "topic": "कैलेंडर का वसंत"
+  },
+  {
+   "id": "12-lhat1-5.q2",
+   "q": "'वसंत आया' व्यंग्य करती है:",
+   "options": [
+    "प्रकृति से कटे शहरी जीवन पर",
+    "गाँव पर",
+    "बच्चों पर",
+    "किसानों पर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "व्यंग्य।",
+   "topic": "असंवेदनशीलता"
+  },
+  {
+   "id": "12-lhat1-5.q3",
+   "q": "'तोड़ो' में तोड़ने को कहा गया है:",
+   "options": [
+    "पत्थर और मन की ऊब",
+    "घर",
+    "रिश्ते",
+    "पेड़"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "तोड़ो।",
+   "topic": "तोड़ो"
+  },
+  {
+   "id": "12-lhat1-5.q4",
+   "q": "'तोड़ो' का उद्देश्य है:",
+   "options": [
+    "सृजन",
+    "विनाश",
+    "युद्ध",
+    "चोरी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "सृजन।",
+   "topic": "मन की ऊब"
+  },
+  {
+   "id": "12-lhat1-5.q5",
+   "q": "कवि हैं:",
+   "options": [
+    "रघुवीर सहाय",
+    "धूमिल",
+    "शमशेर",
+    "नागार्जुन"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कवि।",
+   "topic": "मन की ऊब"
+  }
+ ],
+ "12-lhat1-6": [
+  {
+   "id": "12-lhat1-6.q1",
+   "q": "भरत राम से मिलने कहाँ जाते हैं?",
+   "options": [
+    "चित्रकूट",
+    "लंका",
+    "किष्किंधा",
+    "मिथिला"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "प्रसंग।",
+   "topic": "भरत का प्रेम"
+  },
+  {
+   "id": "12-lhat1-6.q2",
+   "q": "भरत ख़ुद को मानते हैं:",
+   "options": [
+    "वनवास का कारण",
+    "राजा",
+    "निर्दोष",
+    "विजेता"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "ग्लानि।",
+   "topic": "ग्लानि"
+  },
+  {
+   "id": "12-lhat1-6.q3",
+   "q": "विरह में दुखी माता हैं:",
+   "options": [
+    "कौशल्या",
+    "कैकेयी",
+    "सुमित्रा",
+    "सीता"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विरह।",
+   "topic": "कौशल्या का विरह"
+  },
+  {
+   "id": "12-lhat1-6.q4",
+   "q": "तुलसी की एक रचना है:",
+   "options": [
+    "गीतावली",
+    "सूरसागर",
+    "पद्मावत",
+    "बीजक"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "रचना।",
+   "topic": "भाषा"
+  },
+  {
+   "id": "12-lhat1-6.q5",
+   "q": "कवि हैं:",
+   "options": [
+    "तुलसीदास",
+    "सूरदास",
+    "केशव",
+    "बिहारी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कवि।",
+   "topic": "भाषा"
+  }
+ ],
+ "12-lhat1-7": [
+  {
+   "id": "12-lhat1-7.q1",
+   "q": "बारहमासा किस ग्रंथ से है?",
+   "options": [
+    "पद्मावत",
+    "रामचरितमानस",
+    "सूरसागर",
+    "बीजक"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "स्रोत।",
+   "topic": "सूफ़ी प्रेम"
+  },
+  {
+   "id": "12-lhat1-7.q2",
+   "q": "विरहिणी है:",
+   "options": [
+    "नागमती",
+    "पद्मावती",
+    "सीता",
+    "राधा"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "नागमती।",
+   "topic": "नागमती"
+  },
+  {
+   "id": "12-lhat1-7.q3",
+   "q": "नागमती के पति हैं:",
+   "options": [
+    "रत्नसेन",
+    "अलाउद्दीन",
+    "राम",
+    "कृष्ण"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पति।",
+   "topic": "नागमती"
+  },
+  {
+   "id": "12-lhat1-7.q4",
+   "q": "बारहमासा में विरह दिखाया जाता है:",
+   "options": [
+    "महीनों के माध्यम से",
+    "युद्ध से",
+    "पत्र से",
+    "सपने से"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "बारहमासा।",
+   "topic": "बारहमासा"
+  },
+  {
+   "id": "12-lhat1-7.q5",
+   "q": "जायसी किस काव्यधारा के कवि हैं?",
+   "options": [
+    "सूफ़ी प्रेममार्गी",
+    "कृष्णभक्ति",
+    "रामभक्ति",
+    "रीतिकाल"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "धारा।",
+   "topic": "सूफ़ी प्रेम"
+  }
+ ],
+ "12-lhat1-8": [
+  {
+   "id": "12-lhat1-8.q1",
+   "q": "विद्यापति की भाषा है:",
+   "options": [
+    "मैथिली",
+    "अवधी",
+    "ब्रज",
+    "भोजपुरी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "भाषा।",
+   "topic": "मैथिली"
+  },
+  {
+   "id": "12-lhat1-8.q2",
+   "q": "विद्यापति को कहा जाता है:",
+   "options": [
+    "मैथिल कोकिल",
+    "सूर्य",
+    "हिंदी के जनक",
+    "आदि कवि"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "उपाधि।",
+   "topic": "माधुर्य"
+  },
+  {
+   "id": "12-lhat1-8.q3",
+   "q": "पदों का मुख्य भाव है:",
+   "options": [
+    "प्रेम और विरह",
+    "वीरता",
+    "हास्य",
+    "नीति"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "भाव।",
+   "topic": "विरह"
+  },
+  {
+   "id": "12-lhat1-8.q4",
+   "q": "नायिका व्याकुल है:",
+   "options": [
+    "प्रिय के विरह में",
+    "युद्ध में",
+    "धन के लिए",
+    "डर से"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विरह।",
+   "topic": "विरह"
+  },
+  {
+   "id": "12-lhat1-8.q5",
+   "q": "विद्यापति के पद किसके प्रेम पर हैं?",
+   "options": [
+    "राधा-कृष्ण",
+    "राम-सीता",
+    "शिव-पार्वती",
+    "नल-दमयंती"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विषय।",
+   "topic": "प्रकृति"
+  }
+ ],
+ "12-lhat1-9": [
+  {
+   "id": "12-lhat1-9.q1",
+   "q": "घनानंद की प्रेमिका का नाम था:",
+   "options": [
+    "सुजान",
+    "नागमती",
+    "राधा",
+    "पद्मावती"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "सुजान।",
+   "topic": "सुजान"
+  },
+  {
+   "id": "12-lhat1-9.q2",
+   "q": "घनानंद किस धारा के कवि हैं?",
+   "options": [
+    "रीतिमुक्त",
+    "रीतिबद्ध",
+    "भक्तिकाल",
+    "छायावाद"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "धारा।",
+   "topic": "रीतिमुक्त"
+  },
+  {
+   "id": "12-lhat1-9.q3",
+   "q": "घनानंद के अनुसार प्रेम का मार्ग है:",
+   "options": [
+    "अति सीधा",
+    "बहुत टेढ़ा",
+    "ख़तरनाक",
+    "बंद"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "मार्ग।",
+   "topic": "सच्चा प्रेम"
+  },
+  {
+   "id": "12-lhat1-9.q4",
+   "q": "कविता का मुख्य भाव है:",
+   "options": [
+    "विरह",
+    "हास्य",
+    "वीरता",
+    "नीति"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विरह।",
+   "topic": "विरह"
+  },
+  {
+   "id": "12-lhat1-9.q5",
+   "q": "घनानंद की भाषा है:",
+   "options": [
+    "ब्रज",
+    "अवधी",
+    "मैथिली",
+    "खड़ी बोली"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "भाषा।",
+   "topic": "रीतिमुक्त"
+  }
+ ],
+ "12-lhat1-10": [
+  {
+   "id": "12-lhat1-10.q1",
+   "q": "संस्मरण के लेखक हैं:",
+   "options": [
+    "रामचंद्र शुक्ल",
+    "हजारी प्रसाद द्विवेदी",
+    "महादेवी वर्मा",
+    "जैनेंद्र"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "हिंदी प्रेम"
+  },
+  {
+   "id": "12-lhat1-10.q2",
+   "q": "प्रेमघन का पूरा नाम है:",
+   "options": [
+    "बदरीनारायण चौधरी",
+    "भारतेंदु हरिश्चंद्र",
+    "प्रताप नारायण मिश्र",
+    "बालमुकुंद गुप्त"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "प्रेमघन।",
+   "topic": "प्रेमघन"
+  },
+  {
+   "id": "12-lhat1-10.q3",
+   "q": "प्रेमघन रहते थे:",
+   "options": [
+    "मिर्ज़ापुर में",
+    "दिल्ली में",
+    "कलकत्ता में",
+    "पटना में"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "स्थान।",
+   "topic": "प्रेमघन"
+  },
+  {
+   "id": "12-lhat1-10.q4",
+   "q": "लेखक के पिता पढ़ते थे:",
+   "options": [
+    "भारतेंदु के नाटक",
+    "अंग्रेज़ी उपन्यास",
+    "अख़बार",
+    "विज्ञान"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "बचपन।",
+   "topic": "बचपन"
+  },
+  {
+   "id": "12-lhat1-10.q5",
+   "q": "पाठ की विधा है:",
+   "options": [
+    "संस्मरण",
+    "कविता",
+    "कहानी",
+    "नाटक"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विधा।",
+   "topic": "हिंदी प्रेम"
+  }
+ ],
+ "12-lhat1-11": [
+  {
+   "id": "12-lhat1-11.q1",
+   "q": "लेखक हैं:",
+   "options": [
+    "चंद्रधर शर्मा गुलेरी",
+    "रामचंद्र शुक्ल",
+    "प्रेमचंद",
+    "भारतेंदु"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "व्यंग्य"
+  },
+  {
+   "id": "12-lhat1-11.q2",
+   "q": "'बालक बच गया' का बच्चा अंत में माँगता है:",
+   "options": [
+    "लड्डू",
+    "किताब",
+    "खिलौना",
+    "पैसे"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "बालक।",
+   "topic": "बालक बच गया"
+  },
+  {
+   "id": "12-lhat1-11.q3",
+   "q": "'घड़ी के पुर्ज़े' किसका प्रतीक है?",
+   "options": [
+    "धर्म के रहस्य",
+    "समय की बचत",
+    "घड़ीसाज़",
+    "विज्ञान"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "घड़ी।",
+   "topic": "घड़ी के पुर्ज़े"
+  },
+  {
+   "id": "12-lhat1-11.q4",
+   "q": "'ढेले चुन लो' किस पर व्यंग्य है?",
+   "options": [
+    "अंधविश्वास",
+    "शिक्षा",
+    "खेल",
+    "राजनीति"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "ढेले।",
+   "topic": "ढेले चुन लो"
+  },
+  {
+   "id": "12-lhat1-11.q5",
+   "q": "गुलेरी की प्रसिद्ध कहानी है:",
+   "options": [
+    "उसने कहा था",
+    "ईदगाह",
+    "कफ़न",
+    "पूस की रात"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "परिचय।",
+   "topic": "व्यंग्य"
+  }
+ ],
+ "12-lhat1-12": [
+  {
+   "id": "12-lhat1-12.q1",
+   "q": "संवदिया का अर्थ है:",
+   "options": [
+    "संदेशवाहक",
+    "किसान",
+    "पुजारी",
+    "व्यापारी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "अर्थ।",
+   "topic": "संवदिया"
+  },
+  {
+   "id": "12-lhat1-12.q2",
+   "q": "संवदिया का नाम है:",
+   "options": [
+    "हरगोबिन",
+    "लुट्टन",
+    "मोहन",
+    "धनराम"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पात्र।",
+   "topic": "संवदिया"
+  },
+  {
+   "id": "12-lhat1-12.q3",
+   "q": "बड़ी बहुरिया संदेश भेजती है:",
+   "options": [
+    "अपने मायके",
+    "शहर में",
+    "राजा को",
+    "पुलिस को"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "संदेश।",
+   "topic": "बड़ी बहुरिया"
+  },
+  {
+   "id": "12-lhat1-12.q4",
+   "q": "हरगोबिन संदेश न कहने का कारण:",
+   "options": [
+    "गाँव की इज़्ज़त",
+    "भूल गया",
+    "डर गया",
+    "पैसा नहीं मिला"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "द्वंद्व।",
+   "topic": "द्वंद्व"
+  },
+  {
+   "id": "12-lhat1-12.q5",
+   "q": "लेखक हैं:",
+   "options": [
+    "फणीश्वरनाथ रेणु",
+    "प्रेमचंद",
+    "यशपाल",
+    "अमरकांत"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "वचन"
+  }
+ ],
+ "12-lhat1-13": [
+  {
+   "id": "12-lhat1-13.q1",
+   "q": "लेखक ने गांधी जी को देखा:",
+   "options": [
+    "सेवाग्राम में",
+    "लंदन में",
+    "कलकत्ता में",
+    "मुंबई में"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "गांधी।",
+   "topic": "गांधी"
+  },
+  {
+   "id": "12-lhat1-13.q2",
+   "q": "अराफ़ात किस देश के नेता थे?",
+   "options": [
+    "फ़िलिस्तीन",
+    "मिस्र",
+    "ईरान",
+    "तुर्की"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "अराफ़ात।",
+   "topic": "अराफ़ात"
+  },
+  {
+   "id": "12-lhat1-13.q3",
+   "q": "अराफ़ात से भेंट हुई:",
+   "options": [
+    "ट्यूनिस में",
+    "दिल्ली में",
+    "पेरिस में",
+    "मक्का में"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "स्थान।",
+   "topic": "अराफ़ात"
+  },
+  {
+   "id": "12-lhat1-13.q4",
+   "q": "लेखक हैं:",
+   "options": [
+    "भीष्म साहनी",
+    "यशपाल",
+    "कृष्णा सोबती",
+    "निर्मल वर्मा"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "मानवता"
+  },
+  {
+   "id": "12-lhat1-13.q5",
+   "q": "पाठ की विधा है:",
+   "options": [
+    "आत्मकथा",
+    "कविता",
+    "नाटक",
+    "उपन्यास"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विधा।",
+   "topic": "मानवता"
+  }
+ ],
+ "12-lhat1-14": [
+  {
+   "id": "12-lhat1-14.q1",
+   "q": "लेखक हैं:",
+   "options": [
+    "असग़र वजाहत",
+    "हरिशंकर परसाई",
+    "शरद जोशी",
+    "भीष्म साहनी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "साझा"
+  },
+  {
+   "id": "12-lhat1-14.q2",
+   "q": "'शेर' में शेर प्रतीक है:",
+   "options": [
+    "शोषक सत्ता का",
+    "जंगल का",
+    "वीरता का",
+    "प्रकृति का"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "शेर।",
+   "topic": "शेर"
+  },
+  {
+   "id": "12-lhat1-14.q3",
+   "q": "'पहचान' में राजा चाहता है जनता:",
+   "options": [
+    "आँख-कान बंद रखे",
+    "पढ़े-लिखे",
+    "सवाल पूछे",
+    "विरोध करे"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पहचान।",
+   "topic": "पहचान"
+  },
+  {
+   "id": "12-lhat1-14.q4",
+   "q": "'साझा' में किसान का साझेदार है:",
+   "options": [
+    "हाथी",
+    "शेर",
+    "लोमड़ी",
+    "बंदर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "साझा।",
+   "topic": "साझा"
+  },
+  {
+   "id": "12-lhat1-14.q5",
+   "q": "इन रचनाओं की विधा है:",
+   "options": [
+    "लघुकथा",
+    "महाकाव्य",
+    "नाटक",
+    "जीवनी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विधा।",
+   "topic": "चार हाथ"
+  }
+ ],
+ "12-lhat1-15": [
+  {
+   "id": "12-lhat1-15.q1",
+   "q": "पाठ किस क्षेत्र के बारे में है?",
+   "options": [
+    "सिंगरौली",
+    "कश्मीर",
+    "गोवा",
+    "कच्छ"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "स्थान।",
+   "topic": "अमझर"
+  },
+  {
+   "id": "12-lhat1-15.q2",
+   "q": "गाँव का नाम है:",
+   "options": [
+    "अमझर",
+    "बिस्कोहर",
+    "मोहनजोदड़ो",
+    "रामपुर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "अमझर।",
+   "topic": "अमझर"
+  },
+  {
+   "id": "12-lhat1-15.q3",
+   "q": "लोग उजड़ रहे हैं:",
+   "options": [
+    "विकास परियोजनाओं के कारण",
+    "बाढ़ से",
+    "युद्ध से",
+    "भूकंप से"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विस्थापन।",
+   "topic": "विस्थापन"
+  },
+  {
+   "id": "12-lhat1-15.q4",
+   "q": "लेखक हैं:",
+   "options": [
+    "निर्मल वर्मा",
+    "ओम थानवी",
+    "अनुपम मिश्र",
+    "राहुल सांकृत्यायन"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "विकास पर प्रश्न"
+  },
+  {
+   "id": "12-lhat1-15.q5",
+   "q": "पाठ की विधा है:",
+   "options": [
+    "यात्रा-वृत्त",
+    "कविता",
+    "नाटक",
+    "कहानी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विधा।",
+   "topic": "विकास पर प्रश्न"
+  }
+ ],
+ "12-lhat1-16": [
+  {
+   "id": "12-lhat1-16.q1",
+   "q": "कहानी कहाँ घटती है?",
+   "options": [
+    "हरिद्वार",
+    "वाराणसी",
+    "मथुरा",
+    "प्रयाग"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "स्थान।",
+   "topic": "हर की पौड़ी"
+  },
+  {
+   "id": "12-lhat1-16.q2",
+   "q": "नायक का नाम है:",
+   "options": [
+    "संभव",
+    "यशोधर",
+    "हरगोबिन",
+    "आनंद"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पात्र।",
+   "topic": "संभव"
+  },
+  {
+   "id": "12-lhat1-16.q3",
+   "q": "नायिका का नाम है:",
+   "options": [
+    "पारो",
+    "चंपा",
+    "रजनी",
+    "सरोज"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पात्र।",
+   "topic": "पारो"
+  },
+  {
+   "id": "12-lhat1-16.q4",
+   "q": "दोबारा भेंट होती है:",
+   "options": [
+    "मनसा देवी मंदिर में",
+    "बाज़ार में",
+    "रेलवे स्टेशन पर",
+    "स्कूल में"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "प्रेम।",
+   "topic": "पहला प्रेम"
+  },
+  {
+   "id": "12-lhat1-16.q5",
+   "q": "लेखिका हैं:",
+   "options": [
+    "ममता कालिया",
+    "मन्नू भंडारी",
+    "कृष्णा सोबती",
+    "सुधा अरोड़ा"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखिका।",
+   "topic": "पहला प्रेम"
+  }
+ ],
+ "12-lhat1-17": [
+  {
+   "id": "12-lhat1-17.q1",
+   "q": "कुटज उगता है:",
+   "options": [
+    "सूखी पथरीली ज़मीन पर",
+    "पानी में",
+    "रेगिस्तान में केवल",
+    "घर में"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "कुटज।",
+   "topic": "कुटज"
+  },
+  {
+   "id": "12-lhat1-17.q2",
+   "q": "कुटज का मुख्य गुण है:",
+   "options": [
+    "जिजीविषा",
+    "आलस्य",
+    "घमंड",
+    "डर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "जीवन।",
+   "topic": "जिजीविषा"
+  },
+  {
+   "id": "12-lhat1-17.q3",
+   "q": "कुटज किसके आगे नहीं झुकता?",
+   "options": [
+    "किसी के",
+    "केवल राजा के",
+    "केवल हवा के",
+    "सबके"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "स्वाभिमान।",
+   "topic": "स्वाभिमान"
+  },
+  {
+   "id": "12-lhat1-17.q4",
+   "q": "लेखक हैं:",
+   "options": [
+    "हजारी प्रसाद द्विवेदी",
+    "रामचंद्र शुक्ल",
+    "जैनेंद्र",
+    "निर्मल वर्मा"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "नाम पर विचार"
+  },
+  {
+   "id": "12-lhat1-17.q5",
+   "q": "कुटज किस पर्वत क्षेत्र में है?",
+   "options": [
+    "हिमालय",
+    "अरावली",
+    "विंध्य",
+    "सतपुड़ा"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "स्थान।",
+   "topic": "कुटज"
+  }
+ ],
+ "12-lhan1-1": [
+  {
+   "id": "12-lhan1-1.q1",
+   "q": "सूरदास की झोंपड़ी किसने जलाई?",
+   "options": [
+    "भैरों",
+    "जगधर",
+    "मिठुआ",
+    "पुलिस"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "आग।",
+   "topic": "भैरों"
+  },
+  {
+   "id": "12-lhan1-1.q2",
+   "q": "सूरदास है:",
+   "options": [
+    "अंधा भिखारी",
+    "राजा",
+    "पहलवान",
+    "व्यापारी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "पात्र।",
+   "topic": "सूरदास"
+  },
+  {
+   "id": "12-lhan1-1.q3",
+   "q": "यह अंश किस उपन्यास से है?",
+   "options": [
+    "रंगभूमि",
+    "गोदान",
+    "गबन",
+    "निर्मला"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "स्रोत।",
+   "topic": "फिर बनाएँगे"
+  },
+  {
+   "id": "12-lhan1-1.q4",
+   "q": "सूरदास अंत में कहता है:",
+   "options": [
+    "फिर बनाएँगे",
+    "सब ख़त्म",
+    "बदला लूँगा",
+    "गाँव छोड़ूँगा"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "साहस।",
+   "topic": "फिर बनाएँगे"
+  },
+  {
+   "id": "12-lhan1-1.q5",
+   "q": "भैरों की भावना थी:",
+   "options": [
+    "ईर्ष्या",
+    "दया",
+    "प्रेम",
+    "डर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "ईर्ष्या।",
+   "topic": "भैरों"
+  }
+ ],
+ "12-lhan1-2": [
+  {
+   "id": "12-lhan1-2.q1",
+   "q": "लेखक का गाँव है:",
+   "options": [
+    "बिस्कोहर",
+    "अमझर",
+    "सेवाग्राम",
+    "मिर्ज़ापुर"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "गाँव।",
+   "topic": "गाँव"
+  },
+  {
+   "id": "12-lhan1-2.q2",
+   "q": "लेखक हैं:",
+   "options": [
+    "विश्वनाथ त्रिपाठी",
+    "विष्णु प्रभाकर",
+    "निर्मल वर्मा",
+    "प्रभाष जोशी"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "सौंदर्य"
+  },
+  {
+   "id": "12-lhan1-2.q3",
+   "q": "पाठ की विधा है:",
+   "options": [
+    "आत्मकथा",
+    "नाटक",
+    "कविता",
+    "रिपोर्ट"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "विधा।",
+   "topic": "सौंदर्य"
+  },
+  {
+   "id": "12-lhan1-2.q4",
+   "q": "पाठ में तालाब में खिलने वाला फूल है:",
+   "options": [
+    "कोइयाँ (कुमुदिनी)",
+    "गुलाब",
+    "सूरजमुखी",
+    "गेंदा"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "ऋतु।",
+   "topic": "ऋतुएँ"
+  },
+  {
+   "id": "12-lhan1-2.q5",
+   "q": "पाठ का मुख्य भाव है:",
+   "options": [
+    "बचपन और प्रकृति की स्मृति",
+    "युद्ध",
+    "राजनीति",
+    "व्यापार"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "भाव।",
+   "topic": "माँ"
+  }
+ ],
+ "12-lhan1-3": [
+  {
+   "id": "12-lhan1-3.q1",
+   "q": "मालवा के लिए कहा गया है:",
+   "options": [
+    "डग-डग रोटी, पग-पग नीर",
+    "सूखा प्रदेश",
+    "बर्फ़ीला क्षेत्र",
+    "समुद्री तट"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "मालवा।",
+   "topic": "मालवा"
+  },
+  {
+   "id": "12-lhan1-3.q2",
+   "q": "मालवा में जल संरचनाएँ बनवाईं:",
+   "options": [
+    "राजा भोज ने",
+    "अकबर ने",
+    "अशोक ने",
+    "अंग्रेज़ों ने"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "बावड़ी।",
+   "topic": "जल परंपरा"
+  },
+  {
+   "id": "12-lhan1-3.q3",
+   "q": "आधुनिक सभ्यता को लेखक कहते हैं:",
+   "options": [
+    "खाऊ-उजाड़ू",
+    "उपजाऊ",
+    "शांत",
+    "आदर्श"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "सभ्यता।",
+   "topic": "खाऊ-उजाड़ू सभ्यता"
+  },
+  {
+   "id": "12-lhan1-3.q4",
+   "q": "मालवा की नदियाँ बन गई हैं:",
+   "options": [
+    "गंदे नाले",
+    "समुद्र",
+    "झील",
+    "बर्फ़"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "प्रदूषण।",
+   "topic": "खाऊ-उजाड़ू सभ्यता"
+  },
+  {
+   "id": "12-lhan1-3.q5",
+   "q": "लेखक हैं:",
+   "options": [
+    "प्रभाष जोशी",
+    "अनुपम मिश्र",
+    "ओम थानवी",
+    "निर्मल वर्मा"
+   ],
+   "answer": 0,
+   "hint": "पाठ का मुख्य विचार याद करें।",
+   "explain": "लेखक।",
+   "topic": "पर्यावरण"
+  }
  ]
 }
