@@ -17854,5 +17854,1661 @@
    "explain": "दो बार।",
    "topic": "अकेलापन"
   }
+ ],
+ "10-jhsk1-1": [
+  {
+   "id": "10-jhsk1-1.q1",
+   "q": "'शुचि' शब्द का अर्थ है:",
+   "options": [
+    "गंदा",
+    "पवित्र/शुद्ध",
+    "पुराना",
+    "बड़ा"
+   ],
+   "answer": 1,
+   "hint": "शीर्षक।",
+   "explain": "शुद्ध।",
+   "topic": "पर्यावरण संरक्षण"
+  },
+  {
+   "id": "10-jhsk1-1.q2",
+   "q": "कवि के अनुसार नगर में जीवन कैसा हो गया है?",
+   "options": [
+    "सुखद",
+    "दुर्वह (कठिन)",
+    "सस्ता",
+    "शांत"
+   ],
+   "answer": 1,
+   "hint": "दुर्वहम्।",
+   "explain": "कठिन।",
+   "topic": "प्रदूषित नगर"
+  },
+  {
+   "id": "10-jhsk1-1.q3",
+   "q": "वाहन क्या छोड़ते हैं?",
+   "options": [
+    "जल",
+    "धूम (धुआँ)",
+    "फूल",
+    "प्रकाश"
+   ],
+   "answer": 1,
+   "hint": "कज्जलमलिनम्।",
+   "explain": "काला धुआँ।",
+   "topic": "वाहनों का शोर"
+  },
+  {
+   "id": "10-jhsk1-1.q4",
+   "q": "कवि किसकी शरण में जाना चाहते हैं?",
+   "options": [
+    "नगर",
+    "प्रकृति",
+    "राजा",
+    "विद्यालय"
+   ],
+   "answer": 1,
+   "hint": "वन, ग्राम।",
+   "explain": "प्रकृति की।",
+   "topic": "प्रकृति की ओर"
+  },
+  {
+   "id": "10-jhsk1-1.q5",
+   "q": "पाठ का मुख्य संदेश:",
+   "options": [
+    "व्यापार",
+    "पर्यावरण की शुद्धता",
+    "युद्ध",
+    "खेल"
+   ],
+   "answer": 1,
+   "hint": "शीर्षक।",
+   "explain": "पर्यावरण को शुद्ध रखना।",
+   "topic": "पर्यावरण संरक्षण"
+  }
+ ],
+ "10-jhsk1-2": [
+  {
+   "id": "10-jhsk1-2.q1",
+   "q": "कथा किस ग्रंथ से ली गई है?",
+   "options": [
+    "पंचतंत्र",
+    "शुकसप्तति",
+    "हितोपदेश",
+    "रामायण"
+   ],
+   "answer": 1,
+   "hint": "तोते की कथाएँ।",
+   "explain": "शुकसप्तति।",
+   "topic": "बुद्धिमती"
+  },
+  {
+   "id": "10-jhsk1-2.q2",
+   "q": "बुद्धिमती के कितने पुत्र थे?",
+   "options": [
+    "एक",
+    "दो",
+    "तीन",
+    "चार"
+   ],
+   "answer": 1,
+   "hint": "पाठ में।",
+   "explain": "दो।",
+   "topic": "बुद्धिमती"
+  },
+  {
+   "id": "10-jhsk1-2.q3",
+   "q": "बाघ ने बुद्धिमती को क्या समझा?",
+   "options": [
+    "राक्षसी",
+    "व्याघ्रमारी",
+    "देवी",
+    "शिकारी"
+   ],
+   "answer": 1,
+   "hint": "बाघ खाने वाली।",
+   "explain": "व्याघ्रमारी (बाघ मारने वाली)।",
+   "topic": "बाघ से सामना"
+  },
+  {
+   "id": "10-jhsk1-2.q4",
+   "q": "बाघ को वापस कौन लाया?",
+   "options": [
+    "सियार",
+    "भालू",
+    "शेर",
+    "बंदर"
+   ],
+   "answer": 0,
+   "hint": "धूर्त।",
+   "explain": "सियार (जम्बुक)।",
+   "topic": "सियार की चाल"
+  },
+  {
+   "id": "10-jhsk1-2.q5",
+   "q": "कथा का संदेश:",
+   "options": [
+    "बल सबसे बड़ा है",
+    "बुद्धि सदा बलवती है",
+    "धन सबसे बड़ा है",
+    "डर अच्छा है"
+   ],
+   "answer": 1,
+   "hint": "शीर्षक।",
+   "explain": "बुद्धि सदा बलवती।",
+   "topic": "बुद्धि की जीत"
+  }
+ ],
+ "10-jhsk1-3": [
+  {
+   "id": "10-jhsk1-3.q1",
+   "q": "यह पाठ किस नाटक से लिया गया है?",
+   "options": [
+    "अभिज्ञानशाकुंतलम्",
+    "कुन्दमाला",
+    "उत्तररामचरितम्",
+    "स्वप्नवासवदत्तम्"
+   ],
+   "answer": 1,
+   "hint": "दिङ्नाग।",
+   "explain": "कुन्दमाला।",
+   "topic": "लव-कुश का आगमन"
+  },
+  {
+   "id": "10-jhsk1-3.q2",
+   "q": "सभा में कौन आए?",
+   "options": [
+    "भरत-शत्रुघ्न",
+    "लव-कुश",
+    "हनुमान",
+    "विभीषण"
+   ],
+   "answer": 1,
+   "hint": "जुड़वाँ बालक।",
+   "explain": "लव और कुश।",
+   "topic": "लव-कुश का आगमन"
+  },
+  {
+   "id": "10-jhsk1-3.q3",
+   "q": "बालक कहाँ रहते थे?",
+   "options": [
+    "अयोध्या",
+    "वाल्मीकि आश्रम",
+    "लंका",
+    "मिथिला"
+   ],
+   "answer": 1,
+   "hint": "ऋषि।",
+   "explain": "वाल्मीकि के आश्रम में।",
+   "topic": "परिचय"
+  },
+  {
+   "id": "10-jhsk1-3.q4",
+   "q": "राम ने बालकों को कहाँ बिठाया?",
+   "options": [
+    "भूमि पर",
+    "अपनी गोद में",
+    "आसन पर दूर",
+    "बाहर"
+   ],
+   "answer": 1,
+   "hint": "स्नेह।",
+   "explain": "अपनी गोद में।",
+   "topic": "शिशु-स्नेह"
+  },
+  {
+   "id": "10-jhsk1-3.q5",
+   "q": "बालकों को देखकर राम को किसकी याद आई?",
+   "options": [
+    "दशरथ",
+    "सीता",
+    "कौशल्या",
+    "लक्ष्मण"
+   ],
+   "answer": 1,
+   "hint": "माता।",
+   "explain": "सीता की।",
+   "topic": "भावुकता"
+  }
+ ],
+ "10-jhsk1-4": [
+  {
+   "id": "10-jhsk1-4.q1",
+   "q": "यह पाठ किस ग्रंथ से है?",
+   "options": [
+    "रामायण",
+    "महाभारत",
+    "पंचतंत्र",
+    "हितोपदेश"
+   ],
+   "answer": 1,
+   "hint": "वनपर्व।",
+   "explain": "महाभारत।",
+   "topic": "दुर्बल बैल"
+  },
+  {
+   "id": "10-jhsk1-4.q2",
+   "q": "गौ-माता का नाम:",
+   "options": [
+    "कामधेनु",
+    "सुरभि",
+    "नंदिनी",
+    "गौरी"
+   ],
+   "answer": 1,
+   "hint": "इंद्र से बात।",
+   "explain": "सुरभि।",
+   "topic": "सुरभि के आँसू"
+  },
+  {
+   "id": "10-jhsk1-4.q3",
+   "q": "सुरभि के आँसू देखकर किसने प्रश्न किया?",
+   "options": [
+    "विष्णु",
+    "इंद्र",
+    "शिव",
+    "ब्रह्मा"
+   ],
+   "answer": 1,
+   "hint": "देवराज।",
+   "explain": "इंद्र ने।",
+   "topic": "इंद्र का प्रश्न"
+  },
+  {
+   "id": "10-jhsk1-4.q4",
+   "q": "किसान किसे मार रहा था?",
+   "options": [
+    "बलवान बैल",
+    "दुर्बल बैल",
+    "गाय",
+    "घोड़ा"
+   ],
+   "answer": 1,
+   "hint": "हल न खींच पाने वाला।",
+   "explain": "दुर्बल बैल को।",
+   "topic": "दुर्बल बैल"
+  },
+  {
+   "id": "10-jhsk1-4.q5",
+   "q": "अंत में इंद्र ने क्या किया?",
+   "options": [
+    "किसान को दंड",
+    "वर्षा कराई",
+    "बैल ले गए",
+    "कुछ नहीं"
+   ],
+   "answer": 1,
+   "hint": "खेत भीगे।",
+   "explain": "वर्षा कराई।",
+   "topic": "माँ का स्नेह"
+  }
+ ],
+ "10-jhsk1-5": [
+  {
+   "id": "10-jhsk1-5.q1",
+   "q": "मनुष्य के शरीर में रहने वाला महान शत्रु:",
+   "options": [
+    "क्रोध",
+    "आलस्य",
+    "लोभ",
+    "मोह"
+   ],
+   "answer": 1,
+   "hint": "पहला श्लोक।",
+   "explain": "आलस्य।",
+   "topic": "आलस्य"
+  },
+  {
+   "id": "10-jhsk1-5.q2",
+   "q": "परिश्रम के समान क्या नहीं है?",
+   "options": [
+    "शत्रु",
+    "बन्धु (मित्र)",
+    "धन",
+    "विद्या"
+   ],
+   "answer": 1,
+   "hint": "नास्त्युद्यमसमो...",
+   "explain": "कोई मित्र नहीं।",
+   "topic": "आलस्य"
+  },
+  {
+   "id": "10-jhsk1-5.q3",
+   "q": "क्रोध की तुलना किससे की गई है?",
+   "options": [
+    "जल",
+    "अग्नि",
+    "वायु",
+    "पृथ्वी"
+   ],
+   "answer": 1,
+   "hint": "जलाता है।",
+   "explain": "अग्नि से।",
+   "topic": "क्रोध"
+  },
+  {
+   "id": "10-jhsk1-5.q4",
+   "q": "गुण को कौन पहचानता है?",
+   "options": [
+    "निर्गुण",
+    "गुणी",
+    "धनवान",
+    "राजा"
+   ],
+   "answer": 1,
+   "hint": "गुणी गुणं वेत्ति।",
+   "explain": "गुणी व्यक्ति।",
+   "topic": "गुणी और गुण"
+  },
+  {
+   "id": "10-jhsk1-5.q5",
+   "q": "'सुभाषितानि' का अर्थ है:",
+   "options": [
+    "कहानियाँ",
+    "सुंदर वचन",
+    "नाटक",
+    "पत्र"
+   ],
+   "answer": 1,
+   "hint": "सु + भाषित।",
+   "explain": "अच्छी तरह कहे गए वचन।",
+   "topic": "सद्व्यवहार"
+  }
+ ],
+ "10-jhsk1-6": [
+  {
+   "id": "10-jhsk1-6.q1",
+   "q": "पशु-पक्षियों के झगड़े का विषय:",
+   "options": [
+    "भोजन",
+    "राजा का पद",
+    "जल",
+    "घर"
+   ],
+   "answer": 1,
+   "hint": "वनराज।",
+   "explain": "राजा कौन बने।",
+   "topic": "विवाद"
+  },
+  {
+   "id": "10-jhsk1-6.q2",
+   "q": "अंत में किसने सबको समझाया?",
+   "options": [
+    "सिंह",
+    "प्रकृति माता",
+    "हाथी",
+    "मनुष्य"
+   ],
+   "answer": 1,
+   "hint": "माता।",
+   "explain": "प्रकृति माता ने।",
+   "topic": "प्रकृति माता"
+  },
+  {
+   "id": "10-jhsk1-6.q3",
+   "q": "'सौहार्द' का अर्थ है:",
+   "options": [
+    "झगड़ा",
+    "मित्रता/मेल-जोल",
+    "डर",
+    "भोजन"
+   ],
+   "answer": 1,
+   "hint": "शीर्षक।",
+   "explain": "आपसी मित्रता।",
+   "topic": "प्रकृति माता"
+  },
+  {
+   "id": "10-jhsk1-6.q4",
+   "q": "राजा बनने का प्रस्ताव किस पक्षी के लिए आया?",
+   "options": [
+    "मोर",
+    "उल्लू",
+    "तोता",
+    "गरुड़"
+   ],
+   "answer": 1,
+   "hint": "रात्रि में जागने वाला।",
+   "explain": "उल्लू।",
+   "topic": "उल्लू पर चर्चा"
+  },
+  {
+   "id": "10-jhsk1-6.q5",
+   "q": "पाठ का संदेश:",
+   "options": [
+    "बल ही सब कुछ",
+    "सब मिल-जुलकर रहें",
+    "राजा होना ज़रूरी",
+    "झगड़ा करो"
+   ],
+   "answer": 1,
+   "hint": "शोभा।",
+   "explain": "मिल-जुलकर रहना।",
+   "topic": "अपने-अपने गुण"
+  }
+ ],
+ "10-jhsk1-7": [
+  {
+   "id": "10-jhsk1-7.q1",
+   "q": "न्यायाधीश का नाम:",
+   "options": [
+    "बंकिमचंद्र",
+    "रवींद्र",
+    "विद्यासागर",
+    "राजसिंह"
+   ],
+   "answer": 0,
+   "hint": "बंगाल।",
+   "explain": "बंकिमचंद्र।",
+   "topic": "न्यायाधीश की युक्ति"
+  },
+  {
+   "id": "10-jhsk1-7.q2",
+   "q": "निर्धन व्यक्ति कहाँ जा रहा था?",
+   "options": [
+    "मंदिर",
+    "पुत्र से मिलने",
+    "बाज़ार",
+    "राजा के पास"
+   ],
+   "answer": 1,
+   "hint": "परिवार।",
+   "explain": "पुत्र से मिलने।",
+   "topic": "निर्धन यात्री"
+  },
+  {
+   "id": "10-jhsk1-7.q3",
+   "q": "उस पर क्या आरोप लगा?",
+   "options": [
+    "हत्या",
+    "चोरी",
+    "धोखा",
+    "झगड़ा"
+   ],
+   "answer": 1,
+   "hint": "रात की घटना।",
+   "explain": "चोरी का।",
+   "topic": "झूठा आरोप"
+  },
+  {
+   "id": "10-jhsk1-7.q4",
+   "q": "विचित्र साक्षी कौन था?",
+   "options": [
+    "पहरेदार",
+    "मृत बना व्यक्ति",
+    "चोर",
+    "गृहस्थ"
+   ],
+   "answer": 1,
+   "hint": "वस्त्र से ढका।",
+   "explain": "शव बना व्यक्ति।",
+   "topic": "न्यायाधीश की युक्ति"
+  },
+  {
+   "id": "10-jhsk1-7.q5",
+   "q": "कथा का संदेश:",
+   "options": [
+    "धन बड़ा है",
+    "बुद्धि से न्याय होता है",
+    "चोरी अच्छी है",
+    "डर ज़रूरी है"
+   ],
+   "answer": 1,
+   "hint": "युक्ति।",
+   "explain": "बुद्धिमानी से सत्य सामने आता है।",
+   "topic": "न्याय"
+  }
+ ],
+ "10-jhsk1-8": [
+  {
+   "id": "10-jhsk1-8.q1",
+   "q": "'सूक्तयः' किस ग्रंथ पर आधारित है?",
+   "options": [
+    "गीता",
+    "तिरुक्कुरल",
+    "रामायण",
+    "पंचतंत्र"
+   ],
+   "answer": 1,
+   "hint": "तमिल।",
+   "explain": "तिरुक्कुरल।",
+   "topic": "तिरुक्कुरल"
+  },
+  {
+   "id": "10-jhsk1-8.q2",
+   "q": "तिरुक्कुरल के रचयिता:",
+   "options": [
+    "कालिदास",
+    "तिरुवल्लुवर",
+    "भास",
+    "वाल्मीकि"
+   ],
+   "answer": 1,
+   "hint": "तमिल संत।",
+   "explain": "तिरुवल्लुवर।",
+   "topic": "तिरुक्कुरल"
+  },
+  {
+   "id": "10-jhsk1-8.q3",
+   "q": "तिरुक्कुरल को क्या कहा जाता है?",
+   "options": [
+    "तमिल वेद",
+    "तमिल पुराण",
+    "तमिल नाटक",
+    "तमिल गीत"
+   ],
+   "answer": 0,
+   "hint": "सम्मान।",
+   "explain": "तमिल वेद।",
+   "topic": "तिरुक्कुरल"
+  },
+  {
+   "id": "10-jhsk1-8.q4",
+   "q": "कठोर वाणी बोलना किसके समान है?",
+   "options": [
+    "पका फल खाना",
+    "कच्चा फल खाना",
+    "जल पीना",
+    "सोना"
+   ],
+   "answer": 1,
+   "hint": "उपमा।",
+   "explain": "पका छोड़कर कच्चा फल खाना।",
+   "topic": "मधुर वाणी"
+  },
+  {
+   "id": "10-jhsk1-8.q5",
+   "q": "सबसे बड़ा धन किसे कहा गया?",
+   "options": [
+    "सोना",
+    "विद्या",
+    "भूमि",
+    "पशु"
+   ],
+   "answer": 1,
+   "hint": "ज्ञान।",
+   "explain": "विद्या।",
+   "topic": "विद्या और सत्य"
+  }
+ ],
+ "10-jhsk1-9": [
+  {
+   "id": "10-jhsk1-9.q1",
+   "q": "कच्छ भूकंप कब आया?",
+   "options": [
+    "15 अगस्त 2001",
+    "26 जनवरी 2001",
+    "26 जनवरी 1991",
+    "2 अक्टूबर 2005"
+   ],
+   "answer": 1,
+   "hint": "गणतंत्र दिवस।",
+   "explain": "26 जनवरी 2001।",
+   "topic": "कच्छ भूकंप"
+  },
+  {
+   "id": "10-jhsk1-9.q2",
+   "q": "कच्छ किस राज्य में है?",
+   "options": [
+    "राजस्थान",
+    "गुजरात",
+    "महाराष्ट्र",
+    "पंजाब"
+   ],
+   "answer": 1,
+   "hint": "पश्चिम भारत।",
+   "explain": "गुजरात।",
+   "topic": "कच्छ भूकंप"
+  },
+  {
+   "id": "10-jhsk1-9.q3",
+   "q": "'विभीषिका' का अर्थ है:",
+   "options": [
+    "सुंदरता",
+    "भयंकरता",
+    "शांति",
+    "उत्सव"
+   ],
+   "answer": 1,
+   "hint": "शीर्षक।",
+   "explain": "भयानक रूप।",
+   "topic": "विनाश"
+  },
+  {
+   "id": "10-jhsk1-9.q4",
+   "q": "भूकंप का एक कारण:",
+   "options": [
+    "वर्षा",
+    "पृथ्वी के भीतर प्लेटों की हलचल",
+    "हवा",
+    "सूर्य"
+   ],
+   "answer": 1,
+   "hint": "भूगर्भ।",
+   "explain": "भूगर्भीय प्लेटों की हलचल।",
+   "topic": "भूकंप के कारण"
+  },
+  {
+   "id": "10-jhsk1-9.q5",
+   "q": "बचाव का उपाय:",
+   "options": [
+    "पेड़ काटना",
+    "भूकंप-रोधी भवन बनाना",
+    "ऊँची इमारतें",
+    "कुछ नहीं"
+   ],
+   "answer": 1,
+   "hint": "सुरक्षा।",
+   "explain": "भूकंप-रोधी निर्माण।",
+   "topic": "बचाव"
+  }
+ ],
+ "10-jhsk1-10": [
+  {
+   "id": "10-jhsk1-10.q1",
+   "q": "'अन्योक्ति' का अर्थ:",
+   "options": [
+    "सीधी बात",
+    "किसी अन्य के बहाने कही बात",
+    "गीत",
+    "कथा"
+   ],
+   "answer": 1,
+   "hint": "अलंकार।",
+   "explain": "दूसरे के माध्यम से कही बात।",
+   "topic": "अन्योक्ति क्या है"
+  },
+  {
+   "id": "10-jhsk1-10.q2",
+   "q": "सरोवर की शोभा किससे है?",
+   "options": [
+    "कमल",
+    "राजहंस",
+    "मछली",
+    "मेंढक"
+   ],
+   "answer": 1,
+   "hint": "पहला श्लोक।",
+   "explain": "राजहंसों से।",
+   "topic": "राजहंस और सरोवर"
+  },
+  {
+   "id": "10-jhsk1-10.q3",
+   "q": "चातक किससे जल माँगता है?",
+   "options": [
+    "नदी",
+    "मेघ",
+    "सागर",
+    "कुआँ"
+   ],
+   "answer": 1,
+   "hint": "वर्षा की बूँद।",
+   "explain": "मेघ से।",
+   "topic": "चातक और मेघ"
+  },
+  {
+   "id": "10-jhsk1-10.q4",
+   "q": "चातक की शिक्षा:",
+   "options": [
+    "हर किसी से माँगो",
+    "हर किसी के आगे दीन न बनो",
+    "कभी न माँगो",
+    "सब कुछ ले लो"
+   ],
+   "answer": 1,
+   "hint": "स्वाभिमान।",
+   "explain": "हर व्यक्ति के आगे याचना न करें।",
+   "topic": "चातक और मेघ"
+  },
+  {
+   "id": "10-jhsk1-10.q5",
+   "q": "उदारता का प्रतीक:",
+   "options": [
+    "मेघ",
+    "पत्थर",
+    "कौआ",
+    "सूखा"
+   ],
+   "answer": 0,
+   "hint": "जल देता है।",
+   "explain": "मेघ।",
+   "topic": "दान और उदारता"
+  }
+ ],
+ "10-jehp1-1": [
+  {
+   "id": "10-jehp1-1.q1",
+   "q": "Physical education develops:",
+   "options": [
+    "Only the body",
+    "Body, mind and social skills",
+    "Only marks",
+    "Only speed"
+   ],
+   "answer": 1,
+   "hint": "Whole child.",
+   "explain": "It develops body, mind and social skills.",
+   "topic": "Physical education"
+  },
+  {
+   "id": "10-jehp1-1.q2",
+   "q": "Which science explains how muscles work?",
+   "options": [
+    "Geography",
+    "Biology",
+    "History",
+    "Economics"
+   ],
+   "answer": 1,
+   "hint": "Living body.",
+   "explain": "Biology.",
+   "topic": "Link with science"
+  },
+  {
+   "id": "10-jehp1-1.q3",
+   "q": "Calculating a runner's average speed uses:",
+   "options": [
+    "Maths",
+    "Art",
+    "Music",
+    "Civics"
+   ],
+   "answer": 0,
+   "hint": "Distance and time.",
+   "explain": "Maths.",
+   "topic": "Link with maths and languages"
+  },
+  {
+   "id": "10-jehp1-1.q4",
+   "q": "Folk dances and yoga link physical education with:",
+   "options": [
+    "Culture and arts",
+    "Chemistry only",
+    "Accounts",
+    "Weather"
+   ],
+   "answer": 0,
+   "hint": "Tradition.",
+   "explain": "Culture and the arts.",
+   "topic": "Link with arts and society"
+  },
+  {
+   "id": "10-jehp1-1.q5",
+   "q": "Levers in throwing a javelin come from:",
+   "options": [
+    "Physics",
+    "Sociology",
+    "History",
+    "Hindi"
+   ],
+   "answer": 0,
+   "hint": "Force and motion.",
+   "explain": "Physics.",
+   "topic": "Link with science"
+  }
+ ],
+ "10-jehp1-2": [
+  {
+   "id": "10-jehp1-2.q1",
+   "q": "Regular exercise usually makes resting heart rate:",
+   "options": [
+    "Higher",
+    "Lower",
+    "Zero",
+    "Unchanged always"
+   ],
+   "answer": 1,
+   "hint": "Efficient heart.",
+   "explain": "Lower, because the heart pumps more per beat.",
+   "topic": "Heart and blood"
+  },
+  {
+   "id": "10-jehp1-2.q2",
+   "q": "Exercise makes lungs:",
+   "options": [
+    "Take in less air",
+    "Take in more oxygen",
+    "Stop working",
+    "Smaller"
+   ],
+   "answer": 1,
+   "hint": "Breathing.",
+   "explain": "Take in more oxygen.",
+   "topic": "Lungs"
+  },
+  {
+   "id": "10-jehp1-2.q3",
+   "q": "Weight-bearing exercise makes bones:",
+   "options": [
+    "Weaker",
+    "Denser",
+    "Softer",
+    "Shorter"
+   ],
+   "answer": 1,
+   "hint": "Strength.",
+   "explain": "Denser and stronger.",
+   "topic": "Muscles and bones"
+  },
+  {
+   "id": "10-jehp1-2.q4",
+   "q": "Exercise helps the mind by:",
+   "options": [
+    "Raising stress",
+    "Reducing stress",
+    "Causing anger",
+    "Stopping sleep"
+   ],
+   "answer": 1,
+   "hint": "Mood.",
+   "explain": "Reducing stress and improving mood.",
+   "topic": "Mind"
+  },
+  {
+   "id": "10-jehp1-2.q5",
+   "q": "Flexibility mainly concerns:",
+   "options": [
+    "Joints and muscles",
+    "Hair",
+    "Teeth",
+    "Eyes"
+   ],
+   "answer": 0,
+   "hint": "Range of movement.",
+   "explain": "Joints and muscles.",
+   "topic": "Muscles and bones"
+  }
+ ],
+ "10-jehp1-3": [
+  {
+   "id": "10-jehp1-3.q1",
+   "q": "Adolescence roughly covers ages:",
+   "options": [
+    "1–5",
+    "10–19",
+    "25–35",
+    "40–50"
+   ],
+   "answer": 1,
+   "hint": "Teen years.",
+   "explain": "About 10 to 19 years.",
+   "topic": "Growth spurt"
+  },
+  {
+   "id": "10-jehp1-3.q2",
+   "q": "Puberty changes are caused by:",
+   "options": [
+    "Hormones",
+    "Weather",
+    "Games",
+    "Diet only"
+   ],
+   "answer": 0,
+   "hint": "Chemical messengers.",
+   "explain": "Hormones.",
+   "topic": "Hormones"
+  },
+  {
+   "id": "10-jehp1-3.q3",
+   "q": "A common emotional change is:",
+   "options": [
+    "No feelings",
+    "Mood swings",
+    "Loss of memory",
+    "Blindness"
+   ],
+   "answer": 1,
+   "hint": "Feelings.",
+   "explain": "Mood swings.",
+   "topic": "Emotions"
+  },
+  {
+   "id": "10-jehp1-3.q4",
+   "q": "A good way to handle worries is to:",
+   "options": [
+    "Hide them",
+    "Talk to a trusted adult",
+    "Skip meals",
+    "Stop sleeping"
+   ],
+   "answer": 1,
+   "hint": "Support.",
+   "explain": "Talk to a trusted adult.",
+   "topic": "Healthy habits"
+  },
+  {
+   "id": "10-jehp1-3.q5",
+   "q": "A rapid increase in height is called:",
+   "options": [
+    "Growth spurt",
+    "Ageing",
+    "Fatigue",
+    "Injury"
+   ],
+   "answer": 0,
+   "hint": "Sudden growth.",
+   "explain": "A growth spurt.",
+   "topic": "Growth spurt"
+  }
+ ],
+ "10-jehp1-4": [
+  {
+   "id": "10-jehp1-4.q1",
+   "q": "Long jump is a:",
+   "options": [
+    "Track event",
+    "Field event",
+    "Team game",
+    "Water sport"
+   ],
+   "answer": 1,
+   "hint": "Jump.",
+   "explain": "Field event.",
+   "topic": "Athletics"
+  },
+  {
+   "id": "10-jehp1-4.q2",
+   "q": "100 m sprint is a:",
+   "options": [
+    "Field event",
+    "Track event",
+    "Board game",
+    "Yoga pose"
+   ],
+   "answer": 1,
+   "hint": "Running.",
+   "explain": "Track event.",
+   "topic": "Athletics"
+  },
+  {
+   "id": "10-jehp1-4.q3",
+   "q": "Leaving before the gun in a race is a:",
+   "options": [
+    "False start",
+    "Foul throw",
+    "Goal",
+    "Point"
+   ],
+   "answer": 0,
+   "hint": "Rule.",
+   "explain": "False start.",
+   "topic": "Rules"
+  },
+  {
+   "id": "10-jehp1-4.q4",
+   "q": "Before training you should:",
+   "options": [
+    "Warm up",
+    "Sleep",
+    "Eat heavily",
+    "Skip it"
+   ],
+   "answer": 0,
+   "hint": "Prepare muscles.",
+   "explain": "Warm up.",
+   "topic": "Safe training"
+  },
+  {
+   "id": "10-jehp1-4.q5",
+   "q": "Shot put is a:",
+   "options": [
+    "Throwing event",
+    "Running event",
+    "Team sport",
+    "Dance"
+   ],
+   "answer": 0,
+   "hint": "Heavy ball.",
+   "explain": "Throwing event.",
+   "topic": "Basic skills"
+  }
+ ],
+ "10-jehp1-5": [
+  {
+   "id": "10-jehp1-5.q1",
+   "q": "Gymnastics mainly builds:",
+   "options": [
+    "Flexibility and strength",
+    "Only speed",
+    "Only height",
+    "Only weight"
+   ],
+   "answer": 0,
+   "hint": "Body control.",
+   "explain": "Flexibility, strength and control.",
+   "topic": "Gymnastics"
+  },
+  {
+   "id": "10-jehp1-5.q2",
+   "q": "Freestyle is a type of:",
+   "options": [
+    "Swimming stroke",
+    "Jump",
+    "Throw",
+    "Kick"
+   ],
+   "answer": 0,
+   "hint": "Water.",
+   "explain": "Swimming stroke.",
+   "topic": "Swimming"
+  },
+  {
+   "id": "10-jehp1-5.q3",
+   "q": "Mats in gymnastics are used for:",
+   "options": [
+    "Decoration",
+    "Safety",
+    "Scoring",
+    "Music"
+   ],
+   "answer": 1,
+   "hint": "Landing.",
+   "explain": "Safety.",
+   "topic": "Equipment"
+  },
+  {
+   "id": "10-jehp1-5.q4",
+   "q": "Before swimming you should know:",
+   "options": [
+    "Water safety rules",
+    "Cricket rules",
+    "Chess moves",
+    "Nothing"
+   ],
+   "answer": 0,
+   "hint": "Drowning risk.",
+   "explain": "Water safety rules.",
+   "topic": "Swimming"
+  },
+  {
+   "id": "10-jehp1-5.q5",
+   "q": "Individual sports build:",
+   "options": [
+    "Laziness",
+    "Discipline and confidence",
+    "Fear",
+    "Anger"
+   ],
+   "answer": 1,
+   "hint": "Personal goals.",
+   "explain": "Discipline and confidence.",
+   "topic": "Qualities"
+  }
+ ],
+ "10-jehp1-6": [
+  {
+   "id": "10-jehp1-6.q1",
+   "q": "Dribbling means:",
+   "options": [
+    "Moving the ball while controlling it",
+    "Throwing the ball away",
+    "Sitting out",
+    "Shouting"
+   ],
+   "answer": 0,
+   "hint": "Ball control.",
+   "explain": "Moving with the ball under control.",
+   "topic": "Basic skills"
+  },
+  {
+   "id": "10-jehp1-6.q2",
+   "q": "Who applies the rules in football?",
+   "options": [
+    "Coach",
+    "Referee",
+    "Fan",
+    "Captain"
+   ],
+   "answer": 1,
+   "hint": "Official.",
+   "explain": "The referee.",
+   "topic": "Rules and officials"
+  },
+  {
+   "id": "10-jehp1-6.q3",
+   "q": "Team games mainly teach:",
+   "options": [
+    "Selfishness",
+    "Cooperation",
+    "Laziness",
+    "Fear"
+   ],
+   "answer": 1,
+   "hint": "Together.",
+   "explain": "Cooperation.",
+   "topic": "Values"
+  },
+  {
+   "id": "10-jehp1-6.q4",
+   "q": "A team in football has how many players on field?",
+   "options": [
+    "5",
+    "11",
+    "7",
+    "9"
+   ],
+   "answer": 1,
+   "hint": "Standard.",
+   "explain": "Eleven.",
+   "topic": "Team games"
+  },
+  {
+   "id": "10-jehp1-6.q5",
+   "q": "Accepting defeat gracefully shows:",
+   "options": [
+    "Sportsmanship",
+    "Cheating",
+    "Anger",
+    "Weakness"
+   ],
+   "answer": 0,
+   "hint": "Values.",
+   "explain": "Sportsmanship.",
+   "topic": "Values"
+  }
+ ],
+ "10-jehp1-7": [
+  {
+   "id": "10-jehp1-7.q1",
+   "q": "Kabaddi is a:",
+   "options": [
+    "Indian traditional game",
+    "Water sport",
+    "Board game",
+    "Winter sport"
+   ],
+   "answer": 0,
+   "hint": "Raid.",
+   "explain": "An Indian traditional game.",
+   "topic": "Kabaddi"
+  },
+  {
+   "id": "10-jehp1-7.q2",
+   "q": "In kho-kho, players who run to tag are:",
+   "options": [
+    "Chasers",
+    "Batters",
+    "Bowlers",
+    "Keepers"
+   ],
+   "answer": 0,
+   "hint": "Chase.",
+   "explain": "Chasers.",
+   "topic": "Kho-kho"
+  },
+  {
+   "id": "10-jehp1-7.q3",
+   "q": "A cricket team has:",
+   "options": [
+    "9 players",
+    "11 players",
+    "6 players",
+    "15 players"
+   ],
+   "answer": 1,
+   "hint": "Standard.",
+   "explain": "Eleven players.",
+   "topic": "Cricket"
+  },
+  {
+   "id": "10-jehp1-7.q4",
+   "q": "Kho-kho mainly develops:",
+   "options": [
+    "Speed and agility",
+    "Only strength",
+    "Only memory",
+    "Singing"
+   ],
+   "answer": 0,
+   "hint": "Quick turns.",
+   "explain": "Speed and agility.",
+   "topic": "Fitness"
+  },
+  {
+   "id": "10-jehp1-7.q5",
+   "q": "In kabaddi, the raider must keep:",
+   "options": [
+    "Silent",
+    "Chanting",
+    "Seated",
+    "Still"
+   ],
+   "answer": 1,
+   "hint": "Breath.",
+   "explain": "Chanting 'kabaddi' in one breath.",
+   "topic": "Kabaddi"
+  }
+ ],
+ "10-jehp1-8": [
+  {
+   "id": "10-jehp1-8.q1",
+   "q": "Yoga originated in:",
+   "options": [
+    "India",
+    "Greece",
+    "China",
+    "Egypt"
+   ],
+   "answer": 0,
+   "hint": "Ancient practice.",
+   "explain": "India.",
+   "topic": "What yoga is"
+  },
+  {
+   "id": "10-jehp1-8.q2",
+   "q": "Postures in yoga are called:",
+   "options": [
+    "Asanas",
+    "Ragas",
+    "Mudras only",
+    "Kriyas only"
+   ],
+   "answer": 0,
+   "hint": "Body.",
+   "explain": "Asanas.",
+   "topic": "Asanas"
+  },
+  {
+   "id": "10-jehp1-8.q3",
+   "q": "Breath control is called:",
+   "options": [
+    "Pranayama",
+    "Dhyana",
+    "Asana",
+    "Namaskar"
+   ],
+   "answer": 0,
+   "hint": "Prana.",
+   "explain": "Pranayama.",
+   "topic": "Pranayama"
+  },
+  {
+   "id": "10-jehp1-8.q4",
+   "q": "Meditation is mainly for:",
+   "options": [
+    "The mind",
+    "Big muscles",
+    "Running",
+    "Lifting"
+   ],
+   "answer": 0,
+   "hint": "Focus.",
+   "explain": "Calming and focusing the mind.",
+   "topic": "Benefits"
+  },
+  {
+   "id": "10-jehp1-8.q5",
+   "q": "International Day of Yoga is on:",
+   "options": [
+    "21 June",
+    "5 September",
+    "14 November",
+    "2 October"
+   ],
+   "answer": 0,
+   "hint": "Summer solstice.",
+   "explain": "21 June.",
+   "topic": "Benefits"
+  }
+ ],
+ "10-jehp1-9": [
+  {
+   "id": "10-jehp1-9.q1",
+   "q": "Main energy-giving nutrient:",
+   "options": [
+    "Carbohydrates",
+    "Water",
+    "Minerals",
+    "Fibre"
+   ],
+   "answer": 0,
+   "hint": "Rice, wheat.",
+   "explain": "Carbohydrates.",
+   "topic": "Nutrients"
+  },
+  {
+   "id": "10-jehp1-9.q2",
+   "q": "Body-building nutrient:",
+   "options": [
+    "Protein",
+    "Fat",
+    "Water",
+    "Sugar"
+   ],
+   "answer": 0,
+   "hint": "Pulses, eggs.",
+   "explain": "Protein.",
+   "topic": "Nutrients"
+  },
+  {
+   "id": "10-jehp1-9.q3",
+   "q": "A diet with all nutrients in the right amounts is:",
+   "options": [
+    "Balanced diet",
+    "Junk diet",
+    "Fasting",
+    "Crash diet"
+   ],
+   "answer": 0,
+   "hint": "Balance.",
+   "explain": "A balanced diet.",
+   "topic": "Balanced diet"
+  },
+  {
+   "id": "10-jehp1-9.q4",
+   "q": "Mixing harmful substances into food is:",
+   "options": [
+    "Adulteration",
+    "Cooking",
+    "Preservation",
+    "Digestion"
+   ],
+   "answer": 0,
+   "hint": "Food quality.",
+   "explain": "Adulteration.",
+   "topic": "Adulteration"
+  },
+  {
+   "id": "10-jehp1-9.q5",
+   "q": "Before buying packed food, check:",
+   "options": [
+    "Expiry date",
+    "Colour of shop",
+    "Price only",
+    "Nothing"
+   ],
+   "answer": 0,
+   "hint": "Labels.",
+   "explain": "The expiry date and label.",
+   "topic": "Food quality"
+  }
+ ],
+ "10-jehp1-10": [
+  {
+   "id": "10-jehp1-10.q1",
+   "q": "RICE stands for Rest, Ice, Compression and:",
+   "options": [
+    "Elevation",
+    "Exercise",
+    "Eating",
+    "Energy"
+   ],
+   "answer": 0,
+   "hint": "Raise the limb.",
+   "explain": "Elevation.",
+   "topic": "First aid"
+  },
+  {
+   "id": "10-jehp1-10.q2",
+   "q": "A stretched or torn ligament is a:",
+   "options": [
+    "Sprain",
+    "Fracture",
+    "Cut",
+    "Bruise"
+   ],
+   "answer": 0,
+   "hint": "Joint injury.",
+   "explain": "Sprain.",
+   "topic": "Common injuries"
+  },
+  {
+   "id": "10-jehp1-10.q3",
+   "q": "A broken bone is a:",
+   "options": [
+    "Fracture",
+    "Strain",
+    "Cramp",
+    "Burn"
+   ],
+   "answer": 0,
+   "hint": "Bone.",
+   "explain": "Fracture.",
+   "topic": "Common injuries"
+  },
+  {
+   "id": "10-jehp1-10.q4",
+   "q": "Two-wheeler riders should wear:",
+   "options": [
+    "Helmets",
+    "Sunglasses only",
+    "Slippers",
+    "Nothing"
+   ],
+   "answer": 0,
+   "hint": "Head.",
+   "explain": "Helmets.",
+   "topic": "Road safety"
+  },
+  {
+   "id": "10-jehp1-10.q5",
+   "q": "Pedestrians should cross at:",
+   "options": [
+    "Zebra crossings",
+    "Anywhere",
+    "Highways",
+    "Bridges only"
+   ],
+   "answer": 0,
+   "hint": "Stripes.",
+   "explain": "Zebra crossings.",
+   "topic": "Road safety"
+  }
+ ],
+ "10-jehp1-11": [
+  {
+   "id": "10-jehp1-11.q1",
+   "q": "Dengue spreads through:",
+   "options": [
+    "Mosquitoes",
+    "Air only",
+    "Books",
+    "Shaking hands"
+   ],
+   "answer": 0,
+   "hint": "Insect bite.",
+   "explain": "Mosquitoes.",
+   "topic": "Communicable diseases"
+  },
+  {
+   "id": "10-jehp1-11.q2",
+   "q": "The 3 Rs are Reduce, Reuse and:",
+   "options": [
+    "Recycle",
+    "Remove",
+    "Return",
+    "Rest"
+   ],
+   "answer": 0,
+   "hint": "Waste.",
+   "explain": "Recycle.",
+   "topic": "Waste management"
+  },
+  {
+   "id": "10-jehp1-11.q3",
+   "q": "Cholera mainly spreads through:",
+   "options": [
+    "Contaminated water",
+    "Sunlight",
+    "Exercise",
+    "Reading"
+   ],
+   "answer": 0,
+   "hint": "Water.",
+   "explain": "Contaminated water.",
+   "topic": "Communicable diseases"
+  },
+  {
+   "id": "10-jehp1-11.q4",
+   "q": "Stagnant water should be:",
+   "options": [
+    "Removed",
+    "Stored",
+    "Covered with leaves only",
+    "Ignored"
+   ],
+   "answer": 0,
+   "hint": "Breeding.",
+   "explain": "Removed to stop mosquitoes breeding.",
+   "topic": "Community action"
+  },
+  {
+   "id": "10-jehp1-11.q5",
+   "q": "Wet and dry waste should be:",
+   "options": [
+    "Separated",
+    "Mixed",
+    "Burned",
+    "Thrown in rivers"
+   ],
+   "answer": 0,
+   "hint": "Segregation.",
+   "explain": "Separated.",
+   "topic": "Waste management"
+  }
+ ],
+ "10-jehp1-12": [
+  {
+   "id": "10-jehp1-12.q1",
+   "q": "Social health means:",
+   "options": [
+    "Getting along well with others",
+    "Having many gadgets",
+    "Being alone always",
+    "Winning every game"
+   ],
+   "answer": 0,
+   "hint": "Relationships.",
+   "explain": "Getting along well with people.",
+   "topic": "Social health"
+  },
+  {
+   "id": "10-jehp1-12.q2",
+   "q": "Pressure from friends to do something is:",
+   "options": [
+    "Peer pressure",
+    "Blood pressure",
+    "Air pressure",
+    "Exam pressure"
+   ],
+   "answer": 0,
+   "hint": "Friends.",
+   "explain": "Peer pressure.",
+   "topic": "Peer pressure"
+  },
+  {
+   "id": "10-jehp1-12.q3",
+   "q": "A good response to an offer of drugs:",
+   "options": [
+    "Say a firm no",
+    "Try once",
+    "Hide it",
+    "Sell it"
+   ],
+   "answer": 0,
+   "hint": "Refusal skill.",
+   "explain": "Say a firm no and walk away.",
+   "topic": "Substance abuse"
+  },
+  {
+   "id": "10-jehp1-12.q4",
+   "q": "Active listening is part of:",
+   "options": [
+    "Communication",
+    "Running",
+    "Diet",
+    "Sleeping"
+   ],
+   "answer": 0,
+   "hint": "Skills.",
+   "explain": "Good communication.",
+   "topic": "Communication"
+  },
+  {
+   "id": "10-jehp1-12.q5",
+   "q": "Conflicts are best solved by:",
+   "options": [
+    "Calm discussion",
+    "Fighting",
+    "Ignoring forever",
+    "Shouting"
+   ],
+   "answer": 0,
+   "hint": "Resolution.",
+   "explain": "Calm discussion.",
+   "topic": "Communication"
+  }
+ ],
+ "10-jehp1-13": [
+  {
+   "id": "10-jehp1-13.q1",
+   "q": "India's highest sports award:",
+   "options": [
+    "Major Dhyan Chand Khel Ratna",
+    "Bharat Ratna",
+    "Padma Shri",
+    "Arjuna Award"
+   ],
+   "answer": 0,
+   "hint": "Hockey legend.",
+   "explain": "Major Dhyan Chand Khel Ratna.",
+   "topic": "Sports awards"
+  },
+  {
+   "id": "10-jehp1-13.q2",
+   "q": "Award for outstanding coaches:",
+   "options": [
+    "Dronacharya Award",
+    "Arjuna Award",
+    "Khel Ratna",
+    "Nobel"
+   ],
+   "answer": 0,
+   "hint": "Guru.",
+   "explain": "Dronacharya Award.",
+   "topic": "Sports awards"
+  },
+  {
+   "id": "10-jehp1-13.q3",
+   "q": "SAI stands for:",
+   "options": [
+    "Sports Authority of India",
+    "School Athletics India",
+    "Sports Academy International",
+    "Society of Athletes in India"
+   ],
+   "answer": 0,
+   "hint": "Training body.",
+   "explain": "Sports Authority of India.",
+   "topic": "Sports Authority of India"
+  },
+  {
+   "id": "10-jehp1-13.q4",
+   "q": "Yoga and Ayurveda are promoted by:",
+   "options": [
+    "Ministry of AYUSH",
+    "Ministry of Railways",
+    "RBI",
+    "ISRO"
+   ],
+   "answer": 0,
+   "hint": "Traditional health.",
+   "explain": "Ministry of AYUSH.",
+   "topic": "Ministry of AYUSH"
+  },
+  {
+   "id": "10-jehp1-13.q5",
+   "q": "WHO stands for:",
+   "options": [
+    "World Health Organization",
+    "World Hockey Org",
+    "Women's Health Office",
+    "World Help Office"
+   ],
+   "answer": 0,
+   "hint": "UN agency.",
+   "explain": "World Health Organization.",
+   "topic": "Health agencies"
+  }
  ]
 }
