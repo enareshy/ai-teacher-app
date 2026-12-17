@@ -95398,5 +95398,3389 @@
    "explain": "Activity 19.3.",
    "topic": "Finale"
   }
+ ],
+ "6-fekb1-1": [
+  {
+   "id": "6-fekb1-1.q1",
+   "q": "Which tool is used for digging soil and planting seedlings?",
+   "options": [
+    "Garden trowel",
+    "Spray bottle",
+    "Plant label",
+    "Gardening shears"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Table 1.1.",
+   "topic": "Tools"
+  },
+  {
+   "id": "6-fekb1-1.q2",
+   "q": "Which earthworms are used for vermicompost?",
+   "options": [
+    "Red earthworms",
+    "Snails",
+    "Ants",
+    "Caterpillars"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 3.",
+   "topic": "Vermicompost"
+  },
+  {
+   "id": "6-fekb1-1.q3",
+   "q": "Which food should NOT go into a vermicompost bin?",
+   "options": [
+    "Oily food and dairy",
+    "Vegetable peels",
+    "Fruit peels",
+    "Eggshells"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 3.",
+   "topic": "Vermicompost"
+  },
+  {
+   "id": "6-fekb1-1.q4",
+   "q": "Why are plants like tomatoes and beans staked?",
+   "options": [
+    "To support tall or weak stems so they do not fall",
+    "To make them grow faster",
+    "To keep birds away",
+    "To water them"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Plant care.",
+   "topic": "Sow and care"
+  },
+  {
+   "id": "6-fekb1-1.q5",
+   "q": "Herbs that grow quickly and are good to start with include…",
+   "options": [
+    "coriander, mint and spinach",
+    "mango and coconut",
+    "banyan and peepal",
+    "wheat and rice only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 2.",
+   "topic": "Kitchen garden"
+  }
+ ],
+ "6-fekb1-2": [
+  {
+   "id": "6-fekb1-2.q1",
+   "q": "What is a biodiversity register?",
+   "options": [
+    "A record of the living things in an area",
+    "A school attendance book",
+    "A list of shops",
+    "A map of roads"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Chapter opening.",
+   "topic": "Biodiversity register"
+  },
+  {
+   "id": "6-fekb1-2.q2",
+   "q": "Why do living things have scientific names?",
+   "options": [
+    "So the name is the same across languages",
+    "To make them sound difficult",
+    "Because local names are wrong",
+    "For decoration"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Terms used.",
+   "topic": "Key terms"
+  },
+  {
+   "id": "6-fekb1-2.q3",
+   "q": "Alphonso, Kesar and Langra are different… of mango.",
+   "options": [
+    "varieties",
+    "pests",
+    "hosts",
+    "seasons"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Terms used.",
+   "topic": "Key terms"
+  },
+  {
+   "id": "6-fekb1-2.q4",
+   "q": "Which rice from West Bengal has a GI tag?",
+   "options": [
+    "Gobind Bhog",
+    "Navara",
+    "Basmati from Kerala",
+    "Jalgaon"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "GI tag.",
+   "topic": "GI tag"
+  },
+  {
+   "id": "6-fekb1-2.q5",
+   "q": "What should you NOT do on a biodiversity survey?",
+   "options": [
+    "Disturb animals or leave garbage",
+    "Wear shoes",
+    "Cover arms and legs",
+    "Make sketches"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Safety.",
+   "topic": "Biodiversity register"
+  }
+ ],
+ "6-fekb1-3": [
+  {
+   "id": "6-fekb1-3.q1",
+   "q": "The fixed point around which a lever turns is the…",
+   "options": [
+    "fulcrum",
+    "axle",
+    "pulley",
+    "propeller"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 2.",
+   "topic": "Lever"
+  },
+  {
+   "id": "6-fekb1-3.q2",
+   "q": "Which toy uses a lever?",
+   "options": [
+    "Catapult",
+    "Air balloon car",
+    "Windmill",
+    "Propeller boat"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 2.",
+   "topic": "Lever"
+  },
+  {
+   "id": "6-fekb1-3.q3",
+   "q": "Car wheels are an example of a…",
+   "options": [
+    "wheel and axle",
+    "lever",
+    "inclined plane",
+    "pulley"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 4.",
+   "topic": "Wheel and axle"
+  },
+  {
+   "id": "6-fekb1-3.q4",
+   "q": "How were heavy stones lifted for ancient temples?",
+   "options": [
+    "With inclined planes, levers and pulleys",
+    "With cranes",
+    "By helicopters",
+    "With magnets"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ancient architecture.",
+   "topic": "Simple machines"
+  },
+  {
+   "id": "6-fekb1-3.q5",
+   "q": "Which is a common bicycle problem you learn to fix?",
+   "options": [
+    "A flat tyre",
+    "A broken screen",
+    "A blown fuse",
+    "A low battery"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "What will I be able to do?",
+   "topic": "Bicycle care"
+  }
+ ],
+ "6-fekb1-4": [
+  {
+   "id": "6-fekb1-4.q1",
+   "q": "A series of instructions to a computer is called a…",
+   "options": [
+    "programme",
+    "sprite",
+    "backdrop",
+    "costume"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Chapter opening.",
+   "topic": "Coding"
+  },
+  {
+   "id": "6-fekb1-4.q2",
+   "q": "Scratch is called a visual programming language because…",
+   "options": [
+    "you move blocks instead of typing code",
+    "it only shows videos",
+    "it has no instructions",
+    "it only works on TV"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Chapter opening.",
+   "topic": "Scratch"
+  },
+  {
+   "id": "6-fekb1-4.q3",
+   "q": "In Scratch, a character that you animate is a…",
+   "options": [
+    "sprite",
+    "backdrop",
+    "browser",
+    "fulcrum"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 5.",
+   "topic": "Sprites and backdrops"
+  },
+  {
+   "id": "6-fekb1-4.q4",
+   "q": "Which blocks help a sprite move and change its look?",
+   "options": [
+    "Motion and Looks",
+    "Sound and Pen only",
+    "Variables only",
+    "None"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 6.",
+   "topic": "Sprites and backdrops"
+  },
+  {
+   "id": "6-fekb1-4.q5",
+   "q": "What does an AI image generator take as input?",
+   "options": [
+    "A text prompt describing the picture",
+    "A seed",
+    "A bicycle",
+    "A recipe"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Creating images using AI.",
+   "topic": "Screen time"
+  }
+ ],
+ "6-fekb1-5": [
+  {
+   "id": "6-fekb1-5.q1",
+   "q": "An artefact is…",
+   "options": [
+    "an object made by humans that is old, unique or special",
+    "a living plant",
+    "a kind of rock found in rivers",
+    "a computer game"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Chapter opening.",
+   "topic": "Artefacts"
+  },
+  {
+   "id": "6-fekb1-5.q2",
+   "q": "Which museum shows the art and culture of tribes in Bhopal?",
+   "options": [
+    "The Tribal Museum of Madhya Pradesh",
+    "National Science Centre",
+    "Kisama Heritage Village",
+    "Salar Jung Museum"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Figure 5.2.",
+   "topic": "Museums"
+  },
+  {
+   "id": "6-fekb1-5.q3",
+   "q": "Who carefully digs up ancient sites and studies the finds?",
+   "options": [
+    "Archaeologists",
+    "Astronauts",
+    "Chefs",
+    "Programmers"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Archaeological sites.",
+   "topic": "Archaeology"
+  },
+  {
+   "id": "6-fekb1-5.q4",
+   "q": "Dholavira belongs to which civilisation?",
+   "options": [
+    "Sindhu-Sarasvati civilisation",
+    "Roman",
+    "Mughal",
+    "Egyptian"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Archaeological sites.",
+   "topic": "Archaeology"
+  },
+  {
+   "id": "6-fekb1-5.q5",
+   "q": "Which tool can read text from old documents using OCR?",
+   "options": [
+    "Google Lens",
+    "Scratch",
+    "A spade",
+    "A trowel"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Reading old documents.",
+   "topic": "Our museum"
+  }
+ ],
+ "6-fekb1-6": [
+  {
+   "id": "6-fekb1-6.q1",
+   "q": "Why do raw vegetables keep more nutrients?",
+   "options": [
+    "They are not exposed to heat",
+    "They are washed",
+    "They are cut small",
+    "They are kept in the fridge"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Chapter opening.",
+   "topic": "Cooking without fire"
+  },
+  {
+   "id": "6-fekb1-6.q2",
+   "q": "Putting ingredients together to make bhel puri is called…",
+   "options": [
+    "assembling",
+    "boiling",
+    "frying",
+    "baking"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ways to cook.",
+   "topic": "Methods"
+  },
+  {
+   "id": "6-fekb1-6.q3",
+   "q": "A wooden churner used in the kitchen is called a…",
+   "options": [
+    "maadhani",
+    "trowel",
+    "sprite",
+    "ektara"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "What will I need?",
+   "topic": "Kitchen tools"
+  },
+  {
+   "id": "6-fekb1-6.q4",
+   "q": "What should you do first with a recipe?",
+   "options": [
+    "Read the whole recipe from start to end",
+    "Start chopping at once",
+    "Skip the ingredients",
+    "Begin with the last step"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 1.",
+   "topic": "Methods"
+  },
+  {
+   "id": "6-fekb1-6.q5",
+   "q": "Which drink is made with curd, water, cumin and salt?",
+   "options": [
+    "Buttermilk",
+    "Kokam sherbet",
+    "Jaljeera only",
+    "Lemonade"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Making Buttermilk.",
+   "topic": "Methods"
+  }
+ ],
+ "6-feky1-1": [
+  {
+   "id": "6-feky1-1.q1",
+   "q": "In Ice Water, how is a frozen player unfrozen?",
+   "options": [
+    "A teammate touches them and says 'water'",
+    "The Denner says 'go'",
+    "They count to ten",
+    "They run home"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "IPE-1.",
+   "topic": "Traditional games"
+  },
+  {
+   "id": "6-feky1-1.q2",
+   "q": "Seven Stones is also known as…",
+   "options": [
+    "Lagori or Pitthu",
+    "Kabaddi",
+    "Kho-Kho",
+    "Gilli Danda"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "IPE-2.",
+   "topic": "Traditional games"
+  },
+  {
+   "id": "6-feky1-1.q3",
+   "q": "Aerobic exercises mainly increase…",
+   "options": [
+    "heart rate and breathing",
+    "sleep",
+    "hunger only",
+    "screen time"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "IPE-3.",
+   "topic": "Aerobic exercise"
+  },
+  {
+   "id": "6-feky1-1.q4",
+   "q": "The Number Game is adapted from…",
+   "options": [
+    "Rumaal Jhapatta",
+    "Chess",
+    "Hopscotch",
+    "Ludo"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "IPE-5.",
+   "topic": "Traditional games"
+  },
+  {
+   "id": "6-feky1-1.q5",
+   "q": "What does circle time teach about treating others?",
+   "options": [
+    "Treat others the way you wish to be treated",
+    "Win at any cost",
+    "Ignore others",
+    "Only play with winners"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "IPE-5 circle time.",
+   "topic": "Values"
+  }
+ ],
+ "6-feky1-2": [
+  {
+   "id": "6-feky1-2.q1",
+   "q": "Motor fitness means…",
+   "options": [
+    "muscles and nerves working together effectively",
+    "only running fast",
+    "only lifting weights",
+    "eating more"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Introduction.",
+   "topic": "Motor fitness"
+  },
+  {
+   "id": "6-feky1-2.q2",
+   "q": "Why do we warm up?",
+   "options": [
+    "It raises heart rate and lowers risk of injury",
+    "To feel sleepy",
+    "To cool the body",
+    "To end the game"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Why is warm-up important?",
+   "topic": "Warm-up"
+  },
+  {
+   "id": "6-feky1-2.q3",
+   "q": "How long should a warm-up last?",
+   "options": [
+    "About 5 to 10 minutes",
+    "1 hour",
+    "10 seconds",
+    "All day"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "How to warm-up?",
+   "topic": "Warm-up"
+  },
+  {
+   "id": "6-feky1-2.q4",
+   "q": "While stretching you should…",
+   "options": [
+    "stretch within your limits and not compete",
+    "bounce as hard as possible",
+    "hold your breath",
+    "copy the most flexible friend"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "How to stretch?",
+   "topic": "Stretching"
+  },
+  {
+   "id": "6-feky1-2.q5",
+   "q": "'Shivam Says' tests…",
+   "options": [
+    "listening skills and quick reactions",
+    "swimming",
+    "handwriting",
+    "cooking"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "MF-3.",
+   "topic": "Cool-down"
+  }
+ ],
+ "6-feky1-3": [
+  {
+   "id": "6-feky1-3.q1",
+   "q": "How is a kho given?",
+   "options": [
+    "Tap the teammate's back and shout 'kho' together",
+    "Throw a ball",
+    "Blow a whistle",
+    "Wave a flag"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "FSA-3.",
+   "topic": "Giving kho"
+  },
+  {
+   "id": "6-feky1-3.q2",
+   "q": "How many types of giving kho are there?",
+   "options": [
+    "Three",
+    "One",
+    "Five",
+    "Ten"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Did You Know?",
+   "topic": "Giving kho"
+  },
+  {
+   "id": "6-feky1-3.q3",
+   "q": "To run to the left, the chaser should first move…",
+   "options": [
+    "the left leg forward",
+    "the right leg forward",
+    "both legs backward",
+    "the arms only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "FSA-2.",
+   "topic": "Sitting stance"
+  },
+  {
+   "id": "6-feky1-3.q4",
+   "q": "Dodging is a skill of the…",
+   "options": [
+    "defender",
+    "chaser only",
+    "referee",
+    "coach"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "FSA-5.",
+   "topic": "Dodging"
+  },
+  {
+   "id": "6-feky1-3.q5",
+   "q": "The sub-junior kho-kho court measures…",
+   "options": [
+    "14 × 24 metres",
+    "10 × 10 metres",
+    "50 × 100 metres",
+    "5 × 5 metres"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Did You Know?",
+   "topic": "The game"
+  }
+ ],
+ "6-feky1-4": [
+  {
+   "id": "6-feky1-4.q1",
+   "q": "When passing in handball, the elbow is bent at about…",
+   "options": [
+    "90 degrees",
+    "10 degrees",
+    "180 degrees",
+    "45 degrees only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "FSB-1.",
+   "topic": "Passing"
+  },
+  {
+   "id": "6-feky1-4.q2",
+   "q": "The ball is released at the…",
+   "options": [
+    "highest point",
+    "lowest point",
+    "chest",
+    "knees"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "FSB-1.",
+   "topic": "Passing"
+  },
+  {
+   "id": "6-feky1-4.q3",
+   "q": "While catching, the fingers should be…",
+   "options": [
+    "spread widely apart",
+    "tightly closed",
+    "bent into a fist",
+    "kept behind the back"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "FSB-2.",
+   "topic": "Catching"
+  },
+  {
+   "id": "6-feky1-4.q4",
+   "q": "In 10-pass, a team tries to…",
+   "options": [
+    "complete ten passes in a row",
+    "score ten goals",
+    "run ten laps",
+    "jump ten times"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "FSB-3.",
+   "topic": "Catching"
+  },
+  {
+   "id": "6-feky1-4.q5",
+   "q": "While dribbling, keep your head…",
+   "options": [
+    "up to look for open spaces",
+    "down at your feet",
+    "turned backward",
+    "on the ball only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "FSB-4.",
+   "topic": "Dribbling"
+  }
+ ],
+ "6-feky1-5": [
+  {
+   "id": "6-feky1-5.q1",
+   "q": "Not taking things that do not belong to you is…",
+   "options": [
+    "Asteya",
+    "Ahimsa",
+    "Satya",
+    "Tapas"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Yama.",
+   "topic": "Yama"
+  },
+  {
+   "id": "6-feky1-5.q2",
+   "q": "Keeping body, mind and surroundings clean is…",
+   "options": [
+    "Śauca",
+    "Santosha",
+    "Svādhyāya",
+    "Asteya"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Niyama.",
+   "topic": "Niyama"
+  },
+  {
+   "id": "6-feky1-5.q3",
+   "q": "Lal Bahadur Shastri's saree story shows…",
+   "options": [
+    "Aparigraha",
+    "Tapas",
+    "Satya",
+    "Ahimsa"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Aparigraha.",
+   "topic": "Yama"
+  },
+  {
+   "id": "6-feky1-5.q4",
+   "q": "Malli Mastan Babu climbed the highest peaks of seven continents in…",
+   "options": [
+    "172 days",
+    "7 days",
+    "72 years",
+    "17 days"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tapas.",
+   "topic": "Niyama"
+  },
+  {
+   "id": "6-feky1-5.q5",
+   "q": "Which prayer is used to close a yoga session?",
+   "options": [
+    "Om Sarve Bhavantu Sukhinah",
+    "Om Saha Nāvavatu",
+    "Vande Mataram",
+    "Itni Shakti"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Closing prayer.",
+   "topic": "Prayers"
+  }
+ ],
+ "6-fekr1-1": [
+  {
+   "id": "6-fekr1-1.q1",
+   "q": "Artworks that show arranged objects which do not move are called…",
+   "options": [
+    "still life",
+    "portraits",
+    "landscapes",
+    "murals"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Still life section.",
+   "topic": "Still life"
+  },
+  {
+   "id": "6-fekr1-1.q2",
+   "q": "Which source lists the six limbs of art?",
+   "options": [
+    "Vishnudharmottara Purana",
+    "Natyashastra",
+    "Sangeet Ratnakar",
+    "Panchatantra"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Opening verse.",
+   "topic": "Observe objects"
+  },
+  {
+   "id": "6-fekr1-1.q3",
+   "q": "Amrita Sher-Gil studied art in…",
+   "options": [
+    "Paris",
+    "London",
+    "Tokyo",
+    "Cairo"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Artist box.",
+   "topic": "Still life"
+  },
+  {
+   "id": "6-fekr1-1.q4",
+   "q": "What gives a drawing a feeling of three-dimensional space?",
+   "options": [
+    "Perspective",
+    "Using only one colour",
+    "Drawing very small",
+    "Rubbing out lines"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Furniture activity.",
+   "topic": "Perspective and flipbook"
+  },
+  {
+   "id": "6-fekr1-1.q5",
+   "q": "In the riddle, what follows you, has no face and can be seen but not touched?",
+   "options": [
+    "Your shadow",
+    "The wind",
+    "A mirror",
+    "Your voice"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Riddle.",
+   "topic": "Light and shade"
+  }
+ ],
+ "6-fekr1-2": [
+  {
+   "id": "6-fekr1-2.q1",
+   "q": "Adding white to a colour makes a…",
+   "options": [
+    "tint",
+    "shade",
+    "binder",
+    "texture"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tints and shades.",
+   "topic": "Tints and shades"
+  },
+  {
+   "id": "6-fekr1-2.q2",
+   "q": "Gum arabic, used as a binder, comes from the sap of the…",
+   "options": [
+    "babul tree",
+    "mango tree",
+    "banyan tree",
+    "coconut tree"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Making colours.",
+   "topic": "Natural colours"
+  },
+  {
+   "id": "6-fekr1-2.q3",
+   "q": "What does a binder do in paint?",
+   "options": [
+    "It helps the colour stick to the surface",
+    "It makes the colour darker",
+    "It removes impurities",
+    "It dries the paint"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Making colours.",
+   "topic": "Natural colours"
+  },
+  {
+   "id": "6-fekr1-2.q4",
+   "q": "The paintings at Bhimbetka were made on…",
+   "options": [
+    "rock",
+    "palm leaves",
+    "paper",
+    "cloth"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Surfaces.",
+   "topic": "Surfaces before paper"
+  },
+  {
+   "id": "6-fekr1-2.q5",
+   "q": "What is a visual journal?",
+   "options": [
+    "A book of drawings made every day of things you see",
+    "A diary of marks",
+    "A shopping list",
+    "A museum ticket"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Observing nature.",
+   "topic": "Nature through your eyes"
+  }
+ ],
+ "6-fekr1-3": [
+  {
+   "id": "6-fekr1-3.q1",
+   "q": "In a portrait the focus is mainly on…",
+   "options": [
+    "the face, head, neck and shoulders",
+    "the background",
+    "the feet",
+    "the clothes only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Portraits section.",
+   "topic": "Observe faces"
+  },
+  {
+   "id": "6-fekr1-3.q2",
+   "q": "Which of these is a style of Buddha images shown in the chapter?",
+   "options": [
+    "Gandhara",
+    "Madhubani",
+    "Warli",
+    "Kalamkari"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Buddha images.",
+   "topic": "Buddha in many styles"
+  },
+  {
+   "id": "6-fekr1-3.q3",
+   "q": "The Buddha images in the chapter come from the Kushan and … periods.",
+   "options": [
+    "Gupta",
+    "Mughal",
+    "Maratha",
+    "British"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Buddha images.",
+   "topic": "Buddha in many styles"
+  },
+  {
+   "id": "6-fekr1-3.q4",
+   "q": "Why does the chapter ask you to draw a farmer and compare drawings?",
+   "options": [
+    "To see if we imagine people in typical ways",
+    "To learn farming",
+    "To win a prize",
+    "To copy a photo"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Roles activity.",
+   "topic": "Roles and stereotypes"
+  },
+  {
+   "id": "6-fekr1-3.q5",
+   "q": "How is the class group portrait made?",
+   "options": [
+    "Everyone's portraits are cut out and pasted together",
+    "One child draws everyone",
+    "A photo is printed",
+    "The teacher paints it"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Group portrait.",
+   "topic": "Group portrait"
+  }
+ ],
+ "6-fekr1-4": [
+  {
+   "id": "6-fekr1-4.q1",
+   "q": "Origami, the art of folding paper, began in…",
+   "options": [
+    "Japan",
+    "India",
+    "Egypt",
+    "Brazil"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Origami.",
+   "topic": "Origami"
+  },
+  {
+   "id": "6-fekr1-4.q2",
+   "q": "Paper cranes are a symbol of…",
+   "options": [
+    "peace",
+    "war",
+    "wealth",
+    "winter"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sadako's story.",
+   "topic": "Sadako's cranes"
+  },
+  {
+   "id": "6-fekr1-4.q3",
+   "q": "Sanjhi paper cutting is practised around…",
+   "options": [
+    "Mathura in Uttar Pradesh",
+    "Kutch in Gujarat",
+    "Madurai in Tamil Nadu",
+    "Shillong in Meghalaya"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sanjhi.",
+   "topic": "Sanjhi"
+  },
+  {
+   "id": "6-fekr1-4.q4",
+   "q": "The criss-cross of threads in cloth is called…",
+   "options": [
+    "warp and weft",
+    "fold and cut",
+    "line and shape",
+    "tint and shade"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Paper weaving.",
+   "topic": "Paper weaving"
+  },
+  {
+   "id": "6-fekr1-4.q5",
+   "q": "Decorations hung on strings during festivals are called…",
+   "options": [
+    "buntings",
+    "stencils",
+    "seals",
+    "kolams"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sanjhi ideas.",
+   "topic": "Sanjhi"
+  }
+ ],
+ "6-fekr1-5": [
+  {
+   "id": "6-fekr1-5.q1",
+   "q": "What can seals tell us?",
+   "options": [
+    "Clues about people's lives, positions and beliefs",
+    "Tomorrow's weather",
+    "Train timings",
+    "Exam marks"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Seals section.",
+   "topic": "Seals tell stories"
+  },
+  {
+   "id": "6-fekr1-5.q2",
+   "q": "Ajrakh hand block printing is practised in…",
+   "options": [
+    "Kutch, Gujarat",
+    "Mathura, Uttar Pradesh",
+    "Kerala",
+    "Assam"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Block printing.",
+   "topic": "Block printing"
+  },
+  {
+   "id": "6-fekr1-5.q3",
+   "q": "Why should your seal's surface be even?",
+   "options": [
+    "So its impression is clear",
+    "So it is heavy",
+    "So it smells nice",
+    "So it is colourful"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Design your seal.",
+   "topic": "Make your seal"
+  },
+  {
+   "id": "6-fekr1-5.q4",
+   "q": "In a carved printing block, which parts print?",
+   "options": [
+    "The raised parts",
+    "The cut-away parts",
+    "Only the edges",
+    "The back"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Wooden block.",
+   "topic": "Block printing"
+  },
+  {
+   "id": "6-fekr1-5.q5",
+   "q": "To test found objects, you press them into…",
+   "options": [
+    "flat, damp clay or dough",
+    "dry sand",
+    "water",
+    "glass"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Test with objects.",
+   "topic": "Test impressions"
+  }
+ ],
+ "6-fekr1-6": [
+  {
+   "id": "6-fekr1-6.q1",
+   "q": "According to Sangeet Ratnakar, sangeet includes song, instrumental music and…",
+   "options": [
+    "dance",
+    "drama",
+    "painting",
+    "poetry"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Opening verse.",
+   "topic": "Sangeet"
+  },
+  {
+   "id": "6-fekr1-6.q2",
+   "q": "When a song brings back memories of past events, it is called…",
+   "options": [
+    "music evoked memory",
+    "stage fright",
+    "rhyme scheme",
+    "raga"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Music and memory.",
+   "topic": "Music and emotions"
+  },
+  {
+   "id": "6-fekr1-6.q3",
+   "q": "Pitch tells us…",
+   "options": [
+    "how high or low a note is",
+    "how loud a piece is",
+    "how long a song is",
+    "who wrote it"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pitch and dynamics.",
+   "topic": "Pitch, dynamics, rhythm"
+  },
+  {
+   "id": "6-fekr1-6.q4",
+   "q": "Dynamics tells us…",
+   "options": [
+    "how loud or soft music is",
+    "how high a note is",
+    "which raga it is",
+    "the language"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pitch and dynamics.",
+   "topic": "Pitch, dynamics, rhythm"
+  },
+  {
+   "id": "6-fekr1-6.q5",
+   "q": "Which animal mentioned in the chapter is blind and uses clicks and whistles?",
+   "options": [
+    "Ganges river dolphin",
+    "Peacock",
+    "Elephant",
+    "Tiger"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Animals and sounds.",
+   "topic": "Body percussion"
+  }
+ ],
+ "6-fekr1-7": [
+  {
+   "id": "6-fekr1-7.q1",
+   "q": "Stringed instruments are called … in the Indian system.",
+   "options": [
+    "Tata",
+    "Sushira",
+    "Avanaddha",
+    "Ghana"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Classification chart.",
+   "topic": "Four families"
+  },
+  {
+   "id": "6-fekr1-7.q2",
+   "q": "The tabla belongs to which family?",
+   "options": [
+    "Avanaddha",
+    "Tata",
+    "Sushira",
+    "Ghana"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Classification chart.",
+   "topic": "Four families"
+  },
+  {
+   "id": "6-fekr1-7.q3",
+   "q": "Who made the shehnai popular and played at the Red Fort on 15 August 1947?",
+   "options": [
+    "Ustad Bismillah Khan",
+    "Pandit Ravishankar",
+    "Muthuswami Dikshitar",
+    "Bhupen Hazarika"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Musician box.",
+   "topic": "Melody and rhythm"
+  },
+  {
+   "id": "6-fekr1-7.q4",
+   "q": "In a jaltarang, what changes the pitch of each bowl?",
+   "options": [
+    "The amount of water in it",
+    "The colour of the bowl",
+    "The table",
+    "The size of the room"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Make a jaltarang.",
+   "topic": "Jaltarang"
+  },
+  {
+   "id": "6-fekr1-7.q5",
+   "q": "Wind instruments like the flute belong to…",
+   "options": [
+    "Sushira",
+    "Ghana",
+    "Tata",
+    "Avanaddha"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Classification chart.",
+   "topic": "Four families"
+  }
+ ],
+ "6-fekr1-8": [
+  {
+   "id": "6-fekr1-8.q1",
+   "q": "How many matras does Teentaal have?",
+   "options": [
+    "16",
+    "6",
+    "8",
+    "12"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Teentaal.",
+   "topic": "Taal"
+  },
+  {
+   "id": "6-fekr1-8.q2",
+   "q": "In Dadra taal, the khali falls on matra…",
+   "options": [
+    "4",
+    "1",
+    "5",
+    "9"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dadra taal.",
+   "topic": "Taal"
+  },
+  {
+   "id": "6-fekr1-8.q3",
+   "q": "The first matra of a taal cycle in Hindustani music is called…",
+   "options": [
+    "sam",
+    "khali",
+    "vibhag",
+    "bol"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Teentaal note.",
+   "topic": "Taal"
+  },
+  {
+   "id": "6-fekr1-8.q4",
+   "q": "The descending notes of a raga are called…",
+   "options": [
+    "avaroha",
+    "aroha",
+    "laghu",
+    "matra"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Raga section.",
+   "topic": "Raga and scale"
+  },
+  {
+   "id": "6-fekr1-8.q5",
+   "q": "A raga with five notes is called…",
+   "options": [
+    "audav jaati",
+    "shadav jaati",
+    "sampoorna jaati",
+    "adi talam"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Jaatis of raga.",
+   "topic": "Raga and scale"
+  }
+ ],
+ "6-fekr1-9": [
+  {
+   "id": "6-fekr1-9.q1",
+   "q": "Vanchipattu songs go with which event in Kerala?",
+   "options": [
+    "Snake boat races",
+    "Harvest of tea",
+    "Kite flying",
+    "Camel fair"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Kerala boat song.",
+   "topic": "Kerala"
+  },
+  {
+   "id": "6-fekr1-9.q2",
+   "q": "Bhupen Hazarika was born in…",
+   "options": [
+    "Assam",
+    "Kerala",
+    "Gujarat",
+    "Manipur"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Musician box.",
+   "topic": "Assam"
+  },
+  {
+   "id": "6-fekr1-9.q3",
+   "q": "Garba is sung and danced during…",
+   "options": [
+    "Navaratri",
+    "Onam",
+    "Bihu",
+    "Pongal"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Garba.",
+   "topic": "Gujarat"
+  },
+  {
+   "id": "6-fekr1-9.q4",
+   "q": "In the Manipuri song, Urit is a…",
+   "options": [
+    "bird",
+    "boat",
+    "river",
+    "king"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Manipuri song.",
+   "topic": "Manipur"
+  },
+  {
+   "id": "6-fekr1-9.q5",
+   "q": "Bhupen Hazarika used music as an instrument of…",
+   "options": [
+    "social change",
+    "war",
+    "trade",
+    "sport"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Musician box.",
+   "topic": "Assam"
+  }
+ ],
+ "6-fekr1-10": [
+  {
+   "id": "6-fekr1-10.q1",
+   "q": "Which song shares its melody with Twinkle Twinkle Little Star?",
+   "options": [
+    "Baa Baa Black Sheep",
+    "Jana Gana Mana",
+    "Happy Birthday",
+    "Vande Mataram"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Songwriting.",
+   "topic": "New words, old tune"
+  },
+  {
+   "id": "6-fekr1-10.q2",
+   "q": "Who composed the nottuswarams?",
+   "options": [
+    "Muthuswami Dikshitar",
+    "Bhupen Hazarika",
+    "Rabindranath Tagore",
+    "Bismillah Khan"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nottuswaram box.",
+   "topic": "Nottuswaram"
+  },
+  {
+   "id": "6-fekr1-10.q3",
+   "q": "The word nottuswaram joins the English word 'note' and the Tamil word…",
+   "options": [
+    "swaram",
+    "talam",
+    "ragam",
+    "kriti"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nottuswaram box.",
+   "topic": "Nottuswaram"
+  },
+  {
+   "id": "6-fekr1-10.q4",
+   "q": "What is a rhyme scheme?",
+   "options": [
+    "The pattern of rhyming at the ends of lines",
+    "The speed of a song",
+    "The singer's name",
+    "The number of verses"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rhyme section.",
+   "topic": "Rhyme scheme"
+  },
+  {
+   "id": "6-fekr1-10.q5",
+   "q": "Descriptive writing means…",
+   "options": [
+    "describing something in detail so others can picture it",
+    "writing only facts with numbers",
+    "copying a song",
+    "writing very short lines"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Descriptive writing.",
+   "topic": "Descriptive writing"
+  }
+ ],
+ "6-fekr1-11": [
+  {
+   "id": "6-fekr1-11.q1",
+   "q": "Who composed India's national anthem?",
+   "options": [
+    "Rabindranath Tagore",
+    "Swami Vivekananda",
+    "Bhupen Hazarika",
+    "Muthuswami Dikshitar"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "National anthem.",
+   "topic": "Music unites"
+  },
+  {
+   "id": "6-fekr1-11.q2",
+   "q": "Tagore won the Nobel Prize in Literature in…",
+   "options": [
+    "1913",
+    "1947",
+    "1857",
+    "1950"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tagore box.",
+   "topic": "Music unites"
+  },
+  {
+   "id": "6-fekr1-11.q3",
+   "q": "'Arise! Awake! Stop not until the goal is reached' comes from the…",
+   "options": [
+    "Kathopanishad",
+    "Natyashastra",
+    "Panchatantra",
+    "Ramayana"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Uplifting verse.",
+   "topic": "Uplifting verse"
+  },
+  {
+   "id": "6-fekr1-11.q4",
+   "q": "A stereotype is…",
+   "options": [
+    "a preconceived idea about a group based on things like gender or colour",
+    "a type of drum",
+    "a fast rhythm",
+    "a folk dance"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Stereotypes.",
+   "topic": "Stereotypes in songs"
+  },
+  {
+   "id": "6-fekr1-11.q5",
+   "q": "How did the chapter rewrite the hen song?",
+   "options": [
+    "She is happy because she gives eggs",
+    "She got a crown",
+    "She learnt to crow",
+    "She flew away"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rewrite activity.",
+   "topic": "Rewrite lyrics"
+  }
+ ],
+ "6-fekr1-12": [
+  {
+   "id": "6-fekr1-12.q1",
+   "q": "How many classical dance forms does the chapter list?",
+   "options": [
+    "Eight",
+    "Four",
+    "Six",
+    "Ten"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dance forms.",
+   "topic": "Eight classical dances"
+  },
+  {
+   "id": "6-fekr1-12.q2",
+   "q": "Odissi comes from…",
+   "options": [
+    "Odisha",
+    "Kerala",
+    "Assam",
+    "Manipur"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dance forms.",
+   "topic": "Eight classical dances"
+  },
+  {
+   "id": "6-fekr1-12.q3",
+   "q": "Sattriya is a classical dance of…",
+   "options": [
+    "Assam",
+    "Tamil Nadu",
+    "Kerala",
+    "Odisha"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dance forms.",
+   "topic": "Eight classical dances"
+  },
+  {
+   "id": "6-fekr1-12.q4",
+   "q": "When stretching or expanding the body, you should…",
+   "options": [
+    "breathe in",
+    "breathe out",
+    "hold your breath",
+    "shout"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Breathing.",
+   "topic": "Body in motion"
+  },
+  {
+   "id": "6-fekr1-12.q5",
+   "q": "The straight standing posture is called…",
+   "options": [
+    "sama bhanga",
+    "tribhanga",
+    "atibhanga",
+    "dwibhanga"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bhangas.",
+   "topic": "Bhangas"
+  }
+ ],
+ "6-fekr1-13": [
+  {
+   "id": "6-fekr1-13.q1",
+   "q": "In Gotipua dance of Odisha…",
+   "options": [
+    "young boys dress as girls and dance",
+    "only elders dance",
+    "dancers use masks only",
+    "it is danced on water"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Gotipua dance.",
+   "topic": "Changing traditions"
+  },
+  {
+   "id": "6-fekr1-13.q2",
+   "q": "The Ardhanareeshwara shows…",
+   "options": [
+    "Shiva and Parvati in one figure",
+    "Krishna and Radha",
+    "Rama and Sita",
+    "Ganesha alone"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ardhanareeshwara.",
+   "topic": "Changing traditions"
+  },
+  {
+   "id": "6-fekr1-13.q3",
+   "q": "Who broke gender barriers in Jogati dance in Karnataka?",
+   "options": [
+    "Jogati Manjamma",
+    "Bismillah Khan",
+    "Amrita Sher-Gil",
+    "Bhupen Hazarika"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity box.",
+   "topic": "Changing traditions"
+  },
+  {
+   "id": "6-fekr1-13.q4",
+   "q": "Purulia Chhau was originally performed only by…",
+   "options": [
+    "males",
+    "females",
+    "children",
+    "priests only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Breaking barriers.",
+   "topic": "Changing traditions"
+  },
+  {
+   "id": "6-fekr1-13.q5",
+   "q": "If a dance pattern combines 3 beats and 4 beats, how many beats is it?",
+   "options": [
+    "7",
+    "5",
+    "6",
+    "12"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dance and tala.",
+   "topic": "Dance and maths"
+  }
+ ],
+ "6-fekr1-14": [
+  {
+   "id": "6-fekr1-14.q1",
+   "q": "Which wind instrument made of horn is used in Bihu?",
+   "options": [
+    "Pepa",
+    "Shehnai",
+    "Flute",
+    "Harmonium"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bihu example.",
+   "topic": "Instruments and costumes"
+  },
+  {
+   "id": "6-fekr1-14.q2",
+   "q": "Sidi Dhamal dance comes from…",
+   "options": [
+    "Gujarat",
+    "Assam",
+    "Kerala",
+    "Punjab"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sidi Dhamal.",
+   "topic": "Instruments and costumes"
+  },
+  {
+   "id": "6-fekr1-14.q3",
+   "q": "Dance drama is also called…",
+   "options": [
+    "natya",
+    "raga",
+    "taal",
+    "kolam"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dance drama.",
+   "topic": "Dance drama"
+  },
+  {
+   "id": "6-fekr1-14.q4",
+   "q": "What does dance drama need among performers?",
+   "options": [
+    "Collaboration, coordination and expression",
+    "Only loud music",
+    "Only one dancer",
+    "No rehearsal"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dance drama.",
+   "topic": "Dance drama"
+  },
+  {
+   "id": "6-fekr1-14.q5",
+   "q": "A written document with dialogues, songs and actions for a performance is a…",
+   "options": [
+    "script",
+    "seal",
+    "stencil",
+    "still life"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Script.",
+   "topic": "Script"
+  }
+ ],
+ "6-fekr1-15": [
+  {
+   "id": "6-fekr1-15.q1",
+   "q": "Garba is performed during…",
+   "options": [
+    "Navaratri",
+    "Onam",
+    "Eid",
+    "Bihu"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Garba example.",
+   "topic": "Garba"
+  },
+  {
+   "id": "6-fekr1-15.q2",
+   "q": "Thiruvathira Kali is a dance of…",
+   "options": [
+    "Kerala",
+    "Odisha",
+    "Kashmir",
+    "Gujarat"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Regional table.",
+   "topic": "Other regions"
+  },
+  {
+   "id": "6-fekr1-15.q3",
+   "q": "Rouf is danced by women of…",
+   "options": [
+    "Kashmir",
+    "Rajasthan",
+    "Meghalaya",
+    "Kerala"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Regional table.",
+   "topic": "Other regions"
+  },
+  {
+   "id": "6-fekr1-15.q4",
+   "q": "Kalbelia is a dance of…",
+   "options": [
+    "Rajasthan",
+    "Meghalaya",
+    "Assam",
+    "Tamil Nadu"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Comparison chart.",
+   "topic": "Compare dances"
+  },
+  {
+   "id": "6-fekr1-15.q5",
+   "q": "Saila of Odisha is performed at which festival?",
+   "options": [
+    "Chaitra Parva",
+    "Navroz",
+    "Onam",
+    "Diwali"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Regional table.",
+   "topic": "Other regions"
+  }
+ ],
+ "6-fekr1-16": [
+  {
+   "id": "6-fekr1-16.q1",
+   "q": "How many rasas are in the navarasa?",
+   "options": [
+    "Nine",
+    "Six",
+    "Seven",
+    "Twelve"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Navarasa.",
+   "topic": "Navarasa"
+  },
+  {
+   "id": "6-fekr1-16.q2",
+   "q": "Who wrote the Natyashastra?",
+   "options": [
+    "Bharata Muni",
+    "Kalidasa",
+    "Valmiki",
+    "Tagore"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Navarasa section.",
+   "topic": "Drama educates"
+  },
+  {
+   "id": "6-fekr1-16.q3",
+   "q": "Which rasa means courage?",
+   "options": [
+    "Veera",
+    "Hasya",
+    "Karuna",
+    "Shanta"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Navarasa chart.",
+   "topic": "Navarasa"
+  },
+  {
+   "id": "6-fekr1-16.q4",
+   "q": "Shanta rasa stands for…",
+   "options": [
+    "peace",
+    "anger",
+    "fear",
+    "disgust"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Navarasa chart.",
+   "topic": "Navarasa"
+  },
+  {
+   "id": "6-fekr1-16.q5",
+   "q": "Why can two friends feel differently in the same situation?",
+   "options": [
+    "They have different bhava or attitude",
+    "One is taller",
+    "They sit apart",
+    "The weather changed"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bhava and rasa.",
+   "topic": "Bhava and rasa"
+  }
+ ],
+ "6-fekr1-17": [
+  {
+   "id": "6-fekr1-17.q1",
+   "q": "Why is make-up used on stage?",
+   "options": [
+    "So expressions are seen from far and actors look like their characters",
+    "Only to look pretty",
+    "To hide from the audience",
+    "To keep warm"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Why make-up.",
+   "topic": "Why make-up"
+  },
+  {
+   "id": "6-fekr1-17.q2",
+   "q": "Adding scars, wounds or horns is which type of make-up?",
+   "options": [
+    "Special effects",
+    "Straight",
+    "Mime",
+    "Fantasy"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Types of make-up.",
+   "topic": "Types of make-up"
+  },
+  {
+   "id": "6-fekr1-17.q3",
+   "q": "Why would jeans be wrong for a play set in Shivaji's time?",
+   "options": [
+    "Jeans did not exist then",
+    "Jeans are too costly",
+    "Jeans are blue",
+    "Actors dislike jeans"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Costume design.",
+   "topic": "Costume design"
+  },
+  {
+   "id": "6-fekr1-17.q4",
+   "q": "The word 'theatre' comes from the Greek word…",
+   "options": [
+    "Theatron",
+    "Natyagruha",
+    "Proscenium",
+    "Apron"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Stage trivia.",
+   "topic": "The stage"
+  },
+  {
+   "id": "6-fekr1-17.q5",
+   "q": "Actors enter and exit the stage through the…",
+   "options": [
+    "side wings",
+    "apron",
+    "audience",
+    "green room door only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Parts of the stage.",
+   "topic": "The stage"
+  }
+ ],
+ "6-fekr1-18": [
+  {
+   "id": "6-fekr1-18.q1",
+   "q": "Company theatres were…",
+   "options": [
+    "professional troupes who lived and travelled together performing shows",
+    "school drama clubs",
+    "film studios",
+    "dance schools"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Opening.",
+   "topic": "Company theatre"
+  },
+  {
+   "id": "6-fekr1-18.q2",
+   "q": "The Parsi theatre companies were based in…",
+   "options": [
+    "Bombay",
+    "Kolkata",
+    "Mysore",
+    "Delhi"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Parsi theatre.",
+   "topic": "Parsi theatre"
+  },
+  {
+   "id": "6-fekr1-18.q3",
+   "q": "Surabhi Theatre was formed in Andhra Pradesh in…",
+   "options": [
+    "1885",
+    "1947",
+    "1700",
+    "1990"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Popular companies.",
+   "topic": "Surabhi Theatre"
+  },
+  {
+   "id": "6-fekr1-18.q4",
+   "q": "Which company was the first to allow women to act?",
+   "options": [
+    "Gubbi Company",
+    "Parsi Natak Mandali",
+    "Surabhi Theatre",
+    "Halasangi Nataka Mandali"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Unique features.",
+   "topic": "Karnataka companies"
+  },
+  {
+   "id": "6-fekr1-18.q5",
+   "q": "What drew audiences away from company theatres?",
+   "options": [
+    "Cinema",
+    "Radio only",
+    "Cricket",
+    "Newspapers"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Decline.",
+   "topic": "Karnataka companies"
+  }
+ ],
+ "6-fekr1-19": [
+  {
+   "id": "6-fekr1-19.q1",
+   "q": "Pavakathakali puppets of Kerala are inspired by the dance…",
+   "options": [
+    "Kathakali",
+    "Bharatanatyam",
+    "Kathak",
+    "Garba"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Hand puppets in India.",
+   "topic": "Puppets of India"
+  },
+  {
+   "id": "6-fekr1-19.q2",
+   "q": "Sakhi Kundei is a puppet tradition of…",
+   "options": [
+    "Odisha",
+    "Kerala",
+    "Bengal",
+    "Rajasthan"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Hand puppets in India.",
+   "topic": "Puppets of India"
+  },
+  {
+   "id": "6-fekr1-19.q3",
+   "q": "In shadow puppetry, what tells the audience who the character is?",
+   "options": [
+    "The outline",
+    "The colour",
+    "The eye shape",
+    "The face paint"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shadow puppets.",
+   "topic": "Stick and shadow"
+  },
+  {
+   "id": "6-fekr1-19.q4",
+   "q": "For sharp shadows, the light should be…",
+   "options": [
+    "a single steady source that does not spread too much",
+    "many moving lamps",
+    "sunlight from all sides",
+    "switched off"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shadow puppets.",
+   "topic": "Stick and shadow"
+  },
+  {
+   "id": "6-fekr1-19.q5",
+   "q": "What should a puppet conversation include?",
+   "options": [
+    "A situation and a conflict",
+    "Only songs",
+    "No characters",
+    "Only one word"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sock puppet activity.",
+   "topic": "Sock and glove puppets"
+  }
+ ],
+ "6-fekr1-20": [
+  {
+   "id": "6-fekr1-20.q1",
+   "q": "How many elements are in the Pancha Tattva?",
+   "options": [
+    "Five",
+    "Four",
+    "Seven",
+    "Nine"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pancha Tattva box.",
+   "topic": "Pancha Tattva"
+  },
+  {
+   "id": "6-fekr1-20.q2",
+   "q": "Which is NOT one of the Pancha Tattva?",
+   "options": [
+    "Metal",
+    "Earth",
+    "Water",
+    "Space"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pancha Tattva box.",
+   "topic": "Pancha Tattva"
+  },
+  {
+   "id": "6-fekr1-20.q3",
+   "q": "In the story, which art form does the seal come from?",
+   "options": [
+    "Visual arts",
+    "Music",
+    "Dance",
+    "Theatre"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Decoding the story.",
+   "topic": "Integration"
+  },
+  {
+   "id": "6-fekr1-20.q4",
+   "q": "A short street play is called a…",
+   "options": [
+    "nukkad natak",
+    "raga",
+    "kolam",
+    "bhanga"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Earth and Water project.",
+   "topic": "Art for a cause"
+  },
+  {
+   "id": "6-fekr1-20.q5",
+   "q": "Lines, shapes, colours and textures are elements of…",
+   "options": [
+    "visual art",
+    "music",
+    "dance",
+    "theatre"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Elements chart.",
+   "topic": "Elements chart"
+  }
+ ],
+ "6-fsde1-1": [
+  {
+   "id": "6-fsde1-1.q1",
+   "q": "वर्ण कितने प्रकार के होते हैं?",
+   "options": [
+    "दो — स्वर और व्यञ्जन",
+    "तीन",
+    "चार",
+    "पाँच"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ का आरंभ।",
+   "topic": "स्वर"
+  },
+  {
+   "id": "6-fsde1-1.q2",
+   "q": "अ + उ से कौन-सा सन्ध्यक्षर बनता है?",
+   "options": [
+    "ओ",
+    "ए",
+    "ऐ",
+    "औ"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सन्ध्यक्षर।",
+   "topic": "स्वर"
+  },
+  {
+   "id": "6-fsde1-1.q3",
+   "q": "‘य र ल व’ किस प्रकार के व्यञ्जन हैं?",
+   "options": [
+    "अन्तःस्थ",
+    "ऊष्म",
+    "स्पर्श",
+    "अयोगवाह"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अन्तःस्थ वर्ण।",
+   "topic": "अन्तःस्थ और ऊष्म"
+  },
+  {
+   "id": "6-fsde1-1.q4",
+   "q": "किन वर्णों के उच्चारण में मुख से गर्म वायु निकलती है?",
+   "options": [
+    "श ष स ह",
+    "क ख ग घ",
+    "य र ल व",
+    "अं अः"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "ऊष्म वर्ण।",
+   "topic": "अन्तःस्थ और ऊष्म"
+  },
+  {
+   "id": "6-fsde1-1.q5",
+   "q": "अं और अः को क्या कहते हैं?",
+   "options": [
+    "अयोगवाह",
+    "सन्ध्यक्षर",
+    "अनुनासिक",
+    "स्पर्श"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अयोगवाह।",
+   "topic": "अयोगवाह और गुणिताक्षर"
+  }
+ ],
+ "6-fsde1-2": [
+  {
+   "id": "6-fsde1-2.q1",
+   "q": "‘क्ष’ किन वर्णों से बनता है?",
+   "options": [
+    "क् + ष् + अ",
+    "क् + स् + अ",
+    "क् + श् + अ",
+    "ख् + ष् + अ"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "संयुक्त व्यञ्जन।",
+   "topic": "संयुक्त व्यञ्जन"
+  },
+  {
+   "id": "6-fsde1-2.q2",
+   "q": "‘ज्ञ’ में कौन-से व्यञ्जन हैं?",
+   "options": [
+    "ज् और ञ्",
+    "ग् और य्",
+    "ज् और न्",
+    "द् और य्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "संयुक्त व्यञ्जन।",
+   "topic": "संयुक्त व्यञ्जन"
+  },
+  {
+   "id": "6-fsde1-2.q3",
+   "q": "‘त्र’ किस शब्द में है?",
+   "options": [
+    "पत्रम्",
+    "कक्षा",
+    "विद्या",
+    "ज्ञानम्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "उदाहरण।",
+   "topic": "उदाहरण"
+  },
+  {
+   "id": "6-fsde1-2.q4",
+   "q": "संयुक्त व्यञ्जन क्या हैं, पाठ के अनुसार?",
+   "options": [
+    "अलग व्यञ्जनों को साथ लिखने की शैली",
+    "बिल्कुल नये वर्ण",
+    "स्वर",
+    "अंक"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "टिप्पणी।",
+   "topic": "नये वर्ण नहीं"
+  },
+  {
+   "id": "6-fsde1-2.q5",
+   "q": "‘रामः’ का सही वर्ण-वियोग है:",
+   "options": [
+    "र् + आ + म् + अ + ः",
+    "र + म",
+    "रा + मः",
+    "र् + अ + म्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "वर्ण-वियोग।",
+   "topic": "वर्ण-वियोग"
+  }
+ ],
+ "6-fsde1-3": [
+  {
+   "id": "6-fsde1-3.q1",
+   "q": "‘बालिका’ का द्विवचन क्या है?",
+   "options": [
+    "बालिके",
+    "बालिकाः",
+    "बालिकौ",
+    "बालिकानि"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "स्त्रीलिङ्ग तालिका।",
+   "topic": "तीन लिङ्ग"
+  },
+  {
+   "id": "6-fsde1-3.q2",
+   "q": "‘पत्रम्’ का बहुवचन क्या है?",
+   "options": [
+    "पत्राणि",
+    "पत्राः",
+    "पत्रे",
+    "पत्रौ"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "नपुंसकलिङ्ग।",
+   "topic": "तीन लिङ्ग"
+  },
+  {
+   "id": "6-fsde1-3.q3",
+   "q": "‘पठति’ का बहुवचन क्या है?",
+   "options": [
+    "पठन्ति",
+    "पठतः",
+    "पठामि",
+    "पठसि"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "क्रियापद।",
+   "topic": "तीन वचन"
+  },
+  {
+   "id": "6-fsde1-3.q4",
+   "q": "पास की स्त्रीलिङ्ग वस्तु के लिए कौन-सा शब्द है?",
+   "options": [
+    "एषा",
+    "सा",
+    "एषः",
+    "तत्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सर्वनाम।",
+   "topic": "सः, सा, तत्"
+  },
+  {
+   "id": "6-fsde1-3.q5",
+   "q": "‘एतत् ___ ?’ — नपुंसकलिङ्ग के लिए प्रश्नवाचक शब्द:",
+   "options": [
+    "किम्",
+    "कः",
+    "का",
+    "के"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ का शीर्षक।",
+   "topic": "प्रश्न: कः, का, किम्"
+  }
+ ],
+ "6-fsde1-4": [
+  {
+   "id": "6-fsde1-4.q1",
+   "q": "‘हम दोनों’ के लिए संस्कृत शब्द:",
+   "options": [
+    "आवाम्",
+    "वयम्",
+    "युवाम्",
+    "यूयम्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शब्दार्थ।",
+   "topic": "अहम्, त्वम्"
+  },
+  {
+   "id": "6-fsde1-4.q2",
+   "q": "‘वयं सैनिकाः ___’ — रिक्त स्थान भरिए:",
+   "options": [
+    "स्मः",
+    "अस्मि",
+    "स्वः",
+    "स्थ"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अस् धातु।",
+   "topic": "अस् धातु"
+  },
+  {
+   "id": "6-fsde1-4.q3",
+   "q": "‘त्वं चित्रकारः ___’ — रिक्त स्थान भरिए:",
+   "options": [
+    "असि",
+    "अस्मि",
+    "स्थः",
+    "स्मः"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अस् धातु।",
+   "topic": "अस् धातु"
+  },
+  {
+   "id": "6-fsde1-4.q4",
+   "q": "‘तन्त्रज्ञः’ का अर्थ है:",
+   "options": [
+    "कम्प्यूटर अभियन्ता",
+    "किसान",
+    "रसोइया",
+    "सैनिक"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शब्दार्थ।",
+   "topic": "परिचय"
+  },
+  {
+   "id": "6-fsde1-4.q5",
+   "q": "‘पुस्तकम् + नास्ति’ कैसे लिखा जाता है?",
+   "options": [
+    "पुस्तकं नास्ति",
+    "पुस्तकम्नास्ति",
+    "पुस्तक नास्ति",
+    "पुस्तकाः नास्ति"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अनुस्वार नियम।",
+   "topic": "म् से अनुस्वार"
+  }
+ ],
+ "6-fsde1-5": [
+  {
+   "id": "6-fsde1-5.q1",
+   "q": "गीत के अनुसार सप्ताह में कितने वार हैं?",
+   "options": [
+    "सप्त",
+    "पञ्च",
+    "अष्ट",
+    "नव"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "संख्यागीत।",
+   "topic": "पाँच से सात"
+  },
+  {
+   "id": "6-fsde1-5.q2",
+   "q": "‘षण्मुख’ किसे कहा गया है?",
+   "options": [
+    "कार्तिकेय (सुरसेनानी)",
+    "ब्रह्मा",
+    "शिव",
+    "सूर्य"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "संख्यागीत।",
+   "topic": "पाँच से सात"
+  },
+  {
+   "id": "6-fsde1-5.q3",
+   "q": "कितने ग्रह आकाश में नियमित चलते हैं?",
+   "options": [
+    "नव",
+    "सप्त",
+    "दश",
+    "अष्ट"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "संख्यागीत।",
+   "topic": "आठ से दस"
+  },
+  {
+   "id": "6-fsde1-5.q4",
+   "q": "ईशान, आग्नेय, नैर्ऋत्य, वायव्य क्या हैं?",
+   "options": [
+    "दिशाएँ",
+    "ग्रह",
+    "वार",
+    "ऋषि"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दश दिशाएँ।",
+   "topic": "आठ से दस"
+  },
+  {
+   "id": "6-fsde1-5.q5",
+   "q": "‘द्वादश’ किस संख्या को कहते हैं?",
+   "options": [
+    "१२",
+    "२",
+    "२०",
+    "२२"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "संख्या तालिका।",
+   "topic": "संस्कृत संख्याएँ"
+  }
+ ],
+ "6-fsde1-6": [
+  {
+   "id": "6-fsde1-6.q1",
+   "q": "‘सार्ध-पञ्चवादने’ का अर्थ है:",
+   "options": [
+    "साढ़े पाँच बजे",
+    "सवा पाँच बजे",
+    "पौने पाँच बजे",
+    "पाँच बजे"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "समय।",
+   "topic": "सपाद, सार्ध, पादोन"
+  },
+  {
+   "id": "6-fsde1-6.q2",
+   "q": "‘पादोन-सप्तवादनम्’ का अर्थ है:",
+   "options": [
+    "पौने सात बजे",
+    "सवा सात बजे",
+    "साढ़े सात बजे",
+    "सात बजे"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "समय।",
+   "topic": "सपाद, सार्ध, पादोन"
+  },
+  {
+   "id": "6-fsde1-6.q3",
+   "q": "‘प्रातराशः’ का अर्थ है:",
+   "options": [
+    "नाश्ता",
+    "स्नान",
+    "प्रार्थना",
+    "विद्यालय"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शब्दार्थ।",
+   "topic": "शब्द"
+  },
+  {
+   "id": "6-fsde1-6.q4",
+   "q": "सन्दीप कितने बजे उठता है?",
+   "options": [
+    "पाँच बजे",
+    "सात बजे",
+    "छह बजे",
+    "आठ बजे"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दिनचर्या।",
+   "topic": "दिनचर्या"
+  },
+  {
+   "id": "6-fsde1-6.q5",
+   "q": "‘इदानीं कः समयः?’ का अर्थ है:",
+   "options": [
+    "अभी क्या समय है?",
+    "तुम कौन हो?",
+    "यह क्या है?",
+    "कहाँ जा रहे हो?"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "प्रश्न।",
+   "topic": "वादनम्"
+  }
+ ],
+ "6-fsde1-7": [
+  {
+   "id": "6-fsde1-7.q1",
+   "q": "गीत में ‘वयम्’ शब्द किनके लिए है?",
+   "options": [
+    "भारतीयों के लिए",
+    "केवल सैनिकों के लिए",
+    "पशुओं के लिए",
+    "देवताओं के लिए"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "संवाद।",
+   "topic": "हम भारतीय"
+  },
+  {
+   "id": "6-fsde1-7.q2",
+   "q": "‘गतलालसाः’ का अर्थ है:",
+   "options": [
+    "लालच रहित",
+    "डरपोक",
+    "आलसी",
+    "धनवान"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शब्दार्थ।",
+   "topic": "अच्छे गुण"
+  },
+  {
+   "id": "6-fsde1-7.q3",
+   "q": "‘गतभीतयः’ का अर्थ है:",
+   "options": [
+    "भय रहित",
+    "नीतिमान",
+    "शक्तिमान",
+    "सम्पूर्ण"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शब्दार्थ।",
+   "topic": "निर्भय और नीतिमान"
+  },
+  {
+   "id": "6-fsde1-7.q4",
+   "q": "गीत के अनुसार हमारे हृदय में क्या नहीं है?",
+   "options": [
+    "धनकामना और वञ्चना",
+    "साहस",
+    "सेवा",
+    "शुभचिन्तन"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "तीसरा पद।",
+   "topic": "अच्छे गुण"
+  },
+  {
+   "id": "6-fsde1-7.q5",
+   "q": "‘नो देहि’ का अर्थ है:",
+   "options": [
+    "हमें दीजिए",
+    "मत दो",
+    "ले लो",
+    "हम देते हैं"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शब्दार्थ।",
+   "topic": "प्रार्थना"
+  }
+ ],
+ "6-fsde1-8": [
+  {
+   "id": "6-fsde1-8.q1",
+   "q": "अमृत-उद्यान कहाँ है?",
+   "options": [
+    "राष्ट्रपतिभवन के परिसर में",
+    "विद्यालय में",
+    "जंगल में",
+    "नदी के किनारे"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ का आरंभ।",
+   "topic": "अमृत-उद्यान"
+  },
+  {
+   "id": "6-fsde1-8.q2",
+   "q": "‘काकः’ का रंग क्या है?",
+   "options": [
+    "कृष्णः",
+    "श्वेतः",
+    "हरितः",
+    "रक्तः"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "संवाद।",
+   "topic": "उदाहरण"
+  },
+  {
+   "id": "6-fsde1-8.q3",
+   "q": "‘हंसः’ का रंग क्या है?",
+   "options": [
+    "श्वेतः",
+    "कृष्णः",
+    "पीतः",
+    "नीलः"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "संवाद।",
+   "topic": "उदाहरण"
+  },
+  {
+   "id": "6-fsde1-8.q4",
+   "q": "इन्द्रधनुष में कितने रंग होते हैं?",
+   "options": [
+    "सप्त",
+    "पञ्च",
+    "नव",
+    "दश"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "संवाद।",
+   "topic": "महान चित्रकार"
+  },
+  {
+   "id": "6-fsde1-8.q5",
+   "q": "पाठ के अनुसार महान चित्रकार कौन है?",
+   "options": [
+    "परमेश्वरः",
+    "शिक्षकः",
+    "मञ्जुलः",
+    "मेधा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ का अन्त।",
+   "topic": "महान चित्रकार"
+  }
+ ],
+ "6-fsde1-9": [
+  {
+   "id": "6-fsde1-9.q1",
+   "q": "‘अतिथिदेवो भव’ किसका वचन है?",
+   "options": [
+    "उपनिषद् का",
+    "पञ्चतन्त्र का",
+    "रामायण का",
+    "गीता का"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ का आरंभ।",
+   "topic": "अतिथिदेवो भव"
+  },
+  {
+   "id": "6-fsde1-9.q2",
+   "q": "राधिका के घर के अतिथि कौन थे?",
+   "options": [
+    "एक बिल्ली और उसके चार बच्चे",
+    "चार मित्र",
+    "एक कुत्ता",
+    "दो तोते"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कहानी।",
+   "topic": "विशेष अतिथि"
+  },
+  {
+   "id": "6-fsde1-9.q3",
+   "q": "‘शबलः’ नाम क्यों रखा गया?",
+   "options": [
+    "वह चितकबरा था",
+    "वह मोटा था",
+    "वह कोमल था",
+    "वह सुन्दर था"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "नाम।",
+   "topic": "नाम"
+  },
+  {
+   "id": "6-fsde1-9.q4",
+   "q": "राधिका बिल्ली को क्या देती है?",
+   "options": [
+    "क्षीरम् (दूध)",
+    "जलम्",
+    "फलम्",
+    "रोटिका"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कहानी।",
+   "topic": "विशेष अतिथि"
+  },
+  {
+   "id": "6-fsde1-9.q5",
+   "q": "‘शावकाः’ का अर्थ है:",
+   "options": [
+    "बिल्ली के बच्चे",
+    "अतिथि",
+    "छत",
+    "दादी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शब्दार्थ।",
+   "topic": "नाम"
+  }
+ ],
+ "6-fsde1-10": [
+  {
+   "id": "6-fsde1-10.q1",
+   "q": "कथा की सीख क्या है?",
+   "options": [
+    "बुद्धि से सब काम सिद्ध होते हैं",
+    "बल ही सब कुछ है",
+    "जल्दी भागो",
+    "झूठ मत बोलो"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शीर्षक।",
+   "topic": "बुद्धि-बल"
+  },
+  {
+   "id": "6-fsde1-10.q2",
+   "q": "खरगोश क्यों दुखी थे?",
+   "options": [
+    "हाथियों से उनके बिल कुचल जाते थे",
+    "पानी नहीं था",
+    "शेर आ गया था",
+    "भोजन नहीं था"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कथा।",
+   "topic": "समस्या"
+  },
+  {
+   "id": "6-fsde1-10.q3",
+   "q": "शशकराज ने सरोवर को किसका निवास बताया?",
+   "options": [
+    "चन्द्रमा का",
+    "सूर्य का",
+    "इन्द्र का",
+    "वरुण का"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "उपाय।",
+   "topic": "शशकराज का उपाय"
+  },
+  {
+   "id": "6-fsde1-10.q4",
+   "q": "गजराज ने सरोवर में क्या देखा?",
+   "options": [
+    "चन्द्रमा का प्रतिबिम्ब",
+    "खरगोशों का राजा",
+    "मछलियाँ",
+    "अपना झुंड"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "परिणाम।",
+   "topic": "परिणाम"
+  },
+  {
+   "id": "6-fsde1-10.q5",
+   "q": "‘शशाङ्कः’ का अर्थ है:",
+   "options": [
+    "चन्द्रमा",
+    "खरगोश",
+    "हाथी",
+    "सरोवर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शब्दार्थ।",
+   "topic": "शशकराज का उपाय"
+  }
+ ],
+ "6-fsde1-11": [
+  {
+   "id": "6-fsde1-11.q1",
+   "q": "भोजन के अन्त में क्या पीना चाहिए, पहेली के अनुसार?",
+   "options": [
+    "तक्रम् (छाछ)",
+    "दुग्धम्",
+    "जलम्",
+    "मधु"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पहेली १।",
+   "topic": "तक्रं शक्रस्य दुर्लभम्"
+  },
+  {
+   "id": "6-fsde1-11.q2",
+   "q": "जिसके आदि और अन्त में ‘न’ और मध्य में ‘य’ है, वह है:",
+   "options": [
+    "नयनम्",
+    "नमनम्",
+    "नगरम्",
+    "नवनीतम्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पहेली २।",
+   "topic": "नयनम् और अनानसः"
+  },
+  {
+   "id": "6-fsde1-11.q3",
+   "q": "‘अकारादिं सकारान्तं’ पहेली का उत्तर:",
+   "options": [
+    "अनानसः",
+    "आम्रः",
+    "अश्वः",
+    "अजः"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पहेली ३।",
+   "topic": "नयनम् और अनानसः"
+  },
+  {
+   "id": "6-fsde1-11.q4",
+   "q": "कुम्भकार और हस्तिनापुर वाली पहेली का उत्तर:",
+   "options": [
+    "कुम्भकर्णः",
+    "रावणः",
+    "कर्णः",
+    "कुम्भः"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पहेली ५।",
+   "topic": "मृत्युञ्जयः, कुम्भकर्णः"
+  },
+  {
+   "id": "6-fsde1-11.q5",
+   "q": "प्रहेलिकाएँ किसे बढ़ाती हैं?",
+   "options": [
+    "बुद्धि की तर्कशक्ति",
+    "आलस्य",
+    "डर",
+    "क्रोध"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ का आरंभ।",
+   "topic": "प्रहेलिका"
+  }
+ ],
+ "6-fsde1-12": [
+  {
+   "id": "6-fsde1-12.q1",
+   "q": "‘त्वम् आपणं गच्छ’ का अर्थ है:",
+   "options": [
+    "तुम बाजार जाओ",
+    "तुम घर आओ",
+    "तुम पढ़ो",
+    "तुम खेलो"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शीर्षक।",
+   "topic": "बाजार जाना"
+  },
+  {
+   "id": "6-fsde1-12.q2",
+   "q": "‘स्यूतम्’ का अर्थ है:",
+   "options": [
+    "थैला",
+    "सूची",
+    "धन",
+    "कलम"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शब्दार्थ।",
+   "topic": "बाजार जाना"
+  },
+  {
+   "id": "6-fsde1-12.q3",
+   "q": "माँ ने अधिक चॉकलेट के बारे में क्या कहा?",
+   "options": [
+    "स्वास्थ्य के लिए हानिकर है",
+    "बहुत अच्छी है",
+    "सस्ती है",
+    "रोज़ खाओ"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "संवाद।",
+   "topic": "सावधानी"
+  },
+  {
+   "id": "6-fsde1-12.q4",
+   "q": "राकेश को कितने रुपये लौटाए गए?",
+   "options": [
+    "दश (१०)",
+    "विंशतिः (२०)",
+    "पञ्च (५)",
+    "शून्य"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "हिसाब।",
+   "topic": "सामान और हिसाब"
+  },
+  {
+   "id": "6-fsde1-12.q5",
+   "q": "‘गुडः’ का अर्थ है:",
+   "options": [
+    "गुड़",
+    "चीनी",
+    "सरसों",
+    "मूँग"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शब्दार्थ।",
+   "topic": "सामान और हिसाब"
+  }
+ ],
+ "6-fsde1-13": [
+  {
+   "id": "6-fsde1-13.q1",
+   "q": "पृथ्वी के तीन रत्न कौन-से हैं?",
+   "options": [
+    "जल, अन्न, सुभाषित",
+    "सोना, चाँदी, हीरा",
+    "पत्थर, मिट्टी, जल",
+    "धन, घर, वस्त्र"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पहला श्लोक।",
+   "topic": "तीन रत्न"
+  },
+  {
+   "id": "6-fsde1-13.q2",
+   "q": "उदार लोगों के लिए पूरी पृथ्वी क्या है?",
+   "options": [
+    "कुटुम्बकम् (परिवार)",
+    "शत्रु",
+    "बाजार",
+    "युद्धभूमि"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दूसरा श्लोक।",
+   "topic": "वसुधैव कुटुम्बकम्"
+  },
+  {
+   "id": "6-fsde1-13.q3",
+   "q": "काम किससे सिद्ध होते हैं?",
+   "options": [
+    "उद्यम (परिश्रम) से",
+    "केवल इच्छा से",
+    "सोने से",
+    "भाग्य से ही"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "तीसरा श्लोक।",
+   "topic": "उद्यम"
+  },
+  {
+   "id": "6-fsde1-13.q4",
+   "q": "सोए सिंह के मुँह में कौन अपने आप नहीं जाते?",
+   "options": [
+    "मृग (हिरण)",
+    "गज",
+    "शशक",
+    "काक"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "तीसरा श्लोक।",
+   "topic": "उद्यम"
+  },
+  {
+   "id": "6-fsde1-13.q5",
+   "q": "अभिवादनशील व्यक्ति की कितनी चीज़ें बढ़ती हैं?",
+   "options": [
+    "चार",
+    "दो",
+    "तीन",
+    "पाँच"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चौथा श्लोक।",
+   "topic": "अभिवादन"
+  }
+ ],
+ "6-fsde1-14": [
+  {
+   "id": "6-fsde1-14.q1",
+   "q": "श्लोक के अनुसार मनुष्य का महान शत्रु कौन है?",
+   "options": [
+    "आलस्यम्",
+    "धनम्",
+    "मित्रम्",
+    "विद्या"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "श्लोक।",
+   "topic": "आलस्य शत्रु"
+  },
+  {
+   "id": "6-fsde1-14.q2",
+   "q": "माँ के अनुसार छुट्टी किसकी है?",
+   "options": [
+    "विद्यालय की, स्वाध्याय की नहीं",
+    "स्वाध्याय की",
+    "सबकी",
+    "केवल शिक्षकों की"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "संवाद।",
+   "topic": "आलस्य शत्रु"
+  },
+  {
+   "id": "6-fsde1-14.q3",
+   "q": "धनी ने हज़ार रुपये में क्या माँगा?",
+   "options": [
+    "भिक्षुक के पैर",
+    "उसका घर",
+    "उसकी भिक्षा",
+    "उसकी गाय"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कथा।",
+   "topic": "भिक्षुक की कथा"
+  },
+  {
+   "id": "6-fsde1-14.q4",
+   "q": "धनी ने भिक्षुक को क्या समझाया?",
+   "options": [
+    "उसका शरीर बहुत मूल्यवान है, परिश्रम करो",
+    "भीख माँगते रहो",
+    "गाँव छोड़ दो",
+    "धन छिपाओ"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कथा।",
+   "topic": "अनमोल शरीर"
+  },
+  {
+   "id": "6-fsde1-14.q5",
+   "q": "‘नास्त्युद्यमसमो बन्धुः’ का अर्थ:",
+   "options": [
+    "परिश्रम के समान कोई बन्धु नहीं",
+    "बन्धु के समान धन नहीं",
+    "आलस्य अच्छा है",
+    "बन्धु शत्रु है"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "श्लोक।",
+   "topic": "उद्यम बन्धु"
+  }
+ ],
+ "6-fsde1-15": [
+  {
+   "id": "6-fsde1-15.q1",
+   "q": "माधव ने अंगों को कहाँ बहस करते देखा?",
+   "options": [
+    "सपने में",
+    "विद्यालय में",
+    "बाजार में",
+    "खेल के मैदान में"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कथा।",
+   "topic": "अंगों का विवाद"
+  },
+  {
+   "id": "6-fsde1-15.q2",
+   "q": "कान के अनुसार वाहनों की आवाज़ न सुनने से क्या हो सकता है?",
+   "options": [
+    "दुर्घटना",
+    "भूख",
+    "नींद",
+    "गीत"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कान का कथन।",
+   "topic": "कान और मुख"
+  },
+  {
+   "id": "6-fsde1-15.q3",
+   "q": "किसने कहा ‘माधव से ही पूछें’?",
+   "options": [
+    "उदरम् (पेट)",
+    "पादः",
+    "नयनम्",
+    "हस्तः"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कथा।",
+   "topic": "पैर, हाथ, आँख"
+  },
+  {
+   "id": "6-fsde1-15.q4",
+   "q": "माधव के अनुसार कौन-सा अंग श्रेष्ठ है?",
+   "options": [
+    "सभी अंग",
+    "केवल आँख",
+    "केवल हाथ",
+    "केवल पैर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अन्त।",
+   "topic": "माधव का निर्णय"
+  },
+  {
+   "id": "6-fsde1-15.q5",
+   "q": "‘उपकारकाणि’ का अर्थ है:",
+   "options": [
+    "सहायता करने वाले",
+    "शोर करने वाले",
+    "सोने वाले",
+    "बलवान"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शब्दार्थ।",
+   "topic": "माधव का निर्णय"
+  }
+ ],
+ "6-fsde1-16": [
+  {
+   "id": "6-fsde1-16.q1",
+   "q": "वृक्ष किनके समान बताए गए हैं?",
+   "options": [
+    "सत्पुरुषों (सज्जनों) के",
+    "राजाओं के",
+    "पर्वतों के",
+    "नदियों के"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शीर्षक।",
+   "topic": "वृक्ष पूज्य"
+  },
+  {
+   "id": "6-fsde1-16.q2",
+   "q": "वृक्ष स्वयं कहाँ खड़े रहते हैं?",
+   "options": [
+    "आतपे (धूप में)",
+    "छायायाम्",
+    "जले",
+    "गृहे"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पहला श्लोक।",
+   "topic": "सत्पुरुष जैसे"
+  },
+  {
+   "id": "6-fsde1-16.q3",
+   "q": "दूसरे श्लोक के अनुसार एक वृक्ष किसके समान है?",
+   "options": [
+    "दस पुत्रों के",
+    "दस कुओं के",
+    "एक सरोवर के",
+    "दस बावड़ियों के"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दूसरा श्लोक।",
+   "topic": "दश पुत्र समो द्रुमः"
+  },
+  {
+   "id": "6-fsde1-16.q4",
+   "q": "‘द्रुमः’ का अर्थ है:",
+   "options": [
+    "वृक्ष",
+    "सरोवर",
+    "पुत्र",
+    "कुआँ"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दूसरा श्लोक।",
+   "topic": "दश पुत्र समो द्रुमः"
+  },
+  {
+   "id": "6-fsde1-16.q5",
+   "q": "तीसरे श्लोक में कौन किससे बात करता है?",
+   "options": [
+    "श्रीकृष्ण युधिष्ठिर से",
+    "राम लक्ष्मण से",
+    "माधव पेट से",
+    "राधिका दादी से"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "तीसरा श्लोक।",
+   "topic": "श्रेष्ठ जन्म"
+  }
  ]
 }
