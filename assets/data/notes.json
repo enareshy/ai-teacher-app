@@ -8865,5 +8865,480 @@
    "BJP",
    "2014"
   ]
+ },
+ "11-kehs1-1": {
+  "summary": "The first cities grew in Mesopotamia (modern Iraq) around 3000 BCE. Writing began there for keeping accounts, and city life depended on trade, temples, kings and the division of labour.",
+  "ideas": [
+   "Land between the Tigris and Euphrates rivers; fertile but needed irrigation.",
+   "Cities like Uruk, Ur and Mari had temples, palaces and specialised crafts.",
+   "Cuneiform on clay tablets began for record-keeping.",
+   "Calendar, mathematics (base 60) and the Epic of Gilgamesh."
+  ],
+  "quiz": [
+   "Why did writing develop in Mesopotamia?",
+   "What were the features of city life in Mesopotamia?"
+  ],
+  "labels": [
+   "Mesopotamia",
+   "Urbanism",
+   "Writing",
+   "Legacy"
+  ],
+  "visuals": [
+   "Two rivers",
+   "Uruk, Ur",
+   "Cuneiform",
+   "Gilgamesh"
+  ]
+ },
+ "11-kehs1-2": {
+  "summary": "The Roman Empire spread across Europe, West Asia and North Africa. It had a complex economy, slavery, a strong army, cities and later Christianity, and lasted for centuries.",
+  "ideas": [
+   "Augustus began the Principate (27 BCE); Constantine moved the capital to Constantinople.",
+   "Trade in wine, olive oil and grain across the Mediterranean.",
+   "Senators, equestrians, plebs and slaves; slavery was widespread.",
+   "Latin and Greek; Christianity became state religion under Theodosius."
+  ],
+  "quiz": [
+   "How did the Roman economy work?",
+   "What changes happened in Late Antiquity?"
+  ],
+  "labels": [
+   "Early and late empire",
+   "Economy",
+   "Society",
+   "Culture and religion"
+  ],
+  "visuals": [
+   "Augustus",
+   "Mediterranean trade",
+   "Slavery",
+   "Christianity"
+  ]
+ },
+ "11-kehs1-3": {
+  "summary": "Nomadic peoples of Central Asia, the Mongols, built the largest land empire under Genghis Khan in the 13th century. Their military skill, organisation and trade routes linked Asia and Europe.",
+  "ideas": [
+   "United Mongol tribes in 1206 and led vast conquests.",
+   "Mobile cavalry, discipline and decimal army organisation.",
+   "Yasa (law code), postal relay (yam) and use of local administrators.",
+   "Silk Route trade flourished; later empires (Yuan, Ilkhanate) split."
+  ],
+  "quiz": [
+   "How did Genghis Khan build a vast empire?",
+   "What was the Yasa?"
+  ],
+  "labels": [
+   "Genghis Khan",
+   "Military",
+   "Administration",
+   "Impact"
+  ],
+  "visuals": [
+   "1206",
+   "Cavalry",
+   "Yasa, yam",
+   "Silk Route"
+  ]
+ },
+ "11-kehs1-4": {
+  "summary": "In medieval Western Europe society was divided into three orders: clergy, nobility and peasants. Feudalism, manors, the Church and later towns shaped life between the 9th and 16th centuries.",
+  "ideas": [
+   "Those who pray (clergy), fight (nobility) and work (peasants).",
+   "Lords gave land (fief) to vassals for military service; serfs worked on manors.",
+   "Owned land, collected tithe; monasteries spread learning.",
+   "Towns, trade, and the 14th-century crisis (Black Death) weakened feudalism."
+  ],
+  "quiz": [
+   "Describe the three orders of feudal society.",
+   "How did the Black Death change society?"
+  ],
+  "labels": [
+   "Three orders",
+   "Feudalism",
+   "Church",
+   "Change"
+  ],
+  "visuals": [
+   "Three orders",
+   "Fief",
+   "Monasteries",
+   "Black Death"
+  ]
+ },
+ "11-kehs1-5": {
+  "summary": "From the 14th to 17th centuries Europe saw the Renaissance, a new interest in humanism, art and science, along with the Reformation that challenged the Catholic Church.",
+  "ideas": [
+   "Revival of classical learning beginning in Italian cities.",
+   "Focus on human potential and secular studies.",
+   "Leonardo, Michelangelo; Copernicus and the scientific revolution.",
+   "Martin Luther (1517) challenged the Church; printing press spread ideas."
+  ],
+  "quiz": [
+   "What was humanism?",
+   "How did the printing press help the Reformation?"
+  ],
+  "labels": [
+   "Renaissance",
+   "Humanism",
+   "Art and science",
+   "Reformation"
+  ],
+  "visuals": [
+   "Italy",
+   "Humanism",
+   "Art and science",
+   "Luther 1517"
+  ]
+ },
+ "11-kehs1-6": {
+  "summary": "European colonisation of the Americas and Australia displaced indigenous peoples. Settlers took land, spread disease and destroyed cultures, though native peoples resisted and later fought for rights.",
+  "ideas": [
+   "Europeans settled North America and Australia from the 17th–18th centuries.",
+   "Native Americans and Aborigines had their own ways of life and land use.",
+   "Land taken through treaties, wars and laws; reservations created.",
+   "Later movements won some rights and apologies."
+  ],
+  "quiz": [
+   "How were native Americans displaced?",
+   "How did indigenous people respond?"
+  ],
+  "labels": [
+   "Settlers",
+   "Native peoples",
+   "Displacement",
+   "Recognition"
+  ],
+  "visuals": [
+   "Settlers",
+   "Indigenous",
+   "Reservations",
+   "Rights"
+  ]
+ },
+ "11-kehs1-7": {
+  "summary": "Japan and China followed different paths to modernisation in the 19th and 20th centuries. Japan modernised quickly after the Meiji Restoration; China faced foreign domination, revolution and later communism.",
+  "ideas": [
+   "1868 Meiji Restoration: industry, education, army reforms.",
+   "Became an imperial power, defeated in World War II, then rebuilt.",
+   "Opium Wars, unequal treaties, 1911 revolution under Sun Yat-sen.",
+   "Mao established the People's Republic in 1949; reforms after 1978."
+  ],
+  "quiz": [
+   "Compare Japan's and China's paths to modernisation.",
+   "What were the effects of the Opium Wars?"
+  ],
+  "labels": [
+   "Meiji Japan",
+   "Japan's expansion",
+   "China's crisis",
+   "Communist China"
+  ],
+  "visuals": [
+   "Meiji 1868",
+   "Rebuilding",
+   "Opium Wars",
+   "1949"
+  ]
+ },
+ "12-lehs1-1": {
+  "summary": "The Harappan civilisation flourished around 2600–1900 BCE in the north-west of the subcontinent. Its planned cities, drainage, crafts, trade and seals show a complex society, though its script is still undeciphered.",
+  "ideas": [
+   "Mohenjodaro and Harappa had citadels, lower towns, grid streets and drains.",
+   "Bead making, shell work; trade with Mesopotamia (Meluhha).",
+   "Seals with animals and signs; script not yet read.",
+   "Possibly climate change, river shifts, floods; archaeologists still debate."
+  ],
+  "quiz": [
+   "What do Harappan drains tell us about urban planning?",
+   "How do archaeologists reconstruct Harappan life?"
+  ],
+  "labels": [
+   "Cities",
+   "Crafts and trade",
+   "Seals and script",
+   "Decline"
+  ],
+  "visuals": [
+   "Planned city",
+   "Beads",
+   "Seals",
+   "Decline"
+  ]
+ },
+ "12-lehs1-2": {
+  "summary": "From around 600 BCE, sixteen mahajanapadas emerged, leading to the Mauryan empire. Inscriptions, coins and texts show how kings governed, farmers paid taxes and towns grew.",
+  "ideas": [
+   "Sixteen states; Magadha became most powerful.",
+   "Chandragupta founded the empire; Ashoka spread dhamma through inscriptions.",
+   "Plough, irrigation and land grants changed rural society.",
+   "Punch-marked coins, guilds and trade routes; Prinsep deciphered Brahmi in 1838."
+  ],
+  "quiz": [
+   "Why did Magadha become powerful?",
+   "How did Prinsep's decipherment help historians?"
+  ],
+  "labels": [
+   "Mahajanapadas",
+   "Mauryas",
+   "Agriculture",
+   "Towns and trade"
+  ],
+  "visuals": [
+   "Magadha",
+   "Ashoka",
+   "Land grants",
+   "Coins, Brahmi"
+  ]
+ },
+ "12-lehs1-3": {
+  "summary": "Texts like the Mahabharata help historians understand kinship, marriage, caste and class in early societies. Norms in Brahmanical texts were not always followed in practice.",
+  "ideas": [
+   "Critical edition project led by V.S. Sukthankar; shows family and kinship.",
+   "Patriliny, gotra, and types of marriage such as endogamy and exogamy.",
+   "Ideal social order; reality had many jatis and exceptions.",
+   "Gender and varna shaped access to property."
+  ],
+  "quiz": [
+   "How did historians use the Mahabharata as a source?",
+   "Did varna norms always hold in practice?"
+  ],
+  "labels": [
+   "Mahabharata",
+   "Kinship and marriage",
+   "Varna",
+   "Property and class"
+  ],
+  "visuals": [
+   "Critical edition",
+   "Gotra",
+   "Varna and jati",
+   "Property"
+  ]
+ },
+ "12-lehs1-4": {
+  "summary": "Between 600 BCE and 600 CE new ideas such as Buddhism and Jainism spread, and monuments like the Sanchi stupa were built. Puranic Hinduism and temple building also developed.",
+  "ideas": [
+   "Buddha and Mahavira questioned rituals and stressed ethics.",
+   "Four Noble Truths, Eightfold Path, sangha; spread widely.",
+   "Preserved with help from the Begums of Bhopal; famous gateways with carvings.",
+   "Worship of Vishnu and Shiva; early temples."
+  ],
+  "quiz": [
+   "What were the main teachings of the Buddha?",
+   "Why is Sanchi important?"
+  ],
+  "labels": [
+   "New ideas",
+   "Buddhism",
+   "Sanchi stupa",
+   "Puranic Hinduism"
+  ],
+  "visuals": [
+   "Buddha, Mahavira",
+   "Sangha",
+   "Sanchi",
+   "Temples"
+  ]
+ },
+ "12-lehs2-1": {
+  "summary": "Foreign travellers like Al-Biruni, Ibn Battuta and Bernier wrote about Indian society from the 10th to 17th centuries. Their accounts give valuable but sometimes biased views.",
+  "ideas": [
+   "Kitab-ul-Hind (11th century) described Indian religion, caste and science.",
+   "Moroccan traveller (14th century); Rihla describes Delhi, postal system, cities.",
+   "French doctor (17th century) compared India unfavourably with Europe.",
+   "Historians check travellers' views against other sources."
+  ],
+  "quiz": [
+   "What did Al-Biruni write about caste?",
+   "How did Bernier view Mughal India?"
+  ],
+  "labels": [
+   "Al-Biruni",
+   "Ibn Battuta",
+   "Bernier",
+   "Using accounts"
+  ],
+  "visuals": [
+   "Kitab-ul-Hind",
+   "Rihla",
+   "Bernier",
+   "Bias"
+  ]
+ },
+ "12-lehs2-2": {
+  "summary": "From the 8th to 18th centuries bhakti and sufi movements stressed personal devotion to God. Saints like the Alvars, Nayanars, Basavanna, Kabir, Guru Nanak, Mirabai and Sufi masters challenged rituals and caste.",
+  "ideas": [
+   "Alvars (Vishnu) and Nayanars (Shiva) sang in Tamil.",
+   "Basavanna in Karnataka challenged caste and rituals.",
+   "Kabir, Guru Nanak, Mirabai preached devotion and equality.",
+   "Sufi silsilas like the Chishtis; dargahs, sama and khanqahs."
+  ],
+  "quiz": [
+   "What were the main ideas of bhakti saints?",
+   "Describe the practices of the Chishti Sufis."
+  ],
+  "labels": [
+   "Bhakti in the south",
+   "Virashaivas",
+   "North Indian saints",
+   "Sufism"
+  ],
+  "visuals": [
+   "Alvars, Nayanars",
+   "Basavanna",
+   "Kabir, Nanak",
+   "Chishti"
+  ]
+ },
+ "12-lehs2-3": {
+  "summary": "Vijayanagara (14th–16th centuries) was a powerful empire in South India with a magnificent capital at Hampi. Its ruins, discovered by Colin Mackenzie, show forts, temples, water systems and royal centres.",
+  "ideas": [
+   "Founded by Harihara and Bukka in 1336; Krishnadeva Raya was a famous ruler.",
+   "Hampi had fortified walls, water tanks and markets.",
+   "Mahanavami Dibba, Lotus Mahal and temples like Virupaksha and Vitthala.",
+   "Defeated at Talikota (1565); city was sacked."
+  ],
+  "quiz": [
+   "What do the ruins of Hampi tell us?",
+   "Why was water management important at Vijayanagara?"
+  ],
+  "labels": [
+   "Empire",
+   "Capital",
+   "Royal centre",
+   "Decline"
+  ],
+  "visuals": [
+   "1336",
+   "Hampi",
+   "Mahanavami Dibba",
+   "Talikota"
+  ]
+ },
+ "12-lehs2-4": {
+  "summary": "Agrarian society under the Mughals depended on peasants, zamindars and the state. The Ain-i-Akbari by Abul Fazl is a key source about land revenue, crops and village life.",
+  "ideas": [
+   "Ain-i-Akbari, part of the Akbarnama, recorded details of the empire.",
+   "Khud-kashta (resident) and pahi-kashta (non-resident) peasants.",
+   "Collected revenue and held local power.",
+   "Zabt system based on measurement; revenue was main income of the state."
+  ],
+  "quiz": [
+   "What do we learn from the Ain-i-Akbari?",
+   "Explain the role of zamindars in Mughal India."
+  ],
+  "labels": [
+   "Sources",
+   "Peasants",
+   "Zamindars",
+   "Land revenue"
+  ],
+  "visuals": [
+   "Ain-i-Akbari",
+   "Peasants",
+   "Zamindars",
+   "Zabt"
+  ]
+ },
+ "12-lehs3-1": {
+  "summary": "Official archives like the Fifth Report (1813) show how colonial rule changed the Indian countryside. The Permanent Settlement in Bengal, the Santhals and the Deccan riots are examples.",
+  "ideas": [
+   "1793 in Bengal: zamindars paid fixed revenue; many failed and lost estates.",
+   "Rich peasants who gained power in villages.",
+   "Settled in Rajmahal hills; rebelled in 1855–56.",
+   "1875 peasants revolted against moneylenders; cotton boom and bust."
+  ],
+  "quiz": [
+   "Why did zamindars fail under the Permanent Settlement?",
+   "What caused the Deccan riots?"
+  ],
+  "labels": [
+   "Permanent Settlement",
+   "Jotedars",
+   "Santhals",
+   "Deccan riots"
+  ],
+  "visuals": [
+   "1793",
+   "Jotedars",
+   "Santhal revolt",
+   "Deccan riots"
+  ]
+ },
+ "12-lehs3-2": {
+  "summary": "The Revolt of 1857 began in Meerut and spread across north India. Sepoys, peasants and rulers rose against British rule. The chapter also looks at how the revolt was represented in images and writing.",
+  "ideas": [
+   "10 May 1857, sepoys in Meerut mutinied and marched to Delhi.",
+   "Bahadur Shah Zafar, Rani Lakshmibai, Nana Sahib, Kunwar Singh.",
+   "Greased cartridges, annexations (Awadh), loss of land and culture.",
+   "British images showed revenge; Indian images celebrated heroes."
+  ],
+  "quiz": [
+   "What caused the Revolt of 1857?",
+   "How was the revolt represented by the British and Indians?"
+  ],
+  "labels": [
+   "Beginning",
+   "Leaders",
+   "Causes",
+   "Representations"
+  ],
+  "visuals": [
+   "Meerut",
+   "Leaders",
+   "Causes",
+   "Images"
+  ]
+ },
+ "12-lehs3-3": {
+  "summary": "Mahatma Gandhi led the nationalist movement through mass campaigns: Non-Cooperation, Civil Disobedience (Salt March) and Quit India. The chapter uses letters, newspapers and police records as sources.",
+  "ideas": [
+   "Returned 1915; Champaran, Kheda, Ahmedabad struggles.",
+   "1920–22, linked with Khilafat; stopped after Chauri Chaura.",
+   "1930 Dandi March began Civil Disobedience; Round Table Conferences followed.",
+   "1942 call 'Do or Die'; leading to independence in 1947."
+  ],
+  "quiz": [
+   "Why was salt chosen for the Civil Disobedience Movement?",
+   "What sources help us understand Gandhi's movements?"
+  ],
+  "labels": [
+   "Gandhi's rise",
+   "Non-Cooperation",
+   "Salt March",
+   "Quit India"
+  ],
+  "visuals": [
+   "Champaran",
+   "Non-Cooperation",
+   "Dandi",
+   "Quit India"
+  ]
+ },
+ "12-lehs3-4": {
+  "summary": "The Indian Constitution was framed between 1946 and 1949 by the Constituent Assembly. Its debates on rights, minorities, language, federalism and the powers of states show how a new nation was shaped.",
+  "ideas": [
+   "Met first in December 1946; members from diverse backgrounds.",
+   "Nehru's Objectives Resolution set out ideals of a free, democratic republic.",
+   "Separate electorates rejected; rights of minorities, depressed classes debated.",
+   "Hindi as official language with English; strong centre."
+  ],
+  "quiz": [
+   "What was the Objectives Resolution?",
+   "Why were separate electorates rejected?"
+  ],
+  "labels": [
+   "Constituent Assembly",
+   "Vision",
+   "Debates",
+   "Language and federalism"
+  ],
+  "visuals": [
+   "1946",
+   "Objectives Resolution",
+   "Debates",
+   "Language"
+  ]
  }
 }

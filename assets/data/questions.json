@@ -25414,5 +25414,1373 @@
    "explain": "Single party.",
    "topic": "New consensus"
   }
+ ],
+ "11-kehs1-1": [
+  {
+   "id": "11-kehs1-1.q1",
+   "q": "Mesopotamia lies between the rivers:",
+   "options": [
+    "Tigris and Euphrates",
+    "Nile and Congo",
+    "Indus and Ganga",
+    "Rhine and Danube"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Iraq.",
+   "topic": "Mesopotamia"
+  },
+  {
+   "id": "11-kehs1-1.q2",
+   "q": "The Mesopotamian script was:",
+   "options": [
+    "Cuneiform",
+    "Hieroglyphs",
+    "Brahmi",
+    "Latin"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Wedge-shaped.",
+   "topic": "Writing"
+  },
+  {
+   "id": "11-kehs1-1.q3",
+   "q": "Writing first developed for:",
+   "options": [
+    "Keeping accounts",
+    "Poetry",
+    "Letters",
+    "Laws only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Temples.",
+   "topic": "Writing"
+  },
+  {
+   "id": "11-kehs1-1.q4",
+   "q": "A famous epic of Mesopotamia:",
+   "options": [
+    "Epic of Gilgamesh",
+    "Iliad",
+    "Mahabharata",
+    "Odyssey"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Uruk king.",
+   "topic": "Legacy"
+  },
+  {
+   "id": "11-kehs1-1.q5",
+   "q": "The 60-minute hour comes from:",
+   "options": [
+    "Mesopotamian mathematics",
+    "Roman law",
+    "Chinese calendar",
+    "Indian astronomy"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Base 60.",
+   "topic": "Legacy"
+  }
+ ],
+ "11-kehs1-2": [
+  {
+   "id": "11-kehs1-2.q1",
+   "q": "The first Roman emperor:",
+   "options": [
+    "Augustus",
+    "Nero",
+    "Julius Caesar",
+    "Constantine"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "27 BCE.",
+   "topic": "Early and late empire"
+  },
+  {
+   "id": "11-kehs1-2.q2",
+   "q": "Constantinople was founded by:",
+   "options": [
+    "Constantine",
+    "Augustus",
+    "Trajan",
+    "Diocletian"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "New capital.",
+   "topic": "Culture and religion"
+  },
+  {
+   "id": "11-kehs1-2.q3",
+   "q": "Main languages of the empire:",
+   "options": [
+    "Latin and Greek",
+    "Arabic and Persian",
+    "Sanskrit",
+    "Hebrew only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "East and west.",
+   "topic": "Culture and religion"
+  },
+  {
+   "id": "11-kehs1-2.q4",
+   "q": "The Roman economy depended heavily on:",
+   "options": [
+    "Slave labour and trade",
+    "Only farming",
+    "Only mining",
+    "Factories"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mediterranean.",
+   "topic": "Economy"
+  },
+  {
+   "id": "11-kehs1-2.q5",
+   "q": "Roman empire spread across:",
+   "options": [
+    "Three continents",
+    "One continent",
+    "Two oceans",
+    "Asia only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Title.",
+   "topic": "Early and late empire"
+  }
+ ],
+ "11-kehs1-3": [
+  {
+   "id": "11-kehs1-3.q1",
+   "q": "Genghis Khan united the Mongols in:",
+   "options": [
+    "1206",
+    "1066",
+    "1526",
+    "1857"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Proclaimed Khan.",
+   "topic": "Genghis Khan"
+  },
+  {
+   "id": "11-kehs1-3.q2",
+   "q": "The Mongol legal code was the:",
+   "options": [
+    "Yasa",
+    "Magna Carta",
+    "Sharia",
+    "Manusmriti"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Law.",
+   "topic": "Administration"
+  },
+  {
+   "id": "11-kehs1-3.q3",
+   "q": "The Mongol relay postal system:",
+   "options": [
+    "Yam",
+    "Dak only",
+    "Barid",
+    "Pony Express"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Speed.",
+   "topic": "Administration"
+  },
+  {
+   "id": "11-kehs1-3.q4",
+   "q": "Mongol armies relied on:",
+   "options": [
+    "Cavalry",
+    "Navy",
+    "Elephants",
+    "Chariots"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Horses.",
+   "topic": "Military"
+  },
+  {
+   "id": "11-kehs1-3.q5",
+   "q": "Mongol rule boosted trade along the:",
+   "options": [
+    "Silk Route",
+    "Suez Canal",
+    "Panama Canal",
+    "Grand Trunk only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pax Mongolica.",
+   "topic": "Impact"
+  }
+ ],
+ "11-kehs1-4": [
+  {
+   "id": "11-kehs1-4.q1",
+   "q": "The first order was the:",
+   "options": [
+    "Clergy",
+    "Nobility",
+    "Peasants",
+    "Merchants"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pray.",
+   "topic": "Three orders"
+  },
+  {
+   "id": "11-kehs1-4.q2",
+   "q": "Land given by a lord to a vassal:",
+   "options": [
+    "Fief",
+    "Tithe",
+    "Manor",
+    "Guild"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Feudal.",
+   "topic": "Feudalism"
+  },
+  {
+   "id": "11-kehs1-4.q3",
+   "q": "A tax of one-tenth paid to the church:",
+   "options": [
+    "Tithe",
+    "Taille",
+    "Corvée",
+    "Fief"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tenth.",
+   "topic": "Church"
+  },
+  {
+   "id": "11-kehs1-4.q4",
+   "q": "The Black Death struck Europe in the:",
+   "options": [
+    "14th century",
+    "10th century",
+    "17th century",
+    "19th century"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Plague.",
+   "topic": "Change"
+  },
+  {
+   "id": "11-kehs1-4.q5",
+   "q": "Peasants bound to the land were:",
+   "options": [
+    "Serfs",
+    "Knights",
+    "Bishops",
+    "Kings"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Unfree.",
+   "topic": "Three orders"
+  }
+ ],
+ "11-kehs1-5": [
+  {
+   "id": "11-kehs1-5.q1",
+   "q": "The Renaissance began in:",
+   "options": [
+    "Italy",
+    "England",
+    "Spain",
+    "Russia"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Florence.",
+   "topic": "Renaissance"
+  },
+  {
+   "id": "11-kehs1-5.q2",
+   "q": "Martin Luther started the Reformation in:",
+   "options": [
+    "1517",
+    "1453",
+    "1600",
+    "1789"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "95 theses.",
+   "topic": "Reformation"
+  },
+  {
+   "id": "11-kehs1-5.q3",
+   "q": "The printing press was invented by:",
+   "options": [
+    "Gutenberg",
+    "Galileo",
+    "Newton",
+    "Columbus"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Movable type.",
+   "topic": "Reformation"
+  },
+  {
+   "id": "11-kehs1-5.q4",
+   "q": "Sun-centred universe was proposed by:",
+   "options": [
+    "Copernicus",
+    "Ptolemy",
+    "Aristotle",
+    "Luther"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Heliocentric.",
+   "topic": "Art and science"
+  },
+  {
+   "id": "11-kehs1-5.q5",
+   "q": "Mona Lisa was painted by:",
+   "options": [
+    "Leonardo da Vinci",
+    "Michelangelo",
+    "Raphael",
+    "Titian"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Artist.",
+   "topic": "Art and science"
+  }
+ ],
+ "11-kehs1-6": [
+  {
+   "id": "11-kehs1-6.q1",
+   "q": "Native inhabitants of Australia are called:",
+   "options": [
+    "Aborigines",
+    "Maoris",
+    "Inuit",
+    "Incas"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Australia.",
+   "topic": "Native peoples"
+  },
+  {
+   "id": "11-kehs1-6.q2",
+   "q": "Areas set aside for native Americans:",
+   "options": [
+    "Reservations",
+    "Colonies",
+    "Plantations",
+    "Missions"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Land.",
+   "topic": "Displacement"
+  },
+  {
+   "id": "11-kehs1-6.q3",
+   "q": "A major cause of native deaths was:",
+   "options": [
+    "European diseases",
+    "Earthquakes",
+    "Famines only",
+    "Floods"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Smallpox.",
+   "topic": "Displacement"
+  },
+  {
+   "id": "11-kehs1-6.q4",
+   "q": "Settlers mainly wanted:",
+   "options": [
+    "Land",
+    "Spices only",
+    "Gold only",
+    "Silk"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Farming.",
+   "topic": "Settlers"
+  },
+  {
+   "id": "11-kehs1-6.q5",
+   "q": "In recent times governments have:",
+   "options": [
+    "Recognised some indigenous rights",
+    "Abolished all rights",
+    "Ignored them fully",
+    "Banned culture"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Change.",
+   "topic": "Recognition"
+  }
+ ],
+ "11-kehs1-7": [
+  {
+   "id": "11-kehs1-7.q1",
+   "q": "Meiji Restoration took place in:",
+   "options": [
+    "1868",
+    "1911",
+    "1949",
+    "1945"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Emperor.",
+   "topic": "Meiji Japan"
+  },
+  {
+   "id": "11-kehs1-7.q2",
+   "q": "The People's Republic of China was founded in:",
+   "options": [
+    "1949",
+    "1911",
+    "1978",
+    "1868"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mao.",
+   "topic": "Communist China"
+  },
+  {
+   "id": "11-kehs1-7.q3",
+   "q": "The 1911 revolution was led by:",
+   "options": [
+    "Sun Yat-sen",
+    "Mao",
+    "Chiang Kai-shek",
+    "Deng"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Republic.",
+   "topic": "China's crisis"
+  },
+  {
+   "id": "11-kehs1-7.q4",
+   "q": "Opium Wars were fought between China and:",
+   "options": [
+    "Britain",
+    "Japan",
+    "Russia",
+    "USA"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Trade.",
+   "topic": "China's crisis"
+  },
+  {
+   "id": "11-kehs1-7.q5",
+   "q": "Atomic bombs were dropped on Japan in:",
+   "options": [
+    "1945",
+    "1939",
+    "1950",
+    "1918"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Hiroshima.",
+   "topic": "Japan's expansion"
+  }
+ ],
+ "12-lehs1-1": [
+  {
+   "id": "12-lehs1-1.q1",
+   "q": "The Great Bath is at:",
+   "options": [
+    "Mohenjodaro",
+    "Harappa",
+    "Lothal",
+    "Kalibangan"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Citadel.",
+   "topic": "Cities"
+  },
+  {
+   "id": "12-lehs1-1.q2",
+   "q": "Harappan dockyard was found at:",
+   "options": [
+    "Lothal",
+    "Dholavira",
+    "Rakhigarhi",
+    "Banawali"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Gujarat.",
+   "topic": "Crafts and trade"
+  },
+  {
+   "id": "12-lehs1-1.q3",
+   "q": "Harappan script is:",
+   "options": [
+    "Undeciphered",
+    "Brahmi",
+    "Kharoshthi",
+    "Sanskrit"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Unread.",
+   "topic": "Seals and script"
+  },
+  {
+   "id": "12-lehs1-1.q4",
+   "q": "Mesopotamian texts called the Harappan region:",
+   "options": [
+    "Meluhha",
+    "Dilmun",
+    "Magan",
+    "Sumer"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Trade.",
+   "topic": "Crafts and trade"
+  },
+  {
+   "id": "12-lehs1-1.q5",
+   "q": "Mature Harappan phase dates around:",
+   "options": [
+    "2600–1900 BCE",
+    "600 BCE",
+    "1200 CE",
+    "300 CE"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bronze Age.",
+   "topic": "Decline"
+  }
+ ],
+ "12-lehs1-2": [
+  {
+   "id": "12-lehs1-2.q1",
+   "q": "Most powerful mahajanapada:",
+   "options": [
+    "Magadha",
+    "Kosala",
+    "Avanti",
+    "Vatsa"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bihar.",
+   "topic": "Mahajanapadas"
+  },
+  {
+   "id": "12-lehs1-2.q2",
+   "q": "Ashoka's inscriptions spread:",
+   "options": [
+    "Dhamma",
+    "War",
+    "Taxes",
+    "Trade"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ethics.",
+   "topic": "Mauryas"
+  },
+  {
+   "id": "12-lehs1-2.q3",
+   "q": "Brahmi was deciphered by:",
+   "options": [
+    "James Prinsep",
+    "Cunningham",
+    "Marshall",
+    "Mortimer Wheeler"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1838.",
+   "topic": "Towns and trade"
+  },
+  {
+   "id": "12-lehs1-2.q4",
+   "q": "Earliest coins of India were:",
+   "options": [
+    "Punch-marked",
+    "Gold dinars",
+    "Paper",
+    "Copper notes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Silver.",
+   "topic": "Towns and trade"
+  },
+  {
+   "id": "12-lehs1-2.q5",
+   "q": "The Mauryan empire was founded by:",
+   "options": [
+    "Chandragupta Maurya",
+    "Ashoka",
+    "Bindusara",
+    "Bimbisara"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "321 BCE.",
+   "topic": "Mauryas"
+  }
+ ],
+ "12-lehs1-3": [
+  {
+   "id": "12-lehs1-3.q1",
+   "q": "The critical edition of the Mahabharata was led by:",
+   "options": [
+    "V.S. Sukthankar",
+    "Prinsep",
+    "Kosambi",
+    "Romila Thapar"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pune.",
+   "topic": "Mahabharata"
+  },
+  {
+   "id": "12-lehs1-3.q2",
+   "q": "Descent through the father's line is:",
+   "options": [
+    "Patriliny",
+    "Matriliny",
+    "Polyandry",
+    "Exogamy"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Kinship.",
+   "topic": "Kinship and marriage"
+  },
+  {
+   "id": "12-lehs1-3.q3",
+   "q": "Marriage within a group:",
+   "options": [
+    "Endogamy",
+    "Exogamy",
+    "Polygyny",
+    "Polyandry"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Inside.",
+   "topic": "Kinship and marriage"
+  },
+  {
+   "id": "12-lehs1-3.q4",
+   "q": "Sub-groups within society based on occupation and birth:",
+   "options": [
+    "Jatis",
+    "Gotras only",
+    "Kingdoms",
+    "Guilds"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Caste.",
+   "topic": "Varna"
+  },
+  {
+   "id": "12-lehs1-3.q5",
+   "q": "Draupadi's marriage is an example of:",
+   "options": [
+    "Polyandry",
+    "Polygyny",
+    "Monogamy",
+    "Exogamy"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Five husbands.",
+   "topic": "Kinship and marriage"
+  }
+ ],
+ "12-lehs1-4": [
+  {
+   "id": "12-lehs1-4.q1",
+   "q": "The Sanchi stupa is in:",
+   "options": [
+    "Madhya Pradesh",
+    "Bihar",
+    "Uttar Pradesh",
+    "Odisha"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Near Bhopal.",
+   "topic": "Sanchi stupa"
+  },
+  {
+   "id": "12-lehs1-4.q2",
+   "q": "Founder of Buddhism:",
+   "options": [
+    "Gautama Buddha",
+    "Mahavira",
+    "Ashoka",
+    "Shankara"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Enlightenment.",
+   "topic": "Buddhism"
+  },
+  {
+   "id": "12-lehs1-4.q3",
+   "q": "The 24th tirthankara of Jainism:",
+   "options": [
+    "Mahavira",
+    "Parshvanath",
+    "Rishabhdev",
+    "Buddha"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Jainism.",
+   "topic": "New ideas"
+  },
+  {
+   "id": "12-lehs1-4.q4",
+   "q": "Buddhist monastic order:",
+   "options": [
+    "Sangha",
+    "Matha",
+    "Gurukul",
+    "Khanqah"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Community.",
+   "topic": "Buddhism"
+  },
+  {
+   "id": "12-lehs1-4.q5",
+   "q": "Sanchi was preserved with help from the:",
+   "options": [
+    "Begums of Bhopal",
+    "British only",
+    "Mughals",
+    "Marathas"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rulers.",
+   "topic": "Sanchi stupa"
+  }
+ ],
+ "12-lehs2-1": [
+  {
+   "id": "12-lehs2-1.q1",
+   "q": "Kitab-ul-Hind was written by:",
+   "options": [
+    "Al-Biruni",
+    "Ibn Battuta",
+    "Bernier",
+    "Abul Fazl"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Arabic.",
+   "topic": "Al-Biruni"
+  },
+  {
+   "id": "12-lehs2-1.q2",
+   "q": "Ibn Battuta's travel account is the:",
+   "options": [
+    "Rihla",
+    "Akbarnama",
+    "Baburnama",
+    "Ain-i-Akbari"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Travelogue.",
+   "topic": "Ibn Battuta"
+  },
+  {
+   "id": "12-lehs2-1.q3",
+   "q": "Ibn Battuta came from:",
+   "options": [
+    "Morocco",
+    "Persia",
+    "France",
+    "Portugal"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "North Africa.",
+   "topic": "Ibn Battuta"
+  },
+  {
+   "id": "12-lehs2-1.q4",
+   "q": "Bernier was from:",
+   "options": [
+    "France",
+    "Italy",
+    "England",
+    "Spain"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Doctor.",
+   "topic": "Bernier"
+  },
+  {
+   "id": "12-lehs2-1.q5",
+   "q": "Travellers' accounts must be read critically because of:",
+   "options": [
+    "Bias",
+    "Length",
+    "Language only",
+    "Ink"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Viewpoint.",
+   "topic": "Using accounts"
+  }
+ ],
+ "12-lehs2-2": [
+  {
+   "id": "12-lehs2-2.q1",
+   "q": "Alvars were devotees of:",
+   "options": [
+    "Vishnu",
+    "Shiva",
+    "Buddha",
+    "Allah"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tamil.",
+   "topic": "Bhakti in the south"
+  },
+  {
+   "id": "12-lehs2-2.q2",
+   "q": "Virashaiva movement was led by:",
+   "options": [
+    "Basavanna",
+    "Kabir",
+    "Nanak",
+    "Tukaram"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Karnataka.",
+   "topic": "Virashaivas"
+  },
+  {
+   "id": "12-lehs2-2.q3",
+   "q": "Guru Nanak's teachings are in the:",
+   "options": [
+    "Guru Granth Sahib",
+    "Bijak",
+    "Gita",
+    "Quran"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sikhism.",
+   "topic": "North Indian saints"
+  },
+  {
+   "id": "12-lehs2-2.q4",
+   "q": "Shaikh Nizamuddin Auliya belonged to the:",
+   "options": [
+    "Chishti silsila",
+    "Suhrawardi",
+    "Naqshbandi",
+    "Qadiri"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Delhi.",
+   "topic": "Sufism"
+  },
+  {
+   "id": "12-lehs2-2.q5",
+   "q": "Sufi musical gathering:",
+   "options": [
+    "Sama",
+    "Kirtan",
+    "Satsang",
+    "Bhajan"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Music.",
+   "topic": "Sufism"
+  }
+ ],
+ "12-lehs2-3": [
+  {
+   "id": "12-lehs2-3.q1",
+   "q": "Vijayanagara was founded in:",
+   "options": [
+    "1336",
+    "1526",
+    "1565",
+    "1206"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Harihara, Bukka.",
+   "topic": "Empire"
+  },
+  {
+   "id": "12-lehs2-3.q2",
+   "q": "The ruins of Vijayanagara are at:",
+   "options": [
+    "Hampi",
+    "Halebidu",
+    "Badami",
+    "Mysore"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Karnataka.",
+   "topic": "Capital"
+  },
+  {
+   "id": "12-lehs2-3.q3",
+   "q": "The empire was defeated at the Battle of:",
+   "options": [
+    "Talikota",
+    "Panipat",
+    "Plassey",
+    "Haldighati"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1565.",
+   "topic": "Decline"
+  },
+  {
+   "id": "12-lehs2-3.q4",
+   "q": "Ruins were first surveyed by:",
+   "options": [
+    "Colin Mackenzie",
+    "James Prinsep",
+    "John Marshall",
+    "Cunningham"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1800.",
+   "topic": "Capital"
+  },
+  {
+   "id": "12-lehs2-3.q5",
+   "q": "Most famous Vijayanagara ruler:",
+   "options": [
+    "Krishnadeva Raya",
+    "Akbar",
+    "Shivaji",
+    "Tipu"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tuluva.",
+   "topic": "Empire"
+  }
+ ],
+ "12-lehs2-4": [
+  {
+   "id": "12-lehs2-4.q1",
+   "q": "The Ain-i-Akbari was written by:",
+   "options": [
+    "Abul Fazl",
+    "Badauni",
+    "Babur",
+    "Bernier"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Akbar's court.",
+   "topic": "Sources"
+  },
+  {
+   "id": "12-lehs2-4.q2",
+   "q": "Peasants who lived in the village they farmed:",
+   "options": [
+    "Khud-kashta",
+    "Pahi-kashta",
+    "Zamindars",
+    "Jagirdars"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Resident.",
+   "topic": "Peasants"
+  },
+  {
+   "id": "12-lehs2-4.q3",
+   "q": "Main source of Mughal state income:",
+   "options": [
+    "Land revenue",
+    "Trade tax",
+    "Tributes only",
+    "Mining"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Agriculture.",
+   "topic": "Land revenue"
+  },
+  {
+   "id": "12-lehs2-4.q4",
+   "q": "Revenue based on land measurement:",
+   "options": [
+    "Zabt",
+    "Batai",
+    "Kankut",
+    "Jizya"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Todar Mal.",
+   "topic": "Land revenue"
+  },
+  {
+   "id": "12-lehs2-4.q5",
+   "q": "Local landholders collecting revenue:",
+   "options": [
+    "Zamindars",
+    "Peasants",
+    "Qazis",
+    "Sufis"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Intermediaries.",
+   "topic": "Zamindars"
+  }
+ ],
+ "12-lehs3-1": [
+  {
+   "id": "12-lehs3-1.q1",
+   "q": "The Permanent Settlement was introduced in:",
+   "options": [
+    "1793",
+    "1857",
+    "1813",
+    "1765"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Cornwallis.",
+   "topic": "Permanent Settlement"
+  },
+  {
+   "id": "12-lehs3-1.q2",
+   "q": "Rich peasants in Bengal:",
+   "options": [
+    "Jotedars",
+    "Zamindars",
+    "Raiyats",
+    "Paharias"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Power.",
+   "topic": "Jotedars"
+  },
+  {
+   "id": "12-lehs3-1.q3",
+   "q": "The Santhal rebellion happened in:",
+   "options": [
+    "1855–56",
+    "1857",
+    "1875",
+    "1920"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Hul.",
+   "topic": "Santhals"
+  },
+  {
+   "id": "12-lehs3-1.q4",
+   "q": "The Deccan riots were against:",
+   "options": [
+    "Moneylenders",
+    "British army",
+    "Zamindars only",
+    "Missionaries"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Debt.",
+   "topic": "Deccan riots"
+  },
+  {
+   "id": "12-lehs3-1.q5",
+   "q": "The Fifth Report was submitted to Parliament in:",
+   "options": [
+    "1813",
+    "1793",
+    "1857",
+    "1947"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Company.",
+   "topic": "Permanent Settlement"
+  }
+ ],
+ "12-lehs3-2": [
+  {
+   "id": "12-lehs3-2.q1",
+   "q": "The revolt began at:",
+   "options": [
+    "Meerut",
+    "Delhi",
+    "Lucknow",
+    "Kanpur"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "May 10.",
+   "topic": "Beginning"
+  },
+  {
+   "id": "12-lehs3-2.q2",
+   "q": "Mughal emperor proclaimed leader:",
+   "options": [
+    "Bahadur Shah Zafar",
+    "Akbar II",
+    "Shah Alam",
+    "Aurangzeb"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Delhi.",
+   "topic": "Leaders"
+  },
+  {
+   "id": "12-lehs3-2.q3",
+   "q": "Rani Lakshmibai led the revolt in:",
+   "options": [
+    "Jhansi",
+    "Kanpur",
+    "Arrah",
+    "Lucknow"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bundelkhand.",
+   "topic": "Leaders"
+  },
+  {
+   "id": "12-lehs3-2.q4",
+   "q": "Awadh was annexed in:",
+   "options": [
+    "1856",
+    "1857",
+    "1801",
+    "1847"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dalhousie.",
+   "topic": "Causes"
+  },
+  {
+   "id": "12-lehs3-2.q5",
+   "q": "Immediate cause: cartridges greased with:",
+   "options": [
+    "Cow and pig fat",
+    "Oil",
+    "Wax",
+    "Butter"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Religion.",
+   "topic": "Causes"
+  }
+ ],
+ "12-lehs3-3": [
+  {
+   "id": "12-lehs3-3.q1",
+   "q": "Gandhi returned to India in:",
+   "options": [
+    "1915",
+    "1920",
+    "1930",
+    "1909"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "From South Africa.",
+   "topic": "Gandhi's rise"
+  },
+  {
+   "id": "12-lehs3-3.q2",
+   "q": "Non-Cooperation was withdrawn after:",
+   "options": [
+    "Chauri Chaura",
+    "Jallianwala Bagh",
+    "Dandi",
+    "Quit India"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Violence 1922.",
+   "topic": "Non-Cooperation"
+  },
+  {
+   "id": "12-lehs3-3.q3",
+   "q": "The Dandi March took place in:",
+   "options": [
+    "1930",
+    "1920",
+    "1942",
+    "1919"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Salt.",
+   "topic": "Salt March"
+  },
+  {
+   "id": "12-lehs3-3.q4",
+   "q": "'Do or Die' was the call of:",
+   "options": [
+    "Quit India Movement",
+    "Non-Cooperation",
+    "Swadeshi",
+    "Khilafat"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1942.",
+   "topic": "Quit India"
+  },
+  {
+   "id": "12-lehs3-3.q5",
+   "q": "Gandhi's first satyagraha in India was at:",
+   "options": [
+    "Champaran",
+    "Kheda",
+    "Bardoli",
+    "Dandi"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Indigo.",
+   "topic": "Gandhi's rise"
+  }
+ ],
+ "12-lehs3-4": [
+  {
+   "id": "12-lehs3-4.q1",
+   "q": "The Objectives Resolution was moved by:",
+   "options": [
+    "Nehru",
+    "Ambedkar",
+    "Patel",
+    "Prasad"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dec 1946.",
+   "topic": "Vision"
+  },
+  {
+   "id": "12-lehs3-4.q2",
+   "q": "The Constituent Assembly first met in:",
+   "options": [
+    "December 1946",
+    "January 1950",
+    "August 1947",
+    "1935"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Delhi.",
+   "topic": "Constituent Assembly"
+  },
+  {
+   "id": "12-lehs3-4.q3",
+   "q": "Separate electorates were:",
+   "options": [
+    "Rejected",
+    "Accepted fully",
+    "Introduced",
+    "Made compulsory"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Unity.",
+   "topic": "Debates"
+  },
+  {
+   "id": "12-lehs3-4.q4",
+   "q": "India's official language:",
+   "options": [
+    "Hindi in Devanagari, with English",
+    "English only",
+    "Urdu only",
+    "Sanskrit"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Compromise.",
+   "topic": "Language and federalism"
+  },
+  {
+   "id": "12-lehs3-4.q5",
+   "q": "The Constitution was adopted on:",
+   "options": [
+    "26 November 1949",
+    "26 January 1950",
+    "15 August 1947",
+    "2 October 1949"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Adoption day.",
+   "topic": "Constituent Assembly"
+  }
  ]
 }
