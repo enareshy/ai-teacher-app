@@ -86398,5 +86398,4325 @@
    "explain": "Then cup them over closed eyes.",
    "topic": "Breath and eyes"
   }
+ ],
+ "4-desa1-1": [
+  {
+   "id": "4-desa1-1.q1",
+   "q": "A group of bees is called a…",
+   "options": [
+    "swarm",
+    "herd",
+    "pack",
+    "grove"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A swarm of bees.",
+   "topic": "Collective nouns"
+  },
+  {
+   "id": "4-desa1-1.q2",
+   "q": "A group of wolves is called a…",
+   "options": [
+    "pack",
+    "bouquet",
+    "choir",
+    "bunch"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A pack of wolves.",
+   "topic": "Collective nouns"
+  },
+  {
+   "id": "4-desa1-1.q3",
+   "q": "How do honeybees tell others where flowers are?",
+   "options": [
+    "With a waggle dance",
+    "By singing",
+    "By writing",
+    "By colour change"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Do You Know box.",
+   "topic": "Collective nouns"
+  },
+  {
+   "id": "4-desa1-1.q4",
+   "q": "According to the poem, what can teamwork do?",
+   "options": [
+    "Overcome anything",
+    "Make us fall",
+    "Stop the game",
+    "Make us lonely"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Teamwork can overcome anything.",
+   "topic": "Teamwork"
+  },
+  {
+   "id": "4-desa1-1.q5",
+   "q": "Bokali and Darsana say that despite differences, we…",
+   "options": [
+    "stand in unity",
+    "never meet",
+    "all eat the same food",
+    "speak one language"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Let us Speak.",
+   "topic": "Unity in diversity"
+  }
+ ],
+ "4-desa1-2": [
+  {
+   "id": "4-desa1-2.q1",
+   "q": "What is Tara?",
+   "options": [
+    "Chinna's pet kid (baby goat)",
+    "His sister",
+    "His cat",
+    "His teacher"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A five-month-old milky white kid.",
+   "topic": "Lost money"
+  },
+  {
+   "id": "4-desa1-2.q2",
+   "q": "How much did the bells cost?",
+   "options": [
+    "Ten rupees",
+    "Forty-five rupees",
+    "A hundred rupees",
+    "Five rupees"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ten rupees please, said Chacha.",
+   "topic": "A mistake at the shop"
+  },
+  {
+   "id": "4-desa1-2.q3",
+   "q": "How much extra money did the fruit seller give by mistake?",
+   "options": [
+    "Ten rupees",
+    "Twenty rupees",
+    "Fifty rupees",
+    "Nothing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "He gave two ten-rupee notes instead of one.",
+   "topic": "A mistake at the shop"
+  },
+  {
+   "id": "4-desa1-2.q4",
+   "q": "What did Chinna do with the extra money?",
+   "options": [
+    "Returned it to the fruit seller",
+    "Bought chocolates",
+    "Hid it",
+    "Gave it to Tara"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The seller called him honest.",
+   "topic": "Honesty"
+  },
+  {
+   "id": "4-desa1-2.q5",
+   "q": "A goat under six months old is called a…",
+   "options": [
+    "kid",
+    "calf",
+    "cub",
+    "foal"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fun fact in the story.",
+   "topic": "Kid"
+  }
+ ],
+ "4-desa1-3": [
+  {
+   "id": "4-desa1-3.q1",
+   "q": "Before crossing a road, you should look…",
+   "options": [
+    "right, then left, then right again",
+    "only up",
+    "only behind you",
+    "nowhere"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rule 1.",
+   "topic": "Zebra crossing"
+  },
+  {
+   "id": "4-desa1-3.q2",
+   "q": "A person walking on the road is called a…",
+   "options": [
+    "pedestrian",
+    "driver",
+    "pilot",
+    "rider"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "New word.",
+   "topic": "Be seen, be alert"
+  },
+  {
+   "id": "4-desa1-3.q3",
+   "q": "Why use reflective stickers in the evening?",
+   "options": [
+    "So drivers can see you clearly",
+    "To look fancy",
+    "To run faster",
+    "To stay warm"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rule 5.",
+   "topic": "Footpath"
+  },
+  {
+   "id": "4-desa1-3.q4",
+   "q": "Is it safe to run while crossing the road?",
+   "options": [
+    "No, walk calmly",
+    "Yes, always",
+    "Only at night",
+    "Only with friends"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Never run across the road.",
+   "topic": "Traffic lights"
+  },
+  {
+   "id": "4-desa1-3.q5",
+   "q": "Why avoid headphones near traffic?",
+   "options": [
+    "They distract you from traffic sounds",
+    "They are heavy",
+    "They make you hungry",
+    "They are noisy for drivers"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rule 6: Be alert.",
+   "topic": "Footpath"
+  }
+ ],
+ "4-desa1-4": [
+  {
+   "id": "4-desa1-4.q1",
+   "q": "What does 'might' mean in the poem?",
+   "options": [
+    "Strength or power",
+    "Maybe",
+    "Night",
+    "A small insect"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Match the words.",
+   "topic": "Silent l"
+  },
+  {
+   "id": "4-desa1-4.q2",
+   "q": "According to the poem, things done by halves are…",
+   "options": [
+    "never done right",
+    "always best",
+    "fun",
+    "quick"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Things done by halves are never done right.",
+   "topic": "Focus"
+  },
+  {
+   "id": "4-desa1-4.q3",
+   "q": "In which word is the 'l' silent?",
+   "options": [
+    "calm",
+    "leaf",
+    "clean",
+    "jail"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Let us Listen.",
+   "topic": "Daily routine"
+  },
+  {
+   "id": "4-desa1-4.q4",
+   "q": "'Two girls are going to school' uses which pattern?",
+   "options": [
+    "is/are + action word + -ing",
+    "past tense",
+    "a question",
+    "a command"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Let us Speak.",
+   "topic": "All your might"
+  },
+  {
+   "id": "4-desa1-4.q5",
+   "q": "The poem says we should work while we work and…",
+   "options": [
+    "play while we play",
+    "sleep while we work",
+    "play while we work",
+    "never play"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The first lines.",
+   "topic": "Focus"
+  }
+ ],
+ "4-desa1-5": [
+  {
+   "id": "4-desa1-5.q1",
+   "q": "Where did the old stag live?",
+   "options": [
+    "On a hillock with tender grass",
+    "In a cave",
+    "Near the sea",
+    "In a city"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Beginning of the story.",
+   "topic": "A kind friend"
+  },
+  {
+   "id": "4-desa1-5.q2",
+   "q": "Why did the stag become weaker?",
+   "options": [
+    "His visitors ate up the grass he needed",
+    "He ran too much",
+    "He ate too much",
+    "He stopped sleeping"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Not much grass was left.",
+   "topic": "Greed"
+  },
+  {
+   "id": "4-desa1-5.q3",
+   "q": "How did the animals fix their mistake?",
+   "options": [
+    "They ate elsewhere and brought him fresh leaves",
+    "They left the forest",
+    "They blamed him",
+    "They built a house"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They felt ashamed.",
+   "topic": "Making amends"
+  },
+  {
+   "id": "4-desa1-5.q4",
+   "q": "What is the lesson of the story?",
+   "options": [
+    "Nature has enough for all but we must use it wisely",
+    "Never visit sick friends",
+    "Grass is bad",
+    "Rain is harmful"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The final lesson.",
+   "topic": "Use resources wisely"
+  },
+  {
+   "id": "4-desa1-5.q5",
+   "q": "The story is adapted from…",
+   "options": [
+    "the Panchatantra",
+    "the Ramayana",
+    "a newspaper",
+    "a science book"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Adapted from The Panchatantra.",
+   "topic": "A kind friend"
+  }
+ ],
+ "4-desa1-6": [
+  {
+   "id": "4-desa1-6.q1",
+   "q": "Which country was Louis Braille from?",
+   "options": [
+    "France",
+    "India",
+    "England",
+    "Japan"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Long ago, in France.",
+   "topic": "Louis Braille"
+  },
+  {
+   "id": "4-desa1-6.q2",
+   "q": "Who invented 'Night Writing'?",
+   "options": [
+    "Capt. Charles Barbier",
+    "Louis Braille",
+    "Louis's father",
+    "A teacher in India"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "An army man.",
+   "topic": "Night Writing"
+  },
+  {
+   "id": "4-desa1-6.q3",
+   "q": "Braille is read using…",
+   "options": [
+    "touch",
+    "sound",
+    "smell",
+    "colour"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A method of reading through touch.",
+   "topic": "Braille alphabet"
+  },
+  {
+   "id": "4-desa1-6.q4",
+   "q": "Why are Braille books thicker?",
+   "options": [
+    "Letters cannot be written close together",
+    "They use heavy paper only",
+    "They have pictures",
+    "They are written twice"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Braille requires more space.",
+   "topic": "Thicker books"
+  },
+  {
+   "id": "4-desa1-6.q5",
+   "q": "At what age did Louis join the Royal Institute in Paris?",
+   "options": [
+    "Ten",
+    "Three",
+    "Twenty",
+    "Six"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "In 1819, aged ten.",
+   "topic": "Louis Braille"
+  }
+ ],
+ "4-desa1-7": [
+  {
+   "id": "4-desa1-7.q1",
+   "q": "Which game does Anant play?",
+   "options": [
+    "Hockey",
+    "Cricket",
+    "Chess",
+    "Football"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Active boy Anant plays hockey.",
+   "topic": "Active children"
+  },
+  {
+   "id": "4-desa1-7.q2",
+   "q": "Who learns daily from her mistakes?",
+   "options": [
+    "Geeta",
+    "Meena",
+    "Shabana",
+    "Lhamo"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Graceful girl Geeta skates.",
+   "topic": "Active children"
+  },
+  {
+   "id": "4-desa1-7.q3",
+   "q": "Which instruments are in the poem?",
+   "options": [
+    "Guitar and sitar",
+    "Drum and flute",
+    "Piano and violin",
+    "Tabla and veena"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Lhamo and his friend.",
+   "topic": "Active children"
+  },
+  {
+   "id": "4-desa1-7.q4",
+   "q": "A word that tells more about a noun is called an…",
+   "options": [
+    "adjective",
+    "verb",
+    "pronoun",
+    "article"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Note to the teacher.",
+   "topic": "Adjectives"
+  },
+  {
+   "id": "4-desa1-7.q5",
+   "q": "Who won a cycle race?",
+   "options": [
+    "Shabana",
+    "Anant",
+    "Meena",
+    "Geeta"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Swift girl Shabana.",
+   "topic": "Active children"
+  }
+ ],
+ "4-desa1-8": [
+  {
+   "id": "4-desa1-8.q1",
+   "q": "How many stones are used in Lagori?",
+   "options": [
+    "Seven",
+    "Five",
+    "Ten",
+    "Three"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Seven flat stones.",
+   "topic": "Lagori"
+  },
+  {
+   "id": "4-desa1-8.q2",
+   "q": "What is Lagori called in Rajasthan?",
+   "options": [
+    "Satoliya",
+    "Kabaddi",
+    "Kho-kho",
+    "Gilli-danda"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Prakash calls it Satoliya.",
+   "topic": "Many names"
+  },
+  {
+   "id": "4-desa1-8.q3",
+   "q": "Who is the captain of the Sundarpur Tigers?",
+   "options": [
+    "Deepa",
+    "Ravi",
+    "Imran",
+    "Prakash"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Our friend Deepa is our captain.",
+   "topic": "Many names"
+  },
+  {
+   "id": "4-desa1-8.q4",
+   "q": "Who placed the seventh stone?",
+   "options": [
+    "Prakash",
+    "Ravi",
+    "Nidhi",
+    "Guneet"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Before the final whistle.",
+   "topic": "Teamwork"
+  },
+  {
+   "id": "4-desa1-8.q5",
+   "q": "What did the players do after the match?",
+   "options": [
+    "Shook hands and appreciated each other",
+    "Fought",
+    "Went home silently",
+    "Broke the stones"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Good sportsmanship.",
+   "topic": "Sportsmanship"
+  }
+ ],
+ "4-desa1-9": [
+  {
+   "id": "4-desa1-9.q1",
+   "q": "What does 'Hekko' mean?",
+   "options": [
+    "Challenging the tiger",
+    "Running fast",
+    "Throwing stones",
+    "Climbing trees"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Hek means challenge, ko means tiger.",
+   "topic": "Meaning"
+  },
+  {
+   "id": "4-desa1-9.q2",
+   "q": "Hekko is played in which state?",
+   "options": [
+    "Nagaland",
+    "Kerala",
+    "Punjab",
+    "Gujarat"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mokokchung district.",
+   "topic": "Meaning"
+  },
+  {
+   "id": "4-desa1-9.q3",
+   "q": "How many players are in each team?",
+   "options": [
+    "11",
+    "7",
+    "5",
+    "20"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "There are 11 players in each team.",
+   "topic": "Two teams"
+  },
+  {
+   "id": "4-desa1-9.q4",
+   "q": "What must a caught Aakho player say?",
+   "options": [
+    "Joko",
+    "Hekko",
+    "Khozuba",
+    "Aami"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Joko means surrender.",
+   "topic": "Two teams"
+  },
+  {
+   "id": "4-desa1-9.q5",
+   "q": "Fill in: 'The bowler ___ the ball.'",
+   "options": [
+    "threw",
+    "through",
+    "there",
+    "too"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Threw is the past of throw.",
+   "topic": "Titles"
+  }
+ ],
+ "4-desa1-10": [
+  {
+   "id": "4-desa1-10.q1",
+   "q": "Who wrote 'The Swing'?",
+   "options": [
+    "Robert Louis Stevenson",
+    "Rabindranath Tagore",
+    "Louis Braille",
+    "Ruskin Bond"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Poet's name at the end.",
+   "topic": "The poet"
+  },
+  {
+   "id": "4-desa1-10.q2",
+   "q": "What does the child see over the wall?",
+   "options": [
+    "Rivers, trees and cattle",
+    "Ships and sea",
+    "Tall buildings",
+    "Snow and yaks"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Over the countryside.",
+   "topic": "What the child sees"
+  },
+  {
+   "id": "4-desa1-10.q3",
+   "q": "The poet calls swinging the…",
+   "options": [
+    "pleasantest thing a child can do",
+    "scariest thing",
+    "most boring thing",
+    "hardest job"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Line 3–4.",
+   "topic": "What the child sees"
+  },
+  {
+   "id": "4-desa1-10.q4",
+   "q": "In 'I swing on a swing', the first 'swing' is a…",
+   "options": [
+    "verb",
+    "noun",
+    "adjective",
+    "preposition"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It is the action.",
+   "topic": "Verb or noun"
+  },
+  {
+   "id": "4-desa1-10.q5",
+   "q": "What colour is the roof in the poem?",
+   "options": [
+    "Brown",
+    "Red",
+    "Green",
+    "Blue"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Down on the roof so brown.",
+   "topic": "What the child sees"
+  }
+ ],
+ "4-desa1-11": [
+  {
+   "id": "4-desa1-11.q1",
+   "q": "Who was a Sherpa in the story?",
+   "options": [
+    "Minam's grandfather",
+    "Minam",
+    "The santoor player",
+    "A yak"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "He was once a Sherpa.",
+   "topic": "Minam and grandfather"
+  },
+  {
+   "id": "4-desa1-11.q2",
+   "q": "What do yaks give people in the mountains?",
+   "options": [
+    "Milk and wool, and they carry loads",
+    "Eggs and honey",
+    "Only meat",
+    "Nothing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Grandfather explains.",
+   "topic": "Yaks"
+  },
+  {
+   "id": "4-desa1-11.q3",
+   "q": "Which is the tallest mountain in the world?",
+   "options": [
+    "Mount Everest",
+    "Kanchenjunga",
+    "Nanda Devi",
+    "Mount Abu"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Grandfather points to it.",
+   "topic": "Mount Everest"
+  },
+  {
+   "id": "4-desa1-11.q4",
+   "q": "What instrument did the old man play?",
+   "options": [
+    "Santoor",
+    "Sitar",
+    "Flute",
+    "Drum"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They heard a santoor under a tree.",
+   "topic": "Yaks"
+  },
+  {
+   "id": "4-desa1-11.q5",
+   "q": "What did Minam promise at the end?",
+   "options": [
+    "To take care of the mountains",
+    "Never to walk again",
+    "To move to a city",
+    "To climb Everest tomorrow"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Respect and protect them.",
+   "topic": "Protect mountains"
+  }
+ ],
+ "4-desa1-12": [
+  {
+   "id": "4-desa1-12.q1",
+   "q": "Who built Maheshwar Fort?",
+   "options": [
+    "Queen Ahilya Bai",
+    "Akbar",
+    "Shivaji",
+    "Ashoka"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Chachi explains.",
+   "topic": "Queen Ahilya Bai"
+  },
+  {
+   "id": "4-desa1-12.q2",
+   "q": "On which river's bank is the fort?",
+   "options": [
+    "Narmada",
+    "Ganga",
+    "Yamuna",
+    "Kaveri"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Banks of the Narmada River.",
+   "topic": "The fort"
+  },
+  {
+   "id": "4-desa1-12.q3",
+   "q": "Maheshwar is in which state?",
+   "options": [
+    "Madhya Pradesh",
+    "Rajasthan",
+    "Gujarat",
+    "Kerala"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "About 95 km from Indore.",
+   "topic": "The fort"
+  },
+  {
+   "id": "4-desa1-12.q4",
+   "q": "What is the fort famous for?",
+   "options": [
+    "Overhanging balconies",
+    "Glass roofs",
+    "A zoo",
+    "An airport"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Balconies seem to float.",
+   "topic": "Materials"
+  },
+  {
+   "id": "4-desa1-12.q5",
+   "q": "Maheshwari sarees are made from…",
+   "options": [
+    "cotton and silk",
+    "plastic",
+    "wool only",
+    "jute only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Woven by the people of Maheshwar.",
+   "topic": "Maheshwari sarees"
+  }
+ ],
+ "4-dhve1-1": [
+  {
+   "id": "4-dhve1-1.q1",
+   "q": "'चिड़िया का गीत' कविता के कवि कौन हैं?",
+   "options": [
+    "निरंकार देव 'सेवक'",
+    "प्रकाश मनु",
+    "हरीश निगम",
+    "त्रिलोक सिंह ठकुरेला"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कविता के नीचे कवि का नाम।",
+   "topic": "अंडा"
+  },
+  {
+   "id": "4-dhve1-1.q2",
+   "q": "चिड़िया का घोंसला किससे बना था?",
+   "options": [
+    "सूखे तिनकों से",
+    "ईंटों से",
+    "कागज़ से",
+    "पत्थरों से"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सूखे तिनकों से तैयार।",
+   "topic": "घोंसला"
+  },
+  {
+   "id": "4-dhve1-1.q3",
+   "q": "'अंडे जैसा था आकार' किसके लिए कहा गया है?",
+   "options": [
+    "चिड़िया के पहले घर के लिए",
+    "आसमान के लिए",
+    "शाखों के लिए",
+    "संसार के लिए"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सबसे पहले मेरे घर का।",
+   "topic": "घोंसला"
+  },
+  {
+   "id": "4-dhve1-1.q4",
+   "q": "चिड़िया को कब समझ आया कि संसार बहुत बड़ा है?",
+   "options": [
+    "जब वह आसमान में दूर तक उड़ी",
+    "जब वह घोंसले में थी",
+    "जब वह अंडे में थी",
+    "जब वह सो गई"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कविता का अंतिम पद।",
+   "topic": "शाखें"
+  },
+  {
+   "id": "4-dhve1-1.q5",
+   "q": "'इतना-सा' का अर्थ है —",
+   "options": [
+    "बहुत छोटा",
+    "बहुत बड़ा",
+    "बहुत लंबा",
+    "रंग-बिरंगा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ का प्रश्न।",
+   "topic": "बड़ा संसार"
+  }
+ ],
+ "4-dhve1-2": [
+  {
+   "id": "4-dhve1-2.q1",
+   "q": "घोंघे को बगीचे के एक छोर से दूसरे छोर तक पहुँचने में कितना समय लगता था?",
+   "options": [
+    "दो दिन",
+    "एक घंटा",
+    "एक साल",
+    "दस मिनट"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पूरे दो दिन।",
+   "topic": "धीमा घोंघा"
+  },
+  {
+   "id": "4-dhve1-2.q2",
+   "q": "घोंघा बगीचे से बाहर क्यों गया?",
+   "options": [
+    "वह बाहर की दुनिया देखना चाहता था",
+    "उसे भूख लगी थी",
+    "माँ ने भेजा",
+    "बगीचा टूट गया"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दुनिया कैसी है, यह देखने।",
+   "topic": "जिज्ञासा"
+  },
+  {
+   "id": "4-dhve1-2.q3",
+   "q": "घोंघे को बड़ा पत्थर कैसा लगा?",
+   "options": [
+    "पहाड़ जैसा",
+    "घर जैसा",
+    "पेड़ जैसा",
+    "नदी जैसा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "उसे लगा यह कोई पहाड़ होगा।",
+   "topic": "नई चीज़ें"
+  },
+  {
+   "id": "4-dhve1-2.q4",
+   "q": "घोंघे ने अपने जीवन में पहली बार क्या देखा?",
+   "options": [
+    "लाल चींटे",
+    "अपना शंख",
+    "हरी घास",
+    "पत्ता"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "लंबे-पतले पाँवों वाले लाल चींटे।",
+   "topic": "नई चीज़ें"
+  },
+  {
+   "id": "4-dhve1-2.q5",
+   "q": "घोंघे की आँखें आश्चर्य से क्यों खुली रह गईं?",
+   "options": [
+    "उसने बड़ का पेड़ देखा",
+    "वह सो गया",
+    "बारिश हुई",
+    "माँ आ गईं"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "इतना बड़ा पेड़ उसने नहीं देखा था।",
+   "topic": "दुनिया बड़ी है"
+  }
+ ],
+ "4-dhve1-3": [
+  {
+   "id": "4-dhve1-3.q1",
+   "q": "'नीम' कविता किसने लिखी है?",
+   "options": [
+    "हरीश निगम",
+    "प्रकाश मनु",
+    "निरंकार देव 'सेवक'",
+    "नीरा बेनेगल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कविता के नीचे नाम।",
+   "topic": "पक्षियों का मित्र"
+  },
+  {
+   "id": "4-dhve1-3.q2",
+   "q": "कविता में कौन-से पक्षी आए हैं?",
+   "options": [
+    "चिड़िया, कौआ, तोता",
+    "मोर, बत्तख, हंस",
+    "कबूतर, उल्लू, बाज",
+    "मैना, कोयल, गिद्ध"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सबसे नेह जताता नीम।",
+   "topic": "रोग भगाए"
+  },
+  {
+   "id": "4-dhve1-3.q3",
+   "q": "'नेह' का अर्थ है —",
+   "options": [
+    "प्यार और स्नेह",
+    "गुस्सा",
+    "डर",
+    "भूख"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ में बताया गया है।",
+   "topic": "रोग भगाए"
+  },
+  {
+   "id": "4-dhve1-3.q4",
+   "q": "नीम प्रदूषित वायु को क्या करता है?",
+   "options": [
+    "शुद्ध बनाता है",
+    "गंदा करता है",
+    "रोक लेता है",
+    "गरम करता है"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "उसको शुद्ध बनाता नीम।",
+   "topic": "शुद्ध हवा"
+  },
+  {
+   "id": "4-dhve1-3.q5",
+   "q": "'लड़की पुस्तक पढ़ती है' में 'पढ़ती' क्रिया किस कारण बदली है?",
+   "options": [
+    "लिंग के कारण",
+    "वचन के कारण",
+    "समय के कारण",
+    "रंग के कारण"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "भाषा की बात।",
+   "topic": "देना सीखो"
+  }
+ ],
+ "4-dhve1-4": [
+  {
+   "id": "4-dhve1-4.q1",
+   "q": "चावल, दाल और सब्ज़ी खाने से क्या होता है?",
+   "options": [
+    "शरीर चुस्त और फुर्तीला बनता है",
+    "शरीर सुस्त रहता है",
+    "शरीर मोटा होता है",
+    "नींद आती है"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "तन में चुस्ती-फुर्ती लाओ।",
+   "topic": "संतुलित भोजन"
+  },
+  {
+   "id": "4-dhve1-4.q2",
+   "q": "गरमी की पीड़ा कौन हरते हैं?",
+   "options": [
+    "खरबूज, तरबूज, ककड़ी, खीरा",
+    "चाय-कॉफ़ी",
+    "पकौड़े",
+    "आइसक्रीम"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कविता की पंक्ति।",
+   "topic": "गरमी के फल"
+  },
+  {
+   "id": "4-dhve1-4.q3",
+   "q": "हम खाकर कब पछताते हैं?",
+   "options": [
+    "जब पेट से ज़्यादा खाते हैं",
+    "जब कम खाते हैं",
+    "जब फल खाते हैं",
+    "जब पानी पीते हैं"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पेट से ज़्यादा जब कोई खाए।",
+   "topic": "सलाद"
+  },
+  {
+   "id": "4-dhve1-4.q4",
+   "q": "कविता में क्या नियमित खाने को कहा गया है?",
+   "options": [
+    "भुँजा और सत्तू",
+    "नमकीन और चिप्स",
+    "बर्फ़ और आइसक्रीम",
+    "पकौड़े और पराठे"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "वैद्य-हकीम घर न आएँ।",
+   "topic": "सलाद"
+  },
+  {
+   "id": "4-dhve1-4.q5",
+   "q": "कविता के अनुसार हमें कैसा खाना खाना चाहिए?",
+   "options": [
+    "ताज़ा खाना",
+    "बासी खाना",
+    "केवल मिठाई",
+    "केवल आलू"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "ताजा खाना हरदम खाओ।",
+   "topic": "सही मात्रा"
+  }
+ ],
+ "4-dhve1-5": [
+  {
+   "id": "4-dhve1-5.q1",
+   "q": "खरगोश को भागते हुए सबसे पहले कौन मिला?",
+   "options": [
+    "लोमड़ी",
+    "शेर",
+    "भालू",
+    "हाथी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "भागते-भागते उसे एक लोमड़ी मिली।",
+   "topic": "डर"
+  },
+  {
+   "id": "4-dhve1-5.q2",
+   "q": "सबको रोककर किसने प्रश्न पूछा?",
+   "options": [
+    "शेर ने",
+    "हाथी ने",
+    "भालू ने",
+    "लोमड़ी ने"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शेर ने दहाड़कर कहा, रुको।",
+   "topic": "अफ़वाह"
+  },
+  {
+   "id": "4-dhve1-5.q3",
+   "q": "असल में पेड़ के नीचे क्या गिरा था?",
+   "options": [
+    "एक बड़ा फल",
+    "आसमान",
+    "एक पत्थर",
+    "एक चिड़िया"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "एक बड़ा-सा फल गिरा पड़ा था।",
+   "topic": "शेर की समझ"
+  },
+  {
+   "id": "4-dhve1-5.q4",
+   "q": "'तो यही तुम्हारा आसमान था' किसने कहा?",
+   "options": [
+    "शेर ने",
+    "हाथी ने",
+    "लोमड़ी ने",
+    "खरगोश ने"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कहानी का अंत।",
+   "topic": "शेर की समझ"
+  },
+  {
+   "id": "4-dhve1-5.q5",
+   "q": "इस कहानी से क्या सीख मिलती है?",
+   "options": [
+    "बिना जाँचे किसी बात पर विश्वास नहीं करना चाहिए",
+    "हमेशा भागना चाहिए",
+    "पेड़ के नीचे कभी नहीं सोना चाहिए",
+    "शेर से डरना चाहिए"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शेर ने जाकर देखा।",
+   "topic": "सच"
+  }
+ ],
+ "4-dhve1-6": [
+  {
+   "id": "4-dhve1-6.q1",
+   "q": "जंतर-मंतर का निर्माण किसने किया?",
+   "options": [
+    "राजा सवाई जयसिंह ने",
+    "अमर ने",
+    "अकबर ने",
+    "शिवाजी ने"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "इस वेधशाला का निर्माण।",
+   "topic": "हवामहल और जंतर-मंतर"
+  },
+  {
+   "id": "4-dhve1-6.q2",
+   "q": "शीशमहल कहाँ है?",
+   "options": [
+    "आमेर के दुर्ग में",
+    "हवामहल में",
+    "रामनिवास बाग में",
+    "उदयपुर में"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "आमेर में शीशमहल देखने योग्य है।",
+   "topic": "आमेर दुर्ग"
+  },
+  {
+   "id": "4-dhve1-6.q3",
+   "q": "अमर ने राजस्थान का कौन-सा व्यंजन खाया?",
+   "options": [
+    "दाल-बाटी चूरमा",
+    "इडली-सांभर",
+    "छोले-भटूरे",
+    "ढोकला"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "विशेष व्यंजन।",
+   "topic": "आमेर दुर्ग"
+  },
+  {
+   "id": "4-dhve1-6.q4",
+   "q": "आमेर का दुर्ग जयपुर से कितनी दूर है?",
+   "options": [
+    "लगभग चौदह किलोमीटर",
+    "सौ किलोमीटर",
+    "दो किलोमीटर",
+    "पाँच सौ किलोमीटर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पत्र में लिखा है।",
+   "topic": "दाल-बाटी चूरमा"
+  },
+  {
+   "id": "4-dhve1-6.q5",
+   "q": "'झीलों का नगर' किसे कहा गया है?",
+   "options": [
+    "उदयपुर",
+    "जयपुर",
+    "आमेर",
+    "जोधपुर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अगला पत्र उदयपुर से।",
+   "topic": "पत्र लेखन"
+  }
+ ],
+ "4-dhve1-7": [
+  {
+   "id": "4-dhve1-7.q1",
+   "q": "राजा क्या ढूँढ़ना चाहता था?",
+   "options": [
+    "अपने बेटे के लिए सलाहकार",
+    "नया महल",
+    "खोया हीरा",
+    "नया राज्य"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मुझे अपने पुत्र के लिए सलाहकार ढूँढ़ना चाहिए।",
+   "topic": "राजा का प्रश्न"
+  },
+  {
+   "id": "4-dhve1-7.q2",
+   "q": "दरबारियों को कैसे हीरे मिले थे?",
+   "options": [
+    "नकली",
+    "असली",
+    "सोने के",
+    "काँच के नहीं"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "जौहरी ने जाँच की।",
+   "topic": "चापलूसी"
+  },
+  {
+   "id": "4-dhve1-7.q3",
+   "q": "नौजवान दरबारी को असली हीरा क्यों मिला?",
+   "options": [
+    "क्योंकि उसने सच्चा उत्तर दिया",
+    "क्योंकि वह अमीर था",
+    "क्योंकि वह चुप रहा",
+    "क्योंकि वह राजा का भाई था"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सीधा-सादा उत्तर।",
+   "topic": "सच्चा उत्तर"
+  },
+  {
+   "id": "4-dhve1-7.q4",
+   "q": "'नकली हीरे' चित्रकथा किसकी है?",
+   "options": [
+    "नीरा बेनेगल",
+    "प्रकाश मनु",
+    "हरीश निगम",
+    "मनीष बाजपेयी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "टिंकल पत्रिका से।",
+   "topic": "राजा का प्रश्न"
+  },
+  {
+   "id": "4-dhve1-7.q5",
+   "q": "'वृद्ध' शब्द का अर्थ है —",
+   "options": [
+    "बूढ़ा",
+    "सर्वोत्तम",
+    "रुकना",
+    "विवेकवान"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शब्दों से मित्रता।",
+   "topic": "सलाहकार"
+  }
+ ],
+ "4-dhve1-8": [
+  {
+   "id": "4-dhve1-8.q1",
+   "q": "ओणम किस राज्य का त्योहार है?",
+   "options": [
+    "केरल",
+    "पंजाब",
+    "असम",
+    "गुजरात"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "केरल में ओणम का त्योहार।",
+   "topic": "पूक्कलम"
+  },
+  {
+   "id": "4-dhve1-8.q2",
+   "q": "पूक्कलम क्या है?",
+   "options": [
+    "फूलों की रंगोली",
+    "एक नाव",
+    "एक नृत्य",
+    "एक मिठाई"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "आँगन में पूक्कलम बनाए।",
+   "topic": "पूक्कलम"
+  },
+  {
+   "id": "4-dhve1-8.q3",
+   "q": "वामन ने महाबली से क्या माँगा?",
+   "options": [
+    "तीन पग भूमि",
+    "सोना",
+    "राज्य का आधा भाग",
+    "हाथी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "तीन पग भूमि की याचना।",
+   "topic": "महाबली की कथा"
+  },
+  {
+   "id": "4-dhve1-8.q4",
+   "q": "नौका-दौड़ कहाँ होती है?",
+   "options": [
+    "आरन्मुला में",
+    "जयपुर में",
+    "काननपुर में",
+    "उदयपुर में"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "केरल का एक स्थान।",
+   "topic": "नौका-दौड़"
+  },
+  {
+   "id": "4-dhve1-8.q5",
+   "q": "महाबली वर्ष में एक बार क्यों आते हैं, ऐसी मान्यता है?",
+   "options": [
+    "अपनी प्रजा से मिलने",
+    "युद्ध करने",
+    "कर लेने",
+    "नाव चलाने"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "उन्होंने यही याचना की थी।",
+   "topic": "सबका त्योहार"
+  }
+ ],
+ "4-dhve1-9": [
+  {
+   "id": "4-dhve1-9.q1",
+   "q": "सम्मेलन का अध्यक्ष किसे बनाया गया?",
+   "options": [
+    "लड्डू दादा",
+    "जलेबी बहन",
+    "रसगुल्ला",
+    "बरफ़ी बहन"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "लड्डू दादा को अध्यक्ष बनाया गया।",
+   "topic": "सम्मेलन"
+  },
+  {
+   "id": "4-dhve1-9.q2",
+   "q": "रसगुल्ला के अनुसार मिठाइयों की उपेक्षा का कारण क्या है?",
+   "options": [
+    "अति मिठास",
+    "खराब रंग",
+    "महँगी कीमत",
+    "कम स्वाद"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "हमारी अति मिठास ही।",
+   "topic": "अति मिठास"
+  },
+  {
+   "id": "4-dhve1-9.q3",
+   "q": "'जहाँ अति होती है, वहाँ ___ होती है।'",
+   "options": [
+    "क्षति",
+    "खुशी",
+    "मिठास",
+    "दुकान"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "रबड़ी जी का कथन।",
+   "topic": "अति मिठास"
+  },
+  {
+   "id": "4-dhve1-9.q4",
+   "q": "लड्डू दादा ने लोगों को क्या सुझाव दिया?",
+   "options": [
+    "जीभ पर नियंत्रण रखें और शारीरिक श्रम करें",
+    "मिठाई कभी न खाएँ",
+    "केवल मिठाई खाएँ",
+    "दुकान बंद करें"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अति न करें, स्वस्थ रहें।",
+   "topic": "जहाँ अति, वहाँ क्षति"
+  },
+  {
+   "id": "4-dhve1-9.q5",
+   "q": "बंद दुकान किस हलवाई की थी?",
+   "options": [
+    "छगनलाल",
+    "धन्नू शाह",
+    "मदन",
+    "अमर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ की पहली पंक्ति।",
+   "topic": "सम्मेलन"
+  }
+ ],
+ "4-dhve1-10": [
+  {
+   "id": "4-dhve1-10.q1",
+   "q": "नया कैमरा कौन लाया?",
+   "options": [
+    "चाचा",
+    "छोटू",
+    "दादा",
+    "अम्मा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "नया कैमरा चाचा लाए।",
+   "topic": "नया कैमरा"
+  },
+  {
+   "id": "4-dhve1-10.q2",
+   "q": "'छिपा हुआ क्या इसमें पेंटर?' किसने कहा?",
+   "options": [
+    "छोटू ने",
+    "चाचा ने",
+    "दादी ने",
+    "भैया ने"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मैं बोला।",
+   "topic": "पेंटर?"
+  },
+  {
+   "id": "4-dhve1-10.q3",
+   "q": "चाचा के अनुसार कैमरा किसका खेल है?",
+   "options": [
+    "प्रकाश-छाया का",
+    "पानी का",
+    "हवा का",
+    "आवाज़ का"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "है प्रकाश-छाया का खेल।",
+   "topic": "प्रकाश-छाया का खेल"
+  },
+  {
+   "id": "4-dhve1-10.q4",
+   "q": "कविता में किसे अपना मित्र समझने को कहा गया है?",
+   "options": [
+    "कैमरे को",
+    "चाचा को",
+    "कोयल को",
+    "अम्मा को"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "समझो इसको अपना मित्र।",
+   "topic": "पेंटर?"
+  },
+  {
+   "id": "4-dhve1-10.q5",
+   "q": "'कैमरा' कविता के कवि कौन हैं?",
+   "options": [
+    "प्रकाश मनु",
+    "हरीश निगम",
+    "निरंकार देव 'सेवक'",
+    "मनीष बाजपेयी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कविता के नीचे नाम।",
+   "topic": "नया कैमरा"
+  }
+ ],
+ "4-dhve1-11": [
+  {
+   "id": "4-dhve1-11.q1",
+   "q": "सबसे अच्छी कविता पर कितना पुरस्कार था?",
+   "options": [
+    "सौ अशर्फियाँ",
+    "एक घोड़ा",
+    "दस रुपये",
+    "एक महल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "ढिंढोरे में बताया।",
+   "topic": "मदन की कविता"
+  },
+  {
+   "id": "4-dhve1-11.q2",
+   "q": "'खुदुर-खुदुर का खोदत है?' पंक्ति किसे देखकर सूझी?",
+   "options": [
+    "कुत्ते को",
+    "भैंस को",
+    "साँप को",
+    "चिड़िया को"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कुत्ता पंजों से जमीन खोद रहा था।",
+   "topic": "धन्नू शाह"
+  },
+  {
+   "id": "4-dhve1-11.q3",
+   "q": "धन्नू शाह असल में कौन था?",
+   "options": [
+    "एक चोर",
+    "राजा का मंत्री",
+    "मदन का भाई",
+    "कवि"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "खज़ाने में सेंध लगा रहे चोरों में।",
+   "topic": "संयोग"
+  },
+  {
+   "id": "4-dhve1-11.q4",
+   "q": "चोरों ने कविता की पंक्तियाँ कब सुनीं?",
+   "options": [
+    "रात को जब राजा छज्जे पर कविता दोहरा रहे थे",
+    "दरबार में",
+    "सुबह बाज़ार में",
+    "मदन के घर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "राजा की भी नींद गायब हो गई।",
+   "topic": "संयोग"
+  },
+  {
+   "id": "4-dhve1-11.q5",
+   "q": "अंत में मदन को क्या मिला?",
+   "options": [
+    "सोना-चाँदी",
+    "सज़ा",
+    "नई गाय",
+    "कुछ नहीं"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मदन को मालामाल कर दिया गया।",
+   "topic": "इनाम"
+  }
+ ],
+ "4-dhve1-12": [
+  {
+   "id": "4-dhve1-12.q1",
+   "q": "तेनालीरामन किस राजा के दरबार में थे?",
+   "options": [
+    "कृष्णदेव राय",
+    "अकबर",
+    "अशोक",
+    "महाबली"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "विजयनगर के राजा।",
+   "topic": "तेनालीरामन"
+  },
+  {
+   "id": "4-dhve1-12.q2",
+   "q": "दरबारियों ने राजा से क्या झूठ कहा?",
+   "options": [
+    "तेनाली शतरंज का माहिर है",
+    "तेनाली बीमार है",
+    "तेनाली चोर है",
+    "तेनाली गायक है"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बड़े-बड़ों को मात दी है।",
+   "topic": "दरबारियों की चाल"
+  },
+  {
+   "id": "4-dhve1-12.q3",
+   "q": "राजा ने तेनाली को क्या दंड दिया?",
+   "options": [
+    "भरी सभा में मुंडन",
+    "जेल",
+    "देश निकाला",
+    "जुर्माना"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सिर मुँड़वा दूँगा।",
+   "topic": "मुंडन का दंड"
+  },
+  {
+   "id": "4-dhve1-12.q4",
+   "q": "तेनाली ने बालों पर कितनी अशर्फ़ियाँ उधार बताईं?",
+   "options": [
+    "पाँच हज़ार",
+    "सौ",
+    "दस",
+    "एक लाख"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाँच हजार अशर्फियाँ।",
+   "topic": "मुंडन का दंड"
+  },
+  {
+   "id": "4-dhve1-12.q5",
+   "q": "राजा ने दंड क्यों वापस लिया?",
+   "options": [
+    "तेनाली ने कहा कि अब राजा ही उसके माता-पिता हैं",
+    "तेनाली रोने लगा",
+    "नाई भाग गया",
+    "दरबारी नाराज़ हुए"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मुंडन से पहले मृत्यु का डर।",
+   "topic": "चतुराई"
+  }
+ ],
+ "4-dhve1-13": [
+  {
+   "id": "4-dhve1-13.q1",
+   "q": "अध्यापक के अनुसार सूर्य क्या है?",
+   "options": [
+    "एक तारा",
+    "एक ग्रह",
+    "एक उपग्रह",
+    "एक धूमकेतु"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "उत्तम! सूर्य एक तारा है।",
+   "topic": "सूर्य एक तारा"
+  },
+  {
+   "id": "4-dhve1-13.q2",
+   "q": "सूर्य मुख्य रूप से किन गैसों से बना है?",
+   "options": [
+    "हाइड्रोजन और हीलियम",
+    "ऑक्सीजन और नाइट्रोजन",
+    "कार्बन और जल",
+    "केवल धुआँ"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अध्यापक ने बताया।",
+   "topic": "गैसों का गोला"
+  },
+  {
+   "id": "4-dhve1-13.q3",
+   "q": "'आदित्य' का अर्थ है —",
+   "options": [
+    "सूर्य",
+    "चाँद",
+    "तारा",
+    "बादल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "आदित्य का अर्थ है सूर्य।",
+   "topic": "गैसों का गोला"
+  },
+  {
+   "id": "4-dhve1-13.q4",
+   "q": "आदित्य-एल1 का प्रक्षेपण कब हुआ?",
+   "options": [
+    "2 सितंबर 2023",
+    "15 अगस्त 1947",
+    "26 जनवरी 2020",
+    "1 जनवरी 2000"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "इसरो ने प्रक्षेपण किया।",
+   "topic": "सूर्य के नाम"
+  },
+  {
+   "id": "4-dhve1-13.q5",
+   "q": "आदित्य-एल1 किसने भेजा?",
+   "options": [
+    "इसरो (भारतीय अंतरिक्ष अनुसंधान संगठन)",
+    "नासा",
+    "एक स्कूल",
+    "एक कंपनी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "हमारे देश का अंतरिक्ष संगठन।",
+   "topic": "आदित्य-एल1"
+  }
+ ],
+ "4-demm1-1": [
+  {
+   "id": "4-demm1-1.q1",
+   "q": "How many storeys does the Qutub Minar have?",
+   "options": [
+    "5",
+    "3",
+    "7",
+    "10"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Do you know box.",
+   "topic": "Models of buildings"
+  },
+  {
+   "id": "4-demm1-1.q2",
+   "q": "A flattened, opened box is called its…",
+   "options": [
+    "net",
+    "face",
+    "edge",
+    "corner"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Net of a box.",
+   "topic": "Nets"
+  },
+  {
+   "id": "4-demm1-1.q3",
+   "q": "On a die, which number is opposite 1?",
+   "options": [
+    "6",
+    "2",
+    "3",
+    "5"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Let Us Observe.",
+   "topic": "Prisms and pyramids"
+  },
+  {
+   "id": "4-demm1-1.q4",
+   "q": "An angle smaller than a right angle is…",
+   "options": [
+    "acute",
+    "obtuse",
+    "straight",
+    "flat"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Acute and obtuse angles.",
+   "topic": "Angles"
+  },
+  {
+   "id": "4-demm1-1.q5",
+   "q": "How many faces, corners and edges does a cube have?",
+   "options": [
+    "6 faces, 8 corners, 12 edges",
+    "4, 6, 8",
+    "5, 5, 8",
+    "6, 6, 9"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "I have 6 faces, 12 edges and 8 corners.",
+   "topic": "Prisms and pyramids"
+  }
+ ],
+ "4-demm1-2": [
+  {
+   "id": "4-demm1-2.q1",
+   "q": "Why did Mini, Bholu and Rani draw the same brick differently?",
+   "options": [
+    "They looked from different sides",
+    "They had different bricks",
+    "They could not draw",
+    "The brick moved"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Different views.",
+   "topic": "Same brick, different drawings"
+  },
+  {
+   "id": "4-demm1-2.q2",
+   "q": "Looking at a tree from above gives its…",
+   "options": [
+    "top view",
+    "side view",
+    "front view",
+    "back view"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Views.",
+   "topic": "Three views"
+  },
+  {
+   "id": "4-demm1-2.q3",
+   "q": "Who could see all the children playing?",
+   "options": [
+    "Mini, looking from the top",
+    "Rani",
+    "Jagat",
+    "Nobody"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Scene 4.",
+   "topic": "Seeing from above"
+  },
+  {
+   "id": "4-demm1-2.q4",
+   "q": "Which three views does the chapter talk about?",
+   "options": [
+    "Top, front and side",
+    "Up, down and inside",
+    "Left, right and middle",
+    "Near, far and close"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Note for teachers.",
+   "topic": "Three views"
+  },
+  {
+   "id": "4-demm1-2.q5",
+   "q": "What did Jagat and Mini use to make buildings?",
+   "options": [
+    "Empty matchboxes",
+    "Bricks",
+    "Clay",
+    "Sticks"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Boxy buildings.",
+   "topic": "Boxy buildings"
+  }
+ ],
+ "4-demm1-3": [
+  {
+   "id": "4-demm1-3.q1",
+   "q": "Numbers that can be put in pairs are called…",
+   "options": [
+    "even numbers",
+    "odd numbers",
+    "big numbers",
+    "round numbers"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shiv's arrangement.",
+   "topic": "Even numbers"
+  },
+  {
+   "id": "4-demm1-3.q2",
+   "q": "Which of these is odd?",
+   "options": [
+    "27",
+    "28",
+    "40",
+    "64"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "27 cannot be paired.",
+   "topic": "Odd numbers"
+  },
+  {
+   "id": "4-demm1-3.q3",
+   "q": "The numbers just before and after an odd number are…",
+   "options": [
+    "even",
+    "odd",
+    "zero",
+    "the same"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shirley notices this.",
+   "topic": "Odd numbers"
+  },
+  {
+   "id": "4-demm1-3.q4",
+   "q": "If Gundappa plucks 5 coconuts from each of 4 trees, how many does he get?",
+   "options": [
+    "20",
+    "9",
+    "15",
+    "25"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "4 groups of 5.",
+   "topic": "Counting in groups"
+  },
+  {
+   "id": "4-demm1-3.q5",
+   "q": "Are all numbers in the times-2 table even?",
+   "options": [
+    "Yes",
+    "No",
+    "Only some",
+    "Only big ones"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Every one can be paired.",
+   "topic": "Even numbers"
+  }
+ ],
+ "4-demm1-4": [
+  {
+   "id": "4-demm1-4.q1",
+   "q": "10 hundreds make…",
+   "options": [
+    "1 thousand",
+    "1 ten",
+    "100",
+    "10 thousand"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Times-10.",
+   "topic": "Thousand"
+  },
+  {
+   "id": "4-demm1-4.q2",
+   "q": "How do you write 7 Thousand 0 Hundreds 2 Tens 4 Ones?",
+   "options": [
+    "7024",
+    "724",
+    "7240",
+    "70024"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ram wrote 724, which is wrong.",
+   "topic": "Place value"
+  },
+  {
+   "id": "4-demm1-4.q3",
+   "q": "800 + ___ = 1000",
+   "options": [
+    "200",
+    "100",
+    "300",
+    "20"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Break up one thousand.",
+   "topic": "Making 1000"
+  },
+  {
+   "id": "4-demm1-4.q4",
+   "q": "About how many Indian rhinoceroses are there now?",
+   "options": [
+    "4000",
+    "200",
+    "400",
+    "40,000"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Did you know box.",
+   "topic": "Big numbers in India"
+  },
+  {
+   "id": "4-demm1-4.q5",
+   "q": "The Thousand Pillars Temple is in…",
+   "options": [
+    "Karnataka",
+    "Assam",
+    "Punjab",
+    "Gujarat"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Moodubidiri town.",
+   "topic": "Big numbers in India"
+  }
+ ],
+ "4-demm1-5": [
+  {
+   "id": "4-demm1-5.q1",
+   "q": "Two quarters of a paper are equal to…",
+   "options": [
+    "one half",
+    "one quarter",
+    "one whole",
+    "one third"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Samina's choice.",
+   "topic": "Half and quarter"
+  },
+  {
+   "id": "4-demm1-5.q2",
+   "q": "When more people share the same dhokla, each share becomes…",
+   "options": [
+    "smaller",
+    "bigger",
+    "the same",
+    "zero"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dhokla story.",
+   "topic": "More sharers, smaller share"
+  },
+  {
+   "id": "4-demm1-5.q3",
+   "q": "How many pieces of 1/5 make a whole?",
+   "options": [
+    "5",
+    "4",
+    "1",
+    "10"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sumedha joins 5 pieces of 1/5.",
+   "topic": "More sharers, smaller share"
+  },
+  {
+   "id": "4-demm1-5.q4",
+   "q": "What is 1/4 of 8 diyas?",
+   "options": [
+    "2",
+    "4",
+    "1",
+    "8"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Divide 8 into 4 equal parts.",
+   "topic": "Fraction of a group"
+  },
+  {
+   "id": "4-demm1-5.q5",
+   "q": "Which is bigger?",
+   "options": [
+    "1/2",
+    "1/4",
+    "1/8",
+    "1/6"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fewer equal parts means bigger parts.",
+   "topic": "More sharers, smaller share"
+  }
+ ],
+ "4-demm1-6": [
+  {
+   "id": "4-demm1-6.q1",
+   "q": "1 metre is equal to…",
+   "options": [
+    "100 cm",
+    "10 cm",
+    "1000 cm",
+    "50 cm"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A metre scale has 100 equal parts.",
+   "topic": "Centimetre"
+  },
+  {
+   "id": "4-demm1-6.q2",
+   "q": "Half metre + half metre =",
+   "options": [
+    "1 metre",
+    "2 metres",
+    "1/4 metre",
+    "100 metres"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Measuring is fun.",
+   "topic": "Metre"
+  },
+  {
+   "id": "4-demm1-6.q3",
+   "q": "Which unit suits measuring an eraser?",
+   "options": [
+    "Centimetre",
+    "Metre",
+    "Kilometre",
+    "Kilogram"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Measuring small things.",
+   "topic": "Centimetre"
+  },
+  {
+   "id": "4-demm1-6.q4",
+   "q": "About how long is a blue whale?",
+   "options": [
+    "30 metres",
+    "3 metres",
+    "300 metres",
+    "6 metres"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Guess the length.",
+   "topic": "Estimate first"
+  },
+  {
+   "id": "4-demm1-6.q5",
+   "q": "How many 20 cm stickers cover a 2 m board?",
+   "options": [
+    "10",
+    "20",
+    "5",
+    "2"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "2 m = 200 cm; 200 ÷ 20 = 10.",
+   "topic": "Broken scale"
+  }
+ ],
+ "4-demm1-7": [
+  {
+   "id": "4-demm1-7.q1",
+   "q": "Mawlynnong is in which state?",
+   "options": [
+    "Meghalaya",
+    "Kerala",
+    "Assam",
+    "Goa"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "School trip poster.",
+   "topic": "Mawlynnong"
+  },
+  {
+   "id": "4-demm1-7.q2",
+   "q": "If the cost is 113 and you pay 150, the balance is…",
+   "options": [
+    "37",
+    "47",
+    "27",
+    "263"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "150 - 113 = 37.",
+   "topic": "Balance"
+  },
+  {
+   "id": "4-demm1-7.q3",
+   "q": "24 + 28 =",
+   "options": [
+    "52",
+    "42",
+    "412",
+    "62"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "4 + 8 = 12, regroup to 1 ten.",
+   "topic": "Regrouping"
+  },
+  {
+   "id": "4-demm1-7.q4",
+   "q": "438 + 476 =",
+   "options": [
+    "914",
+    "814",
+    "904",
+    "1014"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "914 children went on the trip.",
+   "topic": "Regrouping"
+  },
+  {
+   "id": "4-demm1-7.q5",
+   "q": "Mawlynnong is called…",
+   "options": [
+    "Asia's cleanest village",
+    "the biggest city",
+    "the coldest village",
+    "the oldest town"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Poster.",
+   "topic": "Mawlynnong"
+  }
+ ],
+ "4-demm1-8": [
+  {
+   "id": "4-demm1-8.q1",
+   "q": "1 kg is equal to…",
+   "options": [
+    "1000 g",
+    "100 g",
+    "10 g",
+    "500 g"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Let Us Explore.",
+   "topic": "Kilogram and gram"
+  },
+  {
+   "id": "4-demm1-8.q2",
+   "q": "How many 250 g boxes make 1 kg?",
+   "options": [
+    "4",
+    "2",
+    "5",
+    "10"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mrs Fernandes's order.",
+   "topic": "Equal packets"
+  },
+  {
+   "id": "4-demm1-8.q3",
+   "q": "1 litre is equal to…",
+   "options": [
+    "1000 ml",
+    "100 ml",
+    "500 ml",
+    "10 ml"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Let Us Find.",
+   "topic": "Litre and millilitre"
+  },
+  {
+   "id": "4-demm1-8.q4",
+   "q": "How many 500 ml bottles fill a 1 litre bottle?",
+   "options": [
+    "2",
+    "5",
+    "4",
+    "1"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "500 ml + 500 ml = 1 l.",
+   "topic": "Litre and millilitre"
+  },
+  {
+   "id": "4-demm1-8.q5",
+   "q": "Which is used in less than 1 ml at a time?",
+   "options": [
+    "Eye drops",
+    "Cooking oil",
+    "Bath water",
+    "Juice"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Let Us Do.",
+   "topic": "Estimate"
+  }
+ ],
+ "4-demm1-9": [
+  {
+   "id": "4-demm1-9.q1",
+   "q": "The frog jumps 3 steps at a time. Will it land on 67?",
+   "options": [
+    "No",
+    "Yes",
+    "Only twice",
+    "Only at the end"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "67 is not a multiple of 3.",
+   "topic": "Multiples"
+  },
+  {
+   "id": "4-demm1-9.q2",
+   "q": "12 lilies with 3 petals each have how many petals?",
+   "options": [
+    "36",
+    "15",
+    "33",
+    "39"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "10 × 3 + 2 × 3.",
+   "topic": "Splitting"
+  },
+  {
+   "id": "4-demm1-9.q3",
+   "q": "80 petals in hibiscus flowers with 5 petals each means…",
+   "options": [
+    "16 flowers",
+    "8 flowers",
+    "20 flowers",
+    "75 flowers"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "80 ÷ 5.",
+   "topic": "Division"
+  },
+  {
+   "id": "4-demm1-9.q4",
+   "q": "A common multiple of 3 and 4 is…",
+   "options": [
+    "12",
+    "7",
+    "9",
+    "10"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Both frog and squirrel land on 12.",
+   "topic": "Common multiples"
+  },
+  {
+   "id": "4-demm1-9.q5",
+   "q": "The rabbit jumps 6 steps. How many jumps to reach 48?",
+   "options": [
+    "8",
+    "6",
+    "7",
+    "9"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "6 × 8 = 48.",
+   "topic": "Multiples"
+  }
+ ],
+ "4-demm1-10": [
+  {
+   "id": "4-demm1-10.q1",
+   "q": "6049 + 3054 =",
+   "options": [
+    "9103",
+    "9093",
+    "8103",
+    "9003"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Elephants in Karnataka and Kerala.",
+   "topic": "4-digit addition"
+  },
+  {
+   "id": "4-demm1-10.q2",
+   "q": "In NIM, if the other player reaches 7 and it is your turn, can you win?",
+   "options": [
+    "Yes, by adding 1 to make 8",
+    "No",
+    "Only by adding 2",
+    "Only if you go first"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "From 8, any move lets you reach 10.",
+   "topic": "NIM game"
+  },
+  {
+   "id": "4-demm1-10.q3",
+   "q": "27 reversed and added gives…",
+   "options": [
+    "99",
+    "72",
+    "90",
+    "100"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "27 + 72.",
+   "topic": "Reverse and add"
+  },
+  {
+   "id": "4-demm1-10.q4",
+   "q": "Which park is in the visitors problem?",
+   "options": [
+    "Kaziranga National Park",
+    "Gir",
+    "Corbett",
+    "Sundarbans"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Let Us Do.",
+   "topic": "Word problems"
+  },
+  {
+   "id": "4-demm1-10.q5",
+   "q": "Which state has 1817 leopards in the book?",
+   "options": [
+    "Madhya Pradesh",
+    "Gujarat",
+    "Karnataka",
+    "Kerala"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Leopard problem.",
+   "topic": "4-digit addition"
+  }
+ ],
+ "4-demm1-11": [
+  {
+   "id": "4-demm1-11.q1",
+   "q": "A line that divides a shape into two matching halves is a…",
+   "options": [
+    "line of symmetry",
+    "straight edge",
+    "diagonal",
+    "corner"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ink design.",
+   "topic": "Line of symmetry"
+  },
+  {
+   "id": "4-demm1-11.q2",
+   "q": "Why is 'AMBULANCE' written in reverse on an ambulance?",
+   "options": [
+    "So drivers can read it in their mirrors",
+    "To look nice",
+    "It is a mistake",
+    "To hide it"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Discuss.",
+   "topic": "Mirror images"
+  },
+  {
+   "id": "4-demm1-11.q3",
+   "q": "Which digit looks the same in a mirror placed beside it?",
+   "options": [
+    "8",
+    "2",
+    "4",
+    "7"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Games with a mirror.",
+   "topic": "Mirror images"
+  },
+  {
+   "id": "4-demm1-11.q4",
+   "q": "How do you make an ink design?",
+   "options": [
+    "Fold paper, drop colour on the fold and press",
+    "Draw with a ruler",
+    "Cut a circle",
+    "Tear the paper"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Steps 1 to 4.",
+   "topic": "Line of symmetry"
+  },
+  {
+   "id": "4-demm1-11.q5",
+   "q": "What did the children fold to test symmetry while flying?",
+   "options": [
+    "A paper airplane",
+    "A kite",
+    "A boat",
+    "A hat"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Making a paper airplane.",
+   "topic": "Paper plane"
+  }
+ ],
+ "4-demm1-12": [
+  {
+   "id": "4-demm1-12.q1",
+   "q": "How many days are there in a leap year?",
+   "options": [
+    "366",
+    "365",
+    "364",
+    "360"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "One extra day.",
+   "topic": "Leap year"
+  },
+  {
+   "id": "4-demm1-12.q2",
+   "q": "2024 is a leap year. Which is the next leap year?",
+   "options": [
+    "2028",
+    "2025",
+    "2026",
+    "2030"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Every four years.",
+   "topic": "Leap year"
+  },
+  {
+   "id": "4-demm1-12.q3",
+   "q": "11:45 PM in 24-hour time is…",
+   "options": [
+    "23:45",
+    "11:45",
+    "21:45",
+    "12:45"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Hours table.",
+   "topic": "24-hour time"
+  },
+  {
+   "id": "4-demm1-12.q4",
+   "q": "Raghav starts homework at 10:20 AM and takes 25 minutes. He finishes at…",
+   "options": [
+    "10:45 AM",
+    "10:25 AM",
+    "10:55 AM",
+    "11:05 AM"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Hours and minutes.",
+   "topic": "Adding minutes"
+  },
+  {
+   "id": "4-demm1-12.q5",
+   "q": "04/07/2024 is read as…",
+   "options": [
+    "4 July 2024",
+    "7 April 2024",
+    "4 July 2004",
+    "24 July 2004"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Do you know box.",
+   "topic": "Dates"
+  }
+ ],
+ "4-demm1-13": [
+  {
+   "id": "4-demm1-13.q1",
+   "q": "5 × 15 =",
+   "options": [
+    "75",
+    "55",
+    "65",
+    "80"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "5 × 10 + 5 × 5.",
+   "topic": "Splitting"
+  },
+  {
+   "id": "4-demm1-13.q2",
+   "q": "3 × 14 =",
+   "options": [
+    "42",
+    "34",
+    "21",
+    "44"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Double of 3 × 7.",
+   "topic": "Doubling"
+  },
+  {
+   "id": "4-demm1-13.q3",
+   "q": "14 × 10 =",
+   "options": [
+    "140",
+    "104",
+    "14",
+    "1400"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "14 tens.",
+   "topic": "Times-10"
+  },
+  {
+   "id": "4-demm1-13.q4",
+   "q": "10 × 10 =",
+   "options": [
+    "100",
+    "20",
+    "1000",
+    "10"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "10 tens = 1 hundred.",
+   "topic": "Times-10"
+  },
+  {
+   "id": "4-demm1-13.q5",
+   "q": "6 × 14 can be found as…",
+   "options": [
+    "double of 6 × 7",
+    "6 + 14",
+    "half of 6 × 7",
+    "6 × 10 - 4"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Splitting into equal groups.",
+   "topic": "Doubling"
+  }
+ ],
+ "4-demm1-14": [
+  {
+   "id": "4-demm1-14.q1",
+   "q": "Which question finds the most liked subject?",
+   "options": [
+    "Which subject do you like the most?",
+    "Which subjects do you like?",
+    "Do you like school?",
+    "What is your name?"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Anjali's question.",
+   "topic": "Asking the right question"
+  },
+  {
+   "id": "4-demm1-14.q2",
+   "q": "How many children did Anjali and Rohan record?",
+   "options": [
+    "45",
+    "40",
+    "30",
+    "50"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A total of 45 children.",
+   "topic": "Recording"
+  },
+  {
+   "id": "4-demm1-14.q3",
+   "q": "A chart that uses pictures to show data is a…",
+   "options": [
+    "pictograph",
+    "map",
+    "calendar",
+    "clock"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bal Mela.",
+   "topic": "Pictographs"
+  },
+  {
+   "id": "4-demm1-14.q4",
+   "q": "What does 'P.E.' stand for in their record?",
+   "options": [
+    "Physical Education",
+    "Pencil Eraser",
+    "Picture English",
+    "Play Every day"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Recording answers.",
+   "topic": "Recording"
+  },
+  {
+   "id": "4-demm1-14.q5",
+   "q": "After counting, the information is put in a…",
+   "options": [
+    "table",
+    "story",
+    "poem",
+    "song"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fill the table.",
+   "topic": "Tables"
+  }
+ ],
+ "4-deev1-1": [
+  {
+   "id": "4-deev1-1.q1",
+   "q": "When is Van Mahotsav celebrated?",
+   "options": [
+    "1 to 7 July",
+    "1 to 7 January",
+    "14 November",
+    "15 August"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Do you know box.",
+   "topic": "Van Mahotsav"
+  },
+  {
+   "id": "4-deev1-1.q2",
+   "q": "Who brought saplings for the park?",
+   "options": [
+    "Noor",
+    "Babita",
+    "Sameer",
+    "Chandan"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "From her plant nursery.",
+   "topic": "Helping hands"
+  },
+  {
+   "id": "4-deev1-1.q3",
+   "q": "What did Sameer do for the park?",
+   "options": [
+    "Fixed the benches",
+    "Repaired the street light",
+    "Planted trees",
+    "Painted walls"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Helping hands.",
+   "topic": "Helping hands"
+  },
+  {
+   "id": "4-deev1-1.q4",
+   "q": "Where did the village elders gather to talk?",
+   "options": [
+    "Under the big banyan tree",
+    "At the bus stop",
+    "In the school",
+    "At the market"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A tour around my village.",
+   "topic": "Community places"
+  },
+  {
+   "id": "4-deev1-1.q5",
+   "q": "What does a health centre do?",
+   "options": [
+    "Provides treatment for illness",
+    "Sells clothes",
+    "Carries letters",
+    "Keeps money safe"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Connections table.",
+   "topic": "Community places"
+  }
+ ],
+ "4-deev1-2": [
+  {
+   "id": "4-deev1-2.q1",
+   "q": "What does ATM stand for?",
+   "options": [
+    "Automated Teller Machine",
+    "Any Time Money",
+    "Automatic Ticket Machine",
+    "All Time Market"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dada ji explains.",
+   "topic": "Community services"
+  },
+  {
+   "id": "4-deev1-2.q2",
+   "q": "Long ago, messages were sent using…",
+   "options": [
+    "pigeons and messengers",
+    "email",
+    "video calls",
+    "mobile phones"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Do you know box.",
+   "topic": "Communication"
+  },
+  {
+   "id": "4-deev1-2.q3",
+   "q": "On a map, North is shown…",
+   "options": [
+    "upwards",
+    "downwards",
+    "on the left",
+    "on the right"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Map directions.",
+   "topic": "Maps"
+  },
+  {
+   "id": "4-deev1-2.q4",
+   "q": "Why do people keep money in a bank?",
+   "options": [
+    "It is safe and helps save for the future",
+    "To spend it faster",
+    "To lose it",
+    "To give it away"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Savings for the future.",
+   "topic": "Community services"
+  },
+  {
+   "id": "4-deev1-2.q5",
+   "q": "What was the hospital organising?",
+   "options": [
+    "An eye check-up camp",
+    "A food festival",
+    "A cricket match",
+    "A book fair"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Banner outside the hospital.",
+   "topic": "Community services"
+  }
+ ],
+ "4-deev1-3": [
+  {
+   "id": "4-deev1-3.q1",
+   "q": "Where did the nature trail take place?",
+   "options": [
+    "Pachmarhi, Madhya Pradesh",
+    "Shimla",
+    "Puri",
+    "Jaipur"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The adventure begins.",
+   "topic": "Forest rules"
+  },
+  {
+   "id": "4-deev1-3.q2",
+   "q": "How many pairs of legs does an insect have?",
+   "options": [
+    "Three",
+    "Two",
+    "Four",
+    "Five"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Arya explains.",
+   "topic": "Insects"
+  },
+  {
+   "id": "4-deev1-3.q3",
+   "q": "Why is the hornbill called so?",
+   "options": [
+    "It has a horn-like headgear on its forehead",
+    "It makes a horn sound",
+    "It eats horns",
+    "It lives in horns"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Abha explains.",
+   "topic": "Animal features"
+  },
+  {
+   "id": "4-deev1-3.q4",
+   "q": "Which is a safety rule in the forest?",
+   "options": [
+    "Do not feed animals",
+    "Bring polythene bags",
+    "Throw garbage anywhere",
+    "Tease the monkeys"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dos and Don'ts.",
+   "topic": "Forest rules"
+  },
+  {
+   "id": "4-deev1-3.q5",
+   "q": "The lines on a leaf are called…",
+   "options": [
+    "veins",
+    "roots",
+    "stems",
+    "petals"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Leaves.",
+   "topic": "Web of life"
+  }
+ ],
+ "4-deev1-4": [
+  {
+   "id": "4-deev1-4.q1",
+   "q": "Which tree is called the 'flame of the forest'?",
+   "options": [
+    "Palash",
+    "Neem",
+    "Banyan",
+    "Mango"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Father explains.",
+   "topic": "Flame of the forest"
+  },
+  {
+   "id": "4-deev1-4.q2",
+   "q": "What were the earthen pots lined with to protect grain?",
+   "options": [
+    "Neem leaves",
+    "Plastic",
+    "Paper",
+    "Cloth"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Storing grains.",
+   "topic": "Traditional storage"
+  },
+  {
+   "id": "4-deev1-4.q3",
+   "q": "The Jenu Kurubas are known for collecting…",
+   "options": [
+    "honey",
+    "salt",
+    "cotton",
+    "fish"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Jenu means honey.",
+   "topic": "Respect for nature"
+  },
+  {
+   "id": "4-deev1-4.q4",
+   "q": "Gond art uses…",
+   "options": [
+    "natural colours",
+    "plastic paint",
+    "crayons only",
+    "ink pens"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Do you know box.",
+   "topic": "Natural houses and art"
+  },
+  {
+   "id": "4-deev1-4.q5",
+   "q": "Small patches of forest protected by local communities are called…",
+   "options": [
+    "sacred groves",
+    "national parks",
+    "farms",
+    "gardens"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Do you know box.",
+   "topic": "Respect for nature"
+  }
+ ],
+ "4-deev1-5": [
+  {
+   "id": "4-deev1-5.q1",
+   "q": "Ugadi Pachadi has how many tastes?",
+   "options": [
+    "Six",
+    "Three",
+    "Four",
+    "Two"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mystery Masala.",
+   "topic": "Six tastes"
+  },
+  {
+   "id": "4-deev1-5.q2",
+   "q": "Pulses, milk and eggs are…",
+   "options": [
+    "body-building foods",
+    "energy-giving foods",
+    "junk foods",
+    "protective foods only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Food groups.",
+   "topic": "Food groups"
+  },
+  {
+   "id": "4-deev1-5.q3",
+   "q": "Fruits and vegetables like amla and spinach are called…",
+   "options": [
+    "protective foods",
+    "energy foods",
+    "junk food",
+    "sweets"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They protect us from diseases.",
+   "topic": "Food groups"
+  },
+  {
+   "id": "4-deev1-5.q4",
+   "q": "Which of these is junk food?",
+   "options": [
+    "Soft drinks",
+    "Sprouts",
+    "Dal",
+    "Guava"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Say no to junk food.",
+   "topic": "Junk food"
+  },
+  {
+   "id": "4-deev1-5.q5",
+   "q": "Jowar and bajra are…",
+   "options": [
+    "millets",
+    "fruits",
+    "spices",
+    "vegetables"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Millet foods.",
+   "topic": "Millets"
+  }
+ ],
+ "4-deev1-6": [
+  {
+   "id": "4-deev1-6.q1",
+   "q": "In the mindful eating activity, what was placed on the students' palms?",
+   "options": [
+    "A peanut",
+    "A grape",
+    "A coin",
+    "A seed of mango"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mindful eating.",
+   "topic": "Mindful eating"
+  },
+  {
+   "id": "4-deev1-6.q2",
+   "q": "Why should we not waste food?",
+   "options": [
+    "It respects the hard work of everyone who brought it",
+    "Food is unlimited",
+    "Waste is good for health",
+    "Plates must be empty"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Valuing food.",
+   "topic": "Gratitude"
+  },
+  {
+   "id": "4-deev1-6.q3",
+   "q": "What happens if we do not sleep enough?",
+   "options": [
+    "We feel tired and find it hard to focus",
+    "We grow taller",
+    "We feel fresh",
+    "Nothing changes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sleep well too.",
+   "topic": "Exercise and sleep"
+  },
+  {
+   "id": "4-deev1-6.q4",
+   "q": "Which festival shows gratitude to nature for food?",
+   "options": [
+    "Lohri",
+    "Teachers' Day",
+    "Republic Day",
+    "Children's Day"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Do you know box.",
+   "topic": "Gratitude"
+  },
+  {
+   "id": "4-deev1-6.q5",
+   "q": "Which helps improve posture and keep us active?",
+   "options": [
+    "Yoga",
+    "Watching TV",
+    "Skipping meals",
+    "Sleeping all day"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Enjoy sports.",
+   "topic": "Exercise and sleep"
+  }
+ ],
+ "4-deev1-7": [
+  {
+   "id": "4-deev1-7.q1",
+   "q": "Where should the toothpick be for a spinner to spin well?",
+   "options": [
+    "At the centre",
+    "Near the edge",
+    "Outside the card",
+    "Anywhere"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Spinner activity.",
+   "topic": "Spinning"
+  },
+  {
+   "id": "4-deev1-7.q2",
+   "q": "What happens to aluminium foil pressed tightly into a ball?",
+   "options": [
+    "It sinks",
+    "It floats",
+    "It flies",
+    "It melts"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shape matters.",
+   "topic": "Floating and sinking"
+  },
+  {
+   "id": "4-deev1-7.q3",
+   "q": "A charkha is used to…",
+   "options": [
+    "twist cotton into thread",
+    "grind wheat",
+    "cut wood",
+    "pump water"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Do you know box.",
+   "topic": "Charkha"
+  },
+  {
+   "id": "4-deev1-7.q4",
+   "q": "Does floating depend only on weight?",
+   "options": [
+    "No, shape and other factors matter too",
+    "Yes, only weight",
+    "Only on colour",
+    "Only on size of the tub"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Floating or sinking.",
+   "topic": "Floating and sinking"
+  },
+  {
+   "id": "4-deev1-7.q5",
+   "q": "Which of these sinks?",
+   "options": [
+    "An iron nail",
+    "A leaf",
+    "An empty closed bottle",
+    "A cup-shaped foil"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Observation table.",
+   "topic": "Floating and sinking"
+  }
+ ],
+ "4-deev1-8": [
+  {
+   "id": "4-deev1-8.q1",
+   "q": "Which is the first step in making recycled paper?",
+   "options": [
+    "Tear newspapers and soak them in water",
+    "Burn the paper",
+    "Paint the paper",
+    "Iron the paper"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Prepare the paper pulp.",
+   "topic": "Recycled paper"
+  },
+  {
+   "id": "4-deev1-8.q2",
+   "q": "Paper in books is made from…",
+   "options": [
+    "wood pulp",
+    "plastic",
+    "glass",
+    "sand"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Many trees are cut.",
+   "topic": "Paper and trees"
+  },
+  {
+   "id": "4-deev1-8.q3",
+   "q": "Saying no to a plastic straw is an example of…",
+   "options": [
+    "Refuse",
+    "Recycle",
+    "Repurpose",
+    "Reuse"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "5Rs.",
+   "topic": "5Rs"
+  },
+  {
+   "id": "4-deev1-8.q4",
+   "q": "Painting an old bottle to use as a vase is…",
+   "options": [
+    "Repurpose",
+    "Refuse",
+    "Reduce",
+    "Recycle"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "5Rs.",
+   "topic": "5Rs"
+  },
+  {
+   "id": "4-deev1-8.q5",
+   "q": "Palm leaves used for writing long ago were called…",
+   "options": [
+    "talapatra",
+    "kagaz",
+    "charkha",
+    "pothi"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Do you know box.",
+   "topic": "Paper and trees"
+  }
+ ],
+ "4-deev1-9": [
+  {
+   "id": "4-deev1-9.q1",
+   "q": "Which animal is called the ship of the desert?",
+   "options": [
+    "Camel",
+    "Yak",
+    "Horse",
+    "Elephant"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Desert section.",
+   "topic": "Desert"
+  },
+  {
+   "id": "4-deev1-9.q2",
+   "q": "Where is Puri?",
+   "options": [
+    "Odisha",
+    "Punjab",
+    "Sikkim",
+    "Rajasthan"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Chandni's visit.",
+   "topic": "Coast"
+  },
+  {
+   "id": "4-deev1-9.q3",
+   "q": "Makki di roti and sarson da saag are popular in…",
+   "options": [
+    "Punjab",
+    "Odisha",
+    "Sikkim",
+    "Kerala"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Gurpreet's story.",
+   "topic": "Plains"
+  },
+  {
+   "id": "4-deev1-9.q4",
+   "q": "Which animal is used for mountain travel in Sikkim?",
+   "options": [
+    "Yak",
+    "Camel",
+    "Crocodile",
+    "Ostrich"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nayan's diary.",
+   "topic": "Mountains"
+  },
+  {
+   "id": "4-deev1-9.q5",
+   "q": "How does a cactus survive in the desert?",
+   "options": [
+    "It stores water in its stem",
+    "It drinks from rivers",
+    "It has big leaves",
+    "It grows in water"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Desert plants.",
+   "topic": "Desert"
+  }
+ ],
+ "4-deev1-10": [
+  {
+   "id": "4-deev1-10.q1",
+   "q": "When are shadows shortest?",
+   "options": [
+    "At noon",
+    "In the morning",
+    "In the evening",
+    "At night"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The shadows.",
+   "topic": "Shadows"
+  },
+  {
+   "id": "4-deev1-10.q2",
+   "q": "The full Moon is called…",
+   "options": [
+    "Poornima",
+    "Amavasya",
+    "Ekadashi",
+    "Sankranti"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Moon section.",
+   "topic": "Moon's shapes"
+  },
+  {
+   "id": "4-deev1-10.q3",
+   "q": "The sundial at Jantar Mantar is called…",
+   "options": [
+    "Samrat Yantra",
+    "Charkha",
+    "Chandrayaan",
+    "Talapatra"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Do you know box.",
+   "topic": "Sundial"
+  },
+  {
+   "id": "4-deev1-10.q4",
+   "q": "Diwali is celebrated when the Moon is…",
+   "options": [
+    "not visible (new Moon)",
+    "full",
+    "half",
+    "C-shaped"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Moon festivals.",
+   "topic": "Moon festivals"
+  },
+  {
+   "id": "4-deev1-10.q5",
+   "q": "If an object is moved closer to a torch, its shadow becomes…",
+   "options": [
+    "bigger",
+    "smaller",
+    "the same",
+    "disappears"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Torch activity.",
+   "topic": "Shadows"
+  }
+ ],
+ "4-bansuri-1": [
+  {
+   "id": "4-bansuri-1.q1",
+   "q": "Who wrote the Panchatantra?",
+   "options": [
+    "Vishnu Sharma",
+    "Nandalal Bose",
+    "Kalidasa",
+    "Tulsidas"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Panchatantra page.",
+   "topic": "Panchatantra"
+  },
+  {
+   "id": "4-bansuri-1.q2",
+   "q": "How did the hare defeat the lion?",
+   "options": [
+    "He showed the lion its own reflection in a well",
+    "He fought it",
+    "He ran away",
+    "He called other animals"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The Hare and the Lion.",
+   "topic": "Panchatantra"
+  },
+  {
+   "id": "4-bansuri-1.q3",
+   "q": "A 3D artwork that shows a scene inside a box is a…",
+   "options": [
+    "diorama",
+    "collage",
+    "kolam",
+    "frottage"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 1.5.",
+   "topic": "Diorama"
+  },
+  {
+   "id": "4-bansuri-1.q4",
+   "q": "Which artist's paintings show people in various occupations?",
+   "options": [
+    "Nandalal Bose",
+    "Raja Ravi Varma",
+    "Amrita Sher-Gil",
+    "M F Husain"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A picture gallery.",
+   "topic": "Arranging objects"
+  },
+  {
+   "id": "4-bansuri-1.q5",
+   "q": "What does 'pancha' mean?",
+   "options": [
+    "Five",
+    "Story",
+    "Animal",
+    "Forest"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Panchatantra page.",
+   "topic": "Panchatantra"
+  }
+ ],
+ "4-bansuri-2": [
+  {
+   "id": "4-bansuri-2.q1",
+   "q": "Rubbing a crayon over paper on a textured surface is called…",
+   "options": [
+    "frottage",
+    "collage",
+    "kolam",
+    "origami"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 2.2.",
+   "topic": "Frottage"
+  },
+  {
+   "id": "4-bansuri-2.q2",
+   "q": "A Kalpavriksha is a…",
+   "options": [
+    "wish-fulfilling tree",
+    "fruit tree",
+    "bamboo tree",
+    "Christmas tree"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Do you know box.",
+   "topic": "Texture"
+  },
+  {
+   "id": "4-bansuri-2.q3",
+   "q": "Pasting pieces of paper and leaves to make art is called…",
+   "options": [
+    "collage",
+    "frottage",
+    "sketching",
+    "printing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 2.3.",
+   "topic": "Collage"
+  },
+  {
+   "id": "4-bansuri-2.q4",
+   "q": "Which is a texture word?",
+   "options": [
+    "Bumpy",
+    "Blue",
+    "Tall",
+    "Five"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Textures can be felt by touch.",
+   "topic": "Texture"
+  },
+  {
+   "id": "4-bansuri-2.q5",
+   "q": "How is leaf printing done?",
+   "options": [
+    "Paint a leaf and press it on paper",
+    "Burn a leaf",
+    "Draw a leaf with a pen",
+    "Tear leaves"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 2.4.",
+   "topic": "Leaf printing"
+  }
+ ],
+ "4-bansuri-3": [
+  {
+   "id": "4-bansuri-3.q1",
+   "q": "What does 'aqua' mean?",
+   "options": [
+    "Water",
+    "Air",
+    "Fire",
+    "Earth"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Chapter opener.",
+   "topic": "Water patterns"
+  },
+  {
+   "id": "4-bansuri-3.q2",
+   "q": "In Tamil Nadu, the floor design is called…",
+   "options": [
+    "Kolam",
+    "Mandana",
+    "Alpana",
+    "Madhubani"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 3.5.",
+   "topic": "Kolam"
+  },
+  {
+   "id": "4-bansuri-3.q3",
+   "q": "A mobile in this chapter is…",
+   "options": [
+    "a hanging artwork that moves",
+    "a phone",
+    "a toy car",
+    "a painting on a wall"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 3.6.",
+   "topic": "Mobile"
+  },
+  {
+   "id": "4-bansuri-3.q4",
+   "q": "Kolams are drawn with…",
+   "options": [
+    "rice flour, stone powder or chalk",
+    "oil paint",
+    "ink",
+    "clay"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 3.5.",
+   "topic": "Kolam"
+  },
+  {
+   "id": "4-bansuri-3.q5",
+   "q": "What is drawn by mirroring an animal's image in water?",
+   "options": [
+    "Its reflection",
+    "Its shadow",
+    "Its footprint",
+    "Its scales"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 3.3.",
+   "topic": "Reflections"
+  }
+ ],
+ "4-bansuri-4": [
+  {
+   "id": "4-bansuri-4.q1",
+   "q": "Which place is called the toy town?",
+   "options": [
+    "Channapatna",
+    "Jaipur",
+    "Kolkata",
+    "Pune"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Do you know box.",
+   "topic": "Indian toys"
+  },
+  {
+   "id": "4-bansuri-4.q2",
+   "q": "What does a visual journal hold?",
+   "options": [
+    "Quick sketches and ideas",
+    "Money",
+    "Toys",
+    "Clothes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 4.1.",
+   "topic": "Visual journal"
+  },
+  {
+   "id": "4-bansuri-4.q3",
+   "q": "The head of the spinning doll is made by rolling paper into a…",
+   "options": [
+    "cone",
+    "cube",
+    "sphere",
+    "cuboid"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Step 4.",
+   "topic": "Spinning doll"
+  },
+  {
+   "id": "4-bansuri-4.q4",
+   "q": "In the statue game, what do you say when you see an interesting pose?",
+   "options": [
+    "Statue!",
+    "Stop!",
+    "Freeze!",
+    "Draw!"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 4.1.",
+   "topic": "Visual journal"
+  },
+  {
+   "id": "4-bansuri-4.q5",
+   "q": "To draw a moving body, artists use…",
+   "options": [
+    "circles, ovals and cylinders",
+    "only squares",
+    "only triangles",
+    "only straight lines"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 4.2.",
+   "topic": "Shapes in the body"
+  }
+ ],
+ "4-khel-yoga-1": [
+  {
+   "id": "4-khel-yoga-1.q1",
+   "q": "While throwing, where should your eyes be?",
+   "options": [
+    "On the target",
+    "On the ground",
+    "On your feet",
+    "Closed"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Note for the teacher.",
+   "topic": "Throwing"
+  },
+  {
+   "id": "4-khel-yoga-1.q2",
+   "q": "How should palms be held to catch a ball at eye level?",
+   "options": [
+    "Joined like a cup",
+    "Flat and apart",
+    "As fists",
+    "Behind the back"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Catching.",
+   "topic": "Catching"
+  },
+  {
+   "id": "4-khel-yoga-1.q3",
+   "q": "After catching, you should pull your elbows…",
+   "options": [
+    "towards the body",
+    "away from the body",
+    "up high",
+    "behind your head"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Catching steps.",
+   "topic": "Catching"
+  },
+  {
+   "id": "4-khel-yoga-1.q4",
+   "q": "In Overhead Reverse Toss, the ball is thrown…",
+   "options": [
+    "over the head to the student behind",
+    "to the front",
+    "into a bucket",
+    "along the ground"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "BM 1.",
+   "topic": "Team games"
+  },
+  {
+   "id": "4-khel-yoga-1.q5",
+   "q": "After throwing, you take one step forward to…",
+   "options": [
+    "balance the body",
+    "sit down",
+    "run away",
+    "jump"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Follow through.",
+   "topic": "Throwing"
+  }
+ ],
+ "4-khel-yoga-2": [
+  {
+   "id": "4-khel-yoga-2.q1",
+   "q": "Where is the non-kicking leg placed?",
+   "options": [
+    "To the side of the ball",
+    "Behind the ball",
+    "On the ball",
+    "Far away"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Kicking.",
+   "topic": "Kicking"
+  },
+  {
+   "id": "4-khel-yoga-2.q2",
+   "q": "Which part of the foot receives the ball?",
+   "options": [
+    "The instep (inside of the foot)",
+    "The heel",
+    "The toe tip",
+    "The knee"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Receiving.",
+   "topic": "Receiving"
+  },
+  {
+   "id": "4-khel-yoga-2.q3",
+   "q": "On receiving, the foot moves slightly…",
+   "options": [
+    "backwards",
+    "forwards",
+    "up",
+    "sideways fast"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Receiving steps.",
+   "topic": "Receiving"
+  },
+  {
+   "id": "4-khel-yoga-2.q4",
+   "q": "Which game is played with kicking and bases?",
+   "options": [
+    "Foot Baseball",
+    "Kabaddi",
+    "Kho-kho",
+    "Balloon Race"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "BM 12.",
+   "topic": "Games"
+  },
+  {
+   "id": "4-khel-yoga-2.q5",
+   "q": "Kicking and receiving are key skills in…",
+   "options": [
+    "football",
+    "swimming",
+    "chess",
+    "badminton"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Introduction.",
+   "topic": "Balance"
+  }
+ ],
+ "4-khel-yoga-3": [
+  {
+   "id": "4-khel-yoga-3.q1",
+   "q": "How is the racquet held?",
+   "options": [
+    "In the dominant hand with a V grip",
+    "With both hands tightly",
+    "By the head",
+    "Loosely with fingertips"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Note for the teacher.",
+   "topic": "Grip"
+  },
+  {
+   "id": "4-khel-yoga-3.q2",
+   "q": "In the Balloon Race, the balloon must not…",
+   "options": [
+    "touch the ground or be held",
+    "be hit",
+    "fly",
+    "be coloured"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "BM 13.",
+   "topic": "Games"
+  },
+  {
+   "id": "4-khel-yoga-3.q3",
+   "q": "Before hitting, you should stand…",
+   "options": [
+    "sideways with knees slightly bent",
+    "on one leg",
+    "facing away",
+    "with stiff legs"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Striking.",
+   "topic": "Stance"
+  },
+  {
+   "id": "4-khel-yoga-3.q4",
+   "q": "Where does the follow-through finish?",
+   "options": [
+    "Over the shoulder of the other hand",
+    "At the feet",
+    "Behind the back",
+    "On the ground"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Follow through.",
+   "topic": "Hitting"
+  },
+  {
+   "id": "4-khel-yoga-3.q5",
+   "q": "Which of these is a racquet sport?",
+   "options": [
+    "Badminton",
+    "Kabaddi",
+    "Football",
+    "Kho-kho"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Introduction.",
+   "topic": "Grip"
+  }
+ ],
+ "4-khel-yoga-4": [
+  {
+   "id": "4-khel-yoga-4.q1",
+   "q": "According to the chapter, what is the key to success?",
+   "options": [
+    "Setting and achieving goals",
+    "Winning every game",
+    "Being the tallest",
+    "Never trying"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Introduction.",
+   "topic": "Set goals"
+  },
+  {
+   "id": "4-khel-yoga-4.q2",
+   "q": "In Roll Around, why tuck the chin to the chest?",
+   "options": [
+    "To avoid injuries",
+    "To see better",
+    "To roll faster",
+    "To sing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "BM 19.",
+   "topic": "Balance"
+  },
+  {
+   "id": "4-khel-yoga-4.q3",
+   "q": "What hurts team spirit?",
+   "options": [
+    "Teasing and bullying",
+    "Helping others",
+    "Sharing",
+    "Cheering"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Note for the teacher.",
+   "topic": "Team spirit"
+  },
+  {
+   "id": "4-khel-yoga-4.q4",
+   "q": "Which game uses hula hoops to make a path?",
+   "options": [
+    "Cross Together",
+    "Foot Baseball",
+    "Balloon Race",
+    "Meethe"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "BM 20.",
+   "topic": "Team spirit"
+  },
+  {
+   "id": "4-khel-yoga-4.q5",
+   "q": "How long is the T-balance goal in the introduction?",
+   "options": [
+    "20 seconds",
+    "2 minutes",
+    "5 seconds",
+    "1 hour"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Introduction.",
+   "topic": "Balance"
+  }
+ ],
+ "4-khel-yoga-5": [
+  {
+   "id": "4-khel-yoga-5.q1",
+   "q": "In Indur Beral, what is the 'indur'?",
+   "options": [
+    "A rat",
+    "A cat",
+    "A tree",
+    "A ball"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "OG 3.",
+   "topic": "Cat and rat"
+  },
+  {
+   "id": "4-khel-yoga-5.q2",
+   "q": "Gaind Tora is an Indian version of…",
+   "options": [
+    "hockey",
+    "cricket",
+    "chess",
+    "tennis"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "OG 7.",
+   "topic": "Marbles"
+  },
+  {
+   "id": "4-khel-yoga-5.q3",
+   "q": "In Silent Kabaddi, the raider must not…",
+   "options": [
+    "laugh, smile or change expression",
+    "run",
+    "breathe",
+    "cross the line"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "OG 10.",
+   "topic": "Kindness in play"
+  },
+  {
+   "id": "4-khel-yoga-5.q4",
+   "q": "In Anti Pil, the hole in the ground is called a…",
+   "options": [
+    "pil",
+    "gilli",
+    "gol",
+    "kund"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "OG 1.",
+   "topic": "Marbles"
+  },
+  {
+   "id": "4-khel-yoga-5.q5",
+   "q": "What should we learn while playing these games?",
+   "options": [
+    "To treat each other with kindness",
+    "To win at any cost",
+    "To play alone",
+    "To shout at others"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Introduction.",
+   "topic": "Kindness in play"
+  }
+ ],
+ "4-khel-yoga-6": [
+  {
+   "id": "4-khel-yoga-6.q1",
+   "q": "'Nidra' means…",
+   "options": [
+    "sleep",
+    "food",
+    "thought",
+    "behaviour"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Five aspects.",
+   "topic": "Five daily aspects"
+  },
+  {
+   "id": "4-khel-yoga-6.q2",
+   "q": "Who gave us Ashtanga Yoga?",
+   "options": [
+    "Maharishi Patanjali",
+    "Vishnu Sharma",
+    "Valmiki",
+    "Kalidasa"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ashtanga Yoga.",
+   "topic": "Ashtanga Yoga"
+  },
+  {
+   "id": "4-khel-yoga-6.q3",
+   "q": "Why did the Goddess give the woodcutter all three axes?",
+   "options": [
+    "Because he was honest",
+    "Because he cried",
+    "Because he was rich",
+    "Because he was strong"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The Woodcutter and the Axe.",
+   "topic": "Satya"
+  },
+  {
+   "id": "4-khel-yoga-6.q4",
+   "q": "Santosha means…",
+   "options": [
+    "contentment",
+    "strength",
+    "speed",
+    "truth"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Niyama.",
+   "topic": "Santosha"
+  },
+  {
+   "id": "4-khel-yoga-6.q5",
+   "q": "How many limbs does Ashtanga Yoga have?",
+   "options": [
+    "Eight",
+    "Five",
+    "Four",
+    "Ten"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ashtanga means eight limbs.",
+   "topic": "Ashtanga Yoga"
+  }
+ ],
+ "4-khel-yoga-7": [
+  {
+   "id": "4-khel-yoga-7.q1",
+   "q": "'Ushtra' means…",
+   "options": [
+    "camel",
+    "rabbit",
+    "bow",
+    "twist"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ushtrasana.",
+   "topic": "Asanas"
+  },
+  {
+   "id": "4-khel-yoga-7.q2",
+   "q": "Shashankasana looks like a…",
+   "options": [
+    "rabbit or crescent moon",
+    "bow",
+    "tree",
+    "snake"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shashankasana.",
+   "topic": "Asanas"
+  },
+  {
+   "id": "4-khel-yoga-7.q3",
+   "q": "When should yoga be practised?",
+   "options": [
+    "On an empty stomach",
+    "Right after lunch",
+    "While watching TV",
+    "While running"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Common guidelines.",
+   "topic": "Rules"
+  },
+  {
+   "id": "4-khel-yoga-7.q4",
+   "q": "'Vakra' in Vakrasana means…",
+   "options": [
+    "twist",
+    "camel",
+    "bow",
+    "rest"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Vakrasana.",
+   "topic": "Asanas"
+  },
+  {
+   "id": "4-khel-yoga-7.q5",
+   "q": "Which is a breathing practice?",
+   "options": [
+    "Anuloma Viloma",
+    "Crab walk",
+    "Toe walk",
+    "Vakrasana"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pranayama.",
+   "topic": "Pranayama"
+  }
  ]
 }
