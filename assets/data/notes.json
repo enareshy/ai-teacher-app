@@ -10265,5 +10265,1005 @@
    "Dharavi",
    "Land degradation"
   ]
+ },
+ "11-kepy1-1": {
+  "summary": "Psychology is the science of mind, behaviour and experience. The chapter covers its development, branches, and its link with other disciplines and everyday life.",
+  "ideas": [
+   "Scientific study of mental processes, experience and behaviour.",
+   "Structuralism, functionalism, behaviourism, Gestalt, psychoanalysis, humanism, cognitive.",
+   "Clinical, developmental, social, educational, organisational and more.",
+   "Helps understand oneself and others and solve problems."
+  ],
+  "quiz": [
+   "What is psychology?",
+   "Name some branches of psychology."
+  ],
+  "labels": [
+   "Definition",
+   "Schools",
+   "Branches",
+   "Everyday use"
+  ],
+  "visuals": [
+   "Mind and behaviour",
+   "Schools",
+   "Branches",
+   "Daily life"
+  ]
+ },
+ "11-kepy1-2": {
+  "summary": "Psychologists use methods such as observation, experiment, correlational research, survey, interview, case study and psychological tests, following ethical rules.",
+  "ideas": [
+   "Describe, predict, explain and control behaviour.",
+   "Manipulate independent variable to see effect on dependent variable.",
+   "Observation, survey, case study, tests.",
+   "Voluntary participation, consent, debriefing, confidentiality."
+  ],
+  "quiz": [
+   "Explain independent and dependent variables.",
+   "What ethical rules must psychologists follow?"
+  ],
+  "labels": [
+   "Goals",
+   "Experiment",
+   "Other methods",
+   "Ethics"
+  ],
+  "visuals": [
+   "Goals",
+   "IV and DV",
+   "Methods",
+   "Ethics"
+  ]
+ },
+ "11-kepy1-3": {
+  "summary": "Human development is the change from conception through old age. It is shaped by heredity and environment and moves through stages from prenatal to old age.",
+  "ideas": [
+   "Physical, cognitive and socio-emotional changes over life.",
+   "Heredity and environment interact; context matters.",
+   "Piaget's stages of cognitive development.",
+   "Identity formation, career, family; ageing."
+  ],
+  "quiz": [
+   "Explain Piaget's stages of cognitive development.",
+   "What challenges do adolescents face?"
+  ],
+  "labels": [
+   "Meaning",
+   "Influences",
+   "Childhood",
+   "Adolescence and adulthood"
+  ],
+  "visuals": [
+   "Lifespan",
+   "Nature-nurture",
+   "Piaget",
+   "Adolescence"
+  ]
+ },
+ "11-kepy1-4": {
+  "summary": "We know the world through senses. Attention selects information, and perception organises and interprets it, guided by Gestalt principles and depth cues.",
+  "ideas": [
+   "Sense organs receive stimuli; thresholds and adaptation.",
+   "Selective, sustained and divided attention.",
+   "Organising sensations; Gestalt laws like proximity and similarity.",
+   "Monocular and binocular cues; illusions show errors."
+  ],
+  "quiz": [
+   "What are Gestalt principles?",
+   "Distinguish sensation and perception."
+  ],
+  "labels": [
+   "Senses",
+   "Attention",
+   "Perception",
+   "Depth and illusions"
+  ],
+  "visuals": [
+   "Senses",
+   "Attention",
+   "Gestalt",
+   "Illusion"
+  ]
+ },
+ "11-kepy1-5": {
+  "summary": "Learning is a relatively permanent change in behaviour due to experience. Types include classical and operant conditioning, observational and cognitive learning.",
+  "ideas": [
+   "Pavlov: neutral stimulus paired with food produces salivation.",
+   "Skinner: behaviour shaped by reinforcement and punishment.",
+   "Bandura: learning by watching models.",
+   "Insight (Köhler) and latent learning (Tolman)."
+  ],
+  "quiz": [
+   "Explain classical conditioning.",
+   "What is reinforcement?"
+  ],
+  "labels": [
+   "Classical conditioning",
+   "Operant conditioning",
+   "Observational learning",
+   "Cognitive learning"
+  ],
+  "visuals": [
+   "Pavlov",
+   "Skinner",
+   "Bandura",
+   "Insight"
+  ]
+ },
+ "11-kepy1-6": {
+  "summary": "Memory involves encoding, storage and retrieval. The chapter covers sensory, short-term and long-term memory, forgetting, and ways to improve memory.",
+  "ideas": [
+   "Encoding, storage, retrieval.",
+   "Sensory, short-term (about 7 items), long-term.",
+   "Trace decay, interference, retrieval failure.",
+   "Mnemonics, chunking, organisation, rehearsal."
+  ],
+  "quiz": [
+   "Describe the stages of memory.",
+   "How can memory be improved?"
+  ],
+  "labels": [
+   "Stages",
+   "Memory systems",
+   "Forgetting",
+   "Improving memory"
+  ],
+  "visuals": [
+   "3 stages",
+   "Stores",
+   "Forgetting",
+   "Mnemonics"
+  ]
+ },
+ "11-kepy1-7": {
+  "summary": "Thinking involves manipulating mental representations. The chapter covers problem solving, reasoning, decision making, creativity, and the link between thought and language.",
+  "ideas": [
+   "Uses concepts and images.",
+   "Goal-directed thinking; obstacles like mental set and functional fixedness.",
+   "Deductive and inductive reasoning; heuristics.",
+   "Divergent thinking; language and thought influence each other."
+  ],
+  "quiz": [
+   "What is functional fixedness?",
+   "Distinguish convergent and divergent thinking."
+  ],
+  "labels": [
+   "Thinking",
+   "Problem solving",
+   "Reasoning and decisions",
+   "Creativity and language"
+  ],
+  "visuals": [
+   "Concepts",
+   "Problem solving",
+   "Reasoning",
+   "Creativity"
+  ]
+ },
+ "11-kepy1-8": {
+  "summary": "Motivation drives behaviour toward goals; emotions are complex feeling states. The chapter covers needs, Maslow's hierarchy, theories of emotion and managing emotions.",
+  "ideas": [
+   "Biological and psychosocial needs push behaviour.",
+   "Hierarchy from physiological to self-actualisation needs.",
+   "Physiological, cognitive and cultural parts; basic emotions.",
+   "Self-awareness, positive thinking, regulation."
+  ],
+  "quiz": [
+   "Explain Maslow's hierarchy of needs.",
+   "How can negative emotions be managed?"
+  ],
+  "labels": [
+   "Motivation",
+   "Maslow",
+   "Emotion",
+   "Managing emotions"
+  ],
+  "visuals": [
+   "Needs",
+   "Pyramid",
+   "Emotion",
+   "Regulation"
+  ]
+ },
+ "12-lepy1-1": {
+  "summary": "People differ in intelligence, aptitude, values and interests. The chapter covers theories of intelligence, IQ testing, culture and intelligence, and creativity.",
+  "ideas": [
+   "People vary in traits and abilities.",
+   "Spearman's g, Gardner's multiple intelligences, Sternberg's triarchic theory, PASS model.",
+   "Mental age divided by chronological age × 100.",
+   "Understanding emotions; original useful ideas."
+  ],
+  "quiz": [
+   "Explain Gardner's theory of multiple intelligences.",
+   "How is IQ calculated?"
+  ],
+  "labels": [
+   "Individual differences",
+   "Theories",
+   "IQ",
+   "Emotional intelligence and creativity"
+  ],
+  "visuals": [
+   "Differences",
+   "Theories",
+   "IQ formula",
+   "EQ"
+  ]
+ },
+ "12-lepy1-2": {
+  "summary": "The self and personality describe who we are and how we behave consistently. The chapter covers self-concept, self-esteem, and type, trait, psychodynamic and humanistic approaches, plus assessment.",
+  "ideas": [
+   "Self-concept, self-esteem, self-efficacy and self-regulation.",
+   "Type A/B; Big Five traits.",
+   "Freud's id, ego and superego; defence mechanisms.",
+   "Self-report inventories, projective tests like Rorschach."
+  ],
+  "quiz": [
+   "What are Freud's three structures of personality?",
+   "Name the Big Five traits."
+  ],
+  "labels": [
+   "Self",
+   "Type and trait",
+   "Psychodynamic",
+   "Assessment"
+  ],
+  "visuals": [
+   "Self",
+   "Big Five",
+   "Freud",
+   "Tests"
+  ]
+ },
+ "12-lepy1-3": {
+  "summary": "Life challenges cause stress. The chapter covers types and sources of stress, its effects, coping strategies and building a healthy lifestyle.",
+  "ideas": [
+   "Response to demands that tax our resources; eustress and distress.",
+   "Life events, hassles, traumatic events.",
+   "Physical, emotional and cognitive effects; GAS model.",
+   "Problem-focused and emotion-focused coping, relaxation, exercise, support."
+  ],
+  "quiz": [
+   "Explain Selye's General Adaptation Syndrome.",
+   "What are healthy ways of coping with stress?"
+  ],
+  "labels": [
+   "Stress",
+   "Sources",
+   "Effects",
+   "Coping"
+  ],
+  "visuals": [
+   "Stress",
+   "Stressors",
+   "GAS",
+   "Coping"
+  ]
+ },
+ "12-lepy1-4": {
+  "summary": "Psychological disorders are patterns of behaviour causing distress and dysfunction. The chapter covers causes and major disorders like anxiety, mood, schizophrenia and others.",
+  "ideas": [
+   "Deviance, distress, dysfunction and danger.",
+   "Biological, psychological and socio-cultural factors.",
+   "Phobias, OCD, depression, bipolar disorder.",
+   "Schizophrenia, developmental and substance-related disorders."
+  ],
+  "quiz": [
+   "What are the 4 Ds of abnormality?",
+   "Describe symptoms of depression."
+  ],
+  "labels": [
+   "Abnormality",
+   "Causes",
+   "Anxiety and mood",
+   "Other disorders"
+  ],
+  "visuals": [
+   "4 Ds",
+   "Causes",
+   "Anxiety",
+   "Schizophrenia"
+  ]
+ },
+ "12-lepy1-5": {
+  "summary": "Therapy helps people with psychological problems. The chapter covers the therapeutic relationship and approaches like psychodynamic, behaviour, cognitive, humanistic and alternative therapies.",
+  "ideas": [
+   "A helping relationship between client and therapist; empathy and confidentiality.",
+   "Free association and dream analysis reveal unconscious conflicts.",
+   "Change faulty learning or thoughts; CBT; systematic desensitisation.",
+   "Client-centred therapy; yoga and meditation."
+  ],
+  "quiz": [
+   "What is cognitive behaviour therapy?",
+   "Describe client-centred therapy."
+  ],
+  "labels": [
+   "Therapy",
+   "Psychodynamic",
+   "Behaviour and cognitive",
+   "Humanistic and alternative"
+  ],
+  "visuals": [
+   "Relationship",
+   "Freud",
+   "CBT",
+   "Yoga"
+  ]
+ },
+ "12-lepy1-6": {
+  "summary": "Attitudes are our evaluations of people, objects and ideas. The chapter covers attitude formation and change, prejudice, and social cognition such as impression formation and attribution.",
+  "ideas": [
+   "Have cognitive, affective and behavioural parts.",
+   "Balance theory, cognitive dissonance, persuasion.",
+   "Negative attitude toward a group; reduced by contact and education.",
+   "Impression formation and attribution of causes."
+  ],
+  "quiz": [
+   "What are the three components of attitudes?",
+   "How can prejudice be reduced?"
+  ],
+  "labels": [
+   "Attitudes",
+   "Change",
+   "Prejudice",
+   "Social cognition"
+  ],
+  "visuals": [
+   "ABC model",
+   "Dissonance",
+   "Prejudice",
+   "Attribution"
+  ]
+ },
+ "12-lepy1-7": {
+  "summary": "Groups influence individuals. The chapter covers group formation, types of groups, social facilitation and loafing, conformity, compliance, obedience and cooperation.",
+  "ideas": [
+   "Formed through proximity, similarity and shared goals; stages of formation.",
+   "Social facilitation and social loafing.",
+   "Asch's line study; Milgram's obedience study.",
+   "Shared goals reduce conflict."
+  ],
+  "quiz": [
+   "What is social loafing?",
+   "Describe Asch's conformity experiment."
+  ],
+  "labels": [
+   "Groups",
+   "Influence on performance",
+   "Conformity and obedience",
+   "Cooperation and competition"
+  ],
+  "visuals": [
+   "Groups",
+   "Loafing",
+   "Asch, Milgram",
+   "Cooperation"
+  ]
+ },
+ "11-kesy1-1": {
+  "summary": "Sociology studies society, groups and social relationships. It grew in Europe from the Enlightenment and the Industrial Revolution, and differs from common sense by using systematic methods.",
+  "ideas": [
+   "A web of social relationships among people.",
+   "Enlightenment, French and Industrial Revolutions shaped sociology.",
+   "Sociology questions taken-for-granted ideas using evidence.",
+   "C. Wright Mills: link personal troubles with public issues."
+  ],
+  "quiz": [
+   "How is sociology different from common sense?",
+   "What is the sociological imagination?"
+  ],
+  "labels": [
+   "Society",
+   "Origins",
+   "Common sense vs sociology",
+   "Sociological imagination"
+  ],
+  "visuals": [
+   "Web",
+   "Revolutions",
+   "Evidence",
+   "Personal-public"
+  ]
+ },
+ "11-kesy1-2": {
+  "summary": "Sociology uses concepts like social groups, status and role, stratification and social control to understand society.",
+  "ideas": [
+   "Primary groups (family) and secondary groups (office); in-group and out-group.",
+   "Status is a position; role is the expected behaviour; ascribed and achieved status.",
+   "Ranking of groups by wealth, power and prestige.",
+   "Formal (law) and informal (custom) ways of keeping order."
+  ],
+  "quiz": [
+   "Distinguish primary and secondary groups.",
+   "Give examples of ascribed and achieved status."
+  ],
+  "labels": [
+   "Social groups",
+   "Status and role",
+   "Stratification",
+   "Social control"
+  ],
+  "visuals": [
+   "Groups",
+   "Status, role",
+   "Layers",
+   "Control"
+  ]
+ },
+ "11-kesy1-3": {
+  "summary": "Social institutions like family, marriage, kinship, politics, economy, religion and education organise social life.",
+  "ideas": [
+   "Nuclear and joint families; monogamy, polygamy; endogamy and exogamy.",
+   "Relations by blood (consanguineal) and marriage (affinal).",
+   "Power, authority, state; work and division of labour.",
+   "Religion links sacred and profane; education passes on culture and skills."
+  ],
+  "quiz": [
+   "What is the difference between endogamy and exogamy?",
+   "How does education function as an institution?"
+  ],
+  "labels": [
+   "Family and marriage",
+   "Kinship",
+   "Polity and economy",
+   "Religion and education"
+  ],
+  "visuals": [
+   "Family",
+   "Kin",
+   "Power",
+   "Belief, school"
+  ]
+ },
+ "11-kesy1-4": {
+  "summary": "Culture is the shared way of life of a group. Socialisation is the process by which we learn culture through agencies like family, peers, school and media.",
+  "ideas": [
+   "Material and non-material aspects; cognitive, normative and material dimensions.",
+   "Rules and shared ideas of what is good.",
+   "Learning to be a member of society; continues through life.",
+   "Family, peer group, school, mass media, religion."
+  ],
+  "quiz": [
+   "Name the agencies of socialisation.",
+   "Distinguish material and non-material culture."
+  ],
+  "labels": [
+   "Culture",
+   "Norms and values",
+   "Socialisation",
+   "Agencies"
+  ],
+  "visuals": [
+   "Culture",
+   "Norms",
+   "Learning",
+   "Agencies"
+  ]
+ },
+ "11-kesy1-5": {
+  "summary": "Sociologists do research with methods like surveys, interviews, participant observation and case studies, aiming for objectivity.",
+  "ideas": [
+   "Trying to avoid personal bias; reflexivity helps.",
+   "Living among people being studied; fieldwork.",
+   "Questions to a sample of people; useful for large populations.",
+   "Structured or unstructured conversations for depth."
+  ],
+  "quiz": [
+   "What is participant observation?",
+   "Why are samples used in surveys?"
+  ],
+  "labels": [
+   "Objectivity",
+   "Participant observation",
+   "Surveys",
+   "Interviews"
+  ],
+  "visuals": [
+   "Objective",
+   "Fieldwork",
+   "Survey",
+   "Interview"
+  ]
+ },
+ "11-kesy2-1": {
+  "summary": "Social structure is the pattern of relationships in society. Stratification ranks groups, and social processes like cooperation, competition and conflict shape interaction.",
+  "ideas": [
+   "Enduring patterns of relationships and institutions.",
+   "Unequal ranking by class, caste, gender.",
+   "Working together vs striving for scarce goals.",
+   "Struggle between groups over resources or values."
+  ],
+  "quiz": [
+   "Explain the role of cooperation in society.",
+   "How is competition linked to capitalism?"
+  ],
+  "labels": [
+   "Social structure",
+   "Stratification",
+   "Cooperation and competition",
+   "Conflict"
+  ],
+  "visuals": [
+   "Structure",
+   "Ranking",
+   "Cooperation",
+   "Conflict"
+  ]
+ },
+ "11-kesy2-2": {
+  "summary": "Rural and urban societies change and maintain order differently. The chapter covers sources of social change and how social order is kept in villages and cities.",
+  "ideas": [
+   "Long-term changes in structure; caused by environment, technology, economy, politics, values.",
+   "Maintained by norms, law and power.",
+   "Close-knit, agriculture-based, caste and kinship matter.",
+   "Diverse, anonymous; problems of housing, space and segregation."
+  ],
+  "quiz": [
+   "What causes social change?",
+   "How does social order differ in villages and towns?"
+  ],
+  "labels": [
+   "Social change",
+   "Social order",
+   "Village",
+   "City"
+  ],
+  "visuals": [
+   "Change",
+   "Order",
+   "Village",
+   "City"
+  ]
+ },
+ "11-kesy2-3": {
+  "summary": "Environment and society shape each other. The chapter discusses ecology, environmental problems like pollution and resource depletion, and how these affect different groups unequally.",
+  "ideas": [
+   "Physical environment and society interact.",
+   "Pollution, depletion, natural and man-made disasters, global warming.",
+   "Poor suffer more from environmental harm.",
+   "Chipko and Narmada Bachao Andolan."
+  ],
+  "quiz": [
+   "How are environmental problems also social problems?",
+   "Describe the Chipko movement."
+  ],
+  "labels": [
+   "Ecology",
+   "Problems",
+   "Inequality",
+   "Social movements"
+  ],
+  "visuals": [
+   "Ecology",
+   "Problems",
+   "Unequal impact",
+   "Chipko"
+  ]
+ },
+ "11-kesy2-4": {
+  "summary": "Western sociologists Karl Marx, Emile Durkheim and Max Weber shaped how we understand society, class, solidarity and bureaucracy.",
+  "ideas": [
+   "Enlightenment and industrial change shaped their ideas.",
+   "Class struggle, modes of production, alienation.",
+   "Social facts; mechanical and organic solidarity.",
+   "Interpretive sociology, ideal type, bureaucracy."
+  ],
+  "quiz": [
+   "Explain Durkheim's types of solidarity.",
+   "What is Weber's ideal type?"
+  ],
+  "labels": [
+   "Context",
+   "Karl Marx",
+   "Emile Durkheim",
+   "Max Weber"
+  ],
+  "visuals": [
+   "Context",
+   "Marx",
+   "Durkheim",
+   "Weber"
+  ]
+ },
+ "11-kesy2-5": {
+  "summary": "Indian sociologists G.S. Ghurye, D.P. Mukerji, A.R. Desai and M.N. Srinivas studied caste, tradition, nationalism and village India.",
+  "ideas": [
+   "Studied caste and race; features of caste.",
+   "Tradition and modernity; Indian culture.",
+   "Marxist view of nationalism and the state.",
+   "Village studies; Sanskritisation, dominant caste."
+  ],
+  "quiz": [
+   "What is Sanskritisation?",
+   "How did Ghurye describe caste?"
+  ],
+  "labels": [
+   "G.S. Ghurye",
+   "D.P. Mukerji",
+   "A.R. Desai",
+   "M.N. Srinivas"
+  ],
+  "visuals": [
+   "Ghurye",
+   "Mukerji",
+   "Desai",
+   "Srinivas"
+  ]
+ },
+ "12-lesy1-1": {
+  "summary": "Indian society is studied with a sociological lens that questions assumptions. Colonialism and nationalism shaped modern Indian identities.",
+  "ideas": [
+   "Looking at one's own society from outside.",
+   "Shaped economy, communities and identities.",
+   "Unity among diverse people against British rule.",
+   "Caste, tribe, region, religion as identities."
+  ],
+  "quiz": [
+   "How did colonialism shape Indian society?",
+   "Why is self-reflexivity useful?"
+  ],
+  "labels": [
+   "Self-reflexivity",
+   "Colonialism",
+   "Nationalism",
+   "Identity"
+  ],
+  "visuals": [
+   "Reflexive",
+   "Colonial",
+   "Nationalism",
+   "Identities"
+  ]
+ },
+ "12-lesy1-2": {
+  "summary": "Demography studies population size, growth and composition. The chapter covers Malthus, demographic transition, India's sex ratio, age structure and population policy.",
+  "ideas": [
+   "Population grows faster than food supply.",
+   "Moving from high to low birth and death rates.",
+   "India's declining child sex ratio is a concern.",
+   "Young population gives a demographic dividend."
+  ],
+  "quiz": [
+   "What is the demographic dividend?",
+   "Why is India's child sex ratio a concern?"
+  ],
+  "labels": [
+   "Malthus",
+   "Demographic transition",
+   "Sex ratio",
+   "Age structure"
+  ],
+  "visuals": [
+   "Malthus",
+   "Transition",
+   "Sex ratio",
+   "Dividend"
+  ]
+ },
+ "12-lesy1-3": {
+  "summary": "Caste, tribe and family are key social institutions in India. They have continued while also changing with colonialism, modernisation and law.",
+  "ideas": [
+   "Hereditary, endogamous groups with hierarchy; changed under colonial rule and democracy.",
+   "Communities with distinct culture; debates on isolation vs integration.",
+   "Nuclear, joint, matrilineal and patrilineal forms.",
+   "Urbanisation and law change these institutions."
+  ],
+  "quiz": [
+   "How has caste changed after independence?",
+   "Distinguish matrilineal and patrilineal families."
+  ],
+  "labels": [
+   "Caste",
+   "Tribe",
+   "Family",
+   "Change"
+  ],
+  "visuals": [
+   "Caste",
+   "Tribe",
+   "Family",
+   "Change"
+  ]
+ },
+ "12-lesy1-4": {
+  "summary": "The market is a social institution shaped by caste, kinship and networks, not just economics. The chapter covers traditional markets, colonial changes and globalisation.",
+  "ideas": [
+   "Markets are embedded in social relations.",
+   "Weekly haats and trading communities.",
+   "Linked India to world markets; new trading groups.",
+   "Things not sold before become commodities."
+  ],
+  "quiz": [
+   "How are markets social institutions?",
+   "What is commodification?"
+  ],
+  "labels": [
+   "Social market",
+   "Traditional markets",
+   "Colonialism",
+   "Commodification"
+  ],
+  "visuals": [
+   "Embedded",
+   "Haat",
+   "Colonial trade",
+   "Commodity"
+  ]
+ },
+ "12-lesy1-5": {
+  "summary": "Social inequality and exclusion keep groups like Dalits, Adivasis, women and people with disabilities from full participation. Movements and laws work against them.",
+  "ideas": [
+   "Unequal access to resources and dignity.",
+   "Attitudes and actions against groups.",
+   "Abolished by Article 17; still found in practice.",
+   "Dalit, Adivasi, women's and disability movements; reservations."
+  ],
+  "quiz": [
+   "What is social exclusion?",
+   "How has the state addressed caste inequality?"
+  ],
+  "labels": [
+   "Inequality",
+   "Prejudice and discrimination",
+   "Untouchability",
+   "Struggles"
+  ],
+  "visuals": [
+   "Inequality",
+   "Prejudice",
+   "Article 17",
+   "Movements"
+  ]
+ },
+ "12-lesy1-6": {
+  "summary": "India's cultural diversity brings challenges: regionalism, communalism, and debates on secularism and the nation-state. Civil society plays a role.",
+  "ideas": [
+   "Many languages, religions, regions and communities.",
+   "Demands based on language and region; state reorganisation.",
+   "Aggressive identity based on religion against others.",
+   "Indian secularism: equal respect for all religions."
+  ],
+  "quiz": [
+   "What is communalism?",
+   "How is Indian secularism different from western secularism?"
+  ],
+  "labels": [
+   "Diversity",
+   "Regionalism",
+   "Communalism",
+   "Secularism"
+  ],
+  "visuals": [
+   "Diversity",
+   "Region",
+   "Communalism",
+   "Secularism"
+  ]
+ },
+ "12-lesy1-7": {
+  "summary": "This chapter guides students on doing sociology project work using methods like surveys, interviews, observation and analysing media and documents.",
+  "ideas": [
+   "Pick a question you can study around you.",
+   "Survey, interview, observation, archival study.",
+   "Consent and privacy of people you study.",
+   "Present findings honestly with evidence."
+  ],
+  "quiz": [
+   "How would you choose a method for a project?",
+   "Why is consent important in research?"
+  ],
+  "labels": [
+   "Choosing a topic",
+   "Methods",
+   "Ethics",
+   "Reporting"
+  ],
+  "visuals": [
+   "Topic",
+   "Methods",
+   "Ethics",
+   "Report"
+  ]
+ },
+ "12-lesy2-1": {
+  "summary": "Colonialism, industrialisation and urbanisation brought structural changes to Indian society, creating new classes, cities and ways of life.",
+  "ideas": [
+   "Reshaped land, law, trade and administration for British benefit.",
+   "Factories, mines and new working classes.",
+   "Growth of colonial cities like Mumbai, Kolkata, Chennai.",
+   "Workers moved to tea gardens under harsh conditions."
+  ],
+  "quiz": [
+   "How did colonialism change Indian society?",
+   "Why did port cities grow under colonial rule?"
+  ],
+  "labels": [
+   "Colonialism",
+   "Industrialisation",
+   "Urbanisation",
+   "Plantations and tea"
+  ],
+  "visuals": [
+   "Colonial",
+   "Industry",
+   "Cities",
+   "Plantations"
+  ]
+ },
+ "12-lesy2-2": {
+  "summary": "Cultural change in India came through social reform movements, Sanskritisation, Westernisation, modernisation and secularisation.",
+  "ideas": [
+   "Raja Ram Mohan Roy, Jyotiba Phule and others fought sati, caste and for education.",
+   "Lower castes adopting upper-caste customs to rise in status.",
+   "Adopting western ways of living and thinking.",
+   "Religion losing influence over public life."
+  ],
+  "quiz": [
+   "Explain Sanskritisation with an example.",
+   "What were the aims of social reform movements?"
+  ],
+  "labels": [
+   "Reform movements",
+   "Sanskritisation",
+   "Westernisation",
+   "Secularisation"
+  ],
+  "visuals": [
+   "Reformers",
+   "Sanskritisation",
+   "Westernisation",
+   "Secular"
+  ]
+ },
+ "12-lesy2-3": {
+  "summary": "The Indian Constitution is a tool for social change. Through rights, Directive Principles, laws and courts it seeks social justice, with a focus on Panchayati Raj and local democracy.",
+  "ideas": [
+   "A living document that guides social justice.",
+   "Fundamental Rights and Directive Principles protect the weak.",
+   "PILs and social movements push change.",
+   "73rd Amendment gives power and seats to women and SCs/STs."
+  ],
+  "quiz": [
+   "How is the Constitution a tool of social change?",
+   "What did the 73rd Amendment change?"
+  ],
+  "labels": [
+   "Constitution",
+   "Rights and justice",
+   "Courts and movements",
+   "Panchayati Raj"
+  ],
+  "visuals": [
+   "Living document",
+   "Rights",
+   "Courts",
+   "Panchayats"
+  ]
+ },
+ "12-lesy2-4": {
+  "summary": "Rural society in India has changed through land reforms, the Green Revolution, migration and globalisation, affecting farmers and labourers.",
+  "ideas": [
+   "Land ownership shapes power in villages.",
+   "Abolition of zamindari, tenancy reforms, land ceilings.",
+   "Higher yields but more inequality and environmental harm.",
+   "Circulation of labour; contract farming; farmers' distress."
+  ],
+  "quiz": [
+   "What were the effects of the Green Revolution?",
+   "Why do rural labourers migrate?"
+  ],
+  "labels": [
+   "Agrarian structure",
+   "Land reforms",
+   "Green Revolution",
+   "Migration and globalisation"
+  ],
+  "visuals": [
+   "Land",
+   "Reforms",
+   "Green Revolution",
+   "Migration"
+  ]
+ },
+ "12-lesy2-5": {
+  "summary": "Industrial society in India changed with planning, liberalisation, the formal and informal sectors, and changing work conditions.",
+  "ideas": [
+   "Public sector led industry after independence.",
+   "Private and foreign investment grew after 1991; disinvestment.",
+   "Most workers are in the informal sector without security.",
+   "Strikes, unions, contract labour, home-based work."
+  ],
+  "quiz": [
+   "Distinguish formal and informal sectors.",
+   "How did liberalisation change industry?"
+  ],
+  "labels": [
+   "Industrialisation",
+   "Liberalisation",
+   "Formal and informal",
+   "Work"
+  ],
+  "visuals": [
+   "Planning",
+   "1991",
+   "Informal",
+   "Work"
+  ]
+ },
+ "12-lesy2-6": {
+  "summary": "Globalisation links societies through trade, technology, media and migration. It brings new jobs and culture but also concerns about inequality and local culture.",
+  "ideas": [
+   "Growing interconnection of the world.",
+   "MNCs, outsourcing, financial flows.",
+   "Glocalisation, homogenisation, hybrid cultures.",
+   "Benefits for some; risks for workers, farmers and crafts."
+  ],
+  "quiz": [
+   "What is glocalisation?",
+   "How has globalisation affected Indian workers?"
+  ],
+  "labels": [
+   "Meaning",
+   "Economic",
+   "Cultural",
+   "Impact"
+  ],
+  "visuals": [
+   "Connected world",
+   "MNCs",
+   "Glocal",
+   "Impact"
+  ]
+ },
+ "12-lesy2-7": {
+  "summary": "Mass media includes print, radio, TV and the internet. It has grown hugely in India and shapes public opinion, markets and culture.",
+  "ideas": [
+   "Printing press, newspapers and nationalism.",
+   "State-run All India Radio and Doordarshan.",
+   "Private channels, regional newspapers, internet growth.",
+   "Informs, entertains, shapes opinion; concerns about bias."
+  ],
+  "quiz": [
+   "How did print media help nationalism?",
+   "How has globalisation changed Indian media?"
+  ],
+  "labels": [
+   "Early media",
+   "Radio and TV",
+   "Globalisation and media",
+   "Role"
+  ],
+  "visuals": [
+   "Print",
+   "Doordarshan",
+   "Private TV",
+   "Influence"
+  ]
+ },
+ "12-lesy2-8": {
+  "summary": "Social movements are collective efforts to bring or resist change. The chapter covers old and new movements: peasant, workers', caste, tribal, women's and environmental.",
+  "ideas": [
+   "Sustained collective action with shared aims.",
+   "Redemptive, reformist, revolutionary.",
+   "Old focused on class; new on identity, environment, rights.",
+   "Peasant, workers', Dalit, tribal, women's, Chipko movements."
+  ],
+  "quiz": [
+   "Distinguish old and new social movements.",
+   "Give examples of tribal movements in India."
+  ],
+  "labels": [
+   "Features",
+   "Types",
+   "Old vs new",
+   "Examples"
+  ],
+  "visuals": [
+   "Collective",
+   "Types",
+   "Old vs new",
+   "Movements"
+  ]
  }
 }

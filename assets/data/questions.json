@@ -29446,5 +29446,2885 @@
    "explain": "Pull factor.",
    "topic": "Slums"
   }
+ ],
+ "11-kepy1-1": [
+  {
+   "id": "11-kepy1-1.q1",
+   "q": "Psychology studies mind, experience and:",
+   "options": [
+    "Behaviour",
+    "Rocks",
+    "Planets",
+    "Plants only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Definition.",
+   "topic": "Definition"
+  },
+  {
+   "id": "11-kepy1-1.q2",
+   "q": "The first psychology lab was set up by:",
+   "options": [
+    "Wundt",
+    "Freud",
+    "Skinner",
+    "Pavlov"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1879.",
+   "topic": "Schools"
+  },
+  {
+   "id": "11-kepy1-1.q3",
+   "q": "Psychoanalysis was founded by:",
+   "options": [
+    "Freud",
+    "Watson",
+    "Wundt",
+    "Maslow"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Unconscious.",
+   "topic": "Schools"
+  },
+  {
+   "id": "11-kepy1-1.q4",
+   "q": "Behaviourism focused on:",
+   "options": [
+    "Observable behaviour",
+    "Dreams",
+    "Soul",
+    "Planets"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Watson.",
+   "topic": "Schools"
+  },
+  {
+   "id": "11-kepy1-1.q5",
+   "q": "Psychologists helping people with disorders:",
+   "options": [
+    "Clinical psychologists",
+    "Geologists",
+    "Engineers",
+    "Economists"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Therapy.",
+   "topic": "Branches"
+  }
+ ],
+ "11-kepy1-2": [
+  {
+   "id": "11-kepy1-2.q1",
+   "q": "The variable that is manipulated:",
+   "options": [
+    "Independent variable",
+    "Dependent variable",
+    "Extraneous",
+    "Constant"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Cause.",
+   "topic": "Experiment"
+  },
+  {
+   "id": "11-kepy1-2.q2",
+   "q": "The variable measured as effect:",
+   "options": [
+    "Dependent variable",
+    "Independent",
+    "Control",
+    "Random"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Effect.",
+   "topic": "Experiment"
+  },
+  {
+   "id": "11-kepy1-2.q3",
+   "q": "In-depth study of one person:",
+   "options": [
+    "Case study",
+    "Survey",
+    "Experiment",
+    "Poll"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Single.",
+   "topic": "Other methods"
+  },
+  {
+   "id": "11-kepy1-2.q4",
+   "q": "Telling participants the study's purpose afterward:",
+   "options": [
+    "Debriefing",
+    "Deception",
+    "Sampling",
+    "Testing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ethics.",
+   "topic": "Ethics"
+  },
+  {
+   "id": "11-kepy1-2.q5",
+   "q": "A method showing relationship between two variables:",
+   "options": [
+    "Correlational research",
+    "Experiment",
+    "Interview",
+    "Case study"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Link.",
+   "topic": "Other methods"
+  }
+ ],
+ "11-kepy1-3": [
+  {
+   "id": "11-kepy1-3.q1",
+   "q": "Piaget's first stage is:",
+   "options": [
+    "Sensorimotor",
+    "Formal operational",
+    "Concrete operational",
+    "Preoperational"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Infancy.",
+   "topic": "Childhood"
+  },
+  {
+   "id": "11-kepy1-3.q2",
+   "q": "Object permanence develops in:",
+   "options": [
+    "Sensorimotor stage",
+    "Formal stage",
+    "Adolescence",
+    "Old age"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Baby.",
+   "topic": "Childhood"
+  },
+  {
+   "id": "11-kepy1-3.q3",
+   "q": "Identity crisis is linked with:",
+   "options": [
+    "Adolescence",
+    "Infancy",
+    "Old age",
+    "Prenatal"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Erikson.",
+   "topic": "Adolescence and adulthood"
+  },
+  {
+   "id": "11-kepy1-3.q4",
+   "q": "Development is shaped by heredity and:",
+   "options": [
+    "Environment",
+    "Weather only",
+    "Luck",
+    "Planets"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nurture.",
+   "topic": "Influences"
+  },
+  {
+   "id": "11-kepy1-3.q5",
+   "q": "Abstract thinking appears in:",
+   "options": [
+    "Formal operational stage",
+    "Sensorimotor",
+    "Preoperational",
+    "Prenatal"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Teens.",
+   "topic": "Childhood"
+  }
+ ],
+ "11-kepy1-4": [
+  {
+   "id": "11-kepy1-4.q1",
+   "q": "Focusing on one stimulus among many:",
+   "options": [
+    "Selective attention",
+    "Divided attention",
+    "Illusion",
+    "Adaptation"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Filter.",
+   "topic": "Attention"
+  },
+  {
+   "id": "11-kepy1-4.q2",
+   "q": "Grouping close objects together:",
+   "options": [
+    "Proximity",
+    "Similarity",
+    "Closure",
+    "Continuity"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Gestalt.",
+   "topic": "Perception"
+  },
+  {
+   "id": "11-kepy1-4.q3",
+   "q": "Seeing incomplete figures as complete:",
+   "options": [
+    "Closure",
+    "Proximity",
+    "Contrast",
+    "Size"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fill gaps.",
+   "topic": "Perception"
+  },
+  {
+   "id": "11-kepy1-4.q4",
+   "q": "Binocular cues need:",
+   "options": [
+    "Both eyes",
+    "One eye",
+    "Ears",
+    "Touch"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Depth.",
+   "topic": "Depth and illusions"
+  },
+  {
+   "id": "11-kepy1-4.q5",
+   "q": "A wrong perception is an:",
+   "options": [
+    "Illusion",
+    "Hallucination",
+    "Sensation",
+    "Attention"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Error.",
+   "topic": "Depth and illusions"
+  }
+ ],
+ "11-kepy1-5": [
+  {
+   "id": "11-kepy1-5.q1",
+   "q": "Classical conditioning was studied by:",
+   "options": [
+    "Pavlov",
+    "Skinner",
+    "Bandura",
+    "Köhler"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dogs.",
+   "topic": "Classical conditioning"
+  },
+  {
+   "id": "11-kepy1-5.q2",
+   "q": "Operant conditioning is linked with:",
+   "options": [
+    "Skinner",
+    "Pavlov",
+    "Freud",
+    "Wundt"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Box.",
+   "topic": "Operant conditioning"
+  },
+  {
+   "id": "11-kepy1-5.q3",
+   "q": "Learning by watching others:",
+   "options": [
+    "Observational learning",
+    "Classical conditioning",
+    "Insight",
+    "Latent learning"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bobo doll.",
+   "topic": "Observational learning"
+  },
+  {
+   "id": "11-kepy1-5.q4",
+   "q": "Sudden solution to a problem:",
+   "options": [
+    "Insight learning",
+    "Rote learning",
+    "Conditioning",
+    "Reflex"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Köhler.",
+   "topic": "Cognitive learning"
+  },
+  {
+   "id": "11-kepy1-5.q5",
+   "q": "Something that increases behaviour:",
+   "options": [
+    "Reinforcement",
+    "Punishment",
+    "Extinction",
+    "Fatigue"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Reward.",
+   "topic": "Operant conditioning"
+  }
+ ],
+ "11-kepy1-6": [
+  {
+   "id": "11-kepy1-6.q1",
+   "q": "Short-term memory holds about:",
+   "options": [
+    "7 ± 2 items",
+    "100 items",
+    "1 item",
+    "Unlimited"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Miller.",
+   "topic": "Memory systems"
+  },
+  {
+   "id": "11-kepy1-6.q2",
+   "q": "Grouping items into units:",
+   "options": [
+    "Chunking",
+    "Decay",
+    "Interference",
+    "Retrieval"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Improve.",
+   "topic": "Improving memory"
+  },
+  {
+   "id": "11-kepy1-6.q3",
+   "q": "Forgetting because new learning blocks old:",
+   "options": [
+    "Retroactive interference",
+    "Proactive interference",
+    "Decay",
+    "Amnesia"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Backward.",
+   "topic": "Forgetting"
+  },
+  {
+   "id": "11-kepy1-6.q4",
+   "q": "Getting information out of memory:",
+   "options": [
+    "Retrieval",
+    "Encoding",
+    "Storage",
+    "Rehearsal"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Recall.",
+   "topic": "Stages"
+  },
+  {
+   "id": "11-kepy1-6.q5",
+   "q": "Memory for facts and events is:",
+   "options": [
+    "Declarative memory",
+    "Procedural memory",
+    "Sensory memory",
+    "Reflex"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Long-term.",
+   "topic": "Memory systems"
+  }
+ ],
+ "11-kepy1-7": [
+  {
+   "id": "11-kepy1-7.q1",
+   "q": "Thinking of many possible solutions:",
+   "options": [
+    "Divergent thinking",
+    "Convergent thinking",
+    "Mental set",
+    "Fixedness"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Creative.",
+   "topic": "Creativity and language"
+  },
+  {
+   "id": "11-kepy1-7.q2",
+   "q": "Seeing an object only for its usual use:",
+   "options": [
+    "Functional fixedness",
+    "Insight",
+    "Creativity",
+    "Heuristic"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Obstacle.",
+   "topic": "Problem solving"
+  },
+  {
+   "id": "11-kepy1-7.q3",
+   "q": "From general to specific reasoning:",
+   "options": [
+    "Deductive",
+    "Inductive",
+    "Analogical",
+    "Random"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Logic.",
+   "topic": "Reasoning and decisions"
+  },
+  {
+   "id": "11-kepy1-7.q4",
+   "q": "Mental shortcuts in decisions:",
+   "options": [
+    "Heuristics",
+    "Algorithms",
+    "Concepts",
+    "Images"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shortcut.",
+   "topic": "Reasoning and decisions"
+  },
+  {
+   "id": "11-kepy1-7.q5",
+   "q": "Language and thought are:",
+   "options": [
+    "Closely related",
+    "Unrelated",
+    "Same in all animals",
+    "Only social"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Link.",
+   "topic": "Creativity and language"
+  }
+ ],
+ "11-kepy1-8": [
+  {
+   "id": "11-kepy1-8.q1",
+   "q": "Top of Maslow's hierarchy:",
+   "options": [
+    "Self-actualisation",
+    "Safety",
+    "Hunger",
+    "Belonging"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Potential.",
+   "topic": "Maslow"
+  },
+  {
+   "id": "11-kepy1-8.q2",
+   "q": "Need to achieve excellence:",
+   "options": [
+    "Achievement motivation",
+    "Hunger",
+    "Thirst",
+    "Sleep"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Psychosocial.",
+   "topic": "Motivation"
+  },
+  {
+   "id": "11-kepy1-8.q3",
+   "q": "Hunger is a:",
+   "options": [
+    "Biological need",
+    "Psychosocial need",
+    "Emotion",
+    "Attitude"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Body.",
+   "topic": "Motivation"
+  },
+  {
+   "id": "11-kepy1-8.q4",
+   "q": "Emotions include physiological arousal and:",
+   "options": [
+    "Cognitive interpretation",
+    "Nothing else",
+    "Only words",
+    "Only music"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Theories.",
+   "topic": "Emotion"
+  },
+  {
+   "id": "11-kepy1-8.q5",
+   "q": "Maslow's base level is:",
+   "options": [
+    "Physiological needs",
+    "Esteem",
+    "Love",
+    "Self-actualisation"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Survival.",
+   "topic": "Maslow"
+  }
+ ],
+ "12-lepy1-1": [
+  {
+   "id": "12-lepy1-1.q1",
+   "q": "IQ equals mental age divided by chronological age times:",
+   "options": [
+    "100",
+    "10",
+    "1000",
+    "50"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Formula.",
+   "topic": "IQ"
+  },
+  {
+   "id": "12-lepy1-1.q2",
+   "q": "Multiple intelligences theory is by:",
+   "options": [
+    "Gardner",
+    "Spearman",
+    "Binet",
+    "Sternberg"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Eight types.",
+   "topic": "Theories"
+  },
+  {
+   "id": "12-lepy1-1.q3",
+   "q": "The 'g' factor was proposed by:",
+   "options": [
+    "Spearman",
+    "Gardner",
+    "Freud",
+    "Maslow"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "General.",
+   "topic": "Theories"
+  },
+  {
+   "id": "12-lepy1-1.q4",
+   "q": "The triarchic theory is by:",
+   "options": [
+    "Sternberg",
+    "Gardner",
+    "Binet",
+    "Terman"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Three parts.",
+   "topic": "Theories"
+  },
+  {
+   "id": "12-lepy1-1.q5",
+   "q": "An IQ above 130 is usually called:",
+   "options": [
+    "Gifted",
+    "Average",
+    "Below average",
+    "Disabled"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "High.",
+   "topic": "IQ"
+  }
+ ],
+ "12-lepy1-2": [
+  {
+   "id": "12-lepy1-2.q1",
+   "q": "Freud's pleasure-seeking part:",
+   "options": [
+    "Id",
+    "Ego",
+    "Superego",
+    "Self"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Instinct.",
+   "topic": "Psychodynamic"
+  },
+  {
+   "id": "12-lepy1-2.q2",
+   "q": "Inkblot test is the:",
+   "options": [
+    "Rorschach",
+    "MMPI",
+    "TAT",
+    "16PF"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Projective.",
+   "topic": "Assessment"
+  },
+  {
+   "id": "12-lepy1-2.q3",
+   "q": "Belief in one's ability to succeed:",
+   "options": [
+    "Self-efficacy",
+    "Self-esteem",
+    "Ego",
+    "Type B"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bandura.",
+   "topic": "Self"
+  },
+  {
+   "id": "12-lepy1-2.q4",
+   "q": "Openness is one of the:",
+   "options": [
+    "Big Five traits",
+    "Freud's stages",
+    "Maslow's needs",
+    "IQ tests"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "OCEAN.",
+   "topic": "Type and trait"
+  },
+  {
+   "id": "12-lepy1-2.q5",
+   "q": "Type A personality is:",
+   "options": [
+    "Competitive and impatient",
+    "Relaxed",
+    "Shy",
+    "Lazy"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Stress.",
+   "topic": "Type and trait"
+  }
+ ],
+ "12-lepy1-3": [
+  {
+   "id": "12-lepy1-3.q1",
+   "q": "Positive stress is:",
+   "options": [
+    "Eustress",
+    "Distress",
+    "Burnout",
+    "Trauma"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Good stress.",
+   "topic": "Stress"
+  },
+  {
+   "id": "12-lepy1-3.q2",
+   "q": "GAS was proposed by:",
+   "options": [
+    "Hans Selye",
+    "Freud",
+    "Pavlov",
+    "Maslow"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Alarm.",
+   "topic": "Effects"
+  },
+  {
+   "id": "12-lepy1-3.q3",
+   "q": "First stage of GAS:",
+   "options": [
+    "Alarm reaction",
+    "Exhaustion",
+    "Resistance",
+    "Recovery"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Start.",
+   "topic": "Effects"
+  },
+  {
+   "id": "12-lepy1-3.q4",
+   "q": "Tackling the problem directly:",
+   "options": [
+    "Problem-focused coping",
+    "Emotion-focused coping",
+    "Denial",
+    "Avoidance"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Action.",
+   "topic": "Coping"
+  },
+  {
+   "id": "12-lepy1-3.q5",
+   "q": "A helpful way to reduce stress:",
+   "options": [
+    "Exercise",
+    "Skipping sleep",
+    "Isolation",
+    "Junk food"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Healthy.",
+   "topic": "Coping"
+  }
+ ],
+ "12-lepy1-4": [
+  {
+   "id": "12-lepy1-4.q1",
+   "q": "An irrational fear is a:",
+   "options": [
+    "Phobia",
+    "Delusion",
+    "Hallucination",
+    "Mood"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fear.",
+   "topic": "Anxiety and mood"
+  },
+  {
+   "id": "12-lepy1-4.q2",
+   "q": "Repeated unwanted thoughts and actions:",
+   "options": [
+    "OCD",
+    "ADHD",
+    "Autism",
+    "Phobia"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Obsessions.",
+   "topic": "Anxiety and mood"
+  },
+  {
+   "id": "12-lepy1-4.q3",
+   "q": "Alternating depression and mania:",
+   "options": [
+    "Bipolar disorder",
+    "Phobia",
+    "OCD",
+    "Anxiety"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mood.",
+   "topic": "Anxiety and mood"
+  },
+  {
+   "id": "12-lepy1-4.q4",
+   "q": "Seeing or hearing things not present:",
+   "options": [
+    "Hallucination",
+    "Delusion",
+    "Phobia",
+    "Compulsion"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Schizophrenia.",
+   "topic": "Other disorders"
+  },
+  {
+   "id": "12-lepy1-4.q5",
+   "q": "Disorders are classified in:",
+   "options": [
+    "DSM and ICD",
+    "IPC",
+    "CBSE",
+    "IQ"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Manuals.",
+   "topic": "Abnormality"
+  }
+ ],
+ "12-lepy1-5": [
+  {
+   "id": "12-lepy1-5.q1",
+   "q": "Client-centred therapy was developed by:",
+   "options": [
+    "Carl Rogers",
+    "Freud",
+    "Beck",
+    "Skinner"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Humanistic.",
+   "topic": "Humanistic and alternative"
+  },
+  {
+   "id": "12-lepy1-5.q2",
+   "q": "Free association is used in:",
+   "options": [
+    "Psychoanalysis",
+    "Behaviour therapy",
+    "CBT",
+    "Yoga"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Unconscious.",
+   "topic": "Psychodynamic"
+  },
+  {
+   "id": "12-lepy1-5.q3",
+   "q": "Gradual exposure to reduce fear:",
+   "options": [
+    "Systematic desensitisation",
+    "Free association",
+    "Dream analysis",
+    "Hypnosis"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Wolpe.",
+   "topic": "Behaviour and cognitive"
+  },
+  {
+   "id": "12-lepy1-5.q4",
+   "q": "Changing negative thoughts:",
+   "options": [
+    "Cognitive therapy",
+    "Psychoanalysis",
+    "Surgery",
+    "Medication only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Beck.",
+   "topic": "Behaviour and cognitive"
+  },
+  {
+   "id": "12-lepy1-5.q5",
+   "q": "Keeping client information private:",
+   "options": [
+    "Confidentiality",
+    "Transference",
+    "Insight",
+    "Catharsis"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ethics.",
+   "topic": "Therapy"
+  }
+ ],
+ "12-lepy1-6": [
+  {
+   "id": "12-lepy1-6.q1",
+   "q": "Discomfort from inconsistent beliefs:",
+   "options": [
+    "Cognitive dissonance",
+    "Balance",
+    "Attribution",
+    "Persuasion"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Festinger.",
+   "topic": "Change"
+  },
+  {
+   "id": "12-lepy1-6.q2",
+   "q": "The ABC of attitudes: affective, behavioural and:",
+   "options": [
+    "Cognitive",
+    "Cultural",
+    "Clinical",
+    "Creative"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Thinking.",
+   "topic": "Attitudes"
+  },
+  {
+   "id": "12-lepy1-6.q3",
+   "q": "Explaining causes of behaviour:",
+   "options": [
+    "Attribution",
+    "Prejudice",
+    "Stereotype",
+    "Conformity"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Why.",
+   "topic": "Social cognition"
+  },
+  {
+   "id": "12-lepy1-6.q4",
+   "q": "A fixed generalised belief about a group:",
+   "options": [
+    "Stereotype",
+    "Attitude change",
+    "Insight",
+    "Empathy"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Overgeneralisation.",
+   "topic": "Prejudice"
+  },
+  {
+   "id": "12-lepy1-6.q5",
+   "q": "Contact between groups can reduce:",
+   "options": [
+    "Prejudice",
+    "Intelligence",
+    "Memory",
+    "Sleep"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Contact hypothesis.",
+   "topic": "Prejudice"
+  }
+ ],
+ "12-lepy1-7": [
+  {
+   "id": "12-lepy1-7.q1",
+   "q": "Putting less effort in a group:",
+   "options": [
+    "Social loafing",
+    "Social facilitation",
+    "Conformity",
+    "Obedience"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Hidden effort.",
+   "topic": "Influence on performance"
+  },
+  {
+   "id": "12-lepy1-7.q2",
+   "q": "Conformity experiment with lines:",
+   "options": [
+    "Asch",
+    "Milgram",
+    "Sherif",
+    "Zimbardo"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Lines.",
+   "topic": "Conformity and obedience"
+  },
+  {
+   "id": "12-lepy1-7.q3",
+   "q": "Obedience to authority experiment:",
+   "options": [
+    "Milgram",
+    "Asch",
+    "Freud",
+    "Pavlov"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shocks.",
+   "topic": "Conformity and obedience"
+  },
+  {
+   "id": "12-lepy1-7.q4",
+   "q": "Better performance in presence of others:",
+   "options": [
+    "Social facilitation",
+    "Social loafing",
+    "Groupthink",
+    "Deindividuation"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Audience.",
+   "topic": "Influence on performance"
+  },
+  {
+   "id": "12-lepy1-7.q5",
+   "q": "Bad decisions from striving for agreement:",
+   "options": [
+    "Groupthink",
+    "Polarisation",
+    "Cohesion",
+    "Loafing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Janis.",
+   "topic": "Groups"
+  }
+ ],
+ "11-kesy1-1": [
+  {
+   "id": "11-kesy1-1.q1",
+   "q": "The term sociology was coined by:",
+   "options": [
+    "Auguste Comte",
+    "Karl Marx",
+    "Max Weber",
+    "Durkheim"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Founder.",
+   "topic": "Origins"
+  },
+  {
+   "id": "11-kesy1-1.q2",
+   "q": "'Sociological imagination' was given by:",
+   "options": [
+    "C. Wright Mills",
+    "Comte",
+    "Weber",
+    "Spencer"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mills.",
+   "topic": "Sociological imagination"
+  },
+  {
+   "id": "11-kesy1-1.q3",
+   "q": "Sociology grew mainly from the:",
+   "options": [
+    "Industrial Revolution",
+    "Stone Age",
+    "Green Revolution",
+    "Space Age"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Change.",
+   "topic": "Origins"
+  },
+  {
+   "id": "11-kesy1-1.q4",
+   "q": "Sociology relies on:",
+   "options": [
+    "Systematic evidence",
+    "Guesswork",
+    "Myths only",
+    "Opinions only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Method.",
+   "topic": "Common sense vs sociology"
+  },
+  {
+   "id": "11-kesy1-1.q5",
+   "q": "Society is a web of:",
+   "options": [
+    "Social relationships",
+    "Roads",
+    "Machines",
+    "Rivers"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Definition.",
+   "topic": "Society"
+  }
+ ],
+ "11-kesy1-2": [
+  {
+   "id": "11-kesy1-2.q1",
+   "q": "Family is a:",
+   "options": [
+    "Primary group",
+    "Secondary group",
+    "Out-group",
+    "Crowd"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Close ties.",
+   "topic": "Social groups"
+  },
+  {
+   "id": "11-kesy1-2.q2",
+   "q": "Status gained by effort is:",
+   "options": [
+    "Achieved",
+    "Ascribed",
+    "Inherited",
+    "Fixed"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Doctor.",
+   "topic": "Status and role"
+  },
+  {
+   "id": "11-kesy1-2.q3",
+   "q": "Status by birth is:",
+   "options": [
+    "Ascribed",
+    "Achieved",
+    "Earned",
+    "Elected"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Caste, sex.",
+   "topic": "Status and role"
+  },
+  {
+   "id": "11-kesy1-2.q4",
+   "q": "Law is a form of:",
+   "options": [
+    "Formal social control",
+    "Informal control",
+    "Stratification",
+    "Role"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "State.",
+   "topic": "Social control"
+  },
+  {
+   "id": "11-kesy1-2.q5",
+   "q": "A group one compares oneself with:",
+   "options": [
+    "Reference group",
+    "Primary group",
+    "Mob",
+    "Audience"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Model.",
+   "topic": "Social groups"
+  }
+ ],
+ "11-kesy1-3": [
+  {
+   "id": "11-kesy1-3.q1",
+   "q": "Marrying within one's group:",
+   "options": [
+    "Endogamy",
+    "Exogamy",
+    "Polygamy",
+    "Polyandry"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Inside.",
+   "topic": "Family and marriage"
+  },
+  {
+   "id": "11-kesy1-3.q2",
+   "q": "Relatives by marriage are:",
+   "options": [
+    "Affinal kin",
+    "Consanguineal kin",
+    "Strangers",
+    "Peers"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "In-laws.",
+   "topic": "Kinship"
+  },
+  {
+   "id": "11-kesy1-3.q3",
+   "q": "Legitimate power is:",
+   "options": [
+    "Authority",
+    "Force",
+    "Violence",
+    "Wealth"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Accepted.",
+   "topic": "Polity and economy"
+  },
+  {
+   "id": "11-kesy1-3.q4",
+   "q": "Sacred and profane distinction is from:",
+   "options": [
+    "Durkheim",
+    "Marx",
+    "Comte",
+    "Mills"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Religion.",
+   "topic": "Religion and education"
+  },
+  {
+   "id": "11-kesy1-3.q5",
+   "q": "A family of parents and children:",
+   "options": [
+    "Nuclear family",
+    "Joint family",
+    "Extended family",
+    "Clan"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Small.",
+   "topic": "Family and marriage"
+  }
+ ],
+ "11-kesy1-4": [
+  {
+   "id": "11-kesy1-4.q1",
+   "q": "Language and beliefs are:",
+   "options": [
+    "Non-material culture",
+    "Material culture",
+    "Technology",
+    "Tools"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ideas.",
+   "topic": "Culture"
+  },
+  {
+   "id": "11-kesy1-4.q2",
+   "q": "The first agency of socialisation:",
+   "options": [
+    "Family",
+    "Media",
+    "Office",
+    "Market"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Early.",
+   "topic": "Agencies"
+  },
+  {
+   "id": "11-kesy1-4.q3",
+   "q": "Feeling one's culture is superior:",
+   "options": [
+    "Ethnocentrism",
+    "Cosmopolitanism",
+    "Socialisation",
+    "Relativism"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bias.",
+   "topic": "Norms and values"
+  },
+  {
+   "id": "11-kesy1-4.q4",
+   "q": "Friends of same age form a:",
+   "options": [
+    "Peer group",
+    "Family",
+    "Clan",
+    "Tribe"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Influence.",
+   "topic": "Agencies"
+  },
+  {
+   "id": "11-kesy1-4.q5",
+   "q": "Socialisation continues:",
+   "options": [
+    "Throughout life",
+    "Only in childhood",
+    "Only at school",
+    "Never"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Lifelong.",
+   "topic": "Socialisation"
+  }
+ ],
+ "11-kesy1-5": [
+  {
+   "id": "11-kesy1-5.q1",
+   "q": "Living among people to study them:",
+   "options": [
+    "Participant observation",
+    "Survey",
+    "Census",
+    "Experiment"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Anthropology.",
+   "topic": "Participant observation"
+  },
+  {
+   "id": "11-kesy1-5.q2",
+   "q": "A small group chosen from a population:",
+   "options": [
+    "Sample",
+    "Census",
+    "Case",
+    "Variable"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Survey.",
+   "topic": "Surveys"
+  },
+  {
+   "id": "11-kesy1-5.q3",
+   "q": "Avoiding personal bias is:",
+   "options": [
+    "Objectivity",
+    "Subjectivity",
+    "Ethnocentrism",
+    "Opinion"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Science.",
+   "topic": "Objectivity"
+  },
+  {
+   "id": "11-kesy1-5.q4",
+   "q": "Collecting data from every person:",
+   "options": [
+    "Census",
+    "Sample survey",
+    "Interview",
+    "Case study"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Complete.",
+   "topic": "Surveys"
+  },
+  {
+   "id": "11-kesy1-5.q5",
+   "q": "Detailed study of one unit:",
+   "options": [
+    "Case study",
+    "Survey",
+    "Census",
+    "Poll"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "In depth.",
+   "topic": "Interviews"
+  }
+ ],
+ "11-kesy2-1": [
+  {
+   "id": "11-kesy2-1.q1",
+   "q": "Working together for a shared goal:",
+   "options": [
+    "Cooperation",
+    "Competition",
+    "Conflict",
+    "Isolation"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Together.",
+   "topic": "Cooperation and competition"
+  },
+  {
+   "id": "11-kesy2-1.q2",
+   "q": "Patterned social relationships:",
+   "options": [
+    "Social structure",
+    "Social change",
+    "Anomie",
+    "Crowd"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pattern.",
+   "topic": "Social structure"
+  },
+  {
+   "id": "11-kesy2-1.q3",
+   "q": "Ranking of groups is:",
+   "options": [
+    "Stratification",
+    "Socialisation",
+    "Culture",
+    "Migration"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Layers.",
+   "topic": "Stratification"
+  },
+  {
+   "id": "11-kesy2-1.q4",
+   "q": "Struggle between groups:",
+   "options": [
+    "Conflict",
+    "Cooperation",
+    "Accommodation",
+    "Assimilation"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Clash.",
+   "topic": "Conflict"
+  },
+  {
+   "id": "11-kesy2-1.q5",
+   "q": "Competition is highlighted in:",
+   "options": [
+    "Capitalist societies",
+    "Tribal societies only",
+    "No societies",
+    "Families only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Market.",
+   "topic": "Cooperation and competition"
+  }
+ ],
+ "11-kesy2-2": [
+  {
+   "id": "11-kesy2-2.q1",
+   "q": "Change in technology causing social change is an example of:",
+   "options": [
+    "Technological source",
+    "Environmental source",
+    "Religious source",
+    "None"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Cause.",
+   "topic": "Social change"
+  },
+  {
+   "id": "11-kesy2-2.q2",
+   "q": "Villages are usually:",
+   "options": [
+    "Close-knit",
+    "Anonymous",
+    "Huge",
+    "Industrial"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Personal ties.",
+   "topic": "Village"
+  },
+  {
+   "id": "11-kesy2-2.q3",
+   "q": "Cities often show:",
+   "options": [
+    "Anonymity",
+    "Same caste only",
+    "Few people",
+    "No change"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Strangers.",
+   "topic": "City"
+  },
+  {
+   "id": "11-kesy2-2.q4",
+   "q": "Domination with consent is:",
+   "options": [
+    "Authority",
+    "Force",
+    "Violence",
+    "Crime"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Legitimate.",
+   "topic": "Social order"
+  },
+  {
+   "id": "11-kesy2-2.q5",
+   "q": "Gated communities show urban:",
+   "options": [
+    "Segregation",
+    "Equality",
+    "Unity",
+    "Ruralisation"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Exclusion.",
+   "topic": "City"
+  }
+ ],
+ "11-kesy2-3": [
+  {
+   "id": "11-kesy2-3.q1",
+   "q": "Chipko movement aimed to save:",
+   "options": [
+    "Forests",
+    "Rivers",
+    "Mines",
+    "Cities"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Hug trees.",
+   "topic": "Social movements"
+  },
+  {
+   "id": "11-kesy2-3.q2",
+   "q": "The Bhopal gas tragedy happened in:",
+   "options": [
+    "1984",
+    "1974",
+    "1994",
+    "2004"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Disaster.",
+   "topic": "Problems"
+  },
+  {
+   "id": "11-kesy2-3.q3",
+   "q": "Environmental harm usually hurts most:",
+   "options": [
+    "The poor",
+    "The rich",
+    "Nobody",
+    "Only animals"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Inequality.",
+   "topic": "Inequality"
+  },
+  {
+   "id": "11-kesy2-3.q4",
+   "q": "Narmada Bachao Andolan opposed:",
+   "options": [
+    "Big dams",
+    "Schools",
+    "Roads",
+    "Hospitals"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Displacement.",
+   "topic": "Social movements"
+  },
+  {
+   "id": "11-kesy2-3.q5",
+   "q": "Interaction of nature and society:",
+   "options": [
+    "Ecology",
+    "Economy",
+    "Polity",
+    "Kinship"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Study.",
+   "topic": "Ecology"
+  }
+ ],
+ "11-kesy2-4": [
+  {
+   "id": "11-kesy2-4.q1",
+   "q": "Class struggle is associated with:",
+   "options": [
+    "Marx",
+    "Durkheim",
+    "Weber",
+    "Comte"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Conflict.",
+   "topic": "Karl Marx"
+  },
+  {
+   "id": "11-kesy2-4.q2",
+   "q": "Mechanical solidarity is found in:",
+   "options": [
+    "Simple societies",
+    "Modern cities",
+    "Factories",
+    "Markets"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Likeness.",
+   "topic": "Emile Durkheim"
+  },
+  {
+   "id": "11-kesy2-4.q3",
+   "q": "Bureaucracy was analysed by:",
+   "options": [
+    "Weber",
+    "Marx",
+    "Durkheim",
+    "Spencer"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rules.",
+   "topic": "Max Weber"
+  },
+  {
+   "id": "11-kesy2-4.q4",
+   "q": "'Social facts' concept is from:",
+   "options": [
+    "Durkheim",
+    "Marx",
+    "Weber",
+    "Mills"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "External.",
+   "topic": "Emile Durkheim"
+  },
+  {
+   "id": "11-kesy2-4.q5",
+   "q": "Workers losing control over work is:",
+   "options": [
+    "Alienation",
+    "Solidarity",
+    "Anomie",
+    "Ideal type"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Marx.",
+   "topic": "Karl Marx"
+  }
+ ],
+ "11-kesy2-5": [
+  {
+   "id": "11-kesy2-5.q1",
+   "q": "Sanskritisation was given by:",
+   "options": [
+    "M.N. Srinivas",
+    "Ghurye",
+    "Desai",
+    "Mukerji"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mobility.",
+   "topic": "M.N. Srinivas"
+  },
+  {
+   "id": "11-kesy2-5.q2",
+   "q": "Dominant caste concept is from:",
+   "options": [
+    "M.N. Srinivas",
+    "Marx",
+    "Weber",
+    "Ghurye"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Village.",
+   "topic": "M.N. Srinivas"
+  },
+  {
+   "id": "11-kesy2-5.q3",
+   "q": "A Marxist approach to Indian nationalism:",
+   "options": [
+    "A.R. Desai",
+    "Srinivas",
+    "Ghurye",
+    "Mukerji"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Class.",
+   "topic": "A.R. Desai"
+  },
+  {
+   "id": "11-kesy2-5.q4",
+   "q": "Ghurye is known for studies on:",
+   "options": [
+    "Caste and race",
+    "Space travel",
+    "Trade",
+    "Banking"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Caste.",
+   "topic": "G.S. Ghurye"
+  },
+  {
+   "id": "11-kesy2-5.q5",
+   "q": "Tradition and modernity was a theme of:",
+   "options": [
+    "D.P. Mukerji",
+    "Desai",
+    "Srinivas",
+    "Weber"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Culture.",
+   "topic": "D.P. Mukerji"
+  }
+ ],
+ "12-lesy1-1": [
+  {
+   "id": "12-lesy1-1.q1",
+   "q": "Looking at oneself from outside:",
+   "options": [
+    "Self-reflexivity",
+    "Ethnocentrism",
+    "Nationalism",
+    "Colonialism"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mirror.",
+   "topic": "Self-reflexivity"
+  },
+  {
+   "id": "12-lesy1-1.q2",
+   "q": "British rule over India is:",
+   "options": [
+    "Colonialism",
+    "Feudalism",
+    "Socialism",
+    "Nationalism"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Empire.",
+   "topic": "Colonialism"
+  },
+  {
+   "id": "12-lesy1-1.q3",
+   "q": "Unity against colonial rule:",
+   "options": [
+    "Nationalism",
+    "Communalism",
+    "Casteism",
+    "Regionalism"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Freedom.",
+   "topic": "Nationalism"
+  },
+  {
+   "id": "12-lesy1-1.q4",
+   "q": "Colonialism mainly benefitted:",
+   "options": [
+    "The colonising country",
+    "The colony",
+    "Farmers",
+    "Artisans"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Extraction.",
+   "topic": "Colonialism"
+  },
+  {
+   "id": "12-lesy1-1.q5",
+   "q": "Census classification affected:",
+   "options": [
+    "Caste identities",
+    "Weather",
+    "Rivers",
+    "Mountains"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Counting.",
+   "topic": "Identity"
+  }
+ ],
+ "12-lesy1-2": [
+  {
+   "id": "12-lesy1-2.q1",
+   "q": "Malthus said population grows:",
+   "options": [
+    "Geometrically",
+    "Slowly",
+    "Not at all",
+    "Arithmetically"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Doubling.",
+   "topic": "Malthus"
+  },
+  {
+   "id": "12-lesy1-2.q2",
+   "q": "A large working-age population gives:",
+   "options": [
+    "Demographic dividend",
+    "Recession",
+    "Famine",
+    "Ageing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Opportunity.",
+   "topic": "Age structure"
+  },
+  {
+   "id": "12-lesy1-2.q3",
+   "q": "Sex ratio is females per:",
+   "options": [
+    "1000 males",
+    "100 males",
+    "10 males",
+    "Family"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ratio.",
+   "topic": "Sex ratio"
+  },
+  {
+   "id": "12-lesy1-2.q4",
+   "q": "Deaths of infants per 1000 live births:",
+   "options": [
+    "Infant mortality rate",
+    "Birth rate",
+    "Literacy",
+    "Fertility"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "IMR.",
+   "topic": "Demographic transition"
+  },
+  {
+   "id": "12-lesy1-2.q5",
+   "q": "India's National Population Policy came in:",
+   "options": [
+    "2000",
+    "1951",
+    "1976",
+    "2015"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "NPP.",
+   "topic": "Age structure"
+  }
+ ],
+ "12-lesy1-3": [
+  {
+   "id": "12-lesy1-3.q1",
+   "q": "Inheritance through the mother's line:",
+   "options": [
+    "Matrilineal",
+    "Patrilineal",
+    "Nuclear",
+    "Joint"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Khasi.",
+   "topic": "Family"
+  },
+  {
+   "id": "12-lesy1-3.q2",
+   "q": "Caste membership is by:",
+   "options": [
+    "Birth",
+    "Choice",
+    "Exam",
+    "Election"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Hereditary.",
+   "topic": "Caste"
+  },
+  {
+   "id": "12-lesy1-3.q3",
+   "q": "Marriage within caste:",
+   "options": [
+    "Endogamy",
+    "Exogamy",
+    "Polygamy",
+    "Divorce"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Within.",
+   "topic": "Caste"
+  },
+  {
+   "id": "12-lesy1-3.q4",
+   "q": "Khasis of Meghalaya are:",
+   "options": [
+    "Matrilineal",
+    "Patrilineal",
+    "Nomadic",
+    "Urban"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mother line.",
+   "topic": "Family"
+  },
+  {
+   "id": "12-lesy1-3.q5",
+   "q": "Tribes are often defined by:",
+   "options": [
+    "Distinct culture and territory",
+    "Caste rank",
+    "Job titles",
+    "Religion only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Identity.",
+   "topic": "Tribe"
+  }
+ ],
+ "12-lesy1-4": [
+  {
+   "id": "12-lesy1-4.q1",
+   "q": "Weekly rural markets are called:",
+   "options": [
+    "Haats",
+    "Malls",
+    "Exchanges",
+    "Bazaars online"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Periodic.",
+   "topic": "Traditional markets"
+  },
+  {
+   "id": "12-lesy1-4.q2",
+   "q": "Turning something into goods for sale:",
+   "options": [
+    "Commodification",
+    "Socialisation",
+    "Ritual",
+    "Kinship"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Market.",
+   "topic": "Commodification"
+  },
+  {
+   "id": "12-lesy1-4.q3",
+   "q": "Adam Smith wrote about the:",
+   "options": [
+    "Invisible hand",
+    "Class struggle",
+    "Bureaucracy",
+    "Caste"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Free market.",
+   "topic": "Social market"
+  },
+  {
+   "id": "12-lesy1-4.q4",
+   "q": "Nattukottai Chettiars were a:",
+   "options": [
+    "Trading community",
+    "Tribe",
+    "Royal family",
+    "Priestly group"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Merchants.",
+   "topic": "Traditional markets"
+  },
+  {
+   "id": "12-lesy1-4.q5",
+   "q": "Status shown by buying goods:",
+   "options": [
+    "Conspicuous consumption",
+    "Saving",
+    "Barter",
+    "Gift"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Veblen.",
+   "topic": "Commodification"
+  }
+ ],
+ "12-lesy1-5": [
+  {
+   "id": "12-lesy1-5.q1",
+   "q": "Article 17 abolished:",
+   "options": [
+    "Untouchability",
+    "Religion",
+    "Property",
+    "Elections"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Constitution.",
+   "topic": "Untouchability"
+  },
+  {
+   "id": "12-lesy1-5.q2",
+   "q": "Pre-judged negative opinion is:",
+   "options": [
+    "Prejudice",
+    "Equality",
+    "Justice",
+    "Liberty"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Attitude.",
+   "topic": "Prejudice and discrimination"
+  },
+  {
+   "id": "12-lesy1-5.q3",
+   "q": "Reservations are a form of:",
+   "options": [
+    "Affirmative action",
+    "Exclusion",
+    "Discrimination",
+    "Segregation"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Policy.",
+   "topic": "Struggles"
+  },
+  {
+   "id": "12-lesy1-5.q4",
+   "q": "Being kept out of social life is:",
+   "options": [
+    "Social exclusion",
+    "Inclusion",
+    "Mobility",
+    "Integration"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Barrier.",
+   "topic": "Inequality"
+  },
+  {
+   "id": "12-lesy1-5.q5",
+   "q": "The Rights of Persons with Disabilities Act was passed in:",
+   "options": [
+    "2016",
+    "1995",
+    "1950",
+    "1980"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Disability.",
+   "topic": "Struggles"
+  }
+ ],
+ "12-lesy1-6": [
+  {
+   "id": "12-lesy1-6.q1",
+   "q": "States were reorganised on linguistic basis in:",
+   "options": [
+    "1956",
+    "1947",
+    "1965",
+    "1975"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "SRC.",
+   "topic": "Regionalism"
+  },
+  {
+   "id": "12-lesy1-6.q2",
+   "q": "Aggressive religious identity is:",
+   "options": [
+    "Communalism",
+    "Secularism",
+    "Regionalism",
+    "Nationalism"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Conflict.",
+   "topic": "Communalism"
+  },
+  {
+   "id": "12-lesy1-6.q3",
+   "q": "Indian secularism means:",
+   "options": [
+    "Equal respect for all religions",
+    "No religion",
+    "One state religion",
+    "Ban on festivals"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Respect.",
+   "topic": "Secularism"
+  },
+  {
+   "id": "12-lesy1-6.q4",
+   "q": "Groups outside state and market:",
+   "options": [
+    "Civil society",
+    "Bureaucracy",
+    "Army",
+    "Courts"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "NGOs.",
+   "topic": "Secularism"
+  },
+  {
+   "id": "12-lesy1-6.q5",
+   "q": "Minority rights are protected by:",
+   "options": [
+    "The Constitution",
+    "Customs only",
+    "Markets",
+    "None"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Articles 29-30.",
+   "topic": "Diversity"
+  }
+ ],
+ "12-lesy1-7": [
+  {
+   "id": "12-lesy1-7.q1",
+   "q": "Getting permission from participants:",
+   "options": [
+    "Informed consent",
+    "Bias",
+    "Sampling",
+    "Coding"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ethics.",
+   "topic": "Ethics"
+  },
+  {
+   "id": "12-lesy1-7.q2",
+   "q": "Studying old records is:",
+   "options": [
+    "Archival research",
+    "Survey",
+    "Interview",
+    "Experiment"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Documents.",
+   "topic": "Methods"
+  },
+  {
+   "id": "12-lesy1-7.q3",
+   "q": "A list of questions given to many people:",
+   "options": [
+    "Questionnaire",
+    "Diary",
+    "Map",
+    "Census"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Survey.",
+   "topic": "Methods"
+  },
+  {
+   "id": "12-lesy1-7.q4",
+   "q": "Watching people in natural settings:",
+   "options": [
+    "Observation",
+    "Experiment",
+    "Simulation",
+    "Lab test"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Field.",
+   "topic": "Methods"
+  },
+  {
+   "id": "12-lesy1-7.q5",
+   "q": "Findings should be supported by:",
+   "options": [
+    "Evidence",
+    "Rumours",
+    "Guesses",
+    "Ads"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Honesty.",
+   "topic": "Reporting"
+  }
+ ],
+ "12-lesy2-1": [
+  {
+   "id": "12-lesy2-1.q1",
+   "q": "Colonial port cities included:",
+   "options": [
+    "Mumbai, Kolkata, Chennai",
+    "Agra, Jaipur",
+    "Shimla only",
+    "Varanasi"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Trade.",
+   "topic": "Urbanisation"
+  },
+  {
+   "id": "12-lesy2-1.q2",
+   "q": "De-industrialisation hit:",
+   "options": [
+    "Traditional crafts",
+    "Railways",
+    "Banks",
+    "Ports"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Artisans.",
+   "topic": "Industrialisation"
+  },
+  {
+   "id": "12-lesy2-1.q3",
+   "q": "Tea plantations were in:",
+   "options": [
+    "Assam",
+    "Rajasthan",
+    "Punjab",
+    "Gujarat"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "North-east.",
+   "topic": "Plantations and tea"
+  },
+  {
+   "id": "12-lesy2-1.q4",
+   "q": "Structural change means change in:",
+   "options": [
+    "Institutions and organisation",
+    "Weather",
+    "Language only",
+    "Food"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Deep.",
+   "topic": "Colonialism"
+  },
+  {
+   "id": "12-lesy2-1.q5",
+   "q": "Colonial rule was to benefit:",
+   "options": [
+    "Britain",
+    "Indian farmers",
+    "Kings",
+    "Artisans"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Extraction.",
+   "topic": "Colonialism"
+  }
+ ],
+ "12-lesy2-2": [
+  {
+   "id": "12-lesy2-2.q1",
+   "q": "Sati was abolished in:",
+   "options": [
+    "1829",
+    "1857",
+    "1947",
+    "1919"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bentinck.",
+   "topic": "Reform movements"
+  },
+  {
+   "id": "12-lesy2-2.q2",
+   "q": "Raja Ram Mohan Roy founded the:",
+   "options": [
+    "Brahmo Samaj",
+    "Arya Samaj",
+    "Satyashodhak Samaj",
+    "Muslim League"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Reform.",
+   "topic": "Reform movements"
+  },
+  {
+   "id": "12-lesy2-2.q3",
+   "q": "Jyotiba Phule founded the:",
+   "options": [
+    "Satyashodhak Samaj",
+    "Brahmo Samaj",
+    "Prarthana Samaj",
+    "Congress"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Truth seekers.",
+   "topic": "Reform movements"
+  },
+  {
+   "id": "12-lesy2-2.q4",
+   "q": "Sanskritisation term is from:",
+   "options": [
+    "M.N. Srinivas",
+    "Ghurye",
+    "Marx",
+    "Desai"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mobility.",
+   "topic": "Sanskritisation"
+  },
+  {
+   "id": "12-lesy2-2.q5",
+   "q": "Decline of religion's influence:",
+   "options": [
+    "Secularisation",
+    "Sanskritisation",
+    "Westernisation",
+    "Urbanisation"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Public life.",
+   "topic": "Secularisation"
+  }
+ ],
+ "12-lesy2-3": [
+  {
+   "id": "12-lesy2-3.q1",
+   "q": "The 73rd Amendment is about:",
+   "options": [
+    "Panchayati Raj",
+    "Elections to Parliament",
+    "Emergency",
+    "Fundamental Duties"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rural.",
+   "topic": "Panchayati Raj"
+  },
+  {
+   "id": "12-lesy2-3.q2",
+   "q": "Reservation for women in panchayats:",
+   "options": [
+    "One-third",
+    "Half always",
+    "None",
+    "One-tenth"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Seats.",
+   "topic": "Panchayati Raj"
+  },
+  {
+   "id": "12-lesy2-3.q3",
+   "q": "PIL stands for:",
+   "options": [
+    "Public Interest Litigation",
+    "Private Income Law",
+    "Police Inquiry List",
+    "Public Index Level"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Courts.",
+   "topic": "Courts and movements"
+  },
+  {
+   "id": "12-lesy2-3.q4",
+   "q": "Directive Principles guide the:",
+   "options": [
+    "State",
+    "Citizens only",
+    "Courts only",
+    "Market"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Policy.",
+   "topic": "Rights and justice"
+  },
+  {
+   "id": "12-lesy2-3.q5",
+   "q": "The Constitution aims at:",
+   "options": [
+    "Social justice",
+    "Monarchy",
+    "Colonial rule",
+    "Caste rule"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Equality.",
+   "topic": "Constitution"
+  }
+ ],
+ "12-lesy2-4": [
+  {
+   "id": "12-lesy2-4.q1",
+   "q": "The Green Revolution began in the:",
+   "options": [
+    "1960s",
+    "1940s",
+    "1990s",
+    "1920s"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "HYV seeds.",
+   "topic": "Green Revolution"
+  },
+  {
+   "id": "12-lesy2-4.q2",
+   "q": "Zamindari abolition was a:",
+   "options": [
+    "Land reform",
+    "Tax",
+    "Festival",
+    "Census"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "After 1947.",
+   "topic": "Land reforms"
+  },
+  {
+   "id": "12-lesy2-4.q3",
+   "q": "Seasonal movement of labour:",
+   "options": [
+    "Circulation of labour",
+    "Urbanisation",
+    "Sanskritisation",
+    "Westernisation"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Migration.",
+   "topic": "Migration and globalisation"
+  },
+  {
+   "id": "12-lesy2-4.q4",
+   "q": "Green Revolution benefited mainly:",
+   "options": [
+    "Richer farmers",
+    "Landless labourers",
+    "Tribes",
+    "Urban poor"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Inequality.",
+   "topic": "Green Revolution"
+  },
+  {
+   "id": "12-lesy2-4.q5",
+   "q": "Contract farming is linked to:",
+   "options": [
+    "Globalisation",
+    "Feudalism",
+    "Colonialism",
+    "Panchayats"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Companies.",
+   "topic": "Migration and globalisation"
+  }
+ ],
+ "12-lesy2-5": [
+  {
+   "id": "12-lesy2-5.q1",
+   "q": "Most Indian workers are in the:",
+   "options": [
+    "Informal sector",
+    "Formal sector",
+    "Government",
+    "Army"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Unorganised.",
+   "topic": "Formal and informal"
+  },
+  {
+   "id": "12-lesy2-5.q2",
+   "q": "Economic liberalisation began in:",
+   "options": [
+    "1991",
+    "1951",
+    "1975",
+    "2001"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Reforms.",
+   "topic": "Liberalisation"
+  },
+  {
+   "id": "12-lesy2-5.q3",
+   "q": "Selling government shares in companies:",
+   "options": [
+    "Disinvestment",
+    "Investment",
+    "Nationalisation",
+    "Taxation"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "PSU.",
+   "topic": "Liberalisation"
+  },
+  {
+   "id": "12-lesy2-5.q4",
+   "q": "Workers' organisations are:",
+   "options": [
+    "Trade unions",
+    "Panchayats",
+    "Clubs",
+    "Castes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Strikes.",
+   "topic": "Work"
+  },
+  {
+   "id": "12-lesy2-5.q5",
+   "q": "Mumbai textile strike was in:",
+   "options": [
+    "1982",
+    "1947",
+    "2000",
+    "1960"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Datta Samant.",
+   "topic": "Work"
+  }
+ ],
+ "12-lesy2-6": [
+  {
+   "id": "12-lesy2-6.q1",
+   "q": "Mixing global with local culture:",
+   "options": [
+    "Glocalisation",
+    "Homogenisation",
+    "Isolation",
+    "Colonialism"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mix.",
+   "topic": "Cultural"
+  },
+  {
+   "id": "12-lesy2-6.q2",
+   "q": "Companies working in many countries:",
+   "options": [
+    "MNCs",
+    "Panchayats",
+    "Co-operatives",
+    "Guilds"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Global.",
+   "topic": "Economic"
+  },
+  {
+   "id": "12-lesy2-6.q3",
+   "q": "IT outsourcing grew in India due to:",
+   "options": [
+    "Globalisation",
+    "Feudalism",
+    "Isolation",
+    "Caste"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Services.",
+   "topic": "Economic"
+  },
+  {
+   "id": "12-lesy2-6.q4",
+   "q": "A concern about globalisation:",
+   "options": [
+    "Loss of local culture",
+    "More isolation",
+    "No trade",
+    "No media"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Homogenising.",
+   "topic": "Impact"
+  },
+  {
+   "id": "12-lesy2-6.q5",
+   "q": "Globalisation means:",
+   "options": [
+    "Interconnection of the world",
+    "Closing borders",
+    "Isolation",
+    "Village life only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Definition.",
+   "topic": "Meaning"
+  }
+ ],
+ "12-lesy2-7": [
+  {
+   "id": "12-lesy2-7.q1",
+   "q": "Doordarshan is a:",
+   "options": [
+    "Public TV broadcaster",
+    "Newspaper",
+    "Radio",
+    "Website"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "State.",
+   "topic": "Radio and TV"
+  },
+  {
+   "id": "12-lesy2-7.q2",
+   "q": "Print media helped spread:",
+   "options": [
+    "Nationalist ideas",
+    "Colonial rule",
+    "Feudalism",
+    "Casteism"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Freedom.",
+   "topic": "Early media"
+  },
+  {
+   "id": "12-lesy2-7.q3",
+   "q": "Regional newspapers grew due to rising:",
+   "options": [
+    "Literacy",
+    "Censorship",
+    "Unemployment",
+    "Prices"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Readers.",
+   "topic": "Globalisation and media"
+  },
+  {
+   "id": "12-lesy2-7.q4",
+   "q": "Media shapes:",
+   "options": [
+    "Public opinion",
+    "Weather",
+    "Geology",
+    "Rivers"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Influence.",
+   "topic": "Role"
+  },
+  {
+   "id": "12-lesy2-7.q5",
+   "q": "All India Radio is also called:",
+   "options": [
+    "Akashvani",
+    "Doordarshan",
+    "Prasar",
+    "Vividh"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Radio.",
+   "topic": "Radio and TV"
+  }
+ ],
+ "12-lesy2-8": [
+  {
+   "id": "12-lesy2-8.q1",
+   "q": "A movement aimed at total change:",
+   "options": [
+    "Revolutionary",
+    "Reformist",
+    "Redemptive",
+    "Personal"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Radical.",
+   "topic": "Types"
+  },
+  {
+   "id": "12-lesy2-8.q2",
+   "q": "Chipko is an:",
+   "options": [
+    "Environmental movement",
+    "Peasant movement",
+    "Workers' strike",
+    "Tribal revolt only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Forests.",
+   "topic": "Examples"
+  },
+  {
+   "id": "12-lesy2-8.q3",
+   "q": "New social movements focus on:",
+   "options": [
+    "Identity and environment",
+    "Only class",
+    "Only kings",
+    "Only trade"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Newer issues.",
+   "topic": "Old vs new"
+  },
+  {
+   "id": "12-lesy2-8.q4",
+   "q": "The Jharkhand movement sought a:",
+   "options": [
+    "Separate state",
+    "New religion",
+    "Factory",
+    "Railway"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tribal.",
+   "topic": "Examples"
+  },
+  {
+   "id": "12-lesy2-8.q5",
+   "q": "Social movements are:",
+   "options": [
+    "Sustained collective action",
+    "One-day events",
+    "Individual acts",
+    "Government orders"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Feature.",
+   "topic": "Features"
+  }
  ]
 }
