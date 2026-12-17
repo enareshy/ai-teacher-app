@@ -60,7 +60,7 @@ void main() {
     'any other chapter shows clear demo notes at once, with no spinner',
     (tester) async {
       await start(tester);
-      await show(tester, '7-gecu1-5');
+      await show(tester, '9-reva-hindi-as-third-language-r3-1');
       expect(find.text('About these notes'), findsOneWidget);
       expect(find.text('How to study this chapter'), findsOneWidget);
       expect(find.byType(CircularProgressIndicator), findsNothing);

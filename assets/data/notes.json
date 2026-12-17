@@ -18640,5 +18640,2530 @@
    "रक्षा",
    "स्पष्टता"
   ]
+ },
+ "6-fegp1-1": {
+  "summary": "Mathematics is the search for patterns and for why they exist. This chapter looks at number sequences such as odd numbers, triangular numbers, squares, cubes, Virahānka numbers and powers of 2, draws them as pictures, finds links between them, and studies shape sequences like regular polygons.",
+  "ideas": [
+   "Lists that follow a rule: counting numbers, odd and even numbers, squares (1, 4, 9 …), cubes (1, 8, 27 …), powers of 2 and of 3.",
+   "Dots arranged as triangles, squares or cubes show why the numbers are called triangular, square or cube numbers.",
+   "Adding odd numbers gives squares: 1 + 3 + 5 = 9; adding counting numbers gives triangular numbers.",
+   "Regular polygons (triangle, square, pentagon …) have 3, 4, 5 … sides; shape patterns link to number patterns."
+  ],
+  "quiz": [
+   "What do you get when you add the first 10 odd numbers?",
+   "What are the next three Virahānka numbers after 1, 2, 3, 5, 8?"
+  ],
+  "labels": [
+   "Number sequences",
+   "Visualising sequences",
+   "Relations among sequences",
+   "Shape sequences"
+  ],
+  "visuals": [
+   "1, 3, 6, 10, 15 …",
+   "• •• ••• → triangle",
+   "1+3+5+7 = 16 = 4×4",
+   "sides: 3, 4, 5, 6 …"
+  ]
+ },
+ "6-fegp1-2": {
+  "summary": "This chapter builds the basic ideas of plane geometry: points, line segments, lines and rays, then angles, how to compare them, measure them with a protractor, and name them as acute, right, obtuse, straight and reflex.",
+  "ideas": [
+   "A point marks a location; a segment is the shortest path between two points; a line goes on in both directions; a ray starts at a point and goes on in one direction.",
+   "Two rays with a common starting point form an angle; the point is the vertex and the rays are its arms, as in ∠POM.",
+   "A full turn is 360°, so one degree is 1/360 of a full turn; a protractor measures angles in degrees.",
+   "Right = 90°, straight = 180°; acute is less than a right angle, obtuse is between right and straight, reflex is more than straight."
+  ],
+  "quiz": [
+   "How many degrees does a clock's hour hand turn from 12 to 3?",
+   "Is the angle between a door and its frame more or less than 90° when the door is half open?"
+  ],
+  "labels": [
+   "Point, segment, line, ray",
+   "Angle",
+   "Measuring angles",
+   "Types of angles"
+  ],
+  "visuals": [
+   "ray DP starts at D",
+   "∠POM, vertex O",
+   "full turn = 360°",
+   "acute < 90° < obtuse < 180°"
+  ]
+ },
+ "6-fegp1-3": {
+  "summary": "Numbers can tell us things and hide patterns. This chapter plays with numbers through supercells, the number line, counting digits, palindromes, Kaprekar's magic number 6174, patterns in clock times and dates, and mental maths with estimation.",
+  "ideas": [
+   "A cell is coloured if its number is bigger than its neighbours; placing numbers on a number line shows their order.",
+   "There are 9 one-digit numbers and 90 two-digit numbers; digit sums create patterns.",
+   "Palindromes read the same both ways; with four digits, 'largest minus smallest' repeated always reaches 6174, found by D.R. Kaprekar in 1949.",
+   "Times like 4:44 and dates like 20/12/2012 have patterns; breaking numbers into parts helps mental addition and estimation."
+  ],
+  "quiz": [
+   "How many three-digit numbers are there?",
+   "Start with 3524 and do Kaprekar's routine until you reach 6174."
+  ],
+  "labels": [
+   "Supercells and the number line",
+   "Playing with digits",
+   "Palindromes and Kaprekar",
+   "Clock, calendar and mental maths"
+  ],
+  "visuals": [
+   "626 > neighbours",
+   "2-digit numbers: 90",
+   "6174",
+   "25,000 + 38,800"
+  ]
+ },
+ "6-fegp1-4": {
+  "summary": "Data is any collection of facts, numbers or observations. This chapter shows how to collect and organise data with tally marks into frequency tables, and present it as pictographs and bar graphs with a suitable scale, keeping the display clear and attractive.",
+  "ideas": [
+   "Data conveys information; the frequency is how many times each value occurs.",
+   "Counts are grouped in fives to make a frequency table quickly.",
+   "Pictures represent data; each picture stands for a number called the scale, which must be stated.",
+   "Bars of equal width whose length shows frequency; a scale converts large numbers to lengths."
+  ],
+  "quiz": [
+   "Make a tally table of the favourite fruits of 20 friends.",
+   "Why must every pictograph give its scale?"
+  ],
+  "labels": [
+   "Data and frequency",
+   "Tally marks",
+   "Pictographs",
+   "Bar graphs"
+  ],
+  "visuals": [
+   "favourite games survey",
+   "𝍸 = 5",
+   "1 picture = 10 students",
+   "1 unit = 100 people"
+  ]
+ },
+ "6-fegp1-5": {
+  "summary": "This chapter explores common multiples and common factors through the Idli–Vada game and jumping games, prime and composite numbers, co-prime numbers, prime factorisation, and divisibility tests.",
+  "ideas": [
+   "In the Idli–Vada game, multiples of both 3 and 5 are common multiples, like 15 and 30; common factors divide two numbers exactly.",
+   "A prime has exactly two factors, 1 and itself; numbers with more factors are composite; 1 is neither.",
+   "Two numbers are co-prime if their only common factor is 1, like 8 and 15; 56 and 63 are not, since both divide by 7.",
+   "Every number can be written as a product of primes; tests for 2, 4, 5, 8 and 10 use the last digits."
+  ],
+  "quiz": [
+   "Are 56 and 63 co-prime? Explain.",
+   "Find the smallest number that is a multiple of both 4 and 6."
+  ],
+  "labels": [
+   "Common multiples and factors",
+   "Primes",
+   "Co-prime numbers",
+   "Prime factorisation and divisibility"
+  ],
+  "visuals": [
+   "15, 30, 45 …",
+   "2, 3, 5, 7, 11",
+   "8 and 15",
+   "56 = 2×2×2×7"
+  ]
+ },
+ "6-fegp1-6": {
+  "summary": "The perimeter of a closed figure is the distance around its boundary, and its area is the region it encloses. This chapter finds perimeters of polygons, rectangles and squares, areas of rectangles, squares and triangles, and shows that figures with the same perimeter can have different areas.",
+  "ideas": [
+   "For a polygon, add all its sides; a rectangle's perimeter is twice the sum of length and width; a square's is four times its side.",
+   "The region enclosed, measured in square units; rectangle area = length × width; square area = side × side.",
+   "A diagonal cuts a rectangle into two equal triangles, so each has half the rectangle's area.",
+   "Two figures can share a perimeter but differ in area, and the other way round; areas can be estimated with a square grid."
+  ],
+  "quiz": [
+   "A square field has side 30 m. How long is a fence around it?",
+   "Draw two rectangles with perimeter 20 cm but different areas."
+  ],
+  "labels": [
+   "Perimeter",
+   "Area",
+   "Area of a triangle",
+   "Same perimeter, different area"
+  ],
+  "visuals": [
+   "P = 2(l + w), P = 4s",
+   "A = l × w",
+   "½ of rectangle",
+   "4×4 vs 6×2"
+  ]
+ },
+ "6-fegp1-7": {
+  "summary": "Fractions tell us the size of equal shares. This chapter covers fractional units, fractions as parts of a whole, measuring with fraction strips, fractions on the number line, mixed fractions, equivalent fractions, comparing fractions, and adding and subtracting them, with a look at fractions (bhinna) in ancient India.",
+  "ideas": [
+   "1/n is one share when a whole is split into n equal parts; 1/5 is bigger than 1/9 because fewer shares are bigger.",
+   "Fractions greater than 1 can be written as a whole number and a fraction.",
+   "A fraction wall shows equal lengths such as 1/2 = 2/4 = 3/6; write fractions with the same denominator to compare them.",
+   "Make the denominators equal, then add or subtract the numerators; in ancient India a fraction was called bhinna, meaning broken."
+  ],
+  "quiz": [
+   "Meena ate 1/2 of a chikki and her brother ate 1/4. How much was eaten?",
+   "Which is greater, 4/5 or 7/9?"
+  ],
+  "labels": [
+   "Fractional units",
+   "Mixed fractions",
+   "Equivalent fractions",
+   "Adding and subtracting"
+  ],
+  "visuals": [
+   "1/5 > 1/9",
+   "7/4 = 1¾",
+   "4/5 vs 7/9 → 36/45 vs 35/45",
+   "1/2 + 1/4 = 3/4"
+  ]
+ },
+ "6-fegp1-8": {
+  "summary": "Constructions use a ruler and compass to draw exact figures. This chapter draws artwork with circles and arcs, recalls the properties of squares and rectangles, constructs them from given sides or a diagonal, and explores the diagonals of rectangles and squares.",
+  "ideas": [
+   "All points of a circle are the same distance from its centre; that distance is the radius.",
+   "Opposite sides are equal and all angles are 90°; a square has all four sides equal.",
+   "A rough diagram helps plan; a rectangle can be drawn from its two sides, or from one side and a diagonal.",
+   "The diagonals of a rectangle are equal and cut each other in half; a square's diagonals also meet at 90°."
+  ],
+  "quiz": [
+   "Construct a square of side 6 cm and measure its diagonals.",
+   "How would you draw a semicircle of diameter 8 cm?"
+  ],
+  "labels": [
+   "Circles with a compass",
+   "Squares and rectangles",
+   "Constructing them",
+   "Diagonals"
+  ],
+  "visuals": [
+   "radius = compass opening",
+   "all angles 90°",
+   "rough sketch first",
+   "PR = QS"
+  ]
+ },
+ "6-fegp1-9": {
+  "summary": "A figure has symmetry when its parts repeat in a definite pattern. This chapter studies lines of symmetry, found by folding a figure into mirror halves, and rotational symmetry, where a figure looks the same after a turn, as in a pinwheel.",
+  "ideas": [
+   "Repetition of parts in a definite pattern, seen in flowers, butterflies and rangoli.",
+   "A line that cuts a figure into two halves that overlap exactly when folded; a figure can have several.",
+   "The angle by which a figure can be turned about a point and look the same.",
+   "A figure with an angle of symmetry between 0° and 360° has rotational symmetry; the turning point is the centre of rotation."
+  ],
+  "quiz": [
+   "A paper windmill has no line of symmetry. What symmetry does it have?",
+   "How many lines of symmetry does a regular hexagon have?"
+  ],
+  "labels": [
+   "Symmetry",
+   "Line of symmetry",
+   "Angle of symmetry",
+   "Rotational symmetry"
+  ],
+  "visuals": [
+   "butterfly, rangoli",
+   "square: 4 lines",
+   "windmill: 90°",
+   "centre of rotation"
+  ]
+ },
+ "6-fegp1-10": {
+  "summary": "Some numbers are less than zero. This chapter uses Bela's Building of Fun with floors below ground, a token model with positive and negative tokens, and bank credits and debits to explain integers, the number line, additive inverses, addition and subtraction, with a look at their history in Asia.",
+  "ideas": [
+   "Numbers less than zero are written with a minus sign and lie to the left of 0, like floors below ground level.",
+   "…, −3, −2, −1, 0, 1, 2, 3, …; zero is neither positive nor negative.",
+   "Every number has an inverse that adds to it to give 0: the inverse of 7 is −7.",
+   "A positive and a negative token cancel; credits add to a bank balance and debits subtract from it."
+  ],
+  "quiz": [
+   "A lift at floor −2 goes up 5 floors. Where does it stop?",
+   "Your balance is ₹100. You spend ₹160. What is the balance?"
+  ],
+  "labels": [
+   "Negative numbers",
+   "Integers",
+   "Additive inverse",
+   "Tokens and banking"
+  ],
+  "visuals": [
+   "floor −2",
+   "… −1 0 1 …",
+   "7 + (−7) = 0",
+   "+ and − tokens cancel"
+  ]
+ },
+ "6-fecu1-1": {
+  "summary": "Science is like a giant, unending jigsaw puzzle: every discovery adds a piece. This chapter invites you to be curious about everything from the kitchen to the stars, and introduces the scientific method: observe, ask a question, guess an answer, test it, and draw a conclusion.",
+  "ideas": [
+   "Learning science starts with being curious and observing your surroundings keenly, asking how and why.",
+   "Questions about food, plants, animals, water, the Sun, Moon and stars are all part of science.",
+   "Observe something, ask a question, guess a possible answer, test the guess, and draw a conclusion.",
+   "Each new discovery adds a piece to the puzzle; discoveries often come from unexpected places."
+  ],
+  "quiz": [
+   "Write one question about something you noticed today that you could test.",
+   "Why does the book compare science to a jigsaw puzzle?"
+  ],
+  "labels": [
+   "Curiosity",
+   "Science everywhere",
+   "Scientific method",
+   "Science as a puzzle"
+  ],
+  "visuals": [
+   "how? why?",
+   "kitchen to stars",
+   "observe → guess → test",
+   "jigsaw puzzle"
+  ]
+ },
+ "6-fecu1-2": {
+  "summary": "On a nature walk we see a huge variety of plants and animals. This chapter groups plants by stem, leaf venation and root type, groups animals by how they move and where they live, and shows how plants and animals are adapted to their surroundings.",
+  "ideas": [
+   "Plants and animals around us differ in size, shape, colour and habitat.",
+   "Herbs, shrubs and trees; leaves with parallel venation (like wheat) have fibrous roots, net-like (reticulate) venation (like kidney bean) goes with taproots.",
+   "Animals can be grouped by movement and by habitat: aquatic, terrestrial, or both, like frogs and crocodiles.",
+   "Special features help living things survive in their surroundings, like a camel's long legs and hump in the desert or a fish's gills and fins."
+  ],
+  "quiz": [
+   "Compare the roots and leaf venation of wheat and kidney bean plants.",
+   "Group these: horse, dolphin, frog, whale, crocodile."
+  ],
+  "labels": [
+   "Diversity",
+   "Grouping plants",
+   "Grouping animals",
+   "Adaptations"
+  ],
+  "visuals": [
+   "nature walk record",
+   "wheat: parallel + fibrous",
+   "frog: land and water",
+   "camel, fish"
+  ]
+ },
+ "6-fecu1-3": {
+  "summary": "Food keeps us healthy when it is wholesome, moderate and right for the season. This chapter lists what we eat, the components of food, simple tests for starch, fat and protein, a balanced diet, deficiency diseases, and millets as nutrition-rich cereals native to India.",
+  "ideas": [
+   "Carbohydrates and fats give energy, proteins build the body, vitamins and minerals protect it; roughage and water are also needed.",
+   "Iodine turns starch blue-black; fat leaves an oily patch on paper; copper sulphate and caustic soda turn protein violet.",
+   "Needs vary with age, work and health; a balanced diet gives all nutrients in the right amounts; lack of a nutrient causes deficiency disease.",
+   "Jowar, bajra, ragi and sanwa grow easily in many climates and are rich in nutrients and fibre."
+  ],
+  "quiz": [
+   "Medu eats only biscuits, noodles and white bread and often has stomach ache. What should he change?",
+   "Why are millets called nutrition-rich cereals?"
+  ],
+  "labels": [
+   "Components of food",
+   "Food tests",
+   "Balanced diet",
+   "Millets"
+  ],
+  "visuals": [
+   "energy, growth, protection",
+   "starch + iodine → blue-black",
+   "needs differ by age",
+   "jowar, bajra, ragi"
+  ]
+ },
+ "6-fecu1-4": {
+  "summary": "Sailors once found directions with magnets. This chapter sorts magnetic and non-magnetic materials, finds the poles of a magnet with iron filings, shows how a freely suspended magnet points north–south, explains attraction and repulsion, and suggests fun magnet activities.",
+  "ideas": [
+   "Materials attracted by a magnet, like iron, nickel and cobalt, are magnetic; others are non-magnetic.",
+   "Iron filings stick mostly at the ends of a bar magnet, the poles; a magnet always has two poles, and breaking it gives smaller magnets, each with two poles.",
+   "A freely suspended bar magnet rests in the north–south direction; a compass uses a magnetic needle.",
+   "Unlike poles attract and like poles repel."
+  ],
+  "quiz": [
+   "Can you get a single pole by breaking a magnet? Explain.",
+   "How could a sailor find north on a cloudy night?"
+  ],
+  "labels": [
+   "Magnetic materials",
+   "Poles",
+   "Finding directions",
+   "Attraction and repulsion"
+  ],
+  "visuals": [
+   "iron ✓, wood ✗",
+   "N and S",
+   "needle points north",
+   "N–S attract, N–N repel"
+  ]
+ },
+ "6-fecu1-5": {
+  "summary": "Measuring length needs agreed units. This chapter shows how body-based units like the arm length and stride differ, why standard SI units like the metre were adopted, the correct way to measure, how to measure curved lines with a thread, and how to describe position and motion from a reference point.",
+  "ideas": [
+   "Arm length, handspan and stride vary from person to person, which causes confusion.",
+   "The SI unit of length is the metre; 1 km = 1000 m, 1 m = 100 cm, 1 cm = 10 mm.",
+   "Choose a suitable scale, place it along the object, start from a clear mark, and read with the eye straight above; use a thread for curved lines.",
+   "Position is described from a reference point; an object is in motion if its position changes with time. Motion can be linear, circular or periodic."
+  ],
+  "quiz": [
+   "Which unit would you use for the distance between Delhi and Lucknow, and for the thickness of a coin?",
+   "How would you measure the length of a curved arch?"
+  ],
+  "labels": [
+   "Non-standard units",
+   "Standard units",
+   "Measuring correctly",
+   "Position and motion"
+  ],
+  "visuals": [
+   "handspan differs",
+   "1 m = 100 cm",
+   "eye straight above",
+   "car: linear"
+  ]
+ },
+ "6-fecu1-6": {
+  "summary": "Objects around us are made of many materials. This chapter groups objects by properties such as appearance and lustre, hardness, solubility in water, floating and sinking, and transparency, and explains that anything with mass that occupies space is matter.",
+  "ideas": [
+   "Objects can be grouped by shape, colour, hardness, shine or the material they are made of.",
+   "Freshly cut metals are lustrous; some materials are hard, others soft.",
+   "Some materials dissolve in water; some float; transparent, translucent and opaque materials let all, some or no light through.",
+   "Anything that has mass and occupies space (volume) is matter."
+  ],
+  "quiz": [
+   "Why are containers in shops often transparent?",
+   "Is air matter? How could you show it takes up space?"
+  ],
+  "labels": [
+   "Grouping materials",
+   "Appearance and hardness",
+   "Solubility, floating, transparency",
+   "Matter"
+  ],
+  "visuals": [
+   "group by property",
+   "lustre = shine",
+   "glass, butter paper, wood",
+   "mass + volume = matter"
+  ]
+ },
+ "6-fecu1-7": {
+  "summary": "Touch is not a reliable judge of how hot something is. This chapter defines temperature, shows how to use clinical, digital and laboratory thermometers correctly, gives the Celsius and Fahrenheit scales, and recalls Anna Mani's words that wrong measurements are worse than none.",
+  "ideas": [
+   "Our sense of touch can mislead us; temperature measures how hot or cold something is.",
+   "Measures body temperature; normal is about 37.0 °C, which is 98.6 °F; digital thermometers are mercury-free.",
+   "Range usually −10 °C to 110 °C; keep the bulb in the liquid without touching the container and read at eye level.",
+   "Temperature is measured in degrees Celsius (°C); the SI unit is the kelvin."
+  ],
+  "quiz": [
+   "Why can't a clinical thermometer measure ice-cold water?",
+   "Who was Anna Mani and what did she say about measurements?"
+  ],
+  "labels": [
+   "Hot or cold",
+   "Clinical thermometer",
+   "Laboratory thermometer",
+   "Units"
+  ],
+  "visuals": [
+   "touch can mislead",
+   "37 °C = 98.6 °F",
+   "−10 to 110 °C",
+   "°C, °F, K"
+  ]
+ },
+ "6-fecu1-8": {
+  "summary": "Water seems to disappear from puddles and appears on cold glasses. This chapter explains the three states of water, how heating and cooling change them through melting, freezing, evaporation and condensation, and what makes evaporation faster or slower.",
+  "ideas": [
+   "Water exists as solid ice, liquid water and gaseous water vapour.",
+   "Water evaporates into the air from the surface at any temperature.",
+   "Heating melts ice and boils water; cooling condenses vapour and freezes water; droplets on a cold glass come from vapour in the air.",
+   "Evaporation is faster with more heat, wind, a larger surface and dry air, and it causes cooling."
+  ],
+  "quiz": [
+   "Why does a glass of iced lemonade get wet on the outside?",
+   "Why does natural grass feel cooler than plastic grass?"
+  ],
+  "labels": [
+   "States of water",
+   "Disappearing puddles",
+   "Changing state",
+   "Faster or slower"
+  ],
+  "visuals": [
+   "ice, water, vapour",
+   "puddles dry",
+   "melt, evaporate, condense, freeze",
+   "wind + heat → faster"
+  ]
+ },
+ "6-fecu1-9": {
+  "summary": "We separate mixtures every day. This chapter covers handpicking, threshing, winnowing, sieving, sedimentation, decantation, filtration, evaporation and churning, with Kabir's line on winnowing, and invites you to design a low-cost water filter.",
+  "ideas": [
+   "To remove unwanted or harmful parts, or to get useful ones.",
+   "Pick out by hand; beat stalks to free grains; wind or blowing separates light husk from heavier grain.",
+   "Heavy solids settle (sedimentation), the liquid is poured off (decantation), and fine solids are trapped by filter paper with the right pore size.",
+   "Heating or the Sun leaves salt behind from salt water; churning separates cream (butter) from milk."
+  ],
+  "quiz": [
+   "How would you separate salt from salt water?",
+   "Design a simple water filter using low-cost materials."
+  ],
+  "labels": [
+   "Why separate",
+   "Handpicking, threshing, winnowing",
+   "Settling and filtering",
+   "Evaporation and churning"
+  ],
+  "visuals": [
+   "stones from rice",
+   "soop winnowing",
+   "pore size matters",
+   "cream from milk"
+  ]
+ },
+ "6-fecu1-10": {
+  "summary": "A shell that does not move may hold a living snail. This chapter lists what sets living things apart from non-living things, the conditions needed for seeds to germinate, how plants grow and move towards light, and the life cycles of plants and animals.",
+  "ideas": [
+   "Living beings need food, grow, respire, respond to stimuli, excrete, reproduce and die.",
+   "A seed needs water, air and a suitable temperature to germinate; this is why grains are stored dry.",
+   "Shoots grow towards sunlight and roots grow down into the soil.",
+   "A plant goes from seed to seedling to adult to flowers and seeds; a frog goes from egg to tadpole to adult, losing its tail."
+  ],
+  "quiz": [
+   "How can knowing about germination help us store grains?",
+   "Why does a tadpole have a tail but an adult frog does not?"
+  ],
+  "labels": [
+   "Living vs non-living",
+   "Germination",
+   "Growth and movement",
+   "Life cycles"
+  ],
+  "visuals": [
+   "grow, respire, respond",
+   "water + air + warmth",
+   "shoot → light",
+   "egg → tadpole → frog"
+  ]
+ },
+ "6-fecu1-11": {
+  "summary": "Nature gives us air, water, sunlight, forests, soil, rocks and minerals. This chapter, set in a village in the Western Ghats, explains how we use each of these, which are renewable and non-renewable, and why we must use them wisely.",
+  "ideas": [
+   "A mixture of gases; we need oxygen to breathe and plants need carbon dioxide; wind is moving air.",
+   "Needed by all living things; we must save it, for example by watering plants carefully.",
+   "Sunlight dries chillies and grains, warms us, and can make electricity with solar panels.",
+   "Forests give food, wood and medicines and shelter wildlife; soil, rocks and minerals are used for farming and building. Natural gas is non-renewable; air is renewable."
+  ],
+  "quiz": [
+   "Is a machine a natural resource? Why or why not?",
+   "Name two renewable and two non-renewable resources."
+  ],
+  "labels": [
+   "Air",
+   "Water",
+   "Energy from the Sun",
+   "Forests, soil and minerals"
+  ],
+  "visuals": [
+   "oxygen, CO₂",
+   "save water",
+   "drying chillies",
+   "forest, soil, rock"
+  ]
+ },
+ "6-fecu1-12": {
+  "summary": "From Nubra in Ladakh, the night sky is full of stars. This chapter covers stars and constellations like Saptarishi and Orion, how to watch the night sky, our solar system with the Sun, planets, moons, asteroids and comets, the Milky Way galaxy, and the wider universe.",
+  "ideas": [
+   "Stars shine with their own light; patterns of stars are constellations, such as Saptarishi and Orion.",
+   "Dark, clear skies away from city lights show many more stars.",
+   "The Sun is the nearest star; eight planets go round it, with moons, asteroids and comets; Mars is the red planet and Venus is called the evening star.",
+   "The Milky Way is our galaxy, seen as a faint band across a dark sky; the universe holds countless galaxies."
+  ],
+  "quiz": [
+   "Why is Venus called the evening star?",
+   "Why can we see fewer stars from a big city?"
+  ],
+  "labels": [
+   "Stars and constellations",
+   "Night sky watching",
+   "Solar system",
+   "Galaxy and universe"
+  ],
+  "visuals": [
+   "Orion",
+   "dark sky",
+   "Mercury → Neptune",
+   "Milky Way"
+  ]
+ },
+ "6-fees1-1": {
+  "summary": "Maps and globes help us locate places on the Earth. This chapter explains physical and political maps, the parts of a map, the globe with its lines of latitude and longitude, the Prime Meridian, and how local time differs from standard time and time zones.",
+  "ideas": [
+   "Physical maps show natural features like mountains and rivers; political maps show countries, states, boundaries and cities.",
+   "A globe is a small model of the Earth; the Equator divides it into Northern and Southern Hemispheres.",
+   "Parallels of latitude run east–west; meridians of longitude run north–south from 0° at Greenwich to 180° east or west, e.g. Delhi 77°E.",
+   "Places further east see the Sun earlier, so local time differs; a country uses a standard time, and the world is divided into time zones."
+  ],
+  "quiz": [
+   "Two friends sit in Gujarat and Assam. Whose local time is ahead, and why?",
+   "What is the difference between a physical map and a political map?"
+  ],
+  "labels": [
+   "Maps",
+   "Globe",
+   "Latitude and longitude",
+   "Local and standard time"
+  ],
+  "visuals": [
+   "physical vs political",
+   "Equator 0°",
+   "Delhi ≈ 77°E",
+   "India: one standard time"
+  ]
+ },
+ "6-fees1-2": {
+  "summary": "Oceans cover about seven-tenths of the Earth. This chapter names the five oceans and the continents, explains ocean currents, tides and tsunamis with early warning systems, and shows how oceans have shaped trade, food and the cultures of coastal people.",
+  "ideas": [
+   "Five oceans: Pacific, Atlantic, Indian, Southern and Arctic; smaller parts are seas, bays and gulfs.",
+   "Seven continents; Asia is the largest and Australia the smallest.",
+   "Waves, tides and currents move ocean water; tsunamis caused by undersea earthquakes are rare but destructive and can be detected early.",
+   "Oceans give food through fishing and were routes for migration and trade, shaping coastal cultures."
+  ],
+  "quiz": [
+   "Which is larger, Africa or North America?",
+   "How do early warning systems reduce damage from tsunamis?"
+  ],
+  "labels": [
+   "Oceans",
+   "Continents",
+   "Ocean movements",
+   "Oceans and people"
+  ],
+  "visuals": [
+   "Pacific is largest",
+   "Asia largest",
+   "tsunami early warning",
+   "sea trade routes"
+  ]
+ },
+ "6-fees1-3": {
+  "summary": "The Earth has mountains, plateaus, plains and deserts, and each shapes life. This chapter describes major landforms such as the Himalaya, Andes and Ganga plains, how people and animals adapt to mountains, plains and deserts like the Thar and Sahara, and why many communities hold mountains sacred.",
+  "ideas": [
+   "High landforms with cold climates; Mount Everest (8,848 m, Chomolungma) is the highest; animals like the snow leopard and ibex live there.",
+   "Raised flat-topped lands, often rich in minerals.",
+   "Flat, low lands formed by rivers like the Ganga, Indus and Nile; fertile and crowded with people.",
+   "Large dry areas with little rain; hot like the Sahara and Thar or cold like Ladakh; life adapts to them."
+  ],
+  "quiz": [
+   "Why do most people live in plains rather than mountains?",
+   "How do people in deserts adapt to dryness?"
+  ],
+  "labels": [
+   "Mountains",
+   "Plateaus",
+   "Plains",
+   "Deserts"
+  ],
+  "visuals": [
+   "Everest 8,848 m",
+   "Deccan, Patagonian",
+   "river plains",
+   "Thar, Sahara"
+  ]
+ },
+ "6-fees1-4": {
+  "summary": "History is a dialogue between the present and the past. This chapter explains how we measure time with calendars, BCE and CE, decades, centuries and millennia, the sources historians use such as objects, buildings and texts, and a quick look at early human history.",
+  "ideas": [
+   "The Gregorian calendar has 12 months and 365 days with a leap year; other calendars are used for festivals.",
+   "Years before the Common Era count backwards; the Buddha's birth comes before that of Jesus.",
+   "A decade is 10 years, a century 100 years, a millennium 1,000 years.",
+   "Objects, buildings, texts and inscriptions are sources; modern humans have lived for about 3 lakh years, a tiny part of Earth's history."
+  ],
+  "quiz": [
+   "How many centuries are there in a millennium?",
+   "What can an old coin tell a historian?"
+  ],
+  "labels": [
+   "Calendars",
+   "BCE and CE",
+   "Units of time",
+   "Sources and early humans"
+  ],
+  "visuals": [
+   "365 days, leap year",
+   "BCE ← 0 → CE",
+   "century = 100 years",
+   "about 300,000 years"
+  ]
+ },
+ "6-fees1-5": {
+  "summary": "India has had many names over thousands of years. This chapter looks at Sapta Sindhava in the Ṛig Veda, Bhārata and Jambudvīpa in ancient texts, Hind and Hindu in Persian sources from the Sindhu, and India from Greek and Latin, showing a long cultural unity.",
+  "ideas": [
+   "The Ṛig Veda names the northwest region 'land of seven rivers'.",
+   "An old name linked to kings named Bharata; the land between the snowy mountains and the sea. The Constitution says 'India, that is Bharat'.",
+   "Means the island of the jamun tree, native to India.",
+   "Persians said Hind or Hindu from Sindhu, a geographic term; Greeks said Indos and India."
+  ],
+  "quiz": [
+   "Why did the Persians call the land 'Hind'?",
+   "What does 'Jambudvīpa' mean?"
+  ],
+  "labels": [
+   "Sapta Sindhava",
+   "Bhārata",
+   "Jambudvīpa",
+   "Names from outside"
+  ],
+  "visuals": [
+   "seven rivers",
+   "India, that is Bharat",
+   "jamun tree",
+   "Sindhu → Hind → India"
+  ]
+ },
+ "6-fees1-6": {
+  "summary": "The Harappan or Indus-Sarasvatī Civilisation was India's earliest urban civilisation. This chapter explains how it grew in river plains, its planned cities with wide streets, drains and reservoirs like Dholavira's, its crafts and sea trade, and how it declined after about 1900 BCE.",
+  "ideas": [
+   "Fertile plains watered by the Indus, Sarasvatī and their tributaries supported many sites, including Rakhigarhi and Banawali.",
+   "Cities like Mohenjo-daro, Harappa and Dholavira had precise plans, wide streets, underground drains and water reservoirs.",
+   "Beads, seals, figurines and bangles; trade went by land, river and sea, as far as Oman: India's first intensive maritime activity.",
+   "Around 1900 BCE the cities declined, likely due to climate change and rivers drying, and people moved to villages."
+  ],
+  "quiz": [
+   "Why were most Harappan cities built near rivers?",
+   "What does a Harappan comb found in Oman tell us?"
+  ],
+  "labels": [
+   "Rivers and settlements",
+   "Planned cities",
+   "Crafts and trade",
+   "Decline"
+  ],
+  "visuals": [
+   "tributary → river",
+   "Dholavira reservoir 33 m",
+   "ivory comb in Oman",
+   "end or new beginning"
+  ]
+ },
+ "6-fees1-7": {
+  "summary": "Knowledge is wealth that cannot be stolen and grows when used. This chapter explores India's cultural roots: the Vedas and Vedic society, the Upaniṣhads' search for truth, Buddhism and Jainism, and tribal traditions that treat nature as sacred.",
+  "ideas": [
+   "The Ṛig Veda, the oldest, has hymns and prayers for unity; early Vedic society lived in janas or clans, like the Bharatas.",
+   "Texts that ask about the self and the universe, with stories like Nachiketa's quest and 'You are That, Śhvetaketu'.",
+   "The Buddha taught the middle path; Mahāvīra (Vardhamāna, born near Vaiśhālī) taught ahiṃsā (non-violence).",
+   "Many tribes see mountains, rivers, trees and animals as sacred and worship nature."
+  ],
+  "quiz": [
+   "What does ahiṃsā mean, and why was it important to Jainism?",
+   "Why is knowledge called a wealth that grows when used?"
+  ],
+  "labels": [
+   "The Vedas",
+   "Upaniṣhads",
+   "Buddhism and Jainism",
+   "Tribal traditions"
+  ],
+  "visuals": [
+   "janas",
+   "Nachiketa",
+   "ahiṃsā",
+   "sacred groves"
+  ]
+ },
+ "6-fees1-8": {
+  "summary": "India shows unity in diversity, the 'many in the one'. This chapter looks at the variety of Indian food, textiles and weaving, festivals like Makara Sankrānti celebrated under different names, and the epics Rāmāyaṇa and Mahābhārata that link people across India and Asia.",
+  "ideas": [
+   "Each region has its own dishes, yet common ingredients and ideas link them.",
+   "Saris and other clothes vary in weaving, printing and colour across India.",
+   "Makara Sankrānti marks the harvest around 14 January and has names like Pongal, Lohri, Bihu and Uttarayan.",
+   "The Rāmāyaṇa and Mahābhārata, retold in many languages, created a web of shared culture across India and Asia."
+  ],
+  "quiz": [
+   "Name the harvest festival in your region and its other names in India.",
+   "How do the epics show unity in diversity?"
+  ],
+  "labels": [
+   "Food",
+   "Textiles",
+   "Festivals",
+   "Epics"
+  ],
+  "visuals": [
+   "many cuisines",
+   "weave, print, dye",
+   "Pongal, Bihu",
+   "shared stories"
+  ]
+ },
+ "6-fees1-9": {
+  "summary": "Families and communities support us. This chapter explains roles in joint and nuclear families based on love, care and cooperation, how communities help each other in good times and in disasters like floods, and how neighbourhoods make rules for common areas.",
+  "ideas": [
+   "The family is built on love, care, cooperation and interdependence; each member has roles and responsibilities.",
+   "A joint family has several generations together; a nuclear family has parents and children.",
+   "A larger group that shares a place or interest and helps in need, such as cooking food during floods.",
+   "Housing societies and neighbourhoods make rules about waste, cleanliness and pets, and members take part in making them."
+  ],
+  "quiz": [
+   "Draw your family tree.",
+   "How did communities help during floods in the chapter's example?"
+  ],
+  "labels": [
+   "Family",
+   "Joint and nuclear families",
+   "Community",
+   "Community rules"
+  ],
+  "visuals": [
+   "family tree",
+   "joint vs nuclear",
+   "community kitchens",
+   "waste rules"
+  ]
+ },
+ "6-fees1-10": {
+  "summary": "Governance is how a society is run. This chapter explains why we need government, its three organs (legislature, executive and judiciary) and why they are kept separate, the President's role, and why India is a representative democracy, the world's largest.",
+  "ideas": [
+   "Governments provide public services, keep law and order, and protect people.",
+   "The legislature makes laws, the executive carries them out, and the judiciary settles disputes; they are kept separate but work together.",
+   "Government works at national, State and local levels.",
+   "People choose representatives in elections; India had about 970 million voters in 2024."
+  ],
+  "quiz": [
+   "Which organ of government would deal with cyber criminals at each step?",
+   "Why are the three organs kept separate?"
+  ],
+  "labels": [
+   "Why government",
+   "Three organs",
+   "Levels",
+   "Democracy"
+  ],
+  "visuals": [
+   "roads, schools, police",
+   "make, implement, judge",
+   "national, State, local",
+   "970 million voters"
+  ]
+ },
+ "6-fees1-11": {
+  "summary": "Panchayati Raj brings government to villages. This chapter explains the three tiers: Gram Panchayat, Panchayat Samiti and Zila Parishad, the Gram Sabha, the Sarpanch's role, and examples like Hiware Bazar where village action ended drought.",
+  "ideas": [
+   "All adult voters of a village; it meets to discuss and approve plans.",
+   "Elected body led by the Sarpanch that looks after water, roads, schools and mid-day meals.",
+   "Village: Gram Panchayat; block: Panchayat Samiti; district: Zila Parishad.",
+   "Hiware Bazar in Maharashtra used water conservation under Sarpanch Popatrao Pawar to beat drought."
+  ],
+  "quiz": [
+   "What changed in Hiware Bazar and why?",
+   "Who are the members of the Gram Sabha?"
+  ],
+  "labels": [
+   "Gram Sabha",
+   "Gram Panchayat",
+   "Three tiers",
+   "Local action"
+  ],
+  "visuals": [
+   "all adult villagers",
+   "Sarpanch",
+   "village → block → district",
+   "Hiware Bazar"
+  ]
+ },
+ "6-fees1-12": {
+  "summary": "Towns and cities have their own local governments. This chapter explains urban local bodies such as Municipal Corporations and Municipal Councils, wards and councillors, the services they provide like water, waste and licences, and how citizens can raise problems.",
+  "ideas": [
+   "Large cities have Municipal Corporations; smaller towns have Municipal Councils or Nagar Panchayats.",
+   "A city is divided into wards; each elects a councillor; a mayor heads the corporation.",
+   "Water supply, waste management, street lights, birth and death certificates, trade licences and fire services.",
+   "People can complain online or to their councillor and get problems fixed; everyone's voice matters."
+  ],
+  "quiz": [
+   "Who would you approach about garbage not being collected on your street?",
+   "How is city government similar to a village Panchayat?"
+  ],
+  "labels": [
+   "Urban local bodies",
+   "Wards and councillors",
+   "Services",
+   "Citizens' voice"
+  ],
+  "visuals": [
+   "corporation, council",
+   "ward → councillor",
+   "water, waste, licences",
+   "grievances"
+  ]
+ },
+ "6-fees1-13": {
+  "summary": "Work has value even when it is not paid. This chapter separates economic activities, done for money, from non-economic activities done out of love, care or service, shows how skill and effort add value, as with a carpenter's chair, and celebrates community work like Van Mahotsav.",
+  "ideas": [
+   "Activities that earn money or produce goods and services for sale, like a technician's salaried job.",
+   "Done without payment, out of love, care or social duty, like caring for grandparents or cleaning the house.",
+   "A chair sold for ₹1,000 with ₹600 of wood: the ₹400 is the value of the carpenter's skill, time and effort.",
+   "Collective efforts like cleanliness drives and Van Mahotsav (festival of forests) benefit society."
+  ],
+  "quiz": [
+   "Is cooking at home an economic or a non-economic activity? What if done at a restaurant?",
+   "List three economic activities in your neighbourhood."
+  ],
+  "labels": [
+   "Economic activities",
+   "Non-economic activities",
+   "Value of skill",
+   "Community work"
+  ],
+  "visuals": [
+   "salary, wages, profit",
+   "family care",
+   "₹1,000 − ₹600 = ₹400",
+   "Van Mahotsav"
+  ]
+ },
+ "6-fees1-14": {
+  "summary": "Economic activities fall into three sectors. This chapter explains the primary sector (farming, fishing, mining), secondary sector (manufacturing like automobiles) and tertiary sector (services like transport and banking), how they depend on each other, and cooperatives like Amul that raised farmers' incomes.",
+  "ideas": [
+   "Extracting raw materials directly from nature: agriculture, fishing, forestry, mining.",
+   "Turning raw materials into goods: manufacturing, construction; India made about 2 crore two-wheelers in 2022.",
+   "Services that support the others: transport, banking, trade, communication, teaching.",
+   "People pooling resources and sharing decisions, like dairy cooperatives in Gujarat (Amul) that collect, pasteurise and sell milk."
+  ],
+  "quiz": [
+   "Trace a glass of milk from the cow to your home through the three sectors.",
+   "How did dairy cooperatives help farmers?"
+  ],
+  "labels": [
+   "Primary sector",
+   "Secondary sector",
+   "Tertiary sector",
+   "Cooperatives"
+  ],
+  "visuals": [
+   "farm, fish, forest",
+   "factories",
+   "services",
+   "farm to plate"
+  ]
+ },
+ "6-fepr1-1": {
+  "summary": "Unit 1 of Poorvi has three pieces about wit and hard work. In 'A Bottle of Dew', lazy Rama Natha wants a magic potion; a sage tells him to collect dew from banana leaves, and years of looking after the plants make him rich through hard work. In 'The Raven and the Fox', a fox flatters a raven into singing and drops its cheese. In 'Rama to the Rescue', a clever couple talk aloud so the kotwal, Rama, comes and catches a thief.",
+  "ideas": [
+   "Rama Natha wasted his father's wealth; the sage's task of collecting dew made him farm his land, and the real 'potion' was hard work.",
+   "Reynard the fox praises the raven's voice; when the raven sings, the cheese falls. Pride and flattery make us foolish.",
+   "A thief hides in a house; the husband and wife pretend to chat and keep calling 'Rama', which brings the kotwal to catch him.",
+   "Exclamatory and interrogative sentences, punctuation, and new words like worried, sage and potion."
+  ],
+  "quiz": [
+   "What was the real secret the sage taught Rama Natha?",
+   "How would you react if someone praised you too much?"
+  ],
+  "labels": [
+   "A Bottle of Dew",
+   "The Raven and the Fox",
+   "Rama to the Rescue",
+   "Language"
+  ],
+  "visuals": [
+   "dew → banana plants → wealth",
+   "praise → song → cheese drops",
+   "cleverness beats a thief",
+   "! and ?"
+  ]
+ },
+ "6-fepr1-2": {
+  "summary": "Unit 2 of Poorvi is about friendship. In 'The Unlikely Best Friends', Gajaraj, the king's lonely elephant, becomes close friends with a stray dog; when the dog is taken away Gajaraj stops eating until his friend returns. 'A Friend's Prayer' is a poem about wishes for a friend. In 'The Chair', new boy Mario passes his classmates' imaginary-chair test and is welcomed as a friend.",
+  "ideas": [
+   "Gajaraj had royal comforts but no friends; a hungry stray dog shared his food and they became inseparable.",
+   "When the dog was sold, Gajaraj refused food and baths; the king's wise man advised bringing the dog back.",
+   "The poet wishes a friend kindness, courage and happiness, showing what a good friend hopes for.",
+   "Classmates sit on an invisible chair; Mario keeps falling but tries again until he can sit, and is accepted."
+  ],
+  "quiz": [
+   "Why was Gajaraj sad in spite of royal comforts?",
+   "What qualities make a good friend?"
+  ],
+  "labels": [
+   "Gajaraj and the dog",
+   "Missing a friend",
+   "A Friend's Prayer",
+   "The Chair"
+  ],
+  "visuals": [
+   "elephant + dog",
+   "friendship matters",
+   "good wishes",
+   "try again → belong"
+  ]
+ },
+ "6-fepr1-3": {
+  "summary": "Unit 3 of Poorvi is about caring for nature. In 'Neem Baba', an old neem tree tells two children how useful it is: its leaves keep insects away, its twigs clean teeth and its wood is not eaten by termites. 'What a Bird Thought' is a poem by Paro the parrot who flies and sees the world. 'Spices that Heal Us' describes home remedies from tulsi, ginger, turmeric, saunf, ajwain and elaichi.",
+  "ideas": [
+   "The neem tree purifies the air, protects grains and clothes from insects, and gives medicine; its furniture resists termites.",
+   "Paro the parrot spreads its wings and flies over places old and new, seeing wonderful things.",
+   "Tulsi helps cough and cold; saunf and ajwain help digestion after meals; ginger and honey soothe a cough.",
+   "Trees and plants give food, shade and medicine, so we should plant and protect them."
+  ],
+  "quiz": [
+   "Name three uses of the neem tree.",
+   "Why are saunf and ajwain served after a meal?"
+  ],
+  "labels": [
+   "Neem Baba",
+   "What a Bird Thought",
+   "Spices that Heal Us",
+   "Caring for nature"
+  ],
+  "visuals": [
+   "neem: medicine tree",
+   "bird's-eye view",
+   "kitchen remedies",
+   "plant a tree"
+  ]
+ },
+ "6-fepr1-4": {
+  "summary": "Unit 4 of Poorvi is about sport and health. In 'Change of Heart', Prabhat always wants to win and even cheats on the scoreboard while playing badminton against the relaxed Surya; he realises that you don't need a scoreboard to enjoy a game. 'The Winner' is a poem about playing hide-and-seek until night falls. 'Yoga: A Way of Life' explains how asanas build strength, flexibility, balance and calm.",
+  "ideas": [
+   "Prabhat only played games he was sure to win and changed the score when Surya looked away.",
+   "Seeing Surya enjoy the game without caring about scores, Prabhat learns the joy of playing fairly.",
+   "Children play and run until they are out of breath; at the end 'Night wins!' as darkness ends the game.",
+   "Asanas stretch and strengthen muscles, improve flexibility, endurance and balance, and breathing exercises calm the mind."
+  ],
+  "quiz": [
+   "What did Prabhat learn from Surya?",
+   "Name two benefits of practising yoga."
+  ],
+  "labels": [
+   "Prabhat's need to win",
+   "Change of heart",
+   "The Winner",
+   "Yoga"
+  ],
+  "visuals": [
+   "winning at any cost",
+   "play for joy",
+   "the sun plays hide-and-seek",
+   "asana + breath"
+  ]
+ },
+ "6-fepr1-5": {
+  "summary": "Unit 5 of Poorvi celebrates India's culture. 'Hamara Bharat — Incredible India!' describes crafts such as Dhokra metal casting, coconut shell craft and wood carving. 'The Kites' is a poem about kites that glide, dive and soar. 'Ila Sachani' tells of a woman from Gujarat who embroiders beautiful designs with her feet. 'National War Memorial' in New Delhi, set up in February 2019, honours soldiers who gave their lives for India.",
+  "ideas": [
+   "Dhokra is an ancient lost-wax metal craft; designs are carved in wax, covered in clay and filled with molten metal.",
+   "The poet watches kites glide, dive, soar and swoop high in the sky.",
+   "Born unable to use her hands, Ila learnt embroidery with her feet; her work was displayed at a state exhibition.",
+   "Opened in February 2019 near India Gate, with the Amar Chakra and eternal flame honouring brave soldiers."
+  ],
+  "quiz": [
+   "How is Dhokra craft made?",
+   "What can we learn from Ila Sachani's life?"
+  ],
+  "labels": [
+   "Crafts of India",
+   "The Kites",
+   "Ila Sachani",
+   "National War Memorial"
+  ],
+  "visuals": [
+   "wax → clay → metal",
+   "glide, dive, soar",
+   "embroidery by feet",
+   "honour the brave"
+  ]
+ },
+ "6-fhml1-1": {
+  "summary": "मैथिलीशरण गुप्त की कविता 'मातृभूमि' में भारत की प्राकृतिक सुंदरता और महानता का वर्णन है। ऊँचा हिमालय आकाश को चूमता है, सागर उसके चरण धोता है, गंगा-यमुना बहती हैं, कोयल पुकारती है और यहीं श्रीकृष्ण ने गीता सुनाई। कवि इसे पुण्यभूमि, स्वर्णभूमि और जन्मभूमि कहते हैं।",
+  "ideas": [
+   "ऊँचा हिमालय आकाश चूमता है और नीचे सिंधु चरणों में झूमता है।",
+   "गंगा, यमुना, त्रिवेणी लहराती हैं; घनी अमराइयों में कोयल पुकारती है।",
+   "यहीं श्रीकृष्ण ने वंशी बजाई और पुनीत गीता सुनाई।",
+   "कवि भारत को अपनी पुण्यभूमि, स्वर्णभूमि और जन्मभूमि कहते हैं।"
+  ],
+  "quiz": [
+   "कविता में भारत को किन-किन नामों से पुकारा गया है?",
+   "कोयल कहाँ रहती है और क्या करती है?"
+  ],
+  "labels": [
+   "हिमालय और सागर",
+   "नदियाँ और वन",
+   "गौरवपूर्ण इतिहास",
+   "पुण्यभूमि"
+  ],
+  "visuals": [
+   "हिमालय",
+   "गंगा-यमुना",
+   "गीता",
+   "मातृभूमि"
+  ]
+ },
+ "6-fhml1-2": {
+  "summary": "'गोल' मेजर ध्यानचंद के संस्मरण का अंश है। वे बताते हैं कि खेल में किसी ने उनके सिर पर हॉकी मारी, तो उन्होंने बदला लेने के बजाय छह गोल करके उसे जवाब दिया। सन् 1936 के बर्लिन ओलंपिक में वे भारतीय टीम के कप्तान थे और लांस नायक थे। वे कहते हैं कि जीत या हार उनकी नहीं, पूरे देश की है।",
+  "ideas": [
+   "चोट लगने पर भी ध्यानचंद ने गुस्सा नहीं किया, खेल से जवाब दिया।",
+   "वे पंजाब रेजिमेंट में सिपाही बने और खेल में निखार के साथ तरक्की पाई।",
+   "उन्हें कप्तान बनाया गया; लोग उन्हें 'हॉकी का जादूगर' कहने लगे।",
+   "'हार या जीत मेरी नहीं, पूरे देश की है' — टीम और देश सबसे ऊपर।"
+  ],
+  "quiz": [
+   "ध्यानचंद ने सिर पर चोट लगने का जवाब कैसे दिया?",
+   "'हार या जीत मेरी नहीं, पूरे देश की है' का क्या अर्थ है?"
+  ],
+  "labels": [
+   "खेल भावना",
+   "सेना से हॉकी तक",
+   "बर्लिन ओलंपिक 1936",
+   "देश की जीत"
+  ],
+  "visuals": [
+   "छह गोल",
+   "सिपाही से मेजर",
+   "हॉकी का जादूगर",
+   "देश पहले"
+  ]
+ },
+ "6-fhml1-3": {
+  "summary": "गोपालकृष्ण कौल की कविता 'पहली बूँद' में वर्षा ऋतु के पहले दिन धरती पर गिरी पहली बूँद का वर्णन है। बूँद अमृत-सी लगती है, धरती से अंकुर फूट पड़ते हैं, हरी दूब मुस्काती है, और बादल नगाड़े बजाकर धरती की तरुणाई जगाते हैं।",
+  "ideas": [
+   "पावस के पहले दिन गिरी बूँद सूखी धरती के होंठों पर अमृत-सी लगती है।",
+   "बूँद गिरते ही अंकुर फूट पड़ा, मानो धरती ने नया जीवन पाया।",
+   "नीला अंबर नीली आँखों-सा और काले बादल काली पुतली-से लगते हैं।",
+   "बिजलियों के सुनहरे पंख लगाकर बादल नगाड़े बजाते हैं और धरती को जगाते हैं।"
+  ],
+  "quiz": [
+   "पहली बूँद गिरने पर धरती में क्या बदलाव आए?",
+   "कवि ने बादलों की तुलना किससे की है?"
+  ],
+  "labels": [
+   "पहली बूँद",
+   "नव-जीवन",
+   "आसमान की उपमाएँ",
+   "बादलों के नगाड़े"
+  ],
+  "visuals": [
+   "अमृत-सी बूँद",
+   "अंकुर",
+   "नीले नयन",
+   "नगाड़े"
+  ]
+ },
+ "6-fhml1-4": {
+  "summary": "सुदर्शन की कहानी 'हार की जीत' में बाबा भारती को अपना घोड़ा सुल्तान बहुत प्रिय था। डाकू खड्गसिंह अपाहिज का वेश बनाकर धोखे से घोड़ा छीन लेता है। बाबा भारती कहते हैं कि यह घटना किसी को न बताना, वरना लोग गरीबों पर विश्वास करना छोड़ देंगे। यह सुनकर खड्गसिंह का हृदय बदल जाता है और वह रात को घोड़ा लौटा देता है।",
+  "ideas": [
+   "बाबा भारती को घोड़ा देखकर वैसा ही आनंद आता था जैसा माँ को बेटे को देखकर।",
+   "खड्गसिंह ने अपाहिज बनकर मदद माँगी और घोड़े पर चढ़ते ही भाग गया।",
+   "'इस घटना को किसी के सामने प्रकट न करना', ताकि लोग दीन-दुखियों पर विश्वास करते रहें।",
+   "पश्चाताप के आँसुओं के साथ खड्गसिंह ने घोड़ा अस्तबल में बाँध दिया।"
+  ],
+  "quiz": [
+   "बाबा भारती ने खड्गसिंह से घटना किसी को न बताने को क्यों कहा?",
+   "कहानी का नाम 'हार की जीत' क्यों रखा गया?"
+  ],
+  "labels": [
+   "बाबा भारती और सुल्तान",
+   "डाकू का छल",
+   "बाबा की प्रार्थना",
+   "हृदय परिवर्तन"
+  ],
+  "visuals": [
+   "सुल्तान",
+   "धोखा",
+   "विश्वास",
+   "हार में जीत"
+  ]
+ },
+ "6-fhml1-5": {
+  "summary": "'रहीम के दोहे' में कवि रहीम सरल भाषा में जीवन की सीख देते हैं: छोटी चीज़ों को तुच्छ न समझो, क्योंकि जहाँ सुई काम आती है वहाँ तलवार क्या करे; पेड़ और सरोवर दूसरों के लिए होते हैं; प्रेम का धागा न तोड़ो; विपत्ति में साथ देने वाले ही सच्चे मित्र हैं; और वाणी सोच-समझकर बोलो।",
+  "ideas": [
+   "'जहाँ काम आवे सुई, कहा करे तलवारि' — हर चीज़ का अपना उपयोग है।",
+   "पेड़ अपने फल नहीं खाते, सरोवर अपना पानी नहीं पीते; सज्जन दूसरों के लिए धन जोड़ते हैं।",
+   "प्रेम का धागा टूटने पर जुड़ता नहीं, जुड़े तो गाँठ पड़ जाती है।",
+   "विपत्ति की कसौटी पर कसे मित्र ही सच्चे हैं; बावरी जीभ से बोलकर जूती सिर खाता है।"
+  ],
+  "quiz": [
+   "'रहिमन धागा प्रेम का' दोहे से क्या सीख मिलती है?",
+   "सच्चे मित्र की पहचान कब होती है?"
+  ],
+  "labels": [
+   "छोटों का महत्व",
+   "परोपकार",
+   "प्रेम का धागा",
+   "सच्चा मित्र और वाणी"
+  ],
+  "visuals": [
+   "सुई और तलवार",
+   "तरुवर-सरवर",
+   "धागा",
+   "मीत"
+  ]
+ },
+ "6-fhml1-6": {
+  "summary": "'मेरी माँ' क्रांतिकारी रामप्रसाद 'बिस्मिल' की आत्मकथा का अंश है। वे बताते हैं कि उनकी माँ ने कठिनाइयों में भी पढ़ना-लिखना सीखा, उन्हें धर्म और सत्य पर चलने का प्रोत्साहन दिया, और कहा कि शत्रु को भी प्राणदंड न देना। माँ के व्यवहार ने उनके जीवन में दृढ़ता पैदा की, और वे भारत माता की सेवा में अपना जीवन अर्पित कर गए।",
+  "ideas": [
+   "रामप्रसाद 'बिस्मिल' होनहार, सुंदर और योग्य नौजवान तथा शायर थे।",
+   "माँ घर के कामों के बाद जो समय मिलता, उसमें पढ़ना-लिखना सीखतीं।",
+   "माँ के सद्व्यवहार ने संकट में भी संकल्प न छोड़ने की दृढ़ता दी।",
+   "माँ ने कहा कि किसी की प्राणहानि न हो, शत्रु को भी प्राणदंड न देना।"
+  ],
+  "quiz": [
+   "बिस्मिल ने अपनी माँ के बारे में क्या-क्या बताया है?",
+   "माँ ने बिस्मिल को कौन-सा आदेश दिया था?"
+  ],
+  "labels": [
+   "बिस्मिल का परिचय",
+   "माँ की शिक्षा",
+   "माँ का प्रोत्साहन",
+   "अहिंसा का आदेश"
+  ],
+  "visuals": [
+   "क्रांतिकारी",
+   "अक्षर-बोध",
+   "दृढ़ता",
+   "करुणा"
+  ]
+ },
+ "6-fhml1-7": {
+  "summary": "द्वारिका प्रसाद माहेश्वरी की कविता 'जलाते चलो' प्रेम और स्नेह के दीये जलाते रहने का संदेश देती है। विज्ञान में ऐसी शक्ति है कि अमावस पूर्णिमा-सी बन सकती है, फिर भी संसार में अँधेरा है। कवि कहते हैं कि अगर धरती पर एक भी दीया जलता रहेगा, तो कभी-न-कभी अँधेरा मिटेगा।",
+  "ideas": [
+   "'जलाते चलो ये दिये स्नेह भर-भर, कभी तो धरा का अँधेरा मिटेगा।'",
+   "विज्ञान अमावस को पूर्णिमा बना सकता है, पर दिन में भी अमावस-सी निशा घिर रही है।",
+   "धरा पर एक भी दीया रहे तो रात को हारना पड़ेगा।",
+   "नौका निरंतर बहाते चलो, कभी तो तिमिर का किनारा मिलेगा।"
+  ],
+  "quiz": [
+   "कविता में 'दीये' किसका प्रतीक हैं?",
+   "कवि के अनुसार अँधेरा कैसे मिटेगा?"
+  ],
+  "labels": [
+   "स्नेह के दीये",
+   "विज्ञान और अँधेरा",
+   "एक दीये की शक्ति",
+   "नाव का रूपक"
+  ],
+  "visuals": [
+   "दीया",
+   "अमावस-पूर्णिमा",
+   "आशा",
+   "प्रयास"
+  ]
+ },
+ "6-fhml1-8": {
+  "summary": "'सत्रिया और बिहू नृत्य' में इटली से आई एंजेला अपनी माँ एलेसेंड्रा के साथ असम जाती है। वह बिहू उत्सव, बिहू नृत्य और असमिया पकवानों का आनंद लेती है और सत्रिया नृत्य देखती है, जो भगवान विष्णु के द्वारपाल जय और विजय की कथा भी प्रस्तुत करता है। असम में तीन बिहू मनाए जाते हैं।",
+  "ideas": [
+   "एंजेला और उसकी माँ बिहू के अवसर पर गुवाहाटी, असम आईं।",
+   "असम का उत्सव; साल में तीन बिहू — बोहाग, माघ और काति बिहू — खेती से जुड़े हैं।",
+   "शास्त्रीय नृत्य जो वैष्णव सत्रों में शुरू हुआ; इसमें जय-विजय की कथा दिखाई गई।",
+   "भारत की रंग-बिरंगी, प्राचीन संस्कृति दुनिया भर में अनोखी है।"
+  ],
+  "quiz": [
+   "असम में कौन-कौन से बिहू मनाए जाते हैं?",
+   "सत्रिया नृत्य में कौन-सी कथा दिखाई गई?"
+  ],
+  "labels": [
+   "एंजेला की यात्रा",
+   "बिहू",
+   "सत्रिया नृत्य",
+   "भारत की संस्कृति"
+  ],
+  "visuals": [
+   "असम",
+   "तीन बिहू",
+   "सत्रिया",
+   "संस्कृति"
+  ]
+ },
+ "6-fhml1-9": {
+  "summary": "सूरदास के पद 'मैया मैं नहिं माखन खायो' में बालक कृष्ण माँ यशोदा से कहते हैं कि उन्होंने माखन नहीं खाया। वे तर्क देते हैं कि सुबह होते ही गायों के पीछे मधुबन भेज दिया जाता है, चार पहर बंसीवट में भटककर साँझ को लौटते हैं, छोटे हाथों से छींका कैसे पहुँचते, ग्वाल-बालों ने मुँह पर माखन लगा दिया। यशोदा हँसकर उन्हें गले लगा लेती हैं।",
+  "ideas": [
+   "'मैया मैं नहिं माखन खायो' — कृष्ण माखन चोरी से इनकार करते हैं।",
+   "भोर होते गायों के पीछे मधुबन जाते, चार पहर भटककर साँझ को घर आते।",
+   "छोटे हाथों से छींका कैसे पाते; ग्वालों ने ज़बरदस्ती मुख पर माखन लिपटा दिया।",
+   "कृष्ण की बातें सुनकर यशोदा मुस्कुराईं और उन्हें गले लगा लिया।"
+  ],
+  "quiz": [
+   "कृष्ण ने माखन न खाने के क्या-क्या तर्क दिए?",
+   "यह पद किस रस का उदाहरण है?"
+  ],
+  "labels": [
+   "कृष्ण की सफ़ाई",
+   "दिनचर्या का तर्क",
+   "बाल-चतुराई",
+   "माँ का प्रेम"
+  ],
+  "visuals": [
+   "माखन",
+   "चार पहर",
+   "छींका",
+   "वात्सल्य"
+  ]
+ },
+ "6-fhml1-10": {
+  "summary": "प्रेमचंद की कहानी 'परीक्षा' में देवगढ़ रियासत के दीवान सरदार सुजानसिंह नए दीवान की खोज करते हैं। कई उम्मीदवार अपने अच्छे व्यवहार का दिखावा करते हैं। हॉकी खेलकर लौटते समय एक युवक, पंडित जानकीनाथ, घायल होने के बावजूद एक गरीब किसान की गाड़ी नाले से निकालने में मदद करता है। सुजानसिंह उसी दयालु और साहसी युवक को दीवान चुनते हैं।",
+  "ideas": [
+   "बूढ़े सुजानसिंह ने महाराज से कहा कि वे योग्य दीवान खोजेंगे।",
+   "उम्मीदवार एक महीने तक अच्छे होने का दिखावा करते रहे।",
+   "नाले में फँसी किसान की गाड़ी को केवल जानकीनाथ ने निकाला, पैर में चोट होते हुए भी।",
+   "'गहरे पानी में पैठने से ही मोती मिलता है' — दया, साहस और आत्मबल वाला युवक दीवान बना।"
+  ],
+  "quiz": [
+   "सुजानसिंह ने दीवान की परीक्षा कैसे ली?",
+   "जानकीनाथ में कौन-से गुण थे?"
+  ],
+  "labels": [
+   "दीवान की खोज",
+   "दिखावा",
+   "सच्ची परीक्षा",
+   "चयन"
+  ],
+  "visuals": [
+   "दीवान",
+   "बनावटी व्यवहार",
+   "दया + साहस",
+   "सही चुनाव"
+  ]
+ },
+ "6-fhml1-11": {
+  "summary": "श्यामनारायण पांडेय की कविता 'चेतक की वीरता' उनके महाकाव्य 'हल्दीघाटी' का अंश है। इसमें महाराणा प्रताप के घोड़े चेतक का वर्णन है, जो युद्ध में चौकड़ी भरता था, हवा से भी तेज़ दौड़ता था, राणा का इशारा समझ लेता था और शत्रुओं के बीच निडर होकर कूद पड़ता था।",
+  "ideas": [
+   "'राणा प्रताप के घोड़े से पड़ गया हवा को पाला था' — चेतक हवा से तेज़ था।",
+   "लगाम हिलते ही वह समझ जाता और कोड़े की ज़रूरत न पड़ती।",
+   "वह बादलों की तरह शत्रु दल पर छा जाता और भालों के बीच से निकल जाता।",
+   "कविता श्यामनारायण पांडेय (1907–1991) के महाकाव्य 'हल्दीघाटी' से है।"
+  ],
+  "quiz": [
+   "चेतक की कौन-सी विशेषताएँ आपको सबसे अच्छी लगीं?",
+   "चेतक और हवा में प्रतियोगिता क्यों लगती है?"
+  ],
+  "labels": [
+   "चेतक का वेग",
+   "राणा का इशारा",
+   "युद्ध में निडरता",
+   "हल्दीघाटी"
+  ],
+  "visuals": [
+   "हवा से तेज़",
+   "इशारा",
+   "निडर",
+   "हल्दीघाटी"
+  ]
+ },
+ "6-fhml1-12": {
+  "summary": "'हिंद महासागर में छोटा-सा हिंदुस्तान' रामधारी सिंह 'दिनकर' का मॉरिशस यात्रा-वृत्तांत है। वे दिल्ली से बंबई और नैरोबी होते हुए मॉरिशस पहुँचे। मॉरिशस का क्षेत्रफल लगभग 720 वर्गमील है और इसे हिंद महासागर का मोती कहा जाता है। वहाँ बसे भारतीय मूल के लोग अपनी भाषा, त्योहार और संस्कृति प्रेम से निभाते हैं।",
+  "ideas": [
+   "लेखक 15 जुलाई को दिल्ली से, 16 को बंबई से और 17 को नैरोबी से चले।",
+   "पूरा द्वीप लगभग 720 वर्गमील का है; इसे हिंद महासागर का मोती कहते हैं।",
+   "वहाँ के लोग भारतीय रीति, भाषा और पर्व भक्ति-भावना से मनाते हैं।",
+   "विशेष दिन पर लोग उजली धोती, कमीज़ और गांधी टोपी पहनते हैं।"
+  ],
+  "quiz": [
+   "मॉरिशस को 'छोटा-सा हिंदुस्तान' क्यों कहा गया?",
+   "लेखक मॉरिशस किन-किन शहरों से होते हुए पहुँचे?"
+  ],
+  "labels": [
+   "यात्रा",
+   "मॉरिशस द्वीप",
+   "भारतीय मूल के लोग",
+   "उत्सव का दृश्य"
+  ],
+  "visuals": [
+   "दिल्ली → मॉरिशस",
+   "720 वर्गमील",
+   "छोटा हिंदुस्तान",
+   "गांधी टोपी"
+  ]
+ },
+ "6-fhml1-13": {
+  "summary": "'पेड़ की बात' वैज्ञानिक जगदीशचंद्र बसु का लेख है। इसमें बीज से अंकुर, पौधे और पेड़ बनने की कहानी है। पेड़ सूर्य का प्रकाश पकड़कर भोजन बनाते हैं, इसलिए लकड़ी जलाने पर जो प्रकाश और ताप निकलता है, वह सूर्य की ही ऊर्जा है। बसु बताते हैं कि पेड़-पौधे भी जीवित हैं और उनमें भी संवेदना होती है।",
+  "ideas": [
+   "बीज में छोटा पौधा सोया रहता है; मिट्टी, पानी और गर्मी पाकर अंकुर फूटता है।",
+   "जड़ें मिट्टी से पानी-रस खींचती हैं, तना और पत्ते प्रकाश की ओर बढ़ते हैं।",
+   "पेड़ प्रकाश हथियाकर भोजन बनाते हैं; ईंधन जलाने पर निकला प्रकाश-ताप सूर्य की ऊर्जा है।",
+   "जगदीशचंद्र बसु ने दिखाया कि पौधों में भी जीवन और संवेदना है।"
+  ],
+  "quiz": [
+   "बीज से पेड़ बनने की प्रक्रिया बताइए।",
+   "लकड़ी जलाने पर निकलने वाली ऊर्जा सूर्य की ऊर्जा क्यों कही गई?"
+  ],
+  "labels": [
+   "बीज से पेड़",
+   "जड़ और तना",
+   "सूर्य की ऊर्जा",
+   "पेड़ भी जीवित हैं"
+  ],
+  "visuals": [
+   "बीज → अंकुर",
+   "जड़ें",
+   "सूर्य",
+   "संवेदनशील पौधे"
+  ]
+ },
+ "7-gegp1-1": {
+  "summary": "This chapter is about large numbers in daily life: lakhs and crores in the Indian system and millions and billions in the American system, how place value grows by tens ('Land of Tens'), reading and writing big numbers, using exact and approximate values, and patterns in products of numbers ending in zeros.",
+  "ideas": [
+   "1 lakh = 1,00,000 and 1 crore = 1,00,00,000 in the Indian system.",
+   "Each place is 10 times the place to its right: 1, 10, 100, 1000 … special calculator buttons show this.",
+   "10 lakh = 1 million; 1 crore = 10 million; 100 crore = 1 billion. Commas are placed differently.",
+   "We round large numbers when exact values are not needed, like '1 lakh people visited the fair'."
+  ],
+  "quiz": [
+   "Write 3,50,00,000 in words in the Indian and American systems.",
+   "Why do newspapers often round large numbers?"
+  ],
+  "labels": [
+   "Lakhs and crores",
+   "Land of Tens",
+   "Indian vs American system",
+   "Exact and approximate"
+  ],
+  "visuals": [
+   "1,00,00,000 = 1 crore",
+   "×10 each place",
+   "10,000,000 = 1,00,00,000",
+   "≈ estimate"
+  ]
+ },
+ "7-gegp1-2": {
+  "summary": "This chapter is about arithmetic expressions like 13 + 2 or 12 × 5. It shows how to compare expressions by reasoning instead of working them out, how terms and brackets remove confusion, and how the order and grouping of terms in a sum does not change the value (commutative and associative properties). It also covers removing brackets and the distributive property.",
+  "ideas": [
+   "An arithmetic expression like 20 − 4 has a value, 16; different expressions can have the same value.",
+   "We can tell 23 + 45 is less than 26 + 48 without adding, by comparing parts.",
+   "An expression is a sum of terms; brackets show which operation comes first.",
+   "Changing order or grouping of terms keeps the sum the same; a × (b + c) = a × b + a × c."
+  ],
+  "quiz": [
+   "Write two different expressions with the value 24.",
+   "Why does 30 − (5 + 2) differ from 30 − 5 + 2?"
+  ],
+  "labels": [
+   "Expressions and values",
+   "Comparing by reasoning",
+   "Terms and brackets",
+   "Properties"
+  ],
+  "visuals": [
+   "20 − 4 = 16",
+   "compare, don't compute",
+   "30 + 5 × 4 = 50",
+   "4 × (10 + 3) = 40 + 12"
+  ]
+ },
+ "7-gegp1-3": {
+  "summary": "This chapter introduces decimals as a way to measure more exactly. A unit can be split into 10 tenths, a tenth into 10 hundredths, and so on, extending the Indian place value system with a decimal point. It covers reading, comparing and placing decimals on the number line, and adding and subtracting them.",
+  "ideas": [
+   "When a length lies between two whole units, we split the unit into tenths for an exact measure.",
+   "1 unit = 10 tenths; 1 tenth = 10 hundredths; 1 hundredth = 10 thousandths.",
+   "The point separates the whole part from the fractional part.",
+   "Compare place by place from the left; line up the points to add or subtract."
+  ],
+  "quiz": [
+   "Which is greater, 0.5 or 0.45? Explain.",
+   "Write 7 tenths and 3 hundredths as a decimal."
+  ],
+  "labels": [
+   "Need for smaller units",
+   "Decimal place value",
+   "Decimal point",
+   "Comparing and operations"
+  ],
+  "visuals": [
+   "4 cm 5 mm = 4.5 cm",
+   "0.1, 0.01, 0.001",
+   "12.75",
+   "3.45 + 1.2 = 4.65"
+  ]
+ },
+ "7-gegp1-4": {
+  "summary": "This chapter introduces letter-numbers (variables) to write mathematical relations briefly. Algebraic expressions model patterns and formulas, follow the same rules as arithmetic expressions, can be simplified, and can be translated to and from ordinary language. It also uses them to explain number patterns and tricks.",
+  "ideas": [
+   "A letter like n stands for any number, so 'the age of Aditya is n, his sister is n + 3'.",
+   "Perimeter of a square = 4s; cost of x pencils at ₹5 each = 5x.",
+   "Like terms combine: 3a + 5a = 8a; rules of arithmetic apply.",
+   "Expressions describe patterns, such as the nth odd number 2n − 1."
+  ],
+  "quiz": [
+   "Write an expression for the cost of m notebooks at ₹40 each.",
+   "What is the value of 3x + 4 when x = 5?"
+  ],
+  "labels": [
+   "Letter-numbers",
+   "Formulas",
+   "Simplifying",
+   "Patterns"
+  ],
+  "visuals": [
+   "n, n + 3",
+   "P = 4s",
+   "3a + 5a = 8a",
+   "2n − 1"
+  ]
+ },
+ "7-gegp1-5": {
+  "summary": "This chapter studies lines that cross and lines that never meet. Two intersecting lines form four angles: vertically opposite angles are equal and linear pairs add to 180°; perpendicular lines meet at 90°. A transversal crossing two lines forms corresponding and alternate angles, which are equal when the lines are parallel.",
+  "ideas": [
+   "Two lines meeting at a point form four angles.",
+   "Vertically opposite angles are equal; a linear pair adds up to 180°.",
+   "Perpendicular lines meet at 90°; parallel lines in a plane never meet.",
+   "With parallel lines, corresponding angles and alternate angles are equal."
+  ],
+  "quiz": [
+   "If one angle at an intersection is 70°, find the other three.",
+   "How can you check whether two lines are parallel using a transversal?"
+  ],
+  "labels": [
+   "Intersecting lines",
+   "Angle facts",
+   "Perpendicular and parallel",
+   "Transversal"
+  ],
+  "visuals": [
+   "✕",
+   "a + b = 180°",
+   "⊥  and  ∥",
+   "corresponding = equal"
+  ]
+ },
+ "7-gegp1-6": {
+  "summary": "Number Play explores what numbers tell us: representing how a line of children's heights is arranged, parity (even and odd numbers), the parity of sums and products, filling grids with given row and column sums, building magic squares, and how Virahāṅka numbers came from Indian poetry and music.",
+  "ideas": [
+   "Children call out how many taller people stand before them, giving information without knowing heights.",
+   "Even numbers can be arranged in pairs; odd numbers leave one out. Even + even = even, odd + odd = even, odd + even = odd.",
+   "In a 3 × 3 magic square using 1 to 9, every row, column and diagonal adds to 15, with 5 in the centre.",
+   "1, 2, 3, 5, 8, 13 … each is the sum of the two before; found while counting rhythms in poetry."
+  ],
+  "quiz": [
+   "Is the sum of three odd numbers odd or even? Why?",
+   "Build a 3 × 3 magic square using 1 to 9."
+  ],
+  "labels": [
+   "Numbers tell us things",
+   "Parity",
+   "Grids and magic squares",
+   "Virahāṅka numbers"
+  ],
+  "visuals": [
+   "rules → numbers",
+   "odd + odd = even",
+   "magic sum 15",
+   "1, 2, 3, 5, 8"
+  ]
+ },
+ "7-gegp1-7": {
+  "summary": "A Tale of Three Intersecting Lines is about triangles. It shows how to construct equilateral and other triangles with a compass, the triangle inequality (each side is shorter than the sum of the other two), constructions from two sides and the included angle or two angles and the included side, that the angles of a triangle add to 180°, and altitudes.",
+  "ideas": [
+   "All sides equal; a compass marks equal lengths to construct one.",
+   "Three lengths make a triangle only if each is smaller than the sum of the other two.",
+   "A triangle can be drawn from SAS (two sides and included angle) or ASA (two angles and included side).",
+   "The angles of any triangle add to 180°; an altitude is a perpendicular from a vertex to the opposite side."
+  ],
+  "quiz": [
+   "Can 4 cm, 5 cm and 10 cm make a triangle? Why?",
+   "Two angles of a triangle are 50° and 60°; find the third."
+  ],
+  "labels": [
+   "Equilateral triangles",
+   "Triangle inequality",
+   "Constructions",
+   "Angle sum and altitude"
+  ],
+  "visuals": [
+   "all sides equal",
+   "3, 4, 8 ✗",
+   "SAS, ASA",
+   "∠A + ∠B + ∠C = 180°"
+  ]
+ },
+ "7-gegp1-8": {
+  "summary": "This chapter is about multiplying and dividing fractions. It uses Brahmagupta's rules: a/b × c/d = (a × c)/(b × d) and a/b ÷ c/d = a/b × d/c. It explains cancelling common factors, why multiplying by a fraction between 0 and 1 gives a smaller product, and reciprocals, whose product with the fraction is 1.",
+  "ideas": [
+   "Multiply numerators and denominators: 2/3 × 4/5 = 8/15.",
+   "Common factors can be cancelled before multiplying to keep numbers small.",
+   "Multiplying by a number between 0 and 1 makes it smaller; by a number greater than 1 makes it larger.",
+   "The reciprocal of a/b is b/a; dividing by a fraction means multiplying by its reciprocal."
+  ],
+  "quiz": [
+   "Find 3/4 of 20.",
+   "Why is 6 × 1/2 smaller than 6?"
+  ],
+  "labels": [
+   "Multiplying fractions",
+   "Cancelling first",
+   "Size of the product",
+   "Reciprocal and division"
+  ],
+  "visuals": [
+   "a/b × c/d = ac/bd",
+   "3/4 × 8/9 = 2/3",
+   "× 1/2 → smaller",
+   "a/b ÷ c/d = ad/bc"
+  ]
+ },
+ "7-gegp2-1": {
+  "summary": "Geometric Twins is about congruence: figures with the same shape and size that can be placed exactly over each other, even after turning or flipping. For triangles, congruence is guaranteed by the SSS, SAS, ASA and RHS conditions, but not by AAA or SSA.",
+  "ideas": [
+   "Same shape and size; one fits exactly over the other by superimposition.",
+   "Three equal sides, or two sides and the included angle, guarantee congruence.",
+   "Two angles and the included side, or a right angle, hypotenuse and one side.",
+   "Equal angles alone (AAA) give same shape but maybe different size."
+  ],
+  "quiz": [
+   "Why doesn't AAA guarantee congruence?",
+   "Give a real-life example of congruent objects."
+  ],
+  "labels": [
+   "Congruent figures",
+   "SSS and SAS",
+   "ASA and RHS",
+   "What doesn't work"
+  ],
+  "visuals": [
+   "≅",
+   "SSS, SAS",
+   "ASA, RHS",
+   "AAA ✗"
+  ]
+ },
+ "7-gegp2-2": {
+  "summary": "Operations with Integers revises integers through Rakesh's number puzzle and extends to multiplication and division. The product or quotient of two integers is positive when both have the same sign and negative when the signs differ. Integer multiplication is commutative and associative and distributes over addition.",
+  "ideas": [
+   "Integers are whole numbers and their negatives; addition and subtraction move along the number line.",
+   "Same signs give a positive product; different signs give a negative product.",
+   "The same sign rules apply to quotients.",
+   "a × b = b × a; (a × b) × c = a × (b × c); a × (b + c) = ab + ac."
+  ],
+  "quiz": [
+   "Why is (−2) × (−5) positive?",
+   "Find (−36) ÷ (−9)."
+  ],
+  "labels": [
+   "Recap",
+   "Multiplying integers",
+   "Dividing integers",
+   "Properties"
+  ],
+  "visuals": [
+   "… −2, −1, 0, 1, 2 …",
+   "(−3) × (−4) = 12",
+   "(−12) ÷ 3 = −4",
+   "commutative, associative"
+  ]
+ },
+ "7-gegp2-3": {
+  "summary": "Finding Common Ground uses Sameeksha's house tiles to explore common factors and multiples. It shows how to find prime factorisations and use them to get the Highest Common Factor (HCF), using the fewest occurrences of each common prime, and the Lowest Common Multiple (LCM), using the most occurrences of each prime.",
+  "ideas": [
+   "Every number is a product of primes in one way: 60 = 2 × 2 × 3 × 5.",
+   "The highest common factor; take each common prime the minimum number of times.",
+   "The lowest common multiple; take each prime the maximum number of times.",
+   "Largest square tile to cover a room (HCF); when two events happen together again (LCM)."
+  ],
+  "quiz": [
+   "Find the HCF and LCM of 24 and 36.",
+   "What is the largest square tile that exactly covers a 12 m × 18 m floor?"
+  ],
+  "labels": [
+   "Prime factorisation",
+   "HCF",
+   "LCM",
+   "Uses"
+  ],
+  "visuals": [
+   "60 = 2²×3×5",
+   "HCF(12, 18) = 6",
+   "LCM(12, 18) = 36",
+   "tiles and bells"
+  ]
+ },
+ "7-gegp2-4": {
+  "summary": "Another Peek Beyond the Point extends decimals to multiplication and division. To multiply decimals, multiply as whole numbers and give the product as many decimal digits as the two numbers have together. Division uses long division, regrouping past the ones place into tenths and hundredths; some divisions never end.",
+  "ideas": [
+   "Decimals extend place value: tenths, hundredths, thousandths.",
+   "1.2 × 0.3: 12 × 3 = 36, with 2 decimal digits → 0.36.",
+   "Long division continues past the decimal point: 7 ÷ 4 = 1.75.",
+   "Some quotients never end: 1 ÷ 3 = 0.333…"
+  ],
+  "quiz": [
+   "Find 2.5 × 1.4.",
+   "Why does 1 ÷ 3 never end?"
+  ],
+  "labels": [
+   "Recap",
+   "Multiplying decimals",
+   "Dividing decimals",
+   "Non-terminating"
+  ],
+  "visuals": [
+   "0.1, 0.01",
+   "1.2 × 0.3 = 0.36",
+   "7 ÷ 4 = 1.75",
+   "0.333…"
+  ]
+ },
+ "7-gegp2-5": {
+  "summary": "Connecting the Dots is about data. It distinguishes statistical questions, uses dot plots to show minimum, maximum, range and clustering, defines the arithmetic mean (sum ÷ number of values) and the median (middle of sorted data), and teaches reading and making clustered bar graphs to compare categories over time.",
+  "ideas": [
+   "Questions whose answers vary, like 'How long do students sleep?'",
+   "Each value is a dot above a number line, showing range and clusters.",
+   "Mean = sum ÷ number of values; median is the middle value of sorted data.",
+   "Bars side by side compare several categories across groups or years."
+  ],
+  "quiz": [
+   "Find the mean and median of 4, 8, 6, 2, 10.",
+   "When is the median more useful than the mean?"
+  ],
+  "labels": [
+   "Statistical questions",
+   "Dot plots",
+   "Mean and median",
+   "Clustered bar graphs"
+  ],
+  "visuals": [
+   "variability",
+   "• • •• •",
+   "2, 3, 4, 7, 9 → median 4",
+   "▮▮ ▮▮"
+  ]
+ },
+ "7-gegp2-6": {
+  "summary": "Constructions and Tilings uses ruler and compass to bisect a line segment (perpendicular bisector), draw 90° at a point, bisect and copy angles, and construct 60°. It also explores tiling: covering a region with shapes without gaps or overlaps, and which regular polygons tile a floor.",
+  "ideas": [
+   "Points equidistant from both ends of a segment lie on its perpendicular bisector.",
+   "Draw 90° at a point, bisect an angle, copy an angle, construct 60° via an equilateral triangle.",
+   "Covering a region with shapes without gaps or overlaps.",
+   "Equilateral triangles, squares and regular hexagons tile a plane because their angles fit around a point to 360°."
+  ],
+  "quiz": [
+   "Why can regular pentagons not tile a floor?",
+   "How do you construct a 30° angle?"
+  ],
+  "labels": [
+   "Perpendicular bisector",
+   "Angle constructions",
+   "Tiling",
+   "Regular tilings"
+  ],
+  "visuals": [
+   "equal distances",
+   "60°, 90°, bisect",
+   "no gaps",
+   "6 × 60° = 360°"
+  ]
+ },
+ "7-gegp2-7": {
+  "summary": "Finding the Unknown introduces equations using a weighing scale: an algebraic equation says two expressions are equal. Doing the same operation on both sides keeps the balance, and solving means finding the value of the unknown that makes LHS equal RHS. It ends with number tricks explained by algebra.",
+  "ideas": [
+   "An equation like 3x + 2 = 14 says two expressions are equal.",
+   "Doing the same thing to both sides keeps a scale balanced.",
+   "3x + 2 = 14 → 3x = 12 → x = 4.",
+   "'Think of a number, ×2, +10, ÷2, − the number' always gives 5 — algebra shows why."
+  ],
+  "quiz": [
+   "Solve 5y − 3 = 22.",
+   "Explain why the 'think of a number' trick always works."
+  ],
+  "labels": [
+   "Equations",
+   "Balance",
+   "Solving",
+   "Magic tricks"
+  ],
+  "visuals": [
+   "LHS = RHS",
+   "−2 both sides",
+   "x = 4",
+   "(2n + 10)/2 − n = 5"
+  ]
+ },
+ "7-gecu1-1": {
+  "summary": "The opening chapter of Curiosity for Grade 7 invites students to continue their journey into science. It explains that science keeps changing as people ask new questions and test ideas, that its topics, such as water, light and living things, are all connected, and that thinking like a scientist means asking interesting questions and seeking evidence.",
+  "ideas": [
+   "Scientific ideas change and grow as new observations and experiments are made.",
+   "Water that evaporates from seas falls as rain far away; topics in different chapters link together.",
+   "Questions about light, such as why we see colours, have led to great discoveries.",
+   "Observe carefully, ask questions, test ideas and share findings."
+  ],
+  "quiz": [
+   "Write one question about nature you would like to investigate.",
+   "How are rain and the sea connected?"
+  ],
+  "labels": [
+   "Science keeps evolving",
+   "Everything is connected",
+   "Asking questions",
+   "Thinking like a scientist"
+  ],
+  "visuals": [
+   "ever-evolving",
+   "water cycle links",
+   "why? how?",
+   "observe → test"
+  ]
+ },
+ "7-gecu1-2": {
+  "summary": "Exploring Substances: Acidic, Basic, and Neutral begins at a science fair on National Science Day, 28 February. It shows how natural indicators such as litmus (from lichens), turmeric and red rose or hibiscus extract change colour to tell acidic, basic and neutral substances apart, and how acids and bases neutralise each other, with uses like treating ant bites and acidic soil.",
+  "ideas": [
+   "Litmus comes from lichens: acids turn blue litmus red, bases turn red litmus blue.",
+   "Turmeric turns red with a base; hibiscus (gudhal) extract turns pink in acid and green in base.",
+   "An acid and a base react to cancel each other, forming a salt and water, often with heat.",
+   "Baking soda soothes an ant bite (acidic); lime treats acidic soil; antacids relieve acidity."
+  ],
+  "quiz": [
+   "How would you test whether soap solution is acidic or basic using turmeric?",
+   "Why is baking soda applied on an ant bite?"
+  ],
+  "labels": [
+   "Indicators",
+   "Natural indicators",
+   "Neutralisation",
+   "Daily life"
+  ],
+  "visuals": [
+   "blue → red = acid",
+   "haldi turns red",
+   "acid + base → salt + water",
+   "ant bite + baking soda"
+  ]
+ },
+ "7-gecu1-3": {
+  "summary": "Electricity: Circuits and their Components starts with Nihal's trip to the Bhakra Nangal hydroelectric project on the Sutlej. It explains how a torch works, the parts of a simple circuit (cell, switch, wires, bulb), circuit diagrams with symbols, closed and open circuits, and conductors and insulators.",
+  "ideas": [
+   "A cell has a positive and a negative terminal; cells joined together form a battery.",
+   "Current flows only in a closed path from one terminal through the bulb back to the other; a switch opens or closes it.",
+   "Standard symbols for cell, switch, bulb and wire make circuits easy to draw.",
+   "Metals conduct electricity; plastic, rubber and wood are insulators, so wires are metal covered in plastic."
+  ],
+  "quiz": [
+   "Why does a bulb not glow in an open circuit?",
+   "Why are electric wires covered with plastic?"
+  ],
+  "labels": [
+   "Electric cell",
+   "Simple circuit",
+   "Circuit diagrams",
+   "Conductors and insulators"
+  ],
+  "visuals": [
+   "+ and −",
+   "closed = bulb on",
+   "—|·|—",
+   "copper + plastic"
+  ]
+ },
+ "7-gecu1-4": {
+  "summary": "The World of Metals and Non-metals follows Yashwant and Anandi meeting metal craftspeople in Rajasthan. Metals are malleable, ductile, lustrous, sonorous and conduct heat and electricity; non-metals like sulfur and carbon are brittle and dull. Iron rusts in the presence of air and water, other metals tarnish, and non-metals such as oxygen and carbon are essential to life.",
+  "ideas": [
+   "Malleable (beaten into sheets), ductile (drawn into wires), shiny, sonorous, good conductors.",
+   "Sulfur, coal and wood are non-lustrous, brittle and not as hard as metals; most do not conduct.",
+   "Iron forms brown flaky rust when exposed to both air and water; paint and oil prevent it.",
+   "Oxygen for breathing, carbon in all living things, nitrogen for plants."
+  ],
+  "quiz": [
+   "How can you prevent an iron gate from rusting?",
+   "Why are bells made of metal?"
+  ],
+  "labels": [
+   "Properties of metals",
+   "Non-metals",
+   "Rusting",
+   "Non-metals in life"
+  ],
+  "visuals": [
+   "beat, draw, ring",
+   "sulfur is brittle",
+   "iron + air + water",
+   "O, C, N"
+  ]
+ },
+ "7-gecu1-5": {
+  "summary": "Changes Around Us: Physical and Chemical explains that in physical changes, like ice melting or sugar dissolving, a substance changes in appearance but stays the same, while in chemical changes, like burning, rusting or curdling, new substances form. Some processes involve both, some changes are reversible and some not, and not all changes are desirable.",
+  "ideas": [
+   "Shape, size or state changes but no new substance forms; often reversible.",
+   "New substances form, often with heat, light, colour change or gas: burning, rusting, cooking.",
+   "A burning candle: wax melts (physical) and burns (chemical).",
+   "Ripening and cooking are useful; rusting and food spoiling are not."
+  ],
+  "quiz": [
+   "Classify: melting butter, burning paper, rusting nail, folding paper.",
+   "Why is a burning candle both a physical and a chemical change?"
+  ],
+  "labels": [
+   "Physical change",
+   "Chemical change",
+   "Both together",
+   "Desirable or not"
+  ],
+  "visuals": [
+   "ice ⇄ water",
+   "magnesium burns",
+   "candle",
+   "good and bad changes"
+  ]
+ },
+ "7-gecu1-6": {
+  "summary": "Adolescence: A Stage of Growth and Change describes the teenage years, roughly 11 to 19, when the body grows quickly and changes at puberty, mainly because of hormones. It covers physical changes, emotional and behavioural changes, keeping clean, eating well and exercising, staying away from harmful substances, and talking to trusted adults.",
+  "ideas": [
+   "Like a seed growing into a tree, humans pass from childhood through adolescence to adulthood.",
+   "Growth spurts, voice changes and body changes happen at puberty, controlled by hormones.",
+   "Mood swings, new interests and a wish for independence are normal.",
+   "Balanced diet, exercise, hygiene, enough sleep, and avoiding drugs and tobacco."
+  ],
+  "quiz": [
+   "Name two physical changes at puberty.",
+   "How can adolescents take care of their health?"
+  ],
+  "labels": [
+   "Growing up",
+   "Puberty",
+   "Feelings and behaviour",
+   "Healthy adolescence"
+  ],
+  "visuals": [
+   "teen years",
+   "hormones",
+   "emotions",
+   "stay healthy"
+  ]
+ },
+ "7-gecu1-7": {
+  "summary": "Heat Transfer in Nature follows Pema and Palden in Gangtok. Heat moves by conduction through solids such as metals, by convection in liquids and gases where warm material rises, and by radiation, which needs no medium. These explain sea and land breezes, why we wear woollens, and how the Sun's heat drives the water cycle.",
+  "ideas": [
+   "Heat passes through a solid from the hot end to the cold end; metals are good conductors, wood and plastic poor ones.",
+   "Warm air or water rises and cooler material sinks; this makes sea breezes by day and land breezes by night.",
+   "Heat from the Sun or a fire reaches us without any medium; dark surfaces absorb more.",
+   "The Sun's heat evaporates water; vapour rises, cools, condenses into clouds and falls as rain."
+  ],
+  "quiz": [
+   "Why do cooking pans have plastic or wooden handles?",
+   "Explain why a sea breeze blows during the day."
+  ],
+  "labels": [
+   "Conduction",
+   "Convection",
+   "Radiation",
+   "Water cycle"
+  ],
+  "visuals": [
+   "metal spoon gets hot",
+   "warm air rises",
+   "Sun → Earth",
+   "evaporate → rain"
+  ]
+ },
+ "7-gecu1-8": {
+  "summary": "Measurement of Time and Motion starts with Prerna watching a race. People measured time with sundials, water clocks, hourglasses and candle clocks, and later with pendulum clocks; a simple pendulum's time period is the time for one oscillation. Speed is distance covered per unit time (metres per second), and motion along a straight line can be uniform or non-uniform.",
+  "ideas": [
+   "Sundials, water clocks (ghatika), hourglasses and candle clocks were early timekeepers.",
+   "A simple pendulum swings about its mean position; one complete swing takes a fixed time period.",
+   "Speed = distance ÷ time; SI unit metre per second (m/s), also km/h.",
+   "Equal distances in equal times is uniform; otherwise non-uniform."
+  ],
+  "quiz": [
+   "A car travels 120 km in 2 hours. Find its speed.",
+   "How is a sundial used to tell time?"
+  ],
+  "labels": [
+   "Measuring time",
+   "Pendulum",
+   "Speed",
+   "Uniform and non-uniform motion"
+  ],
+  "visuals": [
+   "sundial",
+   "time period",
+   "s = d/t",
+   "uniform vs non-uniform"
+  ]
+ },
+ "7-gecu1-9": {
+  "summary": "Life Processes in Animals explains digestion and breathing. Saliva begins breaking starch into sugar in the mouth; food passes through the food pipe, stomach and small intestine, where nutrients are absorbed, and the large intestine absorbs water. Air travels through the nose and windpipe to the lungs, where oxygen enters the blood in tiny air sacs (alveoli) and carbon dioxide leaves.",
+  "ideas": [
+   "Teeth chew food and saliva breaks starch into sugar (iodine test shows starch disappearing).",
+   "Mouth → food pipe → stomach → small intestine (absorption) → large intestine (water) → anus.",
+   "Air enters via nose and windpipe to the lungs; alveoli exchange oxygen and carbon dioxide.",
+   "Eat on time, chew well, and let food digest before eating again, as the Thirukkural says."
+  ],
+  "quiz": [
+   "Why does a chapati taste sweet after chewing for a while?",
+   "Trace the path of air into the lungs."
+  ],
+  "labels": [
+   "Digestion begins in the mouth",
+   "Digestive tract",
+   "Breathing",
+   "Healthy habits"
+  ],
+  "visuals": [
+   "starch → sugar",
+   "food path",
+   "alveoli",
+   "chew well"
+  ]
+ },
+ "7-gecu1-10": {
+  "summary": "Life Processes in Plants explains how plants grow and make food by photosynthesis, using chlorophyll, sunlight, carbon dioxide and water to make starch (shown by the iodine test) and release oxygen. Water and minerals rise from the roots through xylem, food moves through phloem, and plants also respire and release water through stomata.",
+  "ideas": [
+   "Plants grow from seeds into saplings and mature plants.",
+   "Leaves with chlorophyll use sunlight, CO₂ and water to make starch and give off oxygen.",
+   "Xylem carries water and minerals up from roots; phloem carries food to all parts.",
+   "Plants respire day and night; water evaporates from leaves through stomata."
+  ],
+  "quiz": [
+   "How would you show that a leaf has made starch?",
+   "Why do plants need sunlight?"
+  ],
+  "labels": [
+   "Growth",
+   "Photosynthesis",
+   "Transport",
+   "Respiration and transpiration"
+  ],
+  "visuals": [
+   "seed → plant",
+   "CO₂ + water → starch + O₂",
+   "xylem ↑ phloem ↕",
+   "stomata"
+  ]
+ },
+ "7-gecu1-11": {
+  "summary": "Light: Shadows and Reflections follows Keshav in the Western Ghats. The Sun is the main natural source of light; light travels in straight lines, as a pinhole camera shows. Materials are transparent, translucent or opaque; opaque objects cast shadows. Shiny surfaces reflect light, and a plane mirror forms an upright, same-size image that is laterally inverted.",
+  "ideas": [
+   "Luminous objects like the Sun emit light; the Moon only reflects it.",
+   "Light travels in a straight line; a pinhole camera forms an inverted image.",
+   "Opaque objects block light and form shadows; translucent objects let some through.",
+   "Upright, same size, as far behind the mirror as the object is in front, and laterally inverted."
+  ],
+  "quiz": [
+   "Why is 'AMBULANCE' written in reverse on ambulances?",
+   "Classify glass, butter paper and wood as transparent, translucent or opaque."
+  ],
+  "labels": [
+   "Sources of light",
+   "Straight-line travel",
+   "Shadows",
+   "Plane mirror images"
+  ],
+  "visuals": [
+   "Sun = source",
+   "pinhole camera",
+   "opaque → shadow",
+   "AMBULANCE reversed"
+  ]
+ },
+ "7-gecu1-12": {
+  "summary": "Earth, Moon, and the Sun begins with Rashmika in Kanniyakumari. The Earth rotates on its tilted axis from west to east, causing day and night and making the Sun appear to rise in the east; it revolves around the Sun in about 365 days, and the tilt causes seasons. When the Moon comes between the Sun and Earth, a solar eclipse occurs; when the Earth comes between the Sun and Moon, a lunar eclipse occurs.",
+  "ideas": [
+   "Earth spins on its axis through the North and South Poles once a day, causing day and night.",
+   "Earth goes round the Sun in about 365¼ days; its tilted axis causes seasons.",
+   "The Moon comes between the Sun and Earth and blocks sunlight; never look at it directly.",
+   "The Earth comes between the Sun and Moon, and its shadow falls on the Moon."
+  ],
+  "quiz": [
+   "Why does the Sun appear to rise in the east?",
+   "What is the difference between a solar and a lunar eclipse?"
+  ],
+  "labels": [
+   "Rotation",
+   "Revolution",
+   "Solar eclipse",
+   "Lunar eclipse"
+  ],
+  "visuals": [
+   "24 hours",
+   "one year",
+   "Sun–Moon–Earth",
+   "Sun–Earth–Moon"
+  ]
+ },
+ "7-gees1-1": {
+  "summary": "This chapter tours India's geographical diversity: the Himalayas in the north, where the Ganga rises at Gaumukh; cold desert Ladakh with snow leopards and ibex; the Thar Desert, where people store rainwater in taankas; the fertile Indo-Gangetic plains; the Deccan plateau with its waterfalls; the Western and Eastern Ghats; long coastlines; and the Andaman and Nicobar and Lakshadweep islands.",
+  "ideas": [
+   "A natural barrier in the north; the Ganga starts at Gaumukh glacier, a pilgrimage and trekking spot.",
+   "Ladakh is a cold desert; the hot Thar Desert's people conserve water in taankas (kunds).",
+   "The Indo-Gangetic plains are fertile; plateaus like the Deccan have rocky rivers and waterfalls.",
+   "Western and Eastern coasts, the Andaman and Nicobar Islands (with the Cellular Jail) and Lakshadweep."
+  ],
+  "quiz": [
+   "How do people of the Thar Desert save water?",
+   "Why are the Himalayas called a natural barrier?"
+  ],
+  "labels": [
+   "Himalayas",
+   "Deserts",
+   "Plains and plateaus",
+   "Coasts and islands"
+  ],
+  "visuals": [
+   "Himalaya",
+   "Thar, Ladakh",
+   "plains, plateaus",
+   "islands"
+  ]
+ },
+ "7-gees1-2": {
+  "summary": "Understanding the Weather explains weather as the day-to-day state of the atmosphere: temperature, pressure, humidity, wind, rainfall and cloud. It describes instruments such as the thermometer, barometer (millibars), hygrometer, rain gauge and wind vane, traditional ways of reading nature's signals, and the India Meteorological Department (set up in 1875) whose motto means 'From the sun arises rain'.",
+  "ideas": [
+   "Temperature, air pressure, humidity, wind speed and direction, rainfall and clouds.",
+   "Thermometer (temperature), barometer (pressure, in millibars), rain gauge (rain), anemometer and wind vane (wind).",
+   "The amount of water vapour in air, measured as relative humidity in percent.",
+   "IMD (1875) issues forecasts and warnings; people also read signs like ants carrying eggs."
+  ],
+  "quiz": [
+   "What instrument measures rainfall, and how does it work?",
+   "How are weather forecasts useful to farmers?"
+  ],
+  "labels": [
+   "Weather elements",
+   "Instruments",
+   "Humidity",
+   "Forecasting"
+  ],
+  "visuals": [
+   "elements",
+   "instruments",
+   "% humidity",
+   "IMD"
+  ]
+ },
+ "7-gees1-3": {
+  "summary": "Climates of India explains the difference between weather and climate, the traditional six ṛitus, and India's four main seasons. It shows how latitude, altitude, distance from the sea and the monsoon winds shape India's varied climates, how festivals follow seasons, and how burning fossil fuels causes climate change.",
+  "ideas": [
+   "Climate is the average weather of a place over about 30 years.",
+   "Six traditional ṛitus; today four seasons: summer, monsoon, autumn (post-monsoon) and winter.",
+   "In summer, land heats faster than the sea and moist winds bring rain; in winter the pattern reverses.",
+   "Burning fossil fuels adds greenhouse gases that trap heat and warm the Earth."
+  ],
+  "quiz": [
+   "How is climate different from weather?",
+   "Why does the monsoon reverse direction in winter?"
+  ],
+  "labels": [
+   "Weather vs climate",
+   "Seasons",
+   "Monsoon",
+   "Climate change"
+  ],
+  "visuals": [
+   "long-term average",
+   "6 ṛitus",
+   "SW monsoon",
+   "greenhouse gases"
+  ]
+ },
+ "7-gees1-4": {
+  "summary": "New Beginnings: Cities and States describes how, after the Harappan cities, new cities and states arose. By the 8th–7th centuries BCE janapadas grew into sixteen mahājanapadas, some monarchies and some ruled by assemblies (gaṇas). Trade expanded, the first Indian coins were punch-marked silver, and the varṇa and jāti systems took shape.",
+  "ideas": [
+   "Areas where a people (jana) settled, with towns and fortifications.",
+   "Sixteen large states such as Magadha, Kosala and Vajji; some were monarchies, others gaṇas or saṅghas.",
+   "Trade networks grew; the first Indian coins were punch-marked silver coins.",
+   "Varṇa and jāti groups formed; 'caste' comes from the Portuguese word casta."
+  ],
+  "quiz": [
+   "How did the gaṇas differ from monarchies?",
+   "Why were the first coins important for trade?"
+  ],
+  "labels": [
+   "Janapadas",
+   "Mahājanapadas",
+   "Trade and coins",
+   "Society"
+  ],
+  "visuals": [
+   "jana + pada",
+   "16 mahājanapadas",
+   "punch-marked coins",
+   "varṇa, jāti"
+  ]
+ },
+ "7-gees1-5": {
+  "summary": "The Rise of Empires tells how Magadha grew into the Maurya Empire. Chandragupta Maurya, guided by Chāṇakya (Kauṭilya, author of the Arthaśhāstra), founded it; Aśhoka, after the bloody Kalinga war, turned to dhamma and spread messages through rock and pillar edicts in Brahmi script. The Mauryas built roads, an administration and art like the Sarnath lion capital.",
+  "ideas": [
+   "A large area under one ruler, built by conquest and alliances.",
+   "Chandragupta Maurya founded the empire; Kauṭilya's Arthaśhāstra describes statecraft.",
+   "After the Kalinga war he gave up conquest and spread dhamma through edicts in Brahmi.",
+   "Roads, administration, stupas and the Sarnath lion capital, now India's national emblem."
+  ],
+  "quiz": [
+   "How did the Kalinga war change Aśhoka?",
+   "Why is the Sarnath lion capital important to India today?"
+  ],
+  "labels": [
+   "Empire",
+   "Chandragupta and Chāṇakya",
+   "Aśhoka",
+   "Mauryan contributions"
+  ],
+  "visuals": [
+   "empire",
+   "Arthaśhāstra",
+   "edicts",
+   "lion capital"
+  ]
+ },
+ "7-gees1-6": {
+  "summary": "The Age of Reorganisation covers India after the Mauryas: the Śhungas in the north, the Sātavāhanas in the Deccan from the 2nd century BCE, the Chera, Chola and Pāṇḍya kingdoms of the Sangam age in the south, and foreign rulers such as the Kuṣhāṇas, whose Gandhara art blended Greco-Roman and Indian styles. Trade flourished and early numerals appeared.",
+  "ideas": [
+   "The Śhungas followed the Mauryas in the north; the Sātavāhanas ruled the Deccan.",
+   "Chera, Chola and Pāṇḍya kingdoms; 'Sangam' means an assembly of poets.",
+   "Kuṣhāṇas ruled the northwest; Gandhara sculpture mixed Greco-Roman and Indian features.",
+   "The aśhvamedha horse sacrifice showed power; early numerals resemble today's shapes."
+  ],
+  "quiz": [
+   "What does 'Sangam' mean?",
+   "What makes Gandhara art special?"
+  ],
+  "labels": [
+   "Śhungas and Sātavāhanas",
+   "Sangam age",
+   "Kuṣhāṇas and Gandhara art",
+   "Rituals and numerals"
+  ],
+  "visuals": [
+   "north and Deccan",
+   "Sangam poets",
+   "Gandhara",
+   "numerals"
+  ]
+ },
+ "7-gees1-7": {
+  "summary": "The Gupta Era: An Age of Tireless Creativity describes the Gupta dynasty, especially Samudragupta and Chandragupta II. It was a time of great literature (Kālidāsa), science and mathematics (Āryabhaṭa), art and temple building. The Chinese traveller Faxian visited in the early 5th century CE, and the empire granted land to local rulers and priests.",
+  "ideas": [
+   "Samudragupta expanded the empire and is shown playing the veena; Chandragupta II was his son.",
+   "Kālidāsa wrote works such as Raghuvaṁśham and Meghadūtam.",
+   "Āryabhaṭa worked on astronomy and mathematics, including the place value system.",
+   "Faxian recorded life in India; provinces and land grants were given to local chiefs and priests."
+  ],
+  "quiz": [
+   "Why is the Gupta period called an age of creativity?",
+   "What did Faxian write about India?"
+  ],
+  "labels": [
+   "Gupta rulers",
+   "Literature",
+   "Science",
+   "Faxian and administration"
+  ],
+  "visuals": [
+   "Samudragupta",
+   "Kālidāsa",
+   "Āryabhaṭa",
+   "Faxian"
+  ]
+ },
+ "7-gees1-8": {
+  "summary": "How the Land Becomes Sacred explains sacredness in India's traditions: rivers, mountains, forests and pilgrimage sites are revered by followers of many faiths. Pilgrimages such as the Char Dham and the 12 jyotirlingas connect distant regions; sacred groves protect biodiversity and water; and this sacred geography helped bind India together.",
+  "ideas": [
+   "Nature itself — rivers, trees, mountains — is seen as sacred and part of the divine.",
+   "Journeys to places like Vaishno Devi, Tirumala, Kailash, Amritsar or Ajmer connect people across India.",
+   "The 12 jyotirlingas, Char Dham and Śhakti Pīṭhas form networks spanning the land.",
+   "Patches of forest protected by communities help conserve plants, animals and water."
+  ],
+  "quiz": [
+   "How do pilgrimages connect different parts of India?",
+   "Why are sacred groves important for the environment?"
+  ],
+  "labels": [
+   "Sacredness",
+   "Pilgrimage",
+   "Networks",
+   "Sacred groves"
+  ],
+  "visuals": [
+   "sacred nature",
+   "tīrtha-yātrā",
+   "12 jyotirlingas",
+   "sacred grove"
+  ]
+ },
+ "7-gees1-9": {
+  "summary": "From the Rulers to the Ruled: Types of Governments describes monarchy (absolute or constitutional), theocracy, dictatorship and democracy. Democracies can be parliamentary, like India, or presidential, like the USA, and can be direct or representative. It explains the legislature, executive and judiciary and why a government answerable to the people matters.",
+  "ideas": [
+   "Power passes within a royal family; in theocracy authority comes from religious leaders.",
+   "One person or group rules without the people's consent.",
+   "People choose representatives; it may be parliamentary or presidential.",
+   "Legislature makes laws, executive implements them, judiciary interprets them."
+  ],
+  "quiz": [
+   "How is a parliamentary democracy different from a presidential one?",
+   "Why is a democracy answerable to the people?"
+  ],
+  "labels": [
+   "Monarchy and theocracy",
+   "Dictatorship",
+   "Democracy",
+   "Three organs"
+  ],
+  "visuals": [
+   "king, priest",
+   "no consent",
+   "rule by the people",
+   "3 organs"
+  ]
+ },
+ "7-gees1-10": {
+  "summary": "The Constitution of India — An Introduction explains why a country needs a rulebook. The Constituent Assembly, formed in 1946 with 389 members (later 299, including 15 women), drafted the Constitution in almost three years under Dr B. R. Ambedkar's drafting committee; it came into force on 26 January 1950. It covers the Preamble, fundamental rights, duties, directive principles and the illustrations in the original copy.",
+  "ideas": [
+   "Like rules of a game, it sets how the country is governed and protects citizens.",
+   "Formed in 1946; 299 members after Partition, including 15 women; took almost three years.",
+   "Adopted on 26 November 1949 and in force from 26 January 1950, Republic Day.",
+   "Fundamental rights, fundamental duties, directive principles, equality and secularism."
+  ],
+  "quiz": [
+   "Why do we celebrate 26 January as Republic Day?",
+   "Name two fundamental rights."
+  ],
+  "labels": [
+   "Why a constitution",
+   "Constituent Assembly",
+   "Coming into force",
+   "Key features"
+  ],
+  "visuals": [
+   "rulebook",
+   "1946–1949",
+   "26 January 1950",
+   "rights + duties"
+  ]
+ },
+ "7-gees1-11": {
+  "summary": "From Barter to Money traces how people first exchanged goods directly by barter, which needed a 'double coincidence of wants'. Commodities, then metal coins such as punch-marked coins, paper money and today's digital payments made exchange easier. Money works as a medium of exchange, a measure of value and a store of value.",
+  "ideas": [
+   "Swapping goods directly was the earliest form of exchange.",
+   "Both people must want what the other has, and goods are hard to divide or store.",
+   "Metal coins, then paper notes issued by authorities, made trade easier.",
+   "Medium of exchange, measure of value, store of value; now also digital money like UPI."
+  ],
+  "quiz": [
+   "What is meant by 'double coincidence of wants'?",
+   "How does money act as a store of value?"
+  ],
+  "labels": [
+   "Barter",
+   "Problems of barter",
+   "Coins and notes",
+   "Functions of money"
+  ],
+  "visuals": [
+   "rice ⇄ cloth",
+   "double coincidence",
+   "₹",
+   "3 functions"
+  ]
+ },
+ "7-gees1-12": {
+  "summary": "Understanding Markets explains needs and wants, and markets as places where buyers and sellers exchange goods and services: weekly haats, neighbourhood shops, malls and online markets. Goods flow from producers to wholesalers to retailers to consumers. Prices depend on demand and supply, and consumers are protected by marks like FSSAI on food.",
+  "ideas": [
+   "Any arrangement where buyers and sellers exchange goods and services, physical or online.",
+   "Weekly markets (haats), local shops, malls, wholesale mandis and e-commerce.",
+   "Producer → wholesaler → retailer → consumer.",
+   "Check labels and marks like FSSAI on food; know your rights."
+  ],
+  "quiz": [
+   "Trace how vegetables reach your home from a farm.",
+   "Why should consumers look for the FSSAI mark?"
+  ],
+  "labels": [
+   "Markets",
+   "Types of markets",
+   "Chain of distribution",
+   "Consumer awareness"
+  ],
+  "visuals": [
+   "buyer ⇄ seller",
+   "haat to online",
+   "flow of goods",
+   "FSSAI"
+  ]
+ },
+ "7-gees2-1": {
+  "summary": "The Story of Indian Farming traces agriculture from millets grown around the 7th millennium BCE to today. Ancient texts like Kṛiṣhi Parāśhara gave farming advice; farmers use soil, water and seasons (kharif and rabi crops), terracing in hills, and both traditional and modern methods like drip irrigation and hydroponics, supported by government schemes.",
+  "ideas": [
+   "Millets and other crops date back thousands of years; Kṛiṣhi Parāśhara guided farmers.",
+   "Fertile soil with organic matter; kharif crops in the monsoon, rabi crops in winter.",
+   "Terracing in hills slows runoff; drip irrigation and hydroponics save water.",
+   "Schemes give farmers seeds, credit, insurance and fair prices."
+  ],
+  "quiz": [
+   "Why is terracing used in hilly areas?",
+   "Give one example each of a kharif and a rabi crop."
+  ],
+  "labels": [
+   "Ancient farming",
+   "Soil and seasons",
+   "Methods",
+   "Government support"
+  ],
+  "visuals": [
+   "millets",
+   "kharif, rabi",
+   "terraces",
+   "support"
+  ]
+ },
+ "7-gees2-2": {
+  "summary": "India and Her Neighbours describes the countries around India — Pakistan, China, Nepal, Bhutan, Bangladesh, Myanmar, Sri Lanka, Maldives and Afghanistan — and the shared rivers, trade, culture and history. Ancient links with Southeast Asia, called Suvarṇabhūmi ('golden land'), spread Indian ideas, Buddhism and temple art such as stupas.",
+  "ideas": [
+   "India shares land borders with seven countries and sea borders with Sri Lanka and the Maldives.",
+   "Rivers from Nepal and Bhutan feed Indian farms and hydroelectric projects.",
+   "Buddhism, languages, festivals and food connect India and her neighbours.",
+   "Southeast Asia was called the 'golden land'; Indian traders and ideas reached it."
+  ],
+  "quiz": [
+   "Name India's island neighbours.",
+   "How did Indian culture reach Southeast Asia?"
+  ],
+  "labels": [
+   "Neighbours",
+   "Shared rivers",
+   "Cultural links",
+   "Suvarṇabhūmi"
+  ],
+  "visuals": [
+   "neighbours",
+   "shared rivers",
+   "stupa",
+   "golden land"
+  ]
+ },
+ "7-gees2-3": {
+  "summary": "Empires and Kingdoms: 6th to 10th Centuries covers Harṣhavardhana, who took the throne at Kannauj in 606 CE; the Chālukya–Pallava rivalry in the south; the struggle for Kannauj among the Pratihāras, Pālas and Rāṣhṭrakūṭas; the Chola, Chera and Pāṇḍya kingdoms; universities like Nālandā; and the first Arab invasion of Sindh.",
+  "ideas": [
+   "Ascended the throne at Kannauj in 606 CE; patron of poets and scholars; Xuanzang visited.",
+   "Chālukyas of Badami and Pallavas of Kanchi fought; Pallavas built Mamallapuram temples.",
+   "Pratihāras, Pālas and Rāṣhṭrakūṭas fought to control Kannauj.",
+   "Nālandā flourished; Arabs invaded Sindh in the 8th century."
+  ],
+  "quiz": [
+   "Why was Kannauj important?",
+   "Name the three powers in the tripartite struggle."
+  ],
+  "labels": [
+   "Harṣha",
+   "Southern rivalries",
+   "Tripartite struggle",
+   "Learning and invasions"
+  ],
+  "visuals": [
+   "Kannauj",
+   "Pallava–Chālukya",
+   "3 powers",
+   "Nālandā"
+  ]
+ },
+ "7-gees2-4": {
+  "summary": "Turning Tides: 11th and 12th Centuries covers the Chola Empire under Rājarāja I (985–1014) and Rājendra I, who built Gangaikoṇḍacholapuram; Mahmūd of Ghaznī's raids, including on the Somnath temple; al-Bīrūnī's study of India; Prithviraj Chauhan's victory over Muhammad Ghūrī at Tarain in 1191 and defeat in 1192; and temple building at Khajuraho.",
+  "ideas": [
+   "Rājarāja I and Rājendra I built a vast empire and navy, reaching Bengal and Southeast Asia.",
+   "Raided northern India many times, including the Somnath temple in Saurashtra.",
+   "A scholar who wrote about India's sciences and society.",
+   "Prithviraj Chauhan defeated Muhammad Ghūrī in 1191 but lost in 1192."
+  ],
+  "quiz": [
+   "What did Rājendra Chola achieve?",
+   "Why are the battles of Tarain important?"
+  ],
+  "labels": [
+   "Cholas",
+   "Mahmūd of Ghaznī",
+   "al-Bīrūnī",
+   "Tarain"
+  ],
+  "visuals": [
+   "Chola navy",
+   "raids",
+   "al-Bīrūnī",
+   "1191, 1192"
+  ]
+ },
+ "7-gees2-5": {
+  "summary": "India, a Home to Many shows how India has welcomed people of many faiths over centuries, living the idea of vasudhaiva kuṭumbakam, 'the whole world is family'. Jews found refuge in waves, Parsis landed at Sanjan, Tibetans and others found shelter, and a maharaja helped Polish refugee children in World War II. Communities like the Siddis, honoured through people like Hirabai Lobi, are part of India's diversity.",
+  "ideas": [
+   "'The whole world is family' — an old Indian ideal of welcome.",
+   "Jews came in several waves and practised freely; Parsis first reached Sanjan in Gujarat.",
+   "A Jam Sahib maharaja sheltered Polish children in WWII; Tibetans found a home.",
+   "Hirabai Lobi of the Siddi community received the Padma Shri in 2023 for service."
+  ],
+  "quiz": [
+   "What does 'vasudhaiva kuṭumbakam' mean?",
+   "Give two examples of communities who found refuge in India."
+  ],
+  "labels": [
+   "Vasudhaiva kuṭumbakam",
+   "Jews and Parsis",
+   "Modern refugees",
+   "Living together"
+  ],
+  "visuals": [
+   "world family",
+   "refuge",
+   "shelter",
+   "Padma Shri"
+  ]
+ },
+ "7-gees2-6": {
+  "summary": "The State, the Government, and You explains that the state includes land, people, government and sovereignty, while the government runs it through elected leaders and permanent civil servants (IAS, IPS, IFS and others). It describes the police and justice system, welfare work like vaccination drives, decentralisation favoured by Gandhi, and citizens' role through protests and participation.",
+  "ideas": [
+   "The state is permanent; governments change through elections.",
+   "IAS, IPS, IFS, IRS and IFoS officers run administration; C. B. Muthamma was India's first woman IFS officer.",
+   "Police, health drives like COVID-19 vaccination, roads and schools.",
+   "Citizens vote, follow laws, and can raise their voice peacefully; Gandhi favoured self-sufficient villages."
+  ],
+  "quiz": [
+   "How is the state different from the government?",
+   "Who was C. B. Muthamma?"
+  ],
+  "labels": [
+   "State and government",
+   "Civil services",
+   "Services",
+   "Citizens"
+  ],
+  "visuals": [
+   "state ≠ government",
+   "civil servants",
+   "public services",
+   "participation"
+  ]
+ },
+ "7-gees2-7": {
+  "summary": "Infrastructure: Engine of India's Development explains how roads, railways, ports, airports, power, water and communication support growth. Examples include the Golden Quadrilateral linking Delhi, Mumbai, Chennai and Kolkata, the Chenab Rail Bridge, Atal Setu (India's longest sea bridge), major ports, and the aim that rural and urban areas have equal infrastructure.",
+  "ideas": [
+   "Basic facilities like roads, rail, power, water and internet that the economy needs.",
+   "The Golden Quadrilateral; expressways; Atal Setu in Maharashtra.",
+   "The Chenab Rail Bridge in J&K; ports like Mumbai handle containers.",
+   "A developed India needs the same infrastructure in villages and cities."
+  ],
+  "quiz": [
+   "Which four cities does the Golden Quadrilateral connect?",
+   "Why is infrastructure called the engine of development?"
+  ],
+  "labels": [
+   "What is infrastructure",
+   "Roads and bridges",
+   "Rail, ports, airports",
+   "Balanced development"
+  ],
+  "visuals": [
+   "foundations",
+   "Golden Quadrilateral",
+   "Chenab bridge",
+   "rural = urban"
+  ]
+ },
+ "7-gees2-8": {
+  "summary": "Banks and the Magic of Finance explains how banks accept deposits and give loans, earning from the difference between the interest charged to borrowers and paid to depositors. It covers savings, simple interest, compound growth over time, digital payments through UPI, and basic ideas of shares and investment risk.",
+  "ideas": [
+   "Banks keep people's savings safe and lend money to borrowers.",
+   "Depositors earn interest; borrowers pay a higher rate, which is how banks earn.",
+   "UPI lets people pay instantly using a phone and a UPI PIN.",
+   "Shares can grow or fall in value; saving early helps money grow."
+  ],
+  "quiz": [
+   "How do banks earn money?",
+   "Why should you never share your UPI PIN?"
+  ],
+  "labels": [
+   "Banks",
+   "Interest",
+   "Digital payments",
+   "Investment"
+  ],
+  "visuals": [
+   "deposit → loan",
+   "2% vs 5%",
+   "UPI",
+   "risk and return"
+  ]
  }
 }

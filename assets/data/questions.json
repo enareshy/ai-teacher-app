@@ -53566,5 +53566,7277 @@
    "explain": "स्पष्टता।",
    "topic": "असंदेह"
   }
+ ],
+ "6-fegp1-1": [
+  {
+   "id": "6-fegp1-1.q1",
+   "q": "The next number in 1, 4, 9, 16, 25 is:",
+   "options": [
+    "30",
+    "36",
+    "35",
+    "49"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "These are squares: 6 × 6 = 36.",
+   "topic": "Number sequences"
+  },
+  {
+   "id": "6-fegp1-1.q2",
+   "q": "1 + 3 + 5 + 7 + 9 equals:",
+   "options": [
+    "20",
+    "25",
+    "24",
+    "30"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Adding the first n odd numbers gives n × n.",
+   "topic": "Relations among sequences"
+  },
+  {
+   "id": "6-fegp1-1.q3",
+   "q": "Which sequence are 1, 8, 27, 64?",
+   "options": [
+    "squares",
+    "cubes",
+    "triangular numbers",
+    "powers of 2"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1×1×1, 2×2×2, 3×3×3, 4×4×4.",
+   "topic": "Number sequences"
+  },
+  {
+   "id": "6-fegp1-1.q4",
+   "q": "In the Virahānka numbers 1, 2, 3, 5, 8, 13, the next is:",
+   "options": [
+    "18",
+    "21",
+    "20",
+    "26"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Each is the sum of the two before it: 8 + 13.",
+   "topic": "Number sequences"
+  },
+  {
+   "id": "6-fegp1-1.q5",
+   "q": "A regular hexagon has how many sides?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Regular polygons: 3, 4, 5, 6 sides …",
+   "topic": "Shape sequences"
+  }
+ ],
+ "6-fegp1-2": [
+  {
+   "id": "6-fegp1-2.q1",
+   "q": "A ray has:",
+   "options": [
+    "no starting point",
+    "one starting point",
+    "two end points",
+    "no direction"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It starts at one point and goes on in one direction.",
+   "topic": "Point, segment, line, ray"
+  },
+  {
+   "id": "6-fegp1-2.q2",
+   "q": "In ∠POM, the vertex is:",
+   "options": [
+    "P",
+    "O",
+    "M",
+    "PM"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The middle letter names the vertex.",
+   "topic": "Angle"
+  },
+  {
+   "id": "6-fegp1-2.q3",
+   "q": "A full turn measures:",
+   "options": [
+    "90°",
+    "180°",
+    "270°",
+    "360°"
+   ],
+   "answer": 3,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "One degree is 1/360 of a full turn.",
+   "topic": "Measuring angles"
+  },
+  {
+   "id": "6-fegp1-2.q4",
+   "q": "An angle of 135° is:",
+   "options": [
+    "acute",
+    "right",
+    "obtuse",
+    "reflex"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Between 90° and 180°.",
+   "topic": "Types of angles"
+  },
+  {
+   "id": "6-fegp1-2.q5",
+   "q": "The shortest path between two points is a:",
+   "options": [
+    "ray",
+    "line segment",
+    "curve",
+    "angle"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A line segment.",
+   "topic": "Point, segment, line, ray"
+  }
+ ],
+ "6-fegp1-3": [
+  {
+   "id": "6-fegp1-3.q1",
+   "q": "Which number is a palindrome?",
+   "options": [
+    "123",
+    "848",
+    "845",
+    "1210"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It reads the same left to right and right to left.",
+   "topic": "Palindromes and Kaprekar"
+  },
+  {
+   "id": "6-fegp1-3.q2",
+   "q": "Kaprekar's routine with four-digit numbers reaches:",
+   "options": [
+    "1089",
+    "6174",
+    "9999",
+    "1000"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "6174, Kaprekar's constant.",
+   "topic": "Palindromes and Kaprekar"
+  },
+  {
+   "id": "6-fegp1-3.q3",
+   "q": "How many two-digit numbers are there?",
+   "options": [
+    "99",
+    "90",
+    "100",
+    "89"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "From 10 to 99.",
+   "topic": "Playing with digits"
+  },
+  {
+   "id": "6-fegp1-3.q4",
+   "q": "Kaprekar was a mathematics teacher from:",
+   "options": [
+    "Kerala",
+    "Maharashtra",
+    "Bengal",
+    "Punjab"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "He taught in Devlali, Maharashtra.",
+   "topic": "Palindromes and Kaprekar"
+  },
+  {
+   "id": "6-fegp1-3.q5",
+   "q": "A clock time that is a palindrome is:",
+   "options": [
+    "4:45",
+    "10:01",
+    "12:30",
+    "3:15"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1001 reads the same both ways.",
+   "topic": "Clock, calendar and mental maths"
+  }
+ ],
+ "6-fegp1-4": [
+  {
+   "id": "6-fegp1-4.q1",
+   "q": "The number of times a value occurs is its:",
+   "options": [
+    "scale",
+    "frequency",
+    "tally",
+    "bar"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Frequency.",
+   "topic": "Data and frequency"
+  },
+  {
+   "id": "6-fegp1-4.q2",
+   "q": "Tally marks are grouped in:",
+   "options": [
+    "twos",
+    "threes",
+    "fives",
+    "tens"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Four lines and one across.",
+   "topic": "Tally marks"
+  },
+  {
+   "id": "6-fegp1-4.q3",
+   "q": "In a pictograph, 1 picture = 5 students. Six pictures show:",
+   "options": [
+    "6",
+    "11",
+    "30",
+    "56"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "6 × 5 = 30.",
+   "topic": "Pictographs"
+  },
+  {
+   "id": "6-fegp1-4.q4",
+   "q": "In a bar graph, all bars have the same:",
+   "options": [
+    "length",
+    "width",
+    "colour always",
+    "value"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Only length shows the value.",
+   "topic": "Bar graphs"
+  },
+  {
+   "id": "6-fegp1-4.q5",
+   "q": "Data means:",
+   "options": [
+    "only numbers",
+    "any collection of facts, numbers or observations",
+    "only a graph",
+    "only a table"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Facts, numbers, measures or observations.",
+   "topic": "Data and frequency"
+  }
+ ],
+ "6-fegp1-5": [
+  {
+   "id": "6-fegp1-5.q1",
+   "q": "Which is prime?",
+   "options": [
+    "21",
+    "27",
+    "29",
+    "33"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "29 has only the factors 1 and 29.",
+   "topic": "Primes"
+  },
+  {
+   "id": "6-fegp1-5.q2",
+   "q": "In the Idli–Vada game with 3 and 5, the first 'idli-vada' is:",
+   "options": [
+    "8",
+    "15",
+    "30",
+    "45"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The first common multiple of 3 and 5.",
+   "topic": "Common multiples and factors"
+  },
+  {
+   "id": "6-fegp1-5.q3",
+   "q": "56 and 63 are not co-prime because both are divisible by:",
+   "options": [
+    "2",
+    "3",
+    "7",
+    "9"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "56 = 7 × 8 and 63 = 7 × 9.",
+   "topic": "Co-prime numbers"
+  },
+  {
+   "id": "6-fegp1-5.q4",
+   "q": "Prime factorisation of 60 is:",
+   "options": [
+    "6 × 10",
+    "2 × 2 × 3 × 5",
+    "4 × 15",
+    "2 × 30"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "All factors must be prime.",
+   "topic": "Prime factorisation and divisibility"
+  },
+  {
+   "id": "6-fegp1-5.q5",
+   "q": "A number is divisible by 5 if its last digit is:",
+   "options": [
+    "2 or 4",
+    "0 or 5",
+    "5 only",
+    "even"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ends in 0 or 5.",
+   "topic": "Prime factorisation and divisibility"
+  }
+ ],
+ "6-fegp1-6": [
+  {
+   "id": "6-fegp1-6.q1",
+   "q": "Perimeter of a rectangle 9 cm by 4 cm:",
+   "options": [
+    "13 cm",
+    "26 cm",
+    "36 cm",
+    "18 cm"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "2 × (9 + 4).",
+   "topic": "Perimeter"
+  },
+  {
+   "id": "6-fegp1-6.q2",
+   "q": "Area of a square of side 7 cm:",
+   "options": [
+    "28 sq cm",
+    "49 sq cm",
+    "14 sq cm",
+    "21 sq cm"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "7 × 7.",
+   "topic": "Area"
+  },
+  {
+   "id": "6-fegp1-6.q3",
+   "q": "A diagonal divides a rectangle into two triangles of:",
+   "options": [
+    "different areas",
+    "equal area",
+    "no area",
+    "double area"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They overlap exactly.",
+   "topic": "Area of a triangle"
+  },
+  {
+   "id": "6-fegp1-6.q4",
+   "q": "Area of a rectangle 8 m by 5 m:",
+   "options": [
+    "13 sq m",
+    "26 sq m",
+    "40 sq m",
+    "80 sq m"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "8 × 5.",
+   "topic": "Area"
+  },
+  {
+   "id": "6-fegp1-6.q5",
+   "q": "Rectangles 5×3 and 6×2 have the same:",
+   "options": [
+    "area",
+    "perimeter",
+    "diagonal",
+    "shape"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Both have perimeter 16.",
+   "topic": "Same perimeter, different area"
+  }
+ ],
+ "6-fegp1-7": [
+  {
+   "id": "6-fegp1-7.q1",
+   "q": "Which is greater?",
+   "options": [
+    "1/9",
+    "1/5",
+    "1/12",
+    "1/20"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fewer equal parts make bigger shares.",
+   "topic": "Fractional units"
+  },
+  {
+   "id": "6-fegp1-7.q2",
+   "q": "7/4 as a mixed fraction is:",
+   "options": [
+    "1¾",
+    "1¼",
+    "3¼",
+    "2¾"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "4/4 makes one whole, 3/4 is left.",
+   "topic": "Mixed fractions"
+  },
+  {
+   "id": "6-fegp1-7.q3",
+   "q": "Which equals 2/3?",
+   "options": [
+    "4/9",
+    "6/9",
+    "3/2",
+    "5/6"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Multiply top and bottom by 3.",
+   "topic": "Equivalent fractions"
+  },
+  {
+   "id": "6-fegp1-7.q4",
+   "q": "1/2 + 1/4 =",
+   "options": [
+    "2/6",
+    "3/4",
+    "1/6",
+    "2/4"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "2/4 + 1/4.",
+   "topic": "Adding and subtracting"
+  },
+  {
+   "id": "6-fegp1-7.q5",
+   "q": "In Sanskrit a fraction was called bhinna, meaning:",
+   "options": [
+    "whole",
+    "broken",
+    "many",
+    "zero"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bhinna means broken.",
+   "topic": "Adding and subtracting"
+  }
+ ],
+ "6-fegp1-8": [
+  {
+   "id": "6-fegp1-8.q1",
+   "q": "All points on a circle are equally far from its:",
+   "options": [
+    "edge",
+    "centre",
+    "diameter",
+    "arc"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "That distance is the radius.",
+   "topic": "Circles with a compass"
+  },
+  {
+   "id": "6-fegp1-8.q2",
+   "q": "In a rectangle, each angle is:",
+   "options": [
+    "60°",
+    "90°",
+    "120°",
+    "45°"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Right angles.",
+   "topic": "Squares and rectangles"
+  },
+  {
+   "id": "6-fegp1-8.q3",
+   "q": "The diagonals of a rectangle are:",
+   "options": [
+    "unequal",
+    "equal",
+    "parallel",
+    "perpendicular always"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They have equal length.",
+   "topic": "Diagonals"
+  },
+  {
+   "id": "6-fegp1-8.q4",
+   "q": "Before constructing a figure it helps to draw a:",
+   "options": [
+    "rough diagram",
+    "graph",
+    "table",
+    "pictograph"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A rough plan.",
+   "topic": "Constructing them"
+  },
+  {
+   "id": "6-fegp1-8.q5",
+   "q": "The diagonals of a square meet at:",
+   "options": [
+    "45°",
+    "60°",
+    "90°",
+    "180°"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They are perpendicular.",
+   "topic": "Diagonals"
+  }
+ ],
+ "6-fegp1-9": [
+  {
+   "id": "6-fegp1-9.q1",
+   "q": "A line that folds a figure into exactly overlapping halves is a:",
+   "options": [
+    "diagonal",
+    "line of symmetry",
+    "radius",
+    "ray"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Line or axis of symmetry.",
+   "topic": "Line of symmetry"
+  },
+  {
+   "id": "6-fegp1-9.q2",
+   "q": "A square has how many lines of symmetry?",
+   "options": [
+    "2",
+    "4",
+    "6",
+    "8"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Two diagonals and two midlines.",
+   "topic": "Line of symmetry"
+  },
+  {
+   "id": "6-fegp1-9.q3",
+   "q": "A paper windmill looks the same after a turn of:",
+   "options": [
+    "30°",
+    "90°",
+    "100°",
+    "50°"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A quarter turn.",
+   "topic": "Angle of symmetry"
+  },
+  {
+   "id": "6-fegp1-9.q4",
+   "q": "A figure has rotational symmetry if an angle of symmetry is:",
+   "options": [
+    "0°",
+    "between 0° and 360°",
+    "exactly 360°",
+    "more than 360°"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Strictly between 0° and 360°.",
+   "topic": "Rotational symmetry"
+  },
+  {
+   "id": "6-fegp1-9.q5",
+   "q": "The point about which a figure turns is the:",
+   "options": [
+    "vertex",
+    "centre of rotation",
+    "axis",
+    "arm"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Centre of rotation.",
+   "topic": "Rotational symmetry"
+  }
+ ],
+ "6-fegp1-10": [
+  {
+   "id": "6-fegp1-10.q1",
+   "q": "Which is greater?",
+   "options": [
+    "−7",
+    "−2",
+    "−9",
+    "−5"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Further right on the number line.",
+   "topic": "Integers"
+  },
+  {
+   "id": "6-fegp1-10.q2",
+   "q": "The additive inverse of −543 is:",
+   "options": [
+    "−543",
+    "543",
+    "0",
+    "1"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "−543 + 543 = 0.",
+   "topic": "Additive inverse"
+  },
+  {
+   "id": "6-fegp1-10.q3",
+   "q": "3 + (−5) =",
+   "options": [
+    "8",
+    "−2",
+    "2",
+    "−8"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Move 5 to the left from 3.",
+   "topic": "Tokens and banking"
+  },
+  {
+   "id": "6-fegp1-10.q4",
+   "q": "Zero is:",
+   "options": [
+    "positive",
+    "negative",
+    "neither positive nor negative",
+    "an odd number"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Zero is neither.",
+   "topic": "Integers"
+  },
+  {
+   "id": "6-fegp1-10.q5",
+   "q": "One positive token and one negative token together make:",
+   "options": [
+    "2",
+    "0",
+    "−2",
+    "1"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They cancel.",
+   "topic": "Tokens and banking"
+  }
+ ],
+ "6-fecu1-1": [
+  {
+   "id": "6-fecu1-1.q1",
+   "q": "The first step of the scientific method is to:",
+   "options": [
+    "test",
+    "observe",
+    "conclude",
+    "publish"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "We start by noticing something interesting.",
+   "topic": "Scientific method"
+  },
+  {
+   "id": "6-fecu1-1.q2",
+   "q": "A possible answer to a question that we then test is a:",
+   "options": [
+    "fact",
+    "guess or hypothesis",
+    "law",
+    "result"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "We guess, then test.",
+   "topic": "Scientific method"
+  },
+  {
+   "id": "6-fecu1-1.q3",
+   "q": "The book compares science to a:",
+   "options": [
+    "race",
+    "jigsaw puzzle",
+    "story book",
+    "map"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Every discovery adds a piece.",
+   "topic": "Science as a puzzle"
+  },
+  {
+   "id": "6-fecu1-1.q4",
+   "q": "To learn science well, the first thing is to be:",
+   "options": [
+    "fast",
+    "curious",
+    "quiet",
+    "strict"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Curiosity comes first.",
+   "topic": "Curiosity"
+  },
+  {
+   "id": "6-fecu1-1.q5",
+   "q": "After testing a guess, we:",
+   "options": [
+    "forget it",
+    "draw a conclusion",
+    "stop observing",
+    "guess again always"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "We draw a conclusion from the evidence.",
+   "topic": "Scientific method"
+  }
+ ],
+ "6-fecu1-2": [
+  {
+   "id": "6-fecu1-2.q1",
+   "q": "Wheat leaves have:",
+   "options": [
+    "reticulate venation",
+    "parallel venation",
+    "no veins",
+    "round veins"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Grasses like wheat have parallel veins.",
+   "topic": "Grouping plants"
+  },
+  {
+   "id": "6-fecu1-2.q2",
+   "q": "A plant with reticulate venation usually has:",
+   "options": [
+    "fibrous roots",
+    "a taproot",
+    "no roots",
+    "aerial roots only"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Like kidney bean.",
+   "topic": "Grouping plants"
+  },
+  {
+   "id": "6-fecu1-2.q3",
+   "q": "Which animal lives both on land and in water?",
+   "options": [
+    "horse",
+    "frog",
+    "whale",
+    "pigeon"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Frogs live in both.",
+   "topic": "Grouping animals"
+  },
+  {
+   "id": "6-fecu1-2.q4",
+   "q": "A radish is a kind of:",
+   "options": [
+    "stem",
+    "root",
+    "leaf",
+    "fruit"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It is a swollen taproot.",
+   "topic": "Grouping plants"
+  },
+  {
+   "id": "6-fecu1-2.q5",
+   "q": "A special feature that helps an organism survive in its habitat is an:",
+   "options": [
+    "habit",
+    "adaptation",
+    "activity",
+    "accident"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Adaptation.",
+   "topic": "Adaptations"
+  }
+ ],
+ "6-fecu1-3": [
+  {
+   "id": "6-fecu1-3.q1",
+   "q": "Iodine solution turns starch:",
+   "options": [
+    "red",
+    "blue-black",
+    "yellow",
+    "violet"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A blue-black colour shows starch.",
+   "topic": "Food tests"
+  },
+  {
+   "id": "6-fecu1-3.q2",
+   "q": "Which is the odd one out?",
+   "options": [
+    "jowar",
+    "bajra",
+    "ragi",
+    "chana"
+   ],
+   "answer": 3,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Chana is a pulse; the others are millets.",
+   "topic": "Millets"
+  },
+  {
+   "id": "6-fecu1-3.q3",
+   "q": "Body-building nutrients are:",
+   "options": [
+    "carbohydrates",
+    "proteins",
+    "fats",
+    "roughage"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Proteins build and repair the body.",
+   "topic": "Components of food"
+  },
+  {
+   "id": "6-fecu1-3.q4",
+   "q": "Roughage helps to:",
+   "options": [
+    "give strong bones",
+    "prevent constipation",
+    "see at night",
+    "clot blood"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fibre helps food move through the gut.",
+   "topic": "Balanced diet"
+  },
+  {
+   "id": "6-fecu1-3.q5",
+   "q": "A balanced diet for a grandparent and a child is:",
+   "options": [
+    "exactly the same",
+    "different in type and amount",
+    "not needed",
+    "only fruits"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Needs vary with age.",
+   "topic": "Balanced diet"
+  }
+ ],
+ "6-fecu1-4": [
+  {
+   "id": "6-fecu1-4.q1",
+   "q": "Iron filings stick mostly to a bar magnet's:",
+   "options": [
+    "middle",
+    "ends",
+    "sides equally",
+    "nowhere"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The poles are at the ends.",
+   "topic": "Poles"
+  },
+  {
+   "id": "6-fecu1-4.q2",
+   "q": "Like poles of two magnets:",
+   "options": [
+    "attract",
+    "repel",
+    "do nothing",
+    "stick"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Like poles repel.",
+   "topic": "Attraction and repulsion"
+  },
+  {
+   "id": "6-fecu1-4.q3",
+   "q": "A freely suspended bar magnet rests along:",
+   "options": [
+    "east–west",
+    "north–south",
+    "any direction",
+    "up–down"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "North–south.",
+   "topic": "Finding directions"
+  },
+  {
+   "id": "6-fecu1-4.q4",
+   "q": "Which is magnetic?",
+   "options": [
+    "glass",
+    "iron",
+    "rubber",
+    "wood"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Iron is attracted.",
+   "topic": "Magnetic materials"
+  },
+  {
+   "id": "6-fecu1-4.q5",
+   "q": "Breaking a magnet into two gives:",
+   "options": [
+    "one north and one south piece only",
+    "two magnets, each with two poles",
+    "no magnet",
+    "a single pole"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Every piece has two poles.",
+   "topic": "Poles"
+  }
+ ],
+ "6-fecu1-5": [
+  {
+   "id": "6-fecu1-5.q1",
+   "q": "The SI unit of length is:",
+   "options": [
+    "centimetre",
+    "metre",
+    "kilometre",
+    "inch"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The metre.",
+   "topic": "Standard units"
+  },
+  {
+   "id": "6-fecu1-5.q2",
+   "q": "1 km equals:",
+   "options": [
+    "100 cm",
+    "1000 m",
+    "100 m",
+    "10 m"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1000 metres.",
+   "topic": "Standard units"
+  },
+  {
+   "id": "6-fecu1-5.q3",
+   "q": "A curved line is best measured with:",
+   "options": [
+    "a 15 cm scale only",
+    "a thread and then a scale",
+    "a clock",
+    "a balance"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Lay a thread along it, then measure the thread.",
+   "topic": "Measuring correctly"
+  },
+  {
+   "id": "6-fecu1-5.q4",
+   "q": "A car on a straight road shows:",
+   "options": [
+    "circular motion",
+    "linear motion",
+    "periodic motion",
+    "no motion"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Straight-line motion.",
+   "topic": "Position and motion"
+  },
+  {
+   "id": "6-fecu1-5.q5",
+   "q": "An object is in motion if its position changes with time compared to a:",
+   "options": [
+    "colour",
+    "reference point",
+    "thermometer",
+    "shadow"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Position is described from a reference point.",
+   "topic": "Position and motion"
+  }
+ ],
+ "6-fecu1-6": [
+  {
+   "id": "6-fecu1-6.q1",
+   "q": "Anything that has mass and occupies space is called:",
+   "options": [
+    "energy",
+    "matter",
+    "light",
+    "sound"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Matter.",
+   "topic": "Matter"
+  },
+  {
+   "id": "6-fecu1-6.q2",
+   "q": "A shiny surface is called:",
+   "options": [
+    "opaque",
+    "lustrous",
+    "soluble",
+    "rough"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Lustre is shine.",
+   "topic": "Appearance and hardness"
+  },
+  {
+   "id": "6-fecu1-6.q3",
+   "q": "Objects can be seen clearly through a material that is:",
+   "options": [
+    "opaque",
+    "translucent",
+    "transparent",
+    "lustrous"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Transparent.",
+   "topic": "Solubility, floating, transparency"
+  },
+  {
+   "id": "6-fecu1-6.q4",
+   "q": "Salt in water is:",
+   "options": [
+    "insoluble",
+    "soluble",
+    "magnetic",
+    "opaque"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It mixes completely.",
+   "topic": "Solubility, floating, transparency"
+  },
+  {
+   "id": "6-fecu1-6.q5",
+   "q": "Grouping objects by a common property helps us to:",
+   "options": [
+    "break them",
+    "organise and study them",
+    "colour them",
+    "sell them"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Grouping makes things easier to find and study.",
+   "topic": "Grouping materials"
+  }
+ ],
+ "6-fecu1-7": [
+  {
+   "id": "6-fecu1-7.q1",
+   "q": "Normal human body temperature is close to:",
+   "options": [
+    "98.6 °C",
+    "37.0 °C",
+    "32.0 °C",
+    "27.0 °C"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "About 37 °C.",
+   "topic": "Clinical thermometer"
+  },
+  {
+   "id": "6-fecu1-7.q2",
+   "q": "37 °C is the same as:",
+   "options": [
+    "97.4 °F",
+    "98.4 °F",
+    "98.6 °F",
+    "100 °F"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "98.6 °F.",
+   "topic": "Clinical thermometer"
+  },
+  {
+   "id": "6-fecu1-7.q3",
+   "q": "The usual range of a laboratory thermometer is:",
+   "options": [
+    "10 to 100 °C",
+    "−10 to 110 °C",
+    "35 to 42 °C",
+    "32 to 45 °C"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "−10 °C to 110 °C.",
+   "topic": "Laboratory thermometer"
+  },
+  {
+   "id": "6-fecu1-7.q4",
+   "q": "While measuring water's temperature, the bulb should:",
+   "options": [
+    "touch the bottom",
+    "stay in the water, not touching the container",
+    "be taken out first",
+    "be shaken"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Keep it in the water.",
+   "topic": "Laboratory thermometer"
+  },
+  {
+   "id": "6-fecu1-7.q5",
+   "q": "The hotness or coldness of a body is its:",
+   "options": [
+    "mass",
+    "temperature",
+    "volume",
+    "weight"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Temperature.",
+   "topic": "Hot or cold"
+  }
+ ],
+ "6-fecu1-8": [
+  {
+   "id": "6-fecu1-8.q1",
+   "q": "Condensation is:",
+   "options": [
+    "water turning to vapour",
+    "water vapour turning into liquid",
+    "ice melting",
+    "water freezing"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Vapour to liquid.",
+   "topic": "Changing state"
+  },
+  {
+   "id": "6-fecu1-8.q2",
+   "q": "Water in a puddle disappears by:",
+   "options": [
+    "condensation",
+    "evaporation",
+    "freezing",
+    "melting"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It evaporates.",
+   "topic": "Disappearing puddles"
+  },
+  {
+   "id": "6-fecu1-8.q3",
+   "q": "Evaporation is faster when:",
+   "options": [
+    "the air is still",
+    "there is wind and heat",
+    "the surface is small",
+    "it is cold"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Heat and wind speed it up.",
+   "topic": "Faster or slower"
+  },
+  {
+   "id": "6-fecu1-8.q4",
+   "q": "Ice turning to water is:",
+   "options": [
+    "freezing",
+    "melting",
+    "boiling",
+    "condensation"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Melting.",
+   "topic": "Changing state"
+  },
+  {
+   "id": "6-fecu1-8.q5",
+   "q": "Evaporation matters when we paint with:",
+   "options": [
+    "crayons",
+    "water colours",
+    "pencil colours",
+    "chalk"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Water colours dry by evaporation.",
+   "topic": "Faster or slower"
+  }
+ ],
+ "6-fecu1-9": [
+  {
+   "id": "6-fecu1-9.q1",
+   "q": "Handpicking is mainly used for:",
+   "options": [
+    "filtration",
+    "sorting",
+    "evaporation",
+    "decantation"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Picking out unwanted pieces by hand.",
+   "topic": "Handpicking, threshing, winnowing"
+  },
+  {
+   "id": "6-fecu1-9.q2",
+   "q": "Churning separates:",
+   "options": [
+    "oil from water",
+    "sand from water",
+    "cream from milk",
+    "oxygen from air"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Churning gives butter.",
+   "topic": "Evaporation and churning"
+  },
+  {
+   "id": "6-fecu1-9.q3",
+   "q": "For filtration, the essential factor is:",
+   "options": [
+    "apparatus size",
+    "pore size",
+    "temperature",
+    "air"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pores must trap the solid.",
+   "topic": "Settling and filtering"
+  },
+  {
+   "id": "6-fecu1-9.q4",
+   "q": "Husk is separated from grain by:",
+   "options": [
+    "sieving",
+    "winnowing",
+    "decantation",
+    "churning"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Wind blows away the light husk.",
+   "topic": "Handpicking, threshing, winnowing"
+  },
+  {
+   "id": "6-fecu1-9.q5",
+   "q": "Salt can be got from salt solution by:",
+   "options": [
+    "filtration",
+    "evaporation",
+    "winnowing",
+    "sieving"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The water evaporates.",
+   "topic": "Evaporation and churning"
+  }
+ ],
+ "6-fecu1-10": [
+  {
+   "id": "6-fecu1-10.q1",
+   "q": "Which is a feature of living things?",
+   "options": [
+    "rusting",
+    "respiration",
+    "melting",
+    "rolling"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Living things respire.",
+   "topic": "Living vs non-living"
+  },
+  {
+   "id": "6-fecu1-10.q2",
+   "q": "Seeds need which of these to germinate?",
+   "options": [
+    "water, air and warmth",
+    "only soil",
+    "only light",
+    "salt"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Water, air and the right temperature.",
+   "topic": "Germination"
+  },
+  {
+   "id": "6-fecu1-10.q3",
+   "q": "A plant shoot grows towards:",
+   "options": [
+    "the ground",
+    "sunlight",
+    "darkness",
+    "water only"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Towards light.",
+   "topic": "Growth and movement"
+  },
+  {
+   "id": "6-fecu1-10.q4",
+   "q": "The stage between egg and adult frog is:",
+   "options": [
+    "larva",
+    "tadpole",
+    "pupa",
+    "seedling"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tadpole.",
+   "topic": "Life cycles"
+  },
+  {
+   "id": "6-fecu1-10.q5",
+   "q": "Grains are stored dry so that they do not:",
+   "options": [
+    "grow mould only",
+    "germinate",
+    "turn red",
+    "float"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "No water, no germination.",
+   "topic": "Germination"
+  }
+ ],
+ "6-fecu1-11": [
+  {
+   "id": "6-fecu1-11.q1",
+   "q": "Which is non-renewable?",
+   "options": [
+    "air",
+    "water",
+    "natural gas",
+    "sunlight"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It takes millions of years to form.",
+   "topic": "Forests, soil and minerals"
+  },
+  {
+   "id": "6-fecu1-11.q2",
+   "q": "Air is a:",
+   "options": [
+    "renewable resource",
+    "non-renewable resource",
+    "machine",
+    "mineral"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It is replaced naturally.",
+   "topic": "Air"
+  },
+  {
+   "id": "6-fecu1-11.q3",
+   "q": "Drying chillies in the Sun uses:",
+   "options": [
+    "wind energy",
+    "energy from the Sun",
+    "electricity",
+    "coal"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Solar heat.",
+   "topic": "Energy from the Sun"
+  },
+  {
+   "id": "6-fecu1-11.q4",
+   "q": "Machines are:",
+   "options": [
+    "natural resources",
+    "made by humans",
+    "found in forests",
+    "minerals"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They are not found in nature.",
+   "topic": "Forests, soil and minerals"
+  },
+  {
+   "id": "6-fecu1-11.q5",
+   "q": "Forests are large areas with dense growth of:",
+   "options": [
+    "buildings",
+    "trees and plants",
+    "rocks only",
+    "water"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Herbs, shrubs and trees.",
+   "topic": "Forests, soil and minerals"
+  }
+ ],
+ "6-fecu1-12": [
+  {
+   "id": "6-fecu1-12.q1",
+   "q": "The Moon is a satellite of:",
+   "options": [
+    "Mars",
+    "Earth",
+    "Venus",
+    "the Sun"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Earth's natural satellite.",
+   "topic": "Solar system"
+  },
+  {
+   "id": "6-fecu1-12.q2",
+   "q": "The red planet is:",
+   "options": [
+    "Venus",
+    "Mars",
+    "Jupiter",
+    "Mercury"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mars.",
+   "topic": "Solar system"
+  },
+  {
+   "id": "6-fecu1-12.q3",
+   "q": "Orion is a:",
+   "options": [
+    "planet",
+    "constellation",
+    "comet",
+    "moon"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A constellation.",
+   "topic": "Stars and constellations"
+  },
+  {
+   "id": "6-fecu1-12.q4",
+   "q": "Which is not a member of our Solar System?",
+   "options": [
+    "Sirius",
+    "comets",
+    "asteroids",
+    "Pluto"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sirius is another star.",
+   "topic": "Solar system"
+  },
+  {
+   "id": "6-fecu1-12.q5",
+   "q": "Our galaxy is called the:",
+   "options": [
+    "Andromeda",
+    "Milky Way",
+    "Orion",
+    "Saptarishi"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The Milky Way.",
+   "topic": "Galaxy and universe"
+  }
+ ],
+ "6-fees1-1": [
+  {
+   "id": "6-fees1-1.q1",
+   "q": "A map showing mountains, oceans and rivers is a:",
+   "options": [
+    "political map",
+    "physical map",
+    "road map",
+    "time map"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Natural features.",
+   "topic": "Maps"
+  },
+  {
+   "id": "6-fees1-1.q2",
+   "q": "The 0° line of longitude is the:",
+   "options": [
+    "Equator",
+    "Prime Meridian",
+    "Tropic of Cancer",
+    "International Date Line"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It passes through Greenwich.",
+   "topic": "Latitude and longitude"
+  },
+  {
+   "id": "6-fees1-1.q3",
+   "q": "Delhi's longitude is about:",
+   "options": [
+    "74°W",
+    "77°E",
+    "140°E",
+    "0°"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "About 77° east.",
+   "topic": "Latitude and longitude"
+  },
+  {
+   "id": "6-fees1-1.q4",
+   "q": "A globe is a model of the:",
+   "options": [
+    "Moon",
+    "Earth",
+    "Sun",
+    "sky"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The Earth.",
+   "topic": "Globe"
+  },
+  {
+   "id": "6-fees1-1.q5",
+   "q": "The Sun rises earlier in Assam than in Gujarat because Assam is further:",
+   "options": [
+    "west",
+    "east",
+    "south",
+    "north"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The Earth turns from west to east.",
+   "topic": "Local and standard time"
+  }
+ ],
+ "6-fees1-2": [
+  {
+   "id": "6-fees1-2.q1",
+   "q": "About how much of the Earth's surface is covered by oceans?",
+   "options": [
+    "one-tenth",
+    "three-tenths",
+    "seven-tenths",
+    "nine-tenths"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "About seven-tenths.",
+   "topic": "Oceans"
+  },
+  {
+   "id": "6-fees1-2.q2",
+   "q": "The largest continent is:",
+   "options": [
+    "Africa",
+    "Asia",
+    "Europe",
+    "North America"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Asia.",
+   "topic": "Continents"
+  },
+  {
+   "id": "6-fees1-2.q3",
+   "q": "The smallest continent is:",
+   "options": [
+    "Europe",
+    "Antarctica",
+    "Australia",
+    "South America"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Australia.",
+   "topic": "Continents"
+  },
+  {
+   "id": "6-fees1-2.q4",
+   "q": "A tsunami is usually caused by:",
+   "options": [
+    "wind",
+    "an undersea earthquake",
+    "rain",
+    "the Moon"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sudden movement of the sea floor.",
+   "topic": "Ocean movements"
+  },
+  {
+   "id": "6-fees1-2.q5",
+   "q": "The largest ocean is the:",
+   "options": [
+    "Indian",
+    "Atlantic",
+    "Pacific",
+    "Arctic"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The Pacific Ocean.",
+   "topic": "Oceans"
+  }
+ ],
+ "6-fees1-3": [
+  {
+   "id": "6-fees1-3.q1",
+   "q": "The highest mountain in the world is:",
+   "options": [
+    "Kanchenjunga",
+    "Mount Everest",
+    "Kilimanjaro",
+    "Anamudi"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "8,848 m.",
+   "topic": "Mountains"
+  },
+  {
+   "id": "6-fees1-3.q2",
+   "q": "Tibetans call Everest:",
+   "options": [
+    "Sagarmatha",
+    "Chomolungma",
+    "Annapurna",
+    "Nanda Devi"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mother Goddess of the World.",
+   "topic": "Mountains"
+  },
+  {
+   "id": "6-fees1-3.q3",
+   "q": "Fertile flat land formed by rivers is a:",
+   "options": [
+    "plateau",
+    "plain",
+    "desert",
+    "mountain"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A plain.",
+   "topic": "Plains"
+  },
+  {
+   "id": "6-fees1-3.q4",
+   "q": "The Thar is a:",
+   "options": [
+    "cold desert",
+    "hot desert",
+    "plateau",
+    "plain"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A hot desert in India.",
+   "topic": "Deserts"
+  },
+  {
+   "id": "6-fees1-3.q5",
+   "q": "An animal of high mountains is the:",
+   "options": [
+    "camel",
+    "snow leopard",
+    "crocodile",
+    "peacock"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Snow leopard.",
+   "topic": "Mountains"
+  }
+ ],
+ "6-fees1-4": [
+  {
+   "id": "6-fees1-4.q1",
+   "q": "A century is:",
+   "options": [
+    "10 years",
+    "100 years",
+    "1,000 years",
+    "50 years"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "100 years.",
+   "topic": "Units of time"
+  },
+  {
+   "id": "6-fees1-4.q2",
+   "q": "Modern humans have walked the Earth for about:",
+   "options": [
+    "3,000 years",
+    "30,000 years",
+    "3 lakh years",
+    "3 crore years"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "About 300,000 years.",
+   "topic": "Sources and early humans"
+  },
+  {
+   "id": "6-fees1-4.q3",
+   "q": "A period of ten years is a:",
+   "options": [
+    "century",
+    "decade",
+    "millennium",
+    "era"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Decade.",
+   "topic": "Units of time"
+  },
+  {
+   "id": "6-fees1-4.q4",
+   "q": "Objects, buildings and inscriptions used to learn about the past are:",
+   "options": [
+    "sources",
+    "maps",
+    "calendars",
+    "decades"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sources of history.",
+   "topic": "Sources and early humans"
+  },
+  {
+   "id": "6-fees1-4.q5",
+   "q": "Years before the Common Era are marked:",
+   "options": [
+    "CE",
+    "BCE",
+    "AD",
+    "PM"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Before Common Era.",
+   "topic": "BCE and CE"
+  }
+ ],
+ "6-fees1-5": [
+  {
+   "id": "6-fees1-5.q1",
+   "q": "'Sapta Sindhava' means:",
+   "options": [
+    "seven seas",
+    "land of seven rivers",
+    "seven mountains",
+    "seven kings"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Seven rivers.",
+   "topic": "Sapta Sindhava"
+  },
+  {
+   "id": "6-fees1-5.q2",
+   "q": "Jambudvīpa is named after the:",
+   "options": [
+    "mango tree",
+    "jamun tree",
+    "banyan tree",
+    "neem tree"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The jamun or jambul tree.",
+   "topic": "Jambudvīpa"
+  },
+  {
+   "id": "6-fees1-5.q3",
+   "q": "'Hind' comes from the river:",
+   "options": [
+    "Ganga",
+    "Sindhu",
+    "Yamuna",
+    "Kaveri"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Persian adaptation of Sindhu.",
+   "topic": "Names from outside"
+  },
+  {
+   "id": "6-fees1-5.q4",
+   "q": "India's most ancient text is the:",
+   "options": [
+    "Mahābhārata",
+    "Ṛig Veda",
+    "Arthaśhāstra",
+    "Rāmāyaṇa"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The Ṛig Veda.",
+   "topic": "Sapta Sindhava"
+  },
+  {
+   "id": "6-fees1-5.q5",
+   "q": "In ancient Persian, 'Hindu' was a:",
+   "options": [
+    "religious term",
+    "geographical term",
+    "name of a king",
+    "river god"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It named the region.",
+   "topic": "Names from outside"
+  }
+ ],
+ "6-fees1-6": [
+  {
+   "id": "6-fees1-6.q1",
+   "q": "A river that flows into a larger river is a:",
+   "options": [
+    "delta",
+    "tributary",
+    "canal",
+    "lake"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Like the Yamuna into the Ganga.",
+   "topic": "Rivers and settlements"
+  },
+  {
+   "id": "6-fees1-6.q2",
+   "q": "A large rock-cut reservoir was found at:",
+   "options": [
+    "Dholavira",
+    "Delhi",
+    "Patna",
+    "Ujjain"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dholavira in Gujarat.",
+   "topic": "Planned cities"
+  },
+  {
+   "id": "6-fees1-6.q3",
+   "q": "Harappan cities had:",
+   "options": [
+    "no drains",
+    "underground drains",
+    "only mud huts",
+    "no streets"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Planned drainage.",
+   "topic": "Planned cities"
+  },
+  {
+   "id": "6-fees1-6.q4",
+   "q": "A Harappan comb found in Oman shows:",
+   "options": [
+    "war",
+    "sea trade",
+    "farming",
+    "writing"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Goods travelled by sea.",
+   "topic": "Crafts and trade"
+  },
+  {
+   "id": "6-fees1-6.q5",
+   "q": "The civilisation began to decline around:",
+   "options": [
+    "1900 BCE",
+    "500 CE",
+    "1500 CE",
+    "100 BCE"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Around 1900 BCE.",
+   "topic": "Decline"
+  }
+ ],
+ "6-fees1-7": [
+  {
+   "id": "6-fees1-7.q1",
+   "q": "Early Vedic society was organised into:",
+   "options": [
+    "kingdoms",
+    "janas or clans",
+    "companies",
+    "castes only"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The Ṛig Veda lists over 30 janas.",
+   "topic": "The Vedas"
+  },
+  {
+   "id": "6-fees1-7.q2",
+   "q": "Mahāvīra was born near:",
+   "options": [
+    "Vaiśhālī",
+    "Delhi",
+    "Ujjain",
+    "Madurai"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "In modern Bihar.",
+   "topic": "Buddhism and Jainism"
+  },
+  {
+   "id": "6-fees1-7.q3",
+   "q": "Ahiṃsā means:",
+   "options": [
+    "wealth",
+    "non-violence",
+    "prayer",
+    "fasting"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Non-violence.",
+   "topic": "Buddhism and Jainism"
+  },
+  {
+   "id": "6-fees1-7.q4",
+   "q": "Nachiketa's story is from the:",
+   "options": [
+    "Ṛig Veda",
+    "Kaṭha Upaniṣhad",
+    "Rāmāyaṇa",
+    "Arthaśhāstra"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Kaṭha Upaniṣhad.",
+   "topic": "Upaniṣhads"
+  },
+  {
+   "id": "6-fees1-7.q5",
+   "q": "Tribal traditions often treat as sacred:",
+   "options": [
+    "machines",
+    "mountains, rivers and trees",
+    "money",
+    "buildings"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nature is sacred.",
+   "topic": "Tribal traditions"
+  }
+ ],
+ "6-fees1-8": [
+  {
+   "id": "6-fees1-8.q1",
+   "q": "Makara Sankrānti falls around:",
+   "options": [
+    "14 January",
+    "15 August",
+    "2 October",
+    "25 December"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Around January 14.",
+   "topic": "Festivals"
+  },
+  {
+   "id": "6-fees1-8.q2",
+   "q": "Which is another name for the harvest festival?",
+   "options": [
+    "Pongal",
+    "Diwali",
+    "Holi",
+    "Eid"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pongal in Tamil Nadu.",
+   "topic": "Festivals"
+  },
+  {
+   "id": "6-fees1-8.q3",
+   "q": "In the Rāmāyaṇa, Sītā was kidnapped by:",
+   "options": [
+    "Duryodhana",
+    "Rāvaṇa",
+    "Kaṃsa",
+    "Bhīma"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rāvaṇa.",
+   "topic": "Epics"
+  },
+  {
+   "id": "6-fees1-8.q4",
+   "q": "'Many in the One' means:",
+   "options": [
+    "no variety",
+    "unity in diversity",
+    "only one language",
+    "only one food"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Unity in diversity.",
+   "topic": "Food"
+  },
+  {
+   "id": "6-fees1-8.q5",
+   "q": "The Pāṇḍavas fought their cousins, the:",
+   "options": [
+    "Kauravas",
+    "Yadavas",
+    "Rakshasas",
+    "Mauryas"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The Kauravas.",
+   "topic": "Epics"
+  }
+ ],
+ "6-fees1-9": [
+  {
+   "id": "6-fees1-9.q1",
+   "q": "'Cooperation' means:",
+   "options": [
+    "fighting",
+    "working together",
+    "living alone",
+    "competing"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Working together.",
+   "topic": "Family"
+  },
+  {
+   "id": "6-fees1-9.q2",
+   "q": "A family with grandparents, parents and children together is a:",
+   "options": [
+    "nuclear family",
+    "joint family",
+    "community",
+    "club"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Joint family.",
+   "topic": "Joint and nuclear families"
+  },
+  {
+   "id": "6-fees1-9.q3",
+   "q": "During floods, many groups:",
+   "options": [
+    "closed doors",
+    "cooked and distributed food",
+    "left the town",
+    "raised prices"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They helped people in need.",
+   "topic": "Community"
+  },
+  {
+   "id": "6-fees1-9.q4",
+   "q": "Community rules may cover:",
+   "options": [
+    "waste management",
+    "exam marks",
+    "bank loans",
+    "national laws"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Cleanliness and waste.",
+   "topic": "Community rules"
+  },
+  {
+   "id": "6-fees1-9.q5",
+   "q": "Tiruvalluvar said the flower and fruit of family life are:",
+   "options": [
+    "wealth and power",
+    "love and dharma",
+    "work and rest",
+    "food and clothes"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Love and dharma.",
+   "topic": "Family"
+  }
+ ],
+ "6-fees1-10": [
+  {
+   "id": "6-fees1-10.q1",
+   "q": "The organ that makes laws is the:",
+   "options": [
+    "executive",
+    "legislature",
+    "judiciary",
+    "police"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Legislature.",
+   "topic": "Three organs"
+  },
+  {
+   "id": "6-fees1-10.q2",
+   "q": "The judiciary:",
+   "options": [
+    "makes laws",
+    "settles disputes",
+    "collects taxes",
+    "runs schools"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It interprets laws and settles disputes.",
+   "topic": "Three organs"
+  },
+  {
+   "id": "6-fees1-10.q3",
+   "q": "In a representative democracy, people:",
+   "options": [
+    "rule directly always",
+    "elect representatives",
+    "have no say",
+    "choose a king"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They elect representatives.",
+   "topic": "Democracy"
+  },
+  {
+   "id": "6-fees1-10.q4",
+   "q": "India had about how many voters in 2024?",
+   "options": [
+    "97 million",
+    "970 million",
+    "9.7 billion",
+    "97 crore"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Some 970 million.",
+   "topic": "Democracy"
+  },
+  {
+   "id": "6-fees1-10.q5",
+   "q": "Keeping the three organs separate helps to:",
+   "options": [
+    "avoid misuse of power",
+    "stop elections",
+    "close courts",
+    "ban laws"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It keeps checks and balance.",
+   "topic": "Three organs"
+  }
+ ],
+ "6-fees1-11": [
+  {
+   "id": "6-fees1-11.q1",
+   "q": "The head of a Gram Panchayat is the:",
+   "options": [
+    "Mayor",
+    "Sarpanch",
+    "Collector",
+    "Governor"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sarpanch.",
+   "topic": "Gram Panchayat"
+  },
+  {
+   "id": "6-fees1-11.q2",
+   "q": "The district-level body is the:",
+   "options": [
+    "Gram Sabha",
+    "Panchayat Samiti",
+    "Zila Parishad",
+    "Municipality"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Zila Parishad.",
+   "topic": "Three tiers"
+  },
+  {
+   "id": "6-fees1-11.q3",
+   "q": "The block-level body is the:",
+   "options": [
+    "Panchayat Samiti",
+    "Gram Sabha",
+    "Lok Sabha",
+    "Ward committee"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Panchayat Samiti.",
+   "topic": "Three tiers"
+  },
+  {
+   "id": "6-fees1-11.q4",
+   "q": "Hiware Bazar overcame:",
+   "options": [
+    "floods",
+    "drought",
+    "earthquake",
+    "cyclone"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Frequent droughts.",
+   "topic": "Local action"
+  },
+  {
+   "id": "6-fees1-11.q5",
+   "q": "The Gram Sabha includes:",
+   "options": [
+    "only the Sarpanch",
+    "all adult voters of the village",
+    "only officials",
+    "only teachers"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "All adult voters.",
+   "topic": "Gram Sabha"
+  }
+ ],
+ "6-fees1-12": [
+  {
+   "id": "6-fees1-12.q1",
+   "q": "A large city is governed by a:",
+   "options": [
+    "Gram Panchayat",
+    "Municipal Corporation",
+    "Zila Parishad",
+    "Panchayat Samiti"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Municipal Corporation.",
+   "topic": "Urban local bodies"
+  },
+  {
+   "id": "6-fees1-12.q2",
+   "q": "Each ward elects a:",
+   "options": [
+    "Sarpanch",
+    "councillor",
+    "Governor",
+    "judge"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Councillor.",
+   "topic": "Wards and councillors"
+  },
+  {
+   "id": "6-fees1-12.q3",
+   "q": "Urban local bodies provide:",
+   "options": [
+    "defence",
+    "water supply and waste management",
+    "foreign policy",
+    "currency"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Local services.",
+   "topic": "Services"
+  },
+  {
+   "id": "6-fees1-12.q4",
+   "q": "The head of a Municipal Corporation is the:",
+   "options": [
+    "Mayor",
+    "Sarpanch",
+    "President",
+    "Prime Minister"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mayor.",
+   "topic": "Wards and councillors"
+  },
+  {
+   "id": "6-fees1-12.q5",
+   "q": "Citizens can raise problems:",
+   "options": [
+    "never",
+    "through complaints to the local body or councillor",
+    "only in court",
+    "only by voting"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Grievance systems exist.",
+   "topic": "Citizens' voice"
+  }
+ ],
+ "6-fees1-13": [
+  {
+   "id": "6-fees1-13.q1",
+   "q": "Activities that earn money are:",
+   "options": [
+    "non-economic",
+    "economic",
+    "illegal",
+    "voluntary"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Economic activities.",
+   "topic": "Economic activities"
+  },
+  {
+   "id": "6-fees1-13.q2",
+   "q": "A mother caring for her child at home is a:",
+   "options": [
+    "economic activity",
+    "non-economic activity",
+    "business",
+    "tax"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Done out of love, without pay.",
+   "topic": "Non-economic activities"
+  },
+  {
+   "id": "6-fees1-13.q3",
+   "q": "Wood costs ₹600 and the chair sells for ₹1,000; the value of skill and effort is:",
+   "options": [
+    "₹600",
+    "₹400",
+    "₹1,600",
+    "₹1,000"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "₹1,000 − ₹600.",
+   "topic": "Value of skill"
+  },
+  {
+   "id": "6-fees1-13.q4",
+   "q": "Van Mahotsav is a festival of:",
+   "options": [
+    "rivers",
+    "forests",
+    "harvest",
+    "lights"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Planting trees.",
+   "topic": "Community work"
+  },
+  {
+   "id": "6-fees1-13.q5",
+   "q": "A salaried bulldozer operator is engaged in:",
+   "options": [
+    "economic activity",
+    "non-economic activity",
+    "volunteering",
+    "a hobby"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "He earns a salary.",
+   "topic": "Economic activities"
+  }
+ ],
+ "6-fees1-14": [
+  {
+   "id": "6-fees1-14.q1",
+   "q": "Fishing belongs to the:",
+   "options": [
+    "primary sector",
+    "secondary sector",
+    "tertiary sector",
+    "no sector"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Directly from nature.",
+   "topic": "Primary sector"
+  },
+  {
+   "id": "6-fees1-14.q2",
+   "q": "Making cars in a factory is in the:",
+   "options": [
+    "primary sector",
+    "secondary sector",
+    "tertiary sector",
+    "household sector"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Manufacturing.",
+   "topic": "Secondary sector"
+  },
+  {
+   "id": "6-fees1-14.q3",
+   "q": "Banking and transport are:",
+   "options": [
+    "primary",
+    "secondary",
+    "tertiary",
+    "none"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Services.",
+   "topic": "Tertiary sector"
+  },
+  {
+   "id": "6-fees1-14.q4",
+   "q": "Heating milk to preserve it is called:",
+   "options": [
+    "fermentation",
+    "pasteurisation",
+    "churning",
+    "freezing"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pasteurisation.",
+   "topic": "Cooperatives"
+  },
+  {
+   "id": "6-fees1-14.q5",
+   "q": "A cooperative is a group where members:",
+   "options": [
+    "compete alone",
+    "pool resources and share decisions",
+    "work for one owner",
+    "pay no one"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Working together.",
+   "topic": "Cooperatives"
+  }
+ ],
+ "6-fepr1-1": [
+  {
+   "id": "6-fepr1-1.q1",
+   "q": "In 'A Bottle of Dew', the sage asked Rama Natha to collect dew from:",
+   "options": [
+    "rose petals",
+    "banana leaves",
+    "mango trees",
+    "grass"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dew from banana leaves, which made him plant and tend banana plants.",
+   "topic": "A Bottle of Dew"
+  },
+  {
+   "id": "6-fepr1-1.q2",
+   "q": "What made Rama Natha rich in the end?",
+   "options": [
+    "a magic potion",
+    "hard work on his land",
+    "a treasure",
+    "a gift from the king"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Looking after the plants every day made him prosper.",
+   "topic": "A Bottle of Dew"
+  },
+  {
+   "id": "6-fepr1-1.q3",
+   "q": "Why did the raven drop the cheese?",
+   "options": [
+    "it was tired",
+    "it opened its beak to sing",
+    "the fox pulled it",
+    "it saw a dog"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The fox's praise made it sing.",
+   "topic": "The Raven and the Fox"
+  },
+  {
+   "id": "6-fepr1-1.q4",
+   "q": "In 'Rama to the Rescue', Rama is the:",
+   "options": [
+    "thief",
+    "kotwal",
+    "sage",
+    "farmer"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The kotwal heard his name and came running.",
+   "topic": "Rama to the Rescue"
+  },
+  {
+   "id": "6-fepr1-1.q5",
+   "q": "'What a beautiful kite!' is a/an ___ sentence.",
+   "options": [
+    "interrogative",
+    "exclamatory",
+    "negative",
+    "imperative"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It shows strong feeling and ends with '!'.",
+   "topic": "Language"
+  }
+ ],
+ "6-fepr1-2": [
+  {
+   "id": "6-fepr1-2.q1",
+   "q": "Gajaraj was sad because:",
+   "options": [
+    "he was hungry",
+    "he had no friends",
+    "he was ill",
+    "the mahout was rude"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "He had comforts but no friends.",
+   "topic": "Gajaraj and the dog"
+  },
+  {
+   "id": "6-fepr1-2.q2",
+   "q": "Gajaraj's best friend was a:",
+   "options": [
+    "horse",
+    "stray dog",
+    "parrot",
+    "cat"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A stray dog came into the stable.",
+   "topic": "Gajaraj and the dog"
+  },
+  {
+   "id": "6-fepr1-2.q3",
+   "q": "When his friend was taken away, Gajaraj:",
+   "options": [
+    "ran away",
+    "stopped eating",
+    "attacked the king",
+    "slept all day"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "He refused food until the dog returned.",
+   "topic": "Missing a friend"
+  },
+  {
+   "id": "6-fepr1-2.q4",
+   "q": "In 'The Chair', the chair is:",
+   "options": [
+    "made of wood",
+    "invisible",
+    "broken",
+    "a throne"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It is an imaginary chair test.",
+   "topic": "The Chair"
+  },
+  {
+   "id": "6-fepr1-2.q5",
+   "q": "A word that describes a good friend is:",
+   "options": [
+    "rude",
+    "loyal",
+    "selfish",
+    "lazy"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Loyal, honest and helpful.",
+   "topic": "A Friend's Prayer"
+  }
+ ],
+ "6-fepr1-3": [
+  {
+   "id": "6-fepr1-3.q1",
+   "q": "Furniture made from neem wood is not eaten by:",
+   "options": [
+    "mice",
+    "termites",
+    "birds",
+    "fish"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Neem wood resists termites.",
+   "topic": "Neem Baba"
+  },
+  {
+   "id": "6-fepr1-3.q2",
+   "q": "The parrot in the poem is named:",
+   "options": [
+    "Mithu",
+    "Paro",
+    "Raja",
+    "Chiku"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "'I'm a parrot, my name is Paro.'",
+   "topic": "What a Bird Thought"
+  },
+  {
+   "id": "6-fepr1-3.q3",
+   "q": "Saunf and ajwain are served after meals because they:",
+   "options": [
+    "add colour",
+    "help digestion",
+    "make you sleepy",
+    "are sweet"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They help digest food.",
+   "topic": "Spices that Heal Us"
+  },
+  {
+   "id": "6-fepr1-3.q4",
+   "q": "Tulsi belongs to the ___ family.",
+   "options": [
+    "rose",
+    "basil",
+    "grass",
+    "mint only"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tulsi is a shrub in the basil family.",
+   "topic": "Spices that Heal Us"
+  },
+  {
+   "id": "6-fepr1-3.q5",
+   "q": "Neem also helps by:",
+   "options": [
+    "purifying the air",
+    "making rain",
+    "stopping wind",
+    "making noise"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Neem purifies the air.",
+   "topic": "Neem Baba"
+  }
+ ],
+ "6-fepr1-4": [
+  {
+   "id": "6-fepr1-4.q1",
+   "q": "Surya was excellent at:",
+   "options": [
+    "chess",
+    "badminton",
+    "cricket",
+    "swimming"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Surya was an excellent badminton player.",
+   "topic": "Prabhat's need to win"
+  },
+  {
+   "id": "6-fepr1-4.q2",
+   "q": "Prabhat changed the scoreboard because:",
+   "options": [
+    "it was broken",
+    "he wanted to win",
+    "the teacher asked",
+    "Surya asked"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "He always wanted to win.",
+   "topic": "Prabhat's need to win"
+  },
+  {
+   "id": "6-fepr1-4.q3",
+   "q": "Prabhat finally realised that:",
+   "options": [
+    "winning is everything",
+    "you don't need a scoreboard to enjoy a game",
+    "badminton is boring",
+    "Surya cheated"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "He enjoyed the game itself.",
+   "topic": "Change of heart"
+  },
+  {
+   "id": "6-fepr1-4.q4",
+   "q": "In 'The Winner', who wins at the end?",
+   "options": [
+    "the boy",
+    "the girl",
+    "night",
+    "the sun"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "'Night wins!'",
+   "topic": "The Winner"
+  },
+  {
+   "id": "6-fepr1-4.q5",
+   "q": "Yoga asanas help to:",
+   "options": [
+    "weaken muscles",
+    "improve flexibility and balance",
+    "cause pain",
+    "stop breathing"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They stretch and strengthen the body.",
+   "topic": "Yoga"
+  }
+ ],
+ "6-fepr1-5": [
+  {
+   "id": "6-fepr1-5.q1",
+   "q": "Dhokra is a craft using:",
+   "options": [
+    "paper",
+    "metal",
+    "glass",
+    "bamboo"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It is an ancient metal-casting craft.",
+   "topic": "Crafts of India"
+  },
+  {
+   "id": "6-fepr1-5.q2",
+   "q": "Ila Sachani embroiders with her:",
+   "options": [
+    "hands",
+    "feet",
+    "machine",
+    "teeth"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "She makes designs using her feet.",
+   "topic": "Ila Sachani"
+  },
+  {
+   "id": "6-fepr1-5.q3",
+   "q": "The National War Memorial was established in:",
+   "options": [
+    "1947",
+    "2019",
+    "2001",
+    "1971"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "February 2019, in New Delhi.",
+   "topic": "National War Memorial"
+  },
+  {
+   "id": "6-fepr1-5.q4",
+   "q": "Which word describes how a kite moves smoothly through air?",
+   "options": [
+    "glide",
+    "crawl",
+    "dig",
+    "swim"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Kites glide, dive and soar.",
+   "topic": "The Kites"
+  },
+  {
+   "id": "6-fepr1-5.q5",
+   "q": "Ila Sachani is from:",
+   "options": [
+    "Kerala",
+    "Gujarat",
+    "Assam",
+    "Punjab"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Her work was shown at the government office in Surat, Gujarat.",
+   "topic": "Ila Sachani"
+  }
+ ],
+ "6-fhml1-1": [
+  {
+   "id": "6-fhml1-1.q1",
+   "q": "'मातृभूमि' कविता के कवि हैं:",
+   "options": [
+    "सूरदास",
+    "मैथिलीशरण गुप्त",
+    "रहीम",
+    "दिनकर"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "यह मैथिलीशरण गुप्त की कविता है।",
+   "topic": "हिमालय और सागर"
+  },
+  {
+   "id": "6-fhml1-1.q2",
+   "q": "कविता में आकाश को कौन चूमता है?",
+   "options": [
+    "सागर",
+    "हिमालय",
+    "गंगा",
+    "कोयल"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "ऊँचा खड़ा हिमालय आकाश चूमता है।",
+   "topic": "हिमालय और सागर"
+  },
+  {
+   "id": "6-fhml1-1.q3",
+   "q": "कविता के अनुसार गीता किसने सुनाई?",
+   "options": [
+    "राम",
+    "श्रीकृष्ण",
+    "बुद्ध",
+    "अर्जुन"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "श्रीकृष्ण ने वंशी और गीता सुनाई।",
+   "topic": "गौरवपूर्ण इतिहास"
+  },
+  {
+   "id": "6-fhml1-1.q4",
+   "q": "'वंशी' का अर्थ है:",
+   "options": [
+    "ढोल",
+    "बाँसुरी",
+    "वीणा",
+    "शंख"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "वंशी बाँसुरी को कहते हैं।",
+   "topic": "गौरवपूर्ण इतिहास"
+  },
+  {
+   "id": "6-fhml1-1.q5",
+   "q": "कविता मुख्य रूप से किसकी प्रशंसा करती है?",
+   "options": [
+    "एक नगर",
+    "भारत की प्राकृतिक सुंदरता",
+    "एक राजा",
+    "एक नदी"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "भारत की सुंदरता और महिमा।",
+   "topic": "पुण्यभूमि"
+  }
+ ],
+ "6-fhml1-2": [
+  {
+   "id": "6-fhml1-2.q1",
+   "q": "'गोल' पाठ किस खिलाड़ी से जुड़ा है?",
+   "options": [
+    "सचिन तेंदुलकर",
+    "मेजर ध्यानचंद",
+    "मिल्खा सिंह",
+    "पी.टी. उषा"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "यह ध्यानचंद का संस्मरण है।",
+   "topic": "खेल भावना"
+  },
+  {
+   "id": "6-fhml1-2.q2",
+   "q": "1936 का ओलंपिक कहाँ हुआ था?",
+   "options": [
+    "लंदन",
+    "बर्लिन",
+    "पेरिस",
+    "टोक्यो"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बर्लिन ओलंपिक, जहाँ वे कप्तान थे।",
+   "topic": "बर्लिन ओलंपिक 1936"
+  },
+  {
+   "id": "6-fhml1-2.q3",
+   "q": "उस समय ध्यानचंद सेना में किस पद पर थे?",
+   "options": [
+    "जनरल",
+    "लांस नायक",
+    "कर्नल",
+    "सूबेदार"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "वे लांस नायक थे।",
+   "topic": "बर्लिन ओलंपिक 1936"
+  },
+  {
+   "id": "6-fhml1-2.q4",
+   "q": "चोट मारने वाले को ध्यानचंद ने कैसे जवाब दिया?",
+   "options": [
+    "उसे मारा",
+    "छह गोल करके",
+    "शिकायत करके",
+    "खेल छोड़कर"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "खेल के द्वारा बदला लिया।",
+   "topic": "खेल भावना"
+  },
+  {
+   "id": "6-fhml1-2.q5",
+   "q": "ध्यानचंद किस खेल से जुड़े थे?",
+   "options": [
+    "फुटबॉल",
+    "हॉकी",
+    "क्रिकेट",
+    "कबड्डी"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "वे हॉकी के जादूगर कहलाते हैं।",
+   "topic": "सेना से हॉकी तक"
+  }
+ ],
+ "6-fhml1-3": [
+  {
+   "id": "6-fhml1-3.q1",
+   "q": "'पहली बूँद' किस ऋतु की कविता है?",
+   "options": [
+    "शीत",
+    "वर्षा",
+    "ग्रीष्म",
+    "बसंत"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पावस अर्थात वर्षा ऋतु।",
+   "topic": "पहली बूँद"
+  },
+  {
+   "id": "6-fhml1-3.q2",
+   "q": "'नव-जीवन की ले अँगड़ाई' किसके लिए कहा गया है?",
+   "options": [
+    "बादल",
+    "अंकुर",
+    "बूँद",
+    "पावस"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "धरती से फूटे अंकुर के लिए।",
+   "topic": "नव-जीवन"
+  },
+  {
+   "id": "6-fhml1-3.q3",
+   "q": "'काली पुतली-से ये जलधर' में जलधर का अर्थ है:",
+   "options": [
+    "सागर",
+    "बादल",
+    "नदी",
+    "आँसू"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "जलधर अर्थात जल धारण करने वाला बादल।",
+   "topic": "आसमान की उपमाएँ"
+  },
+  {
+   "id": "6-fhml1-3.q4",
+   "q": "धरती के सूखे अधरों पर बूँद कैसी लगी?",
+   "options": [
+    "विष-सी",
+    "अमृत-सी",
+    "आग-सी",
+    "पत्थर-सी"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अमृत-सी आकर गिरी।",
+   "topic": "पहली बूँद"
+  },
+  {
+   "id": "6-fhml1-3.q5",
+   "q": "बादल कौन-सा वाद्य बजाते हैं?",
+   "options": [
+    "वीणा",
+    "नगाड़ा",
+    "बाँसुरी",
+    "सितार"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बजा नगाड़े जगा रहे हैं बादल।",
+   "topic": "बादलों के नगाड़े"
+  }
+ ],
+ "6-fhml1-4": [
+  {
+   "id": "6-fhml1-4.q1",
+   "q": "बाबा भारती के घोड़े का नाम था:",
+   "options": [
+    "चेतक",
+    "सुल्तान",
+    "बादल",
+    "राजा"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "घोड़े का नाम सुल्तान था।",
+   "topic": "बाबा भारती और सुल्तान"
+  },
+  {
+   "id": "6-fhml1-4.q2",
+   "q": "खड्गसिंह कौन था?",
+   "options": [
+    "राजा",
+    "डाकू",
+    "साधु",
+    "किसान"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "वह इलाके का प्रसिद्ध डाकू था।",
+   "topic": "डाकू का छल"
+  },
+  {
+   "id": "6-fhml1-4.q3",
+   "q": "खड्गसिंह ने घोड़ा कैसे लिया?",
+   "options": [
+    "खरीदकर",
+    "अपाहिज का वेश बनाकर धोखे से",
+    "लड़कर",
+    "माँगकर"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "उसने अपाहिज बनकर छल किया।",
+   "topic": "डाकू का छल"
+  },
+  {
+   "id": "6-fhml1-4.q4",
+   "q": "अंत में खड्गसिंह ने क्या किया?",
+   "options": [
+    "घोड़ा बेच दिया",
+    "घोड़ा लौटा दिया",
+    "भाग गया",
+    "बाबा को मारा"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पश्चाताप में घोड़ा लौटा दिया।",
+   "topic": "हृदय परिवर्तन"
+  },
+  {
+   "id": "6-fhml1-4.q5",
+   "q": "इस कहानी के लेखक हैं:",
+   "options": [
+    "प्रेमचंद",
+    "सुदर्शन",
+    "दिनकर",
+    "सूरदास"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "'हार की जीत' सुदर्शन की कहानी है।",
+   "topic": "बाबा भारती और सुल्तान"
+  }
+ ],
+ "6-fhml1-5": [
+  {
+   "id": "6-fhml1-5.q1",
+   "q": "'जहाँ काम आवे सुई, कहा करे तलवारि' का भाव है:",
+   "options": [
+    "तलवार अच्छी है",
+    "छोटी चीज़ों को तुच्छ न समझें",
+    "सुई बेकार है",
+    "युद्ध करो"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "हर वस्तु का अपना महत्व है।",
+   "topic": "छोटों का महत्व"
+  },
+  {
+   "id": "6-fhml1-5.q2",
+   "q": "'तरुवर फल नहिं खात हैं' दोहा किस गुण की बात करता है?",
+   "options": [
+    "लालच",
+    "परोपकार",
+    "क्रोध",
+    "आलस्य"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पेड़ और सरोवर दूसरों के लिए हैं।",
+   "topic": "परोपकार"
+  },
+  {
+   "id": "6-fhml1-5.q3",
+   "q": "प्रेम का धागा टूटने पर जुड़ने से:",
+   "options": [
+    "वह मज़बूत होता है",
+    "गाँठ पड़ जाती है",
+    "नया धागा बनता है",
+    "कुछ नहीं होता"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मिले गाँठ परि जाय।",
+   "topic": "प्रेम का धागा"
+  },
+  {
+   "id": "6-fhml1-5.q4",
+   "q": "सच्चे मित्र कौन हैं?",
+   "options": [
+    "जो धन में साथ हों",
+    "जो विपत्ति में साथ दें",
+    "जो प्रशंसा करें",
+    "जो पड़ोसी हों"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बिपति कसौटी जे कसे, ते ही साँचे मीत।",
+   "topic": "सच्चा मित्र और वाणी"
+  },
+  {
+   "id": "6-fhml1-5.q5",
+   "q": "दोहे में कितनी पंक्तियाँ होती हैं?",
+   "options": [
+    "एक",
+    "दो",
+    "चार",
+    "छह"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दोहा दो पंक्तियों का छंद है।",
+   "topic": "छोटों का महत्व"
+  }
+ ],
+ "6-fhml1-6": [
+  {
+   "id": "6-fhml1-6.q1",
+   "q": "'मेरी माँ' पाठ के लेखक हैं:",
+   "options": [
+    "भगत सिंह",
+    "रामप्रसाद 'बिस्मिल'",
+    "प्रेमचंद",
+    "गांधी जी"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "यह बिस्मिल की आत्मकथा का अंश है।",
+   "topic": "बिस्मिल का परिचय"
+  },
+  {
+   "id": "6-fhml1-6.q2",
+   "q": "बिस्मिल के जीवन में दृढ़ता किसने उत्पन्न की?",
+   "options": [
+    "पिता ने",
+    "माँ के प्रोत्साहन ने",
+    "शिक्षक ने",
+    "मित्रों ने"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "माताजी के प्रोत्साहन तथा सद्व्यवहार ने।",
+   "topic": "माँ का प्रोत्साहन"
+  },
+  {
+   "id": "6-fhml1-6.q3",
+   "q": "माँ ने शत्रु के बारे में क्या कहा?",
+   "options": [
+    "उसे दंड दो",
+    "उसे भी प्राणदंड न देना",
+    "उससे लड़ो",
+    "उसे भूल जाओ"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अपने शत्रु को भी कभी प्राणदंड न देना।",
+   "topic": "अहिंसा का आदेश"
+  },
+  {
+   "id": "6-fhml1-6.q4",
+   "q": "बिस्मिल किसके लिए जीवन अर्पित कर गए?",
+   "options": [
+    "धन के लिए",
+    "भारत माता की सेवा के लिए",
+    "राजा के लिए",
+    "नौकरी के लिए"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "भारत माता की सेवा में।",
+   "topic": "बिस्मिल का परिचय"
+  },
+  {
+   "id": "6-fhml1-6.q5",
+   "q": "'अक्षर-बोध' का अर्थ है:",
+   "options": [
+    "अक्षर का ज्ञान",
+    "अक्षर भूलना",
+    "किताब",
+    "कलम"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अक्षर का बोध या ज्ञान।",
+   "topic": "माँ की शिक्षा"
+  }
+ ],
+ "6-fhml1-7": [
+  {
+   "id": "6-fhml1-7.q1",
+   "q": "कविता में दीये किससे भरने को कहा गया है?",
+   "options": [
+    "तेल",
+    "स्नेह",
+    "पानी",
+    "घी"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "स्नेह भर-भर।",
+   "topic": "स्नेह के दीये"
+  },
+  {
+   "id": "6-fhml1-7.q2",
+   "q": "'अमावस' का विलोम है:",
+   "options": [
+    "रात",
+    "पूर्णिमा",
+    "दिन",
+    "अँधेरा"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अमावस-पूर्णिमा।",
+   "topic": "विज्ञान और अँधेरा"
+  },
+  {
+   "id": "6-fhml1-7.q3",
+   "q": "कविता का मुख्य संदेश है:",
+   "options": [
+    "हार मान लो",
+    "निरंतर अच्छे प्रयास करते रहो",
+    "विज्ञान बुरा है",
+    "दीये महँगे हैं"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "आशा और प्रयास से अँधेरा मिटेगा।",
+   "topic": "एक दीये की शक्ति"
+  },
+  {
+   "id": "6-fhml1-7.q4",
+   "q": "'तिमिर' का अर्थ है:",
+   "options": [
+    "प्रकाश",
+    "अँधेरा",
+    "नदी",
+    "नाव"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "तिमिर अर्थात अंधकार।",
+   "topic": "नाव का रूपक"
+  },
+  {
+   "id": "6-fhml1-7.q5",
+   "q": "इस कविता के कवि हैं:",
+   "options": [
+    "सूरदास",
+    "द्वारिका प्रसाद माहेश्वरी",
+    "रहीम",
+    "कबीर"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "'जलाते चलो' माहेश्वरी जी की कविता है।",
+   "topic": "स्नेह के दीये"
+  }
+ ],
+ "6-fhml1-8": [
+  {
+   "id": "6-fhml1-8.q1",
+   "q": "बिहू किस राज्य का उत्सव है?",
+   "options": [
+    "केरल",
+    "असम",
+    "पंजाब",
+    "गुजरात"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बिहू असम में मनाया जाता है।",
+   "topic": "बिहू"
+  },
+  {
+   "id": "6-fhml1-8.q2",
+   "q": "असम में साल में कितने बिहू मनाए जाते हैं?",
+   "options": [
+    "एक",
+    "दो",
+    "तीन",
+    "चार"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "तीन बिहू।",
+   "topic": "बिहू"
+  },
+  {
+   "id": "6-fhml1-8.q3",
+   "q": "एंजेला किसके साथ भारत आई थी?",
+   "options": [
+    "पिता",
+    "माँ",
+    "दोस्त",
+    "शिक्षक"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "माँ एलेसेंड्रा के साथ।",
+   "topic": "एंजेला की यात्रा"
+  },
+  {
+   "id": "6-fhml1-8.q4",
+   "q": "सत्रिया नृत्य में किनकी कथा थी?",
+   "options": [
+    "राम-लक्ष्मण",
+    "जय-विजय",
+    "कृष्ण-सुदामा",
+    "अर्जुन"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "विष्णु के द्वारपाल जय और विजय।",
+   "topic": "सत्रिया नृत्य"
+  },
+  {
+   "id": "6-fhml1-8.q5",
+   "q": "असम की राजधानी के पास का प्रमुख शहर जहाँ वे पहुँचे:",
+   "options": [
+    "गुवाहाटी",
+    "पटना",
+    "शिलांग",
+    "कोलकाता"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "वे गुवाहाटी पहुँचे।",
+   "topic": "एंजेला की यात्रा"
+  }
+ ],
+ "6-fhml1-9": [
+  {
+   "id": "6-fhml1-9.q1",
+   "q": "'मैया मैं नहिं माखन खायो' के कवि हैं:",
+   "options": [
+    "कबीर",
+    "सूरदास",
+    "तुलसीदास",
+    "मीरा"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "यह सूरदास का पद है।",
+   "topic": "कृष्ण की सफ़ाई"
+  },
+  {
+   "id": "6-fhml1-9.q2",
+   "q": "कृष्ण सुबह गायों के पीछे कहाँ जाते थे?",
+   "options": [
+    "मथुरा",
+    "मधुबन",
+    "गोकुल",
+    "द्वारका"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मधुबन मोहि पठायो।",
+   "topic": "दिनचर्या का तर्क"
+  },
+  {
+   "id": "6-fhml1-9.q3",
+   "q": "कृष्ण कितने पहर बंसीवट में भटकते थे?",
+   "options": [
+    "दो",
+    "चार",
+    "छह",
+    "आठ"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चार पहर।",
+   "topic": "दिनचर्या का तर्क"
+  },
+  {
+   "id": "6-fhml1-9.q4",
+   "q": "कृष्ण के अनुसार माखन मुँह पर किसने लगाया?",
+   "options": [
+    "यशोदा ने",
+    "ग्वाल-बालों ने",
+    "बलराम ने",
+    "गायों ने"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "ग्वाल-बालों ने हठपूर्वक लिपटा दिया।",
+   "topic": "बाल-चतुराई"
+  },
+  {
+   "id": "6-fhml1-9.q5",
+   "q": "यह पद मुख्य रूप से किस भाव को दिखाता है?",
+   "options": [
+    "वीरता",
+    "वात्सल्य",
+    "क्रोध",
+    "भय"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "माँ-बेटे का वात्सल्य प्रेम।",
+   "topic": "माँ का प्रेम"
+  }
+ ],
+ "6-fhml1-10": [
+  {
+   "id": "6-fhml1-10.q1",
+   "q": "'परीक्षा' कहानी के लेखक हैं:",
+   "options": [
+    "सुदर्शन",
+    "प्रेमचंद",
+    "दिनकर",
+    "बिस्मिल"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "यह प्रेमचंद की कहानी है।",
+   "topic": "दीवान की खोज"
+  },
+  {
+   "id": "6-fhml1-10.q2",
+   "q": "सरदार सुजानसिंह किस रियासत के दीवान थे?",
+   "options": [
+    "देवगढ़",
+    "रामपुर",
+    "जयपुर",
+    "उदयपुर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "रियासत देवगढ़।",
+   "topic": "दीवान की खोज"
+  },
+  {
+   "id": "6-fhml1-10.q3",
+   "q": "किसान की गाड़ी कहाँ फँसी थी?",
+   "options": [
+    "कीचड़ वाले नाले में",
+    "नदी में",
+    "पहाड़ पर",
+    "जंगल में"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "नाले में फँसी गाड़ी।",
+   "topic": "सच्ची परीक्षा"
+  },
+  {
+   "id": "6-fhml1-10.q4",
+   "q": "गाड़ी निकालने वाला युवक था:",
+   "options": [
+    "सुजानसिंह",
+    "जानकीनाथ",
+    "महाराज",
+    "किसान का बेटा"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पंडित जानकीनाथ।",
+   "topic": "सच्ची परीक्षा"
+  },
+  {
+   "id": "6-fhml1-10.q5",
+   "q": "कहानी की असली परीक्षा क्या थी?",
+   "options": [
+    "हॉकी",
+    "दया और साहस",
+    "धन",
+    "पढ़ाई"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दया, साहस और आत्मबल की परीक्षा।",
+   "topic": "चयन"
+  }
+ ],
+ "6-fhml1-11": [
+  {
+   "id": "6-fhml1-11.q1",
+   "q": "चेतक किसका घोड़ा था?",
+   "options": [
+    "शिवाजी",
+    "महाराणा प्रताप",
+    "अकबर",
+    "पृथ्वीराज"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "राणा प्रताप का घोड़ा।",
+   "topic": "चेतक का वेग"
+  },
+  {
+   "id": "6-fhml1-11.q2",
+   "q": "कविता किस महाकाव्य का अंश है?",
+   "options": [
+    "रामचरितमानस",
+    "हल्दीघाटी",
+    "पद्मावत",
+    "साकेत"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "'हल्दीघाटी' का अंश।",
+   "topic": "हल्दीघाटी"
+  },
+  {
+   "id": "6-fhml1-11.q3",
+   "q": "'पड़ गया हवा को पाला था' का भाव है:",
+   "options": [
+    "हवा ठंडी थी",
+    "चेतक हवा से भी तेज़ था",
+    "हवा रुक गई",
+    "बर्फ़ गिरी"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "हवा चेतक से हार गई।",
+   "topic": "चेतक का वेग"
+  },
+  {
+   "id": "6-fhml1-11.q4",
+   "q": "इस कविता के कवि हैं:",
+   "options": [
+    "श्यामनारायण पांडेय",
+    "सूरदास",
+    "रहीम",
+    "माहेश्वरी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "श्यामनारायण पांडेय।",
+   "topic": "हल्दीघाटी"
+  },
+  {
+   "id": "6-fhml1-11.q5",
+   "q": "'रण' शब्द का समानार्थी है:",
+   "options": [
+    "वन",
+    "युद्ध",
+    "घर",
+    "नदी"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "रण, समर, युद्ध।",
+   "topic": "युद्ध में निडरता"
+  }
+ ],
+ "6-fhml1-12": [
+  {
+   "id": "6-fhml1-12.q1",
+   "q": "इस यात्रा-वृत्तांत के लेखक हैं:",
+   "options": [
+    "प्रेमचंद",
+    "रामधारी सिंह 'दिनकर'",
+    "सुदर्शन",
+    "बिस्मिल"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दिनकर का यात्रा-वृत्तांत।",
+   "topic": "यात्रा"
+  },
+  {
+   "id": "6-fhml1-12.q2",
+   "q": "मॉरिशस किस महासागर में है?",
+   "options": [
+    "प्रशांत",
+    "हिंद महासागर",
+    "अटलांटिक",
+    "आर्कटिक"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "हिंद महासागर का मोती।",
+   "topic": "मॉरिशस द्वीप"
+  },
+  {
+   "id": "6-fhml1-12.q3",
+   "q": "पूरे मॉरिशस का क्षेत्रफल लगभग है:",
+   "options": [
+    "72 वर्गमील",
+    "720 वर्गमील",
+    "7200 वर्गमील",
+    "72000 वर्गमील"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "720 वर्गमील आँका जाता है।",
+   "topic": "मॉरिशस द्वीप"
+  },
+  {
+   "id": "6-fhml1-12.q4",
+   "q": "लेखक मॉरिशस से पहले किस अफ्रीकी शहर से चले?",
+   "options": [
+    "काहिरा",
+    "नैरोबी",
+    "लागोस",
+    "केपटाउन"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "17 जुलाई को नैरोबी से।",
+   "topic": "यात्रा"
+  },
+  {
+   "id": "6-fhml1-12.q5",
+   "q": "उत्सव के दिन वयस्क लोग कौन-सी टोपी पहनते हैं?",
+   "options": [
+    "पगड़ी",
+    "गांधी टोपी",
+    "हैट",
+    "टोपा"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "उजली गांधी टोपी।",
+   "topic": "उत्सव का दृश्य"
+  }
+ ],
+ "6-fhml1-13": [
+  {
+   "id": "6-fhml1-13.q1",
+   "q": "'पेड़ की बात' के लेखक हैं:",
+   "options": [
+    "सी.वी. रमन",
+    "जगदीशचंद्र बसु",
+    "दिनकर",
+    "प्रेमचंद"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "यह जगदीशचंद्र बसु का लेख है।",
+   "topic": "बीज से पेड़"
+  },
+  {
+   "id": "6-fhml1-13.q2",
+   "q": "पेड़ भोजन बनाने के लिए किसका प्रकाश पकड़ते हैं?",
+   "options": [
+    "चंद्रमा",
+    "सूर्य",
+    "दीये",
+    "तारों"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सूर्य का प्रकाश।",
+   "topic": "सूर्य की ऊर्जा"
+  },
+  {
+   "id": "6-fhml1-13.q3",
+   "q": "ईंधन जलाने पर निकलने वाला प्रकाश-ताप किसकी ऊर्जा है?",
+   "options": [
+    "पृथ्वी की",
+    "सूर्य की",
+    "हवा की",
+    "पानी की"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "वह सूर्य की ही ऊर्जा है।",
+   "topic": "सूर्य की ऊर्जा"
+  },
+  {
+   "id": "6-fhml1-13.q4",
+   "q": "जड़ों का मुख्य काम है:",
+   "options": [
+    "प्रकाश पकड़ना",
+    "मिट्टी से पानी खींचना",
+    "फल बनाना",
+    "फूल खिलाना"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "जड़ें पानी और रस खींचती हैं।",
+   "topic": "जड़ और तना"
+  },
+  {
+   "id": "6-fhml1-13.q5",
+   "q": "बसु ने दिखाया कि पौधों में:",
+   "options": [
+    "जीवन नहीं होता",
+    "जीवन और संवेदना होती है",
+    "हड्डियाँ होती हैं",
+    "आवाज़ होती है"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पेड़ भी जीवित और संवेदनशील हैं।",
+   "topic": "पेड़ भी जीवित हैं"
+  }
+ ],
+ "7-gegp1-1": [
+  {
+   "id": "7-gegp1-1.q1",
+   "q": "1 crore equals:",
+   "options": [
+    "10 lakh",
+    "100 lakh",
+    "1000 lakh",
+    "1 million"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1 crore = 100 lakh.",
+   "topic": "Lakhs and crores"
+  },
+  {
+   "id": "7-gegp1-1.q2",
+   "q": "1 million equals:",
+   "options": [
+    "1 lakh",
+    "10 lakh",
+    "1 crore",
+    "100 lakh"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "10,00,000 = 1,000,000.",
+   "topic": "Indian vs American system"
+  },
+  {
+   "id": "7-gegp1-1.q3",
+   "q": "1 billion equals:",
+   "options": [
+    "10 crore",
+    "100 crore",
+    "1000 lakh",
+    "1 crore"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "100 crore = 1,000,000,000.",
+   "topic": "Indian vs American system"
+  },
+  {
+   "id": "7-gegp1-1.q4",
+   "q": "In the Land of Tens, each place is how many times the place to its right?",
+   "options": [
+    "2",
+    "5",
+    "10",
+    "100"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Place value grows by tens.",
+   "topic": "Land of Tens"
+  },
+  {
+   "id": "7-gegp1-1.q5",
+   "q": "'About 1 lakh people visited the fair' is an:",
+   "options": [
+    "exact value",
+    "approximate value",
+    "fraction",
+    "error"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It is a rounded estimate.",
+   "topic": "Exact and approximate"
+  }
+ ],
+ "7-gegp1-2": [
+  {
+   "id": "7-gegp1-2.q1",
+   "q": "The value of 30 + 5 × 4 is:",
+   "options": [
+    "140",
+    "50",
+    "39",
+    "35"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Multiply first as a term: 30 + 20.",
+   "topic": "Terms and brackets"
+  },
+  {
+   "id": "7-gegp1-2.q2",
+   "q": "Changing the order of terms in a sum:",
+   "options": [
+    "changes the value",
+    "does not change the value",
+    "doubles it",
+    "makes it negative"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Commutative property of addition.",
+   "topic": "Properties"
+  },
+  {
+   "id": "7-gegp1-2.q3",
+   "q": "30 − (5 + 2) equals:",
+   "options": [
+    "27",
+    "23",
+    "37",
+    "25"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "30 − 7 = 23.",
+   "topic": "Terms and brackets"
+  },
+  {
+   "id": "7-gegp1-2.q4",
+   "q": "4 × (10 + 3) equals:",
+   "options": [
+    "43",
+    "52",
+    "17",
+    "40"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "40 + 12 = 52 (distributive property).",
+   "topic": "Properties"
+  },
+  {
+   "id": "7-gegp1-2.q5",
+   "q": "Without adding, which is larger: 23 + 45 or 26 + 48?",
+   "options": [
+    "23 + 45",
+    "26 + 48",
+    "they are equal",
+    "cannot say"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Both parts of the second are larger.",
+   "topic": "Comparing by reasoning"
+  }
+ ],
+ "7-gegp1-3": [
+  {
+   "id": "7-gegp1-3.q1",
+   "q": "1 unit equals how many hundredths?",
+   "options": [
+    "10",
+    "100",
+    "1000",
+    "1"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "100 one-hundredths = 1 unit.",
+   "topic": "Decimal place value"
+  },
+  {
+   "id": "7-gegp1-3.q2",
+   "q": "Which is greater?",
+   "options": [
+    "0.45",
+    "0.5",
+    "they are equal",
+    "cannot say"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "5 tenths is more than 4 tenths.",
+   "topic": "Comparing and operations"
+  },
+  {
+   "id": "7-gegp1-3.q3",
+   "q": "3.45 + 1.2 =",
+   "options": [
+    "3.57",
+    "4.65",
+    "4.57",
+    "15.45"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Line up the decimal points.",
+   "topic": "Comparing and operations"
+  },
+  {
+   "id": "7-gegp1-3.q4",
+   "q": "4 cm 5 mm written in cm is:",
+   "options": [
+    "4.05 cm",
+    "4.5 cm",
+    "45 cm",
+    "0.45 cm"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "5 mm = 5 tenths of a cm.",
+   "topic": "Need for smaller units"
+  },
+  {
+   "id": "7-gegp1-3.q5",
+   "q": "The decimal point separates:",
+   "options": [
+    "tens and ones",
+    "whole part and fractional part",
+    "hundreds and tens",
+    "two numbers"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It marks where the fraction begins.",
+   "topic": "Decimal point"
+  }
+ ],
+ "7-gegp1-4": [
+  {
+   "id": "7-gegp1-4.q1",
+   "q": "The perimeter of a square with side s is:",
+   "options": [
+    "s²",
+    "4s",
+    "2s",
+    "s + 4"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Four equal sides.",
+   "topic": "Formulas"
+  },
+  {
+   "id": "7-gegp1-4.q2",
+   "q": "3a + 5a simplifies to:",
+   "options": [
+    "8a",
+    "15a",
+    "8a²",
+    "35a"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Add like terms.",
+   "topic": "Simplifying"
+  },
+  {
+   "id": "7-gegp1-4.q3",
+   "q": "If x = 5, 3x + 4 equals:",
+   "options": [
+    "19",
+    "39",
+    "12",
+    "20"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "15 + 4 = 19.",
+   "topic": "Simplifying"
+  },
+  {
+   "id": "7-gegp1-4.q4",
+   "q": "The nth odd number is:",
+   "options": [
+    "2n",
+    "2n − 1",
+    "n + 1",
+    "n²"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1, 3, 5, … = 2n − 1.",
+   "topic": "Patterns"
+  },
+  {
+   "id": "7-gegp1-4.q5",
+   "q": "If Aditya is n years old and his sister is 3 years older, her age is:",
+   "options": [
+    "3n",
+    "n − 3",
+    "n + 3",
+    "n/3"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Add 3.",
+   "topic": "Letter-numbers"
+  }
+ ],
+ "7-gegp1-5": [
+  {
+   "id": "7-gegp1-5.q1",
+   "q": "Vertically opposite angles are:",
+   "options": [
+    "supplementary",
+    "equal",
+    "always 90°",
+    "unequal"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They are equal.",
+   "topic": "Angle facts"
+  },
+  {
+   "id": "7-gegp1-5.q2",
+   "q": "A linear pair adds up to:",
+   "options": [
+    "90°",
+    "180°",
+    "360°",
+    "270°"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They form a straight angle.",
+   "topic": "Angle facts"
+  },
+  {
+   "id": "7-gegp1-5.q3",
+   "q": "If one angle is 70°, its linear pair is:",
+   "options": [
+    "70°",
+    "110°",
+    "20°",
+    "290°"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "180° − 70°.",
+   "topic": "Angle facts"
+  },
+  {
+   "id": "7-gegp1-5.q4",
+   "q": "Perpendicular lines meet at:",
+   "options": [
+    "45°",
+    "60°",
+    "90°",
+    "180°"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A right angle.",
+   "topic": "Perpendicular and parallel"
+  },
+  {
+   "id": "7-gegp1-5.q5",
+   "q": "When a transversal cuts parallel lines, corresponding angles are:",
+   "options": [
+    "equal",
+    "add to 90°",
+    "unequal",
+    "zero"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Corresponding angles are equal.",
+   "topic": "Transversal"
+  }
+ ],
+ "7-gegp1-6": [
+  {
+   "id": "7-gegp1-6.q1",
+   "q": "odd + odd is always:",
+   "options": [
+    "odd",
+    "even",
+    "prime",
+    "zero"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Two odd leftovers pair up.",
+   "topic": "Parity"
+  },
+  {
+   "id": "7-gegp1-6.q2",
+   "q": "The magic sum of a 3 × 3 square using 1 to 9 is:",
+   "options": [
+    "12",
+    "15",
+    "18",
+    "45"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "45 ÷ 3 = 15.",
+   "topic": "Grids and magic squares"
+  },
+  {
+   "id": "7-gegp1-6.q3",
+   "q": "The centre of that magic square must be:",
+   "options": [
+    "1",
+    "5",
+    "9",
+    "3"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "5 is the middle number.",
+   "topic": "Grids and magic squares"
+  },
+  {
+   "id": "7-gegp1-6.q4",
+   "q": "The next Virahāṅka number after 5, 8, 13 is:",
+   "options": [
+    "18",
+    "21",
+    "20",
+    "26"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "8 + 13 = 21.",
+   "topic": "Virahāṅka numbers"
+  },
+  {
+   "id": "7-gegp1-6.q5",
+   "q": "The product of an even and an odd number is:",
+   "options": [
+    "odd",
+    "even",
+    "always 0",
+    "prime"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Any multiple of an even number is even.",
+   "topic": "Parity"
+  }
+ ],
+ "7-gegp1-7": [
+  {
+   "id": "7-gegp1-7.q1",
+   "q": "Which lengths can form a triangle?",
+   "options": [
+    "2, 3, 6",
+    "3, 4, 5",
+    "1, 2, 3",
+    "4, 4, 9"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "3 + 4 > 5 and every pair works.",
+   "topic": "Triangle inequality"
+  },
+  {
+   "id": "7-gegp1-7.q2",
+   "q": "The angles of a triangle add up to:",
+   "options": [
+    "90°",
+    "180°",
+    "270°",
+    "360°"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Angle sum property.",
+   "topic": "Angle sum and altitude"
+  },
+  {
+   "id": "7-gegp1-7.q3",
+   "q": "If two angles are 50° and 60°, the third is:",
+   "options": [
+    "70°",
+    "80°",
+    "90°",
+    "110°"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "180 − 110.",
+   "topic": "Angle sum and altitude"
+  },
+  {
+   "id": "7-gegp1-7.q4",
+   "q": "Each angle of an equilateral triangle is:",
+   "options": [
+    "45°",
+    "60°",
+    "90°",
+    "120°"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "180 ÷ 3.",
+   "topic": "Equilateral triangles"
+  },
+  {
+   "id": "7-gegp1-7.q5",
+   "q": "An altitude is a line segment that is ___ to the opposite side.",
+   "options": [
+    "parallel",
+    "perpendicular",
+    "equal",
+    "longer"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It drops at 90° from a vertex.",
+   "topic": "Angle sum and altitude"
+  }
+ ],
+ "7-gegp1-8": [
+  {
+   "id": "7-gegp1-8.q1",
+   "q": "2/3 × 4/5 =",
+   "options": [
+    "6/8",
+    "8/15",
+    "8/8",
+    "6/15"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Multiply tops and bottoms.",
+   "topic": "Multiplying fractions"
+  },
+  {
+   "id": "7-gegp1-8.q2",
+   "q": "The reciprocal of 5/7 is:",
+   "options": [
+    "7/5",
+    "5/7",
+    "1/5",
+    "35"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Flip the fraction.",
+   "topic": "Reciprocal and division"
+  },
+  {
+   "id": "7-gegp1-8.q3",
+   "q": "1/2 ÷ 1/4 =",
+   "options": [
+    "1/8",
+    "2",
+    "1/2",
+    "4"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1/2 × 4 = 2.",
+   "topic": "Reciprocal and division"
+  },
+  {
+   "id": "7-gegp1-8.q4",
+   "q": "3/4 of 20 is:",
+   "options": [
+    "15",
+    "12",
+    "16",
+    "5"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "20 ÷ 4 × 3.",
+   "topic": "Multiplying fractions"
+  },
+  {
+   "id": "7-gegp1-8.q5",
+   "q": "Multiplying 10 by 1/2 gives a product that is:",
+   "options": [
+    "larger than 10",
+    "smaller than 10",
+    "equal to 10",
+    "negative"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Multiplying by a number less than 1 makes it smaller.",
+   "topic": "Size of the product"
+  }
+ ],
+ "7-gegp2-1": [
+  {
+   "id": "7-gegp2-1.q1",
+   "q": "Congruent figures have the same:",
+   "options": [
+    "shape only",
+    "size only",
+    "shape and size",
+    "colour"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Same shape and size.",
+   "topic": "Congruent figures"
+  },
+  {
+   "id": "7-gegp2-1.q2",
+   "q": "Which condition does NOT guarantee congruence of triangles?",
+   "options": [
+    "SSS",
+    "SAS",
+    "ASA",
+    "AAA"
+   ],
+   "answer": 3,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Triangles can be similar but different sizes.",
+   "topic": "What doesn't work"
+  },
+  {
+   "id": "7-gegp2-1.q3",
+   "q": "SAS means two sides and the:",
+   "options": [
+    "any angle",
+    "included angle",
+    "right angle",
+    "largest angle"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The angle between the two sides.",
+   "topic": "SSS and SAS"
+  },
+  {
+   "id": "7-gegp2-1.q4",
+   "q": "RHS applies only to:",
+   "options": [
+    "equilateral triangles",
+    "right-angled triangles",
+    "all triangles",
+    "squares"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Right angle, hypotenuse, side.",
+   "topic": "ASA and RHS"
+  },
+  {
+   "id": "7-gegp2-1.q5",
+   "q": "To check congruence, a figure may be:",
+   "options": [
+    "stretched",
+    "rotated or flipped",
+    "cut",
+    "coloured"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Turning or flipping keeps size and shape.",
+   "topic": "Congruent figures"
+  }
+ ],
+ "7-gegp2-2": [
+  {
+   "id": "7-gegp2-2.q1",
+   "q": "(−3) × (−4) =",
+   "options": [
+    "−12",
+    "12",
+    "−7",
+    "7"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Same signs give positive.",
+   "topic": "Multiplying integers"
+  },
+  {
+   "id": "7-gegp2-2.q2",
+   "q": "(−12) ÷ 3 =",
+   "options": [
+    "4",
+    "−4",
+    "−9",
+    "9"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Different signs give negative.",
+   "topic": "Dividing integers"
+  },
+  {
+   "id": "7-gegp2-2.q3",
+   "q": "5 × (−6) =",
+   "options": [
+    "30",
+    "−30",
+    "−11",
+    "1"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Different signs.",
+   "topic": "Multiplying integers"
+  },
+  {
+   "id": "7-gegp2-2.q4",
+   "q": "(−36) ÷ (−9) =",
+   "options": [
+    "−4",
+    "4",
+    "−27",
+    "27"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Same signs.",
+   "topic": "Dividing integers"
+  },
+  {
+   "id": "7-gegp2-2.q5",
+   "q": "a × b = b × a is the ___ property.",
+   "options": [
+    "associative",
+    "commutative",
+    "distributive",
+    "closure"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Order doesn't matter.",
+   "topic": "Properties"
+  }
+ ],
+ "7-gegp2-3": [
+  {
+   "id": "7-gegp2-3.q1",
+   "q": "The prime factorisation of 60 is:",
+   "options": [
+    "2 × 30",
+    "2 × 2 × 3 × 5",
+    "6 × 10",
+    "4 × 15"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Only primes.",
+   "topic": "Prime factorisation"
+  },
+  {
+   "id": "7-gegp2-3.q2",
+   "q": "HCF of 12 and 18 is:",
+   "options": [
+    "2",
+    "3",
+    "6",
+    "36"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "2 × 3.",
+   "topic": "HCF"
+  },
+  {
+   "id": "7-gegp2-3.q3",
+   "q": "LCM of 12 and 18 is:",
+   "options": [
+    "36",
+    "72",
+    "6",
+    "216"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "2² × 3².",
+   "topic": "LCM"
+  },
+  {
+   "id": "7-gegp2-3.q4",
+   "q": "For the HCF, each common prime is taken:",
+   "options": [
+    "the maximum times",
+    "the minimum times",
+    "once only",
+    "twice"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Minimum occurrences.",
+   "topic": "HCF"
+  },
+  {
+   "id": "7-gegp2-3.q5",
+   "q": "Two bells ring every 4 and 6 minutes. They ring together every:",
+   "options": [
+    "10 min",
+    "12 min",
+    "24 min",
+    "2 min"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "LCM(4, 6) = 12.",
+   "topic": "Uses"
+  }
+ ],
+ "7-gegp2-4": [
+  {
+   "id": "7-gegp2-4.q1",
+   "q": "1.2 × 0.3 =",
+   "options": [
+    "3.6",
+    "0.36",
+    "0.036",
+    "36"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Two decimal digits in all.",
+   "topic": "Multiplying decimals"
+  },
+  {
+   "id": "7-gegp2-4.q2",
+   "q": "7 ÷ 4 =",
+   "options": [
+    "1.5",
+    "1.75",
+    "1.25",
+    "2.75"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Long division past the point.",
+   "topic": "Dividing decimals"
+  },
+  {
+   "id": "7-gegp2-4.q3",
+   "q": "2.5 × 1.4 =",
+   "options": [
+    "3.5",
+    "35",
+    "0.35",
+    "3.15"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "25 × 14 = 350 → 3.50.",
+   "topic": "Multiplying decimals"
+  },
+  {
+   "id": "7-gegp2-4.q4",
+   "q": "1 ÷ 3 as a decimal is:",
+   "options": [
+    "0.3",
+    "0.33",
+    "0.333… (never ends)",
+    "3"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The 3 repeats forever.",
+   "topic": "Non-terminating"
+  },
+  {
+   "id": "7-gegp2-4.q5",
+   "q": "0.5 × 0.5 =",
+   "options": [
+    "2.5",
+    "0.25",
+    "0.025",
+    "25"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "5 × 5 = 25, two decimal digits.",
+   "topic": "Multiplying decimals"
+  }
+ ],
+ "7-gegp2-5": [
+  {
+   "id": "7-gegp2-5.q1",
+   "q": "The mean of 4, 8, 6, 2, 10 is:",
+   "options": [
+    "5",
+    "6",
+    "8",
+    "30"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "30 ÷ 5.",
+   "topic": "Mean and median"
+  },
+  {
+   "id": "7-gegp2-5.q2",
+   "q": "The median of 2, 3, 4, 7, 9 is:",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "7"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The middle value.",
+   "topic": "Mean and median"
+  },
+  {
+   "id": "7-gegp2-5.q3",
+   "q": "Range = ",
+   "options": [
+    "max + min",
+    "max − min",
+    "sum ÷ count",
+    "middle value"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Maximum minus minimum.",
+   "topic": "Dot plots"
+  },
+  {
+   "id": "7-gegp2-5.q4",
+   "q": "Median of 3, 5, 7, 9 is:",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Average of 5 and 7.",
+   "topic": "Mean and median"
+  },
+  {
+   "id": "7-gegp2-5.q5",
+   "q": "Clustered bar graphs help us:",
+   "options": [
+    "find a total only",
+    "compare values across categories",
+    "draw angles",
+    "solve equations"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Side-by-side bars compare.",
+   "topic": "Clustered bar graphs"
+  }
+ ],
+ "7-gegp2-6": [
+  {
+   "id": "7-gegp2-6.q1",
+   "q": "Bisection means dividing into:",
+   "options": [
+    "three parts",
+    "two equal parts",
+    "unequal parts",
+    "four parts"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Two identical parts.",
+   "topic": "Perpendicular bisector"
+  },
+  {
+   "id": "7-gegp2-6.q2",
+   "q": "A 60° angle is constructed using a/an:",
+   "options": [
+    "square",
+    "equilateral triangle",
+    "circle only",
+    "hexagon"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Each angle is 60°.",
+   "topic": "Angle constructions"
+  },
+  {
+   "id": "7-gegp2-6.q3",
+   "q": "Which regular polygon can tile a floor?",
+   "options": [
+    "pentagon",
+    "hexagon",
+    "octagon",
+    "heptagon"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Three hexagons meet at 360°.",
+   "topic": "Regular tilings"
+  },
+  {
+   "id": "7-gegp2-6.q4",
+   "q": "Bisecting a 60° angle gives:",
+   "options": [
+    "20°",
+    "30°",
+    "45°",
+    "120°"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Half of 60.",
+   "topic": "Angle constructions"
+  },
+  {
+   "id": "7-gegp2-6.q5",
+   "q": "Tiling must have:",
+   "options": [
+    "gaps",
+    "overlaps",
+    "no gaps or overlaps",
+    "only circles"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tiles fit edge to edge.",
+   "topic": "Tiling"
+  }
+ ],
+ "7-gegp2-7": [
+  {
+   "id": "7-gegp2-7.q1",
+   "q": "Solve 3x + 2 = 14:",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "3x = 12.",
+   "topic": "Solving"
+  },
+  {
+   "id": "7-gegp2-7.q2",
+   "q": "If x + 7 = 15, x =",
+   "options": [
+    "7",
+    "8",
+    "22",
+    "15"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "15 − 7.",
+   "topic": "Solving"
+  },
+  {
+   "id": "7-gegp2-7.q3",
+   "q": "Doing the same operation on both sides keeps the equation:",
+   "options": [
+    "unbalanced",
+    "balanced",
+    "false",
+    "negative"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Equality is maintained.",
+   "topic": "Balance"
+  },
+  {
+   "id": "7-gegp2-7.q4",
+   "q": "Solve 5y − 3 = 22:",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "25"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "5y = 25.",
+   "topic": "Solving"
+  },
+  {
+   "id": "7-gegp2-7.q5",
+   "q": "An equation states that two expressions are:",
+   "options": [
+    "different",
+    "equal",
+    "added",
+    "multiplied"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "LHS equals RHS.",
+   "topic": "Equations"
+  }
+ ],
+ "7-gecu1-1": [
+  {
+   "id": "7-gecu1-1.q1",
+   "q": "Scientific ideas:",
+   "options": [
+    "never change",
+    "keep changing with new evidence",
+    "are only in books",
+    "are guesses"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Science evolves with new observations.",
+   "topic": "Science keeps evolving"
+  },
+  {
+   "id": "7-gecu1-1.q2",
+   "q": "To think like a scientist, it is important to:",
+   "options": [
+    "memorise only",
+    "ask interesting questions",
+    "avoid experiments",
+    "trust rumours"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Questions start investigations.",
+   "topic": "Asking questions"
+  },
+  {
+   "id": "7-gecu1-1.q3",
+   "q": "Water from the seas can come back as:",
+   "options": [
+    "sand",
+    "rain",
+    "light",
+    "sound"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Evaporation and rain link the sea and land.",
+   "topic": "Everything is connected"
+  },
+  {
+   "id": "7-gecu1-1.q4",
+   "q": "The chapters of the book are:",
+   "options": [
+    "unrelated",
+    "interconnected",
+    "only about plants",
+    "only about space"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ideas in one connect to others.",
+   "topic": "Everything is connected"
+  },
+  {
+   "id": "7-gecu1-1.q5",
+   "q": "Evidence in science comes from:",
+   "options": [
+    "observation and experiment",
+    "opinion",
+    "luck",
+    "copying"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Observation and testing.",
+   "topic": "Thinking like a scientist"
+  }
+ ],
+ "7-gecu1-2": [
+  {
+   "id": "7-gecu1-2.q1",
+   "q": "Litmus is obtained from:",
+   "options": [
+    "turmeric",
+    "lichens",
+    "roses",
+    "milk"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Litmus is extracted from lichens.",
+   "topic": "Indicators"
+  },
+  {
+   "id": "7-gecu1-2.q2",
+   "q": "An acid turns blue litmus:",
+   "options": [
+    "green",
+    "red",
+    "yellow",
+    "blue"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Acids turn blue litmus red.",
+   "topic": "Indicators"
+  },
+  {
+   "id": "7-gecu1-2.q3",
+   "q": "Turmeric paste turns red when it touches a:",
+   "options": [
+    "acid",
+    "base",
+    "neutral substance",
+    "water"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bases turn turmeric red.",
+   "topic": "Natural indicators"
+  },
+  {
+   "id": "7-gecu1-2.q4",
+   "q": "Acid + base gives salt + water. This is:",
+   "options": [
+    "evaporation",
+    "neutralisation",
+    "rusting",
+    "melting"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They neutralise each other.",
+   "topic": "Neutralisation"
+  },
+  {
+   "id": "7-gecu1-2.q5",
+   "q": "National Science Day is celebrated on:",
+   "options": [
+    "5 June",
+    "28 February",
+    "14 November",
+    "15 August"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The chapter opens on 28 February.",
+   "topic": "Indicators"
+  }
+ ],
+ "7-gecu1-3": [
+  {
+   "id": "7-gecu1-3.q1",
+   "q": "Current flows only in a:",
+   "options": [
+    "open circuit",
+    "closed circuit",
+    "broken wire",
+    "switch alone"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The path must be complete.",
+   "topic": "Simple circuit"
+  },
+  {
+   "id": "7-gecu1-3.q2",
+   "q": "Which is a conductor?",
+   "options": [
+    "rubber",
+    "copper",
+    "plastic",
+    "wood"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Metals conduct electricity.",
+   "topic": "Conductors and insulators"
+  },
+  {
+   "id": "7-gecu1-3.q3",
+   "q": "A switch is used to:",
+   "options": [
+    "make electricity",
+    "open or close a circuit",
+    "store charge",
+    "cool the bulb"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It breaks or completes the path.",
+   "topic": "Simple circuit"
+  },
+  {
+   "id": "7-gecu1-3.q4",
+   "q": "Two or more cells joined together form a:",
+   "options": [
+    "bulb",
+    "battery",
+    "switch",
+    "fuse"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A battery.",
+   "topic": "Electric cell"
+  },
+  {
+   "id": "7-gecu1-3.q5",
+   "q": "The Bhakra Nangal Dam is on the river:",
+   "options": [
+    "Ganga",
+    "Sutlej",
+    "Godavari",
+    "Yamuna"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Along the Sutlej through the Shivalik hills.",
+   "topic": "Electric cell"
+  }
+ ],
+ "7-gecu1-4": [
+  {
+   "id": "7-gecu1-4.q1",
+   "q": "Drawing a metal into wires shows it is:",
+   "options": [
+    "malleable",
+    "ductile",
+    "brittle",
+    "sonorous"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ductility.",
+   "topic": "Properties of metals"
+  },
+  {
+   "id": "7-gecu1-4.q2",
+   "q": "Which is a non-metal?",
+   "options": [
+    "iron",
+    "copper",
+    "sulfur",
+    "aluminium"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sulfur is non-lustrous and brittle.",
+   "topic": "Non-metals"
+  },
+  {
+   "id": "7-gecu1-4.q3",
+   "q": "Rusting of iron needs:",
+   "options": [
+    "air only",
+    "water only",
+    "both air and water",
+    "heat only"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Both are needed.",
+   "topic": "Rusting"
+  },
+  {
+   "id": "7-gecu1-4.q4",
+   "q": "Metals that make a ringing sound are:",
+   "options": [
+    "ductile",
+    "sonorous",
+    "dull",
+    "brittle"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sonorous metals ring.",
+   "topic": "Properties of metals"
+  },
+  {
+   "id": "7-gecu1-4.q5",
+   "q": "Which non-metal do we need for breathing?",
+   "options": [
+    "carbon",
+    "oxygen",
+    "sulfur",
+    "iodine"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Oxygen.",
+   "topic": "Non-metals in life"
+  }
+ ],
+ "7-gecu1-5": [
+  {
+   "id": "7-gecu1-5.q1",
+   "q": "Melting of ice is a:",
+   "options": [
+    "chemical change",
+    "physical change",
+    "new substance",
+    "burning"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It is still water.",
+   "topic": "Physical change"
+  },
+  {
+   "id": "7-gecu1-5.q2",
+   "q": "Rusting of iron is a:",
+   "options": [
+    "physical change",
+    "chemical change",
+    "reversible change",
+    "state change"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A new substance, rust, forms.",
+   "topic": "Chemical change"
+  },
+  {
+   "id": "7-gecu1-5.q3",
+   "q": "In a burning candle, melting of wax is:",
+   "options": [
+    "chemical",
+    "physical",
+    "neither",
+    "biological"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Only the state changes.",
+   "topic": "Both together"
+  },
+  {
+   "id": "7-gecu1-5.q4",
+   "q": "Which is NOT desirable?",
+   "options": [
+    "ripening of fruit",
+    "cooking food",
+    "spoiling of food",
+    "making curd"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Spoiling wastes food.",
+   "topic": "Desirable or not"
+  },
+  {
+   "id": "7-gecu1-5.q5",
+   "q": "Which is a sign of a chemical change?",
+   "options": [
+    "change of shape",
+    "a new substance forms",
+    "dissolving",
+    "cutting"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "New substances form.",
+   "topic": "Chemical change"
+  }
+ ],
+ "7-gecu1-6": [
+  {
+   "id": "7-gecu1-6.q1",
+   "q": "Changes during puberty are mainly due to:",
+   "options": [
+    "vitamins",
+    "hormones",
+    "exercise",
+    "water"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Hormones are chemicals made in the body.",
+   "topic": "Puberty"
+  },
+  {
+   "id": "7-gecu1-6.q2",
+   "q": "Adolescence is roughly between ages:",
+   "options": [
+    "2 and 5",
+    "11 and 19",
+    "25 and 30",
+    "40 and 50"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The teenage years.",
+   "topic": "Growing up"
+  },
+  {
+   "id": "7-gecu1-6.q3",
+   "q": "Which is a healthy habit?",
+   "options": [
+    "skipping meals",
+    "regular exercise",
+    "staying up all night",
+    "using tobacco"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Exercise keeps the body fit.",
+   "topic": "Healthy adolescence"
+  },
+  {
+   "id": "7-gecu1-6.q4",
+   "q": "Harmful substances can cause:",
+   "options": [
+    "better memory",
+    "breathing problems and lung damage",
+    "faster growth",
+    "better sleep"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They damage health.",
+   "topic": "Healthy adolescence"
+  },
+  {
+   "id": "7-gecu1-6.q5",
+   "q": "Mood swings in teenagers are:",
+   "options": [
+    "unusual",
+    "a normal part of growing up",
+    "a disease",
+    "caused by food"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Emotional changes are normal.",
+   "topic": "Feelings and behaviour"
+  }
+ ],
+ "7-gecu1-7": [
+  {
+   "id": "7-gecu1-7.q1",
+   "q": "Heat transfer through a metal spoon is:",
+   "options": [
+    "convection",
+    "conduction",
+    "radiation",
+    "evaporation"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Through a solid.",
+   "topic": "Conduction"
+  },
+  {
+   "id": "7-gecu1-7.q2",
+   "q": "Smoke rises because of:",
+   "options": [
+    "conduction",
+    "convection",
+    "radiation",
+    "reflection"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Warm air rises.",
+   "topic": "Convection"
+  },
+  {
+   "id": "7-gecu1-7.q3",
+   "q": "Heat from the Sun reaches Earth by:",
+   "options": [
+    "conduction",
+    "convection",
+    "radiation",
+    "wind"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "No medium is needed.",
+   "topic": "Radiation"
+  },
+  {
+   "id": "7-gecu1-7.q4",
+   "q": "During the day, the breeze blows from:",
+   "options": [
+    "land to sea",
+    "sea to land",
+    "mountain to sky",
+    "nowhere"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Land heats faster, warm air rises, cool sea air moves in.",
+   "topic": "Convection"
+  },
+  {
+   "id": "7-gecu1-7.q5",
+   "q": "A poor conductor of heat is:",
+   "options": [
+    "copper",
+    "wood",
+    "aluminium",
+    "iron"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Wood is an insulator.",
+   "topic": "Conduction"
+  }
+ ],
+ "7-gecu1-8": [
+  {
+   "id": "7-gecu1-8.q1",
+   "q": "Speed = ",
+   "options": [
+    "distance × time",
+    "distance ÷ time",
+    "time ÷ distance",
+    "distance + time"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Distance covered per unit time.",
+   "topic": "Speed"
+  },
+  {
+   "id": "7-gecu1-8.q2",
+   "q": "The SI unit of speed is:",
+   "options": [
+    "km",
+    "m/s",
+    "s",
+    "kg"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Metres per second.",
+   "topic": "Speed"
+  },
+  {
+   "id": "7-gecu1-8.q3",
+   "q": "A car goes 120 km in 2 h. Its speed is:",
+   "options": [
+    "240 km/h",
+    "60 km/h",
+    "122 km/h",
+    "30 km/h"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "120 ÷ 2.",
+   "topic": "Speed"
+  },
+  {
+   "id": "7-gecu1-8.q4",
+   "q": "A sundial tells time using:",
+   "options": [
+    "water",
+    "the shadow of an object",
+    "sand",
+    "a candle"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The Sun's shadow moves.",
+   "topic": "Measuring time"
+  },
+  {
+   "id": "7-gecu1-8.q5",
+   "q": "Covering equal distances in equal times is:",
+   "options": [
+    "non-uniform motion",
+    "uniform motion",
+    "rest",
+    "circular motion"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Uniform linear motion.",
+   "topic": "Uniform and non-uniform motion"
+  }
+ ],
+ "7-gecu1-9": [
+  {
+   "id": "7-gecu1-9.q1",
+   "q": "Saliva breaks down:",
+   "options": [
+    "fat",
+    "starch",
+    "protein",
+    "water"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Saliva turns starch into sugar.",
+   "topic": "Digestion begins in the mouth"
+  },
+  {
+   "id": "7-gecu1-9.q2",
+   "q": "Most nutrients are absorbed in the:",
+   "options": [
+    "stomach",
+    "small intestine",
+    "large intestine",
+    "mouth"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Small intestine.",
+   "topic": "Digestive tract"
+  },
+  {
+   "id": "7-gecu1-9.q3",
+   "q": "Gas exchange in lungs happens in the:",
+   "options": [
+    "windpipe",
+    "alveoli",
+    "nose",
+    "heart"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tiny air sacs.",
+   "topic": "Breathing"
+  },
+  {
+   "id": "7-gecu1-9.q4",
+   "q": "The large intestine mainly absorbs:",
+   "options": [
+    "water",
+    "starch",
+    "oxygen",
+    "bile"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Most of the water.",
+   "topic": "Digestive tract"
+  },
+  {
+   "id": "7-gecu1-9.q5",
+   "q": "We breathe out more:",
+   "options": [
+    "oxygen",
+    "carbon dioxide",
+    "nitrogen",
+    "hydrogen"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "CO₂ is removed from the body.",
+   "topic": "Breathing"
+  }
+ ],
+ "7-gecu1-10": [
+  {
+   "id": "7-gecu1-10.q1",
+   "q": "The green pigment in leaves is:",
+   "options": [
+    "haemoglobin",
+    "chlorophyll",
+    "melanin",
+    "keratin"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Chlorophyll captures sunlight.",
+   "topic": "Photosynthesis"
+  },
+  {
+   "id": "7-gecu1-10.q2",
+   "q": "The iodine test turns starch:",
+   "options": [
+    "red",
+    "blue-black",
+    "green",
+    "yellow"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Blue-black means starch.",
+   "topic": "Photosynthesis"
+  },
+  {
+   "id": "7-gecu1-10.q3",
+   "q": "Water rises from roots through:",
+   "options": [
+    "phloem",
+    "xylem",
+    "stomata",
+    "petals"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Xylem.",
+   "topic": "Transport"
+  },
+  {
+   "id": "7-gecu1-10.q4",
+   "q": "Photosynthesis releases:",
+   "options": [
+    "carbon dioxide",
+    "oxygen",
+    "nitrogen",
+    "smoke"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Oxygen is given off.",
+   "topic": "Photosynthesis"
+  },
+  {
+   "id": "7-gecu1-10.q5",
+   "q": "Water evaporates from leaves through:",
+   "options": [
+    "roots",
+    "stomata",
+    "xylem",
+    "seeds"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tiny pores called stomata.",
+   "topic": "Respiration and transpiration"
+  }
+ ],
+ "7-gecu1-11": [
+  {
+   "id": "7-gecu1-11.q1",
+   "q": "The main natural source of light is the:",
+   "options": [
+    "Moon",
+    "Sun",
+    "mirror",
+    "Earth"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The Sun emits light.",
+   "topic": "Sources of light"
+  },
+  {
+   "id": "7-gecu1-11.q2",
+   "q": "A pinhole camera shows that light:",
+   "options": [
+    "bends",
+    "travels in straight lines",
+    "stops",
+    "is heavy"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rays pass straight through the hole.",
+   "topic": "Straight-line travel"
+  },
+  {
+   "id": "7-gecu1-11.q3",
+   "q": "Shadows are formed by ___ objects.",
+   "options": [
+    "transparent",
+    "opaque",
+    "luminous",
+    "liquid"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Opaque objects block light.",
+   "topic": "Shadows"
+  },
+  {
+   "id": "7-gecu1-11.q4",
+   "q": "A plane mirror image is:",
+   "options": [
+    "inverted",
+    "laterally inverted",
+    "smaller",
+    "larger"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Left and right are swapped.",
+   "topic": "Plane mirror images"
+  },
+  {
+   "id": "7-gecu1-11.q5",
+   "q": "Butter paper is:",
+   "options": [
+    "transparent",
+    "translucent",
+    "opaque",
+    "luminous"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It lets some light through.",
+   "topic": "Shadows"
+  }
+ ],
+ "7-gecu1-12": [
+  {
+   "id": "7-gecu1-12.q1",
+   "q": "Day and night are caused by Earth's:",
+   "options": [
+    "revolution",
+    "rotation",
+    "tilt only",
+    "Moon"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Spinning on its axis.",
+   "topic": "Rotation"
+  },
+  {
+   "id": "7-gecu1-12.q2",
+   "q": "Earth takes about how long to revolve around the Sun?",
+   "options": [
+    "24 hours",
+    "30 days",
+    "365 days",
+    "12 hours"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "One year.",
+   "topic": "Revolution"
+  },
+  {
+   "id": "7-gecu1-12.q3",
+   "q": "In a solar eclipse, the ___ is between the Sun and Earth.",
+   "options": [
+    "Earth",
+    "Moon",
+    "Mars",
+    "Sun"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The Moon blocks sunlight.",
+   "topic": "Solar eclipse"
+  },
+  {
+   "id": "7-gecu1-12.q4",
+   "q": "In a lunar eclipse, the ___ shadow falls on the Moon.",
+   "options": [
+    "Sun's",
+    "Earth's",
+    "Mars'",
+    "cloud's"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Earth is in between.",
+   "topic": "Lunar eclipse"
+  },
+  {
+   "id": "7-gecu1-12.q5",
+   "q": "Seasons are caused mainly by:",
+   "options": [
+    "Earth's tilt and revolution",
+    "Moon's phases",
+    "clouds",
+    "rotation alone"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The tilted axis while revolving.",
+   "topic": "Revolution"
+  }
+ ],
+ "7-gees1-1": [
+  {
+   "id": "7-gees1-1.q1",
+   "q": "The Ganga originates at:",
+   "options": [
+    "Gaumukh",
+    "Amarkantak",
+    "Nashik",
+    "Mahabaleshwar"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Gaumukh glacier.",
+   "topic": "Himalayas"
+  },
+  {
+   "id": "7-gees1-1.q2",
+   "q": "Taanka is used in the Thar Desert to:",
+   "options": [
+    "grow wheat",
+    "store rainwater",
+    "make cloth",
+    "catch fish"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "An underground rainwater store.",
+   "topic": "Deserts"
+  },
+  {
+   "id": "7-gees1-1.q3",
+   "q": "Ladakh is home to:",
+   "options": [
+    "tigers",
+    "snow leopards",
+    "rhinos",
+    "lions"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Snow leopards, ibex and Tibetan antelopes.",
+   "topic": "Deserts"
+  },
+  {
+   "id": "7-gees1-1.q4",
+   "q": "The Cellular Jail is in the:",
+   "options": [
+    "Lakshadweep",
+    "Andaman and Nicobar Islands",
+    "Thar",
+    "Himalayas"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "In Port Blair, Andamans.",
+   "topic": "Coasts and islands"
+  },
+  {
+   "id": "7-gees1-1.q5",
+   "q": "Many waterfalls are found on:",
+   "options": [
+    "plateaus",
+    "deserts",
+    "plains",
+    "beaches"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rivers flow over rocky plateau surfaces.",
+   "topic": "Plains and plateaus"
+  }
+ ],
+ "7-gees1-2": [
+  {
+   "id": "7-gees1-2.q1",
+   "q": "Air pressure is measured with a:",
+   "options": [
+    "thermometer",
+    "barometer",
+    "rain gauge",
+    "wind vane"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A barometer, in millibars.",
+   "topic": "Instruments"
+  },
+  {
+   "id": "7-gees1-2.q2",
+   "q": "The India Meteorological Department was set up in:",
+   "options": [
+    "1947",
+    "1875",
+    "1950",
+    "1905"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "In 1875.",
+   "topic": "Forecasting"
+  },
+  {
+   "id": "7-gees1-2.q3",
+   "q": "The amount of water vapour in air is:",
+   "options": [
+    "pressure",
+    "humidity",
+    "wind",
+    "temperature"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Humidity.",
+   "topic": "Humidity"
+  },
+  {
+   "id": "7-gees1-2.q4",
+   "q": "Rainfall is measured using a:",
+   "options": [
+    "barometer",
+    "rain gauge",
+    "anemometer",
+    "hygrometer"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rain gauge.",
+   "topic": "Instruments"
+  },
+  {
+   "id": "7-gees1-2.q5",
+   "q": "IMD's motto 'ādityāt jāyate vriṣhṭi' means:",
+   "options": [
+    "Rain brings floods",
+    "From the sun arises rain",
+    "The sky is blue",
+    "Wind is strong"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "From the sun arises rain.",
+   "topic": "Forecasting"
+  }
+ ],
+ "7-gees1-3": [
+  {
+   "id": "7-gees1-3.q1",
+   "q": "Climate is the weather of a place averaged over about:",
+   "options": [
+    "one day",
+    "one month",
+    "30 years",
+    "one season"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A long period.",
+   "topic": "Weather vs climate"
+  },
+  {
+   "id": "7-gees1-3.q2",
+   "q": "The traditional Indian year has how many ṛitus?",
+   "options": [
+    "4",
+    "6",
+    "8",
+    "12"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Six seasons.",
+   "topic": "Seasons"
+  },
+  {
+   "id": "7-gees1-3.q3",
+   "q": "Summer monsoon winds bring rain because the land:",
+   "options": [
+    "cools faster",
+    "heats faster than the sea",
+    "is wet",
+    "is high"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Warm land draws moist sea winds.",
+   "topic": "Monsoon"
+  },
+  {
+   "id": "7-gees1-3.q4",
+   "q": "Burning fossil fuels affects climate by adding:",
+   "options": [
+    "oxygen",
+    "greenhouse gases",
+    "water",
+    "sand"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They trap heat.",
+   "topic": "Climate change"
+  },
+  {
+   "id": "7-gees1-3.q5",
+   "q": "Festivals like Lohri and Onam are linked to:",
+   "options": [
+    "seasons and harvests",
+    "exams",
+    "elections",
+    "sports"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They follow seasonal cycles.",
+   "topic": "Seasons"
+  }
+ ],
+ "7-gees1-4": [
+  {
+   "id": "7-gees1-4.q1",
+   "q": "How many mahājanapadas are usually listed?",
+   "options": [
+    "8",
+    "12",
+    "16",
+    "32"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sixteen great states.",
+   "topic": "Mahājanapadas"
+  },
+  {
+   "id": "7-gees1-4.q2",
+   "q": "The first Indian coins were made of:",
+   "options": [
+    "gold",
+    "silver",
+    "copper",
+    "iron"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Punch-marked silver coins.",
+   "topic": "Trade and coins"
+  },
+  {
+   "id": "7-gees1-4.q3",
+   "q": "Which mahājanapada later became most powerful?",
+   "options": [
+    "Kosala",
+    "Magadha",
+    "Kuru",
+    "Avanti"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Magadha grew into an empire.",
+   "topic": "Mahājanapadas"
+  },
+  {
+   "id": "7-gees1-4.q4",
+   "q": "A state ruled by an assembly was called a:",
+   "options": [
+    "gaṇa",
+    "rājya",
+    "sāmrājya",
+    "nagar"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Gaṇa or saṅgha.",
+   "topic": "Mahājanapadas"
+  },
+  {
+   "id": "7-gees1-4.q5",
+   "q": "The English word 'caste' comes from:",
+   "options": [
+    "Sanskrit",
+    "Portuguese",
+    "Persian",
+    "Greek"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "From casta.",
+   "topic": "Society"
+  }
+ ],
+ "7-gees1-5": [
+  {
+   "id": "7-gees1-5.q1",
+   "q": "The Maurya Empire was founded by:",
+   "options": [
+    "Aśhoka",
+    "Chandragupta Maurya",
+    "Bindusara",
+    "Harṣha"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Chandragupta Maurya.",
+   "topic": "Chandragupta and Chāṇakya"
+  },
+  {
+   "id": "7-gees1-5.q2",
+   "q": "The Arthaśhāstra was written by:",
+   "options": [
+    "Kālidāsa",
+    "Kauṭilya",
+    "Megasthenes",
+    "Aśhoka"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Kauṭilya (Chāṇakya).",
+   "topic": "Chandragupta and Chāṇakya"
+  },
+  {
+   "id": "7-gees1-5.q3",
+   "q": "Aśhoka turned to dhamma after the war of:",
+   "options": [
+    "Panipat",
+    "Kalinga",
+    "Tarain",
+    "Plassey"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Kalinga.",
+   "topic": "Aśhoka"
+  },
+  {
+   "id": "7-gees1-5.q4",
+   "q": "Aśhoka's edicts were mostly in the ___ script.",
+   "options": [
+    "Devanagari",
+    "Brahmi",
+    "Roman",
+    "Tamil"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Brahmi, mother of regional scripts.",
+   "topic": "Aśhoka"
+  },
+  {
+   "id": "7-gees1-5.q5",
+   "q": "India's national emblem comes from the lion capital at:",
+   "options": [
+    "Sanchi",
+    "Sarnath",
+    "Pataliputra",
+    "Taxila"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sarnath.",
+   "topic": "Mauryan contributions"
+  }
+ ],
+ "7-gees1-6": [
+  {
+   "id": "7-gees1-6.q1",
+   "q": "The Sātavāhanas ruled the:",
+   "options": [
+    "northwest",
+    "Deccan",
+    "northeast",
+    "islands"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Large parts of the Deccan.",
+   "topic": "Śhungas and Sātavāhanas"
+  },
+  {
+   "id": "7-gees1-6.q2",
+   "q": "'Sangam' refers to:",
+   "options": [
+    "a river",
+    "an assembly of poets",
+    "a coin",
+    "a temple"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Association of poets.",
+   "topic": "Sangam age"
+  },
+  {
+   "id": "7-gees1-6.q3",
+   "q": "Which was a Sangam-age kingdom?",
+   "options": [
+    "Magadha",
+    "Chola",
+    "Kushana",
+    "Gupta"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Chera, Chola, Pāṇḍya.",
+   "topic": "Sangam age"
+  },
+  {
+   "id": "7-gees1-6.q4",
+   "q": "Gandhara art blended Indian and ___ styles.",
+   "options": [
+    "Chinese",
+    "Greco-Roman",
+    "Egyptian",
+    "Persian only"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Greco-Roman elements.",
+   "topic": "Kuṣhāṇas and Gandhara art"
+  },
+  {
+   "id": "7-gees1-6.q5",
+   "q": "In the aśhvamedha, a ruler who stopped the horse had to:",
+   "options": [
+    "pay a fine",
+    "fight a battle",
+    "join the king",
+    "leave the land"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It led to battle.",
+   "topic": "Rituals and numerals"
+  }
+ ],
+ "7-gees1-7": [
+  {
+   "id": "7-gees1-7.q1",
+   "q": "Chandragupta II's father was:",
+   "options": [
+    "Chandragupta Maurya",
+    "Samudragupta",
+    "Aśhoka",
+    "Harṣha"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Samudragupta.",
+   "topic": "Gupta rulers"
+  },
+  {
+   "id": "7-gees1-7.q2",
+   "q": "Faxian came from:",
+   "options": [
+    "Greece",
+    "China",
+    "Persia",
+    "Rome"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A Chinese traveller.",
+   "topic": "Faxian and administration"
+  },
+  {
+   "id": "7-gees1-7.q3",
+   "q": "Faxian visited India in the:",
+   "options": [
+    "3rd century BCE",
+    "early 5th century CE",
+    "10th century CE",
+    "1st century CE"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Early 5th century CE.",
+   "topic": "Faxian and administration"
+  },
+  {
+   "id": "7-gees1-7.q4",
+   "q": "Raghuvaṁśham was written by:",
+   "options": [
+    "Āryabhaṭa",
+    "Kālidāsa",
+    "Faxian",
+    "Bāṇabhaṭṭa"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Kālidāsa.",
+   "topic": "Literature"
+  },
+  {
+   "id": "7-gees1-7.q5",
+   "q": "Samudragupta is shown on coins playing the:",
+   "options": [
+    "flute",
+    "veena",
+    "drum",
+    "sitar"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The veena.",
+   "topic": "Gupta rulers"
+  }
+ ],
+ "7-gees1-8": [
+  {
+   "id": "7-gees1-8.q1",
+   "q": "How many jyotirlingas are there?",
+   "options": [
+    "4",
+    "7",
+    "12",
+    "51"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Twelve.",
+   "topic": "Networks"
+  },
+  {
+   "id": "7-gees1-8.q2",
+   "q": "Sacred groves help in:",
+   "options": [
+    "cutting trees",
+    "conservation of biodiversity and water",
+    "mining",
+    "building roads"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They protect nature.",
+   "topic": "Sacred groves"
+  },
+  {
+   "id": "7-gees1-8.q3",
+   "q": "Pilgrimages helped to:",
+   "options": [
+    "divide India",
+    "connect different regions",
+    "stop trade",
+    "end festivals"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pilgrims travelled across India.",
+   "topic": "Pilgrimage"
+  },
+  {
+   "id": "7-gees1-8.q4",
+   "q": "Sacred places in India are revered by:",
+   "options": [
+    "one faith only",
+    "followers of many faiths",
+    "no one",
+    "only kings"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Many traditions.",
+   "topic": "Sacredness"
+  },
+  {
+   "id": "7-gees1-8.q5",
+   "q": "Mount Kailash is associated with:",
+   "options": [
+    "the sea",
+    "sacred mountains",
+    "deserts",
+    "plains"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A sacred mountain.",
+   "topic": "Sacredness"
+  }
+ ],
+ "7-gees1-9": [
+  {
+   "id": "7-gees1-9.q1",
+   "q": "In a theocracy, authority comes from:",
+   "options": [
+    "elections",
+    "religious beliefs and leaders",
+    "the army",
+    "a company"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Religious authority.",
+   "topic": "Monarchy and theocracy"
+  },
+  {
+   "id": "7-gees1-9.q2",
+   "q": "India is a ___ democracy.",
+   "options": [
+    "presidential",
+    "parliamentary",
+    "direct",
+    "monarchical"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Parliamentary.",
+   "topic": "Democracy"
+  },
+  {
+   "id": "7-gees1-9.q3",
+   "q": "The body that makes laws is the:",
+   "options": [
+    "judiciary",
+    "legislature",
+    "executive",
+    "police"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Legislature.",
+   "topic": "Three organs"
+  },
+  {
+   "id": "7-gees1-9.q4",
+   "q": "In a monarchy, power usually passes:",
+   "options": [
+    "by election",
+    "within the royal family",
+    "by lottery",
+    "to the army"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "From one generation to the next.",
+   "topic": "Monarchy and theocracy"
+  },
+  {
+   "id": "7-gees1-9.q5",
+   "q": "A government ruled by one person without people's consent is a:",
+   "options": [
+    "democracy",
+    "dictatorship",
+    "republic",
+    "federation"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dictatorship.",
+   "topic": "Dictatorship"
+  }
+ ],
+ "7-gees1-10": [
+  {
+   "id": "7-gees1-10.q1",
+   "q": "The Constitution came into force on:",
+   "options": [
+    "15 August 1947",
+    "26 January 1950",
+    "26 November 1949",
+    "2 October 1950"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Republic Day.",
+   "topic": "Coming into force"
+  },
+  {
+   "id": "7-gees1-10.q2",
+   "q": "The Constituent Assembly was formed in:",
+   "options": [
+    "1935",
+    "1946",
+    "1950",
+    "1942"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "In 1946.",
+   "topic": "Constituent Assembly"
+  },
+  {
+   "id": "7-gees1-10.q3",
+   "q": "After Partition the Assembly had how many members?",
+   "options": [
+    "389",
+    "299",
+    "545",
+    "250"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "299.",
+   "topic": "Constituent Assembly"
+  },
+  {
+   "id": "7-gees1-10.q4",
+   "q": "How many women were in the Assembly?",
+   "options": [
+    "5",
+    "15",
+    "50",
+    "2"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "15 women.",
+   "topic": "Constituent Assembly"
+  },
+  {
+   "id": "7-gees1-10.q5",
+   "q": "The drafting committee was chaired by:",
+   "options": [
+    "Jawaharlal Nehru",
+    "B. R. Ambedkar",
+    "Sardar Patel",
+    "Rajendra Prasad"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dr B. R. Ambedkar.",
+   "topic": "Why a constitution"
+  }
+ ],
+ "7-gees1-11": [
+  {
+   "id": "7-gees1-11.q1",
+   "q": "The earliest form of exchange was:",
+   "options": [
+    "UPI",
+    "barter",
+    "credit cards",
+    "cheques"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Barter system.",
+   "topic": "Barter"
+  },
+  {
+   "id": "7-gees1-11.q2",
+   "q": "Barter needs a:",
+   "options": [
+    "bank",
+    "double coincidence of wants",
+    "coin",
+    "shop"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Each must want what the other offers.",
+   "topic": "Problems of barter"
+  },
+  {
+   "id": "7-gees1-11.q3",
+   "q": "Money used to compare prices acts as a:",
+   "options": [
+    "store of value",
+    "measure of value",
+    "barter",
+    "tax"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Measure of value.",
+   "topic": "Functions of money"
+  },
+  {
+   "id": "7-gees1-11.q4",
+   "q": "Digital payment through phones in India is commonly:",
+   "options": [
+    "UPI",
+    "telegram",
+    "barter",
+    "gold"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Unified Payments Interface.",
+   "topic": "Functions of money"
+  },
+  {
+   "id": "7-gees1-11.q5",
+   "q": "Saving money for later uses it as a:",
+   "options": [
+    "measure of value",
+    "store of value",
+    "medium of barter",
+    "loan"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Store of value.",
+   "topic": "Functions of money"
+  }
+ ],
+ "7-gees1-12": [
+  {
+   "id": "7-gees1-12.q1",
+   "q": "A wholesaler buys goods:",
+   "options": [
+    "one at a time",
+    "in large quantities",
+    "only online",
+    "from consumers"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "In bulk from producers.",
+   "topic": "Chain of distribution"
+  },
+  {
+   "id": "7-gees1-12.q2",
+   "q": "A weekly village market is called a:",
+   "options": [
+    "mall",
+    "haat",
+    "mandi only",
+    "bank"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Haat.",
+   "topic": "Types of markets"
+  },
+  {
+   "id": "7-gees1-12.q3",
+   "q": "FSSAI stands for Food Safety and Standards Authority of:",
+   "options": [
+    "Indonesia",
+    "India",
+    "Italy",
+    "Iran"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Of India.",
+   "topic": "Consumer awareness"
+  },
+  {
+   "id": "7-gees1-12.q4",
+   "q": "The correct order is:",
+   "options": [
+    "retailer → wholesaler → producer",
+    "producer → wholesaler → retailer → consumer",
+    "consumer → producer",
+    "wholesaler → consumer → retailer"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Goods flow from producer to consumer.",
+   "topic": "Chain of distribution"
+  },
+  {
+   "id": "7-gees1-12.q5",
+   "q": "Online shopping is a type of:",
+   "options": [
+    "market",
+    "barter",
+    "tax",
+    "bank"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Buyers and sellers meet online.",
+   "topic": "Types of markets"
+  }
+ ],
+ "7-gees2-1": [
+  {
+   "id": "7-gees2-1.q1",
+   "q": "Terracing is used to:",
+   "options": [
+    "flood fields",
+    "make flat steps and slow runoff",
+    "grow fish",
+    "build houses"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Reduces soil erosion on slopes.",
+   "topic": "Methods"
+  },
+  {
+   "id": "7-gees2-1.q2",
+   "q": "Kharif crops are sown during the:",
+   "options": [
+    "winter",
+    "monsoon",
+    "spring only",
+    "desert season"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Monsoon.",
+   "topic": "Soil and seasons"
+  },
+  {
+   "id": "7-gees2-1.q3",
+   "q": "Growing plants without soil in nutrient water is:",
+   "options": [
+    "terracing",
+    "hydroponics",
+    "shifting cultivation",
+    "grazing"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Hydroponics.",
+   "topic": "Methods"
+  },
+  {
+   "id": "7-gees2-1.q4",
+   "q": "Kṛiṣhi Parāśhara is an ancient text on:",
+   "options": [
+    "war",
+    "agriculture",
+    "music",
+    "medicine"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Farming.",
+   "topic": "Ancient farming"
+  },
+  {
+   "id": "7-gees2-1.q5",
+   "q": "Wheat is mainly a ___ crop.",
+   "options": [
+    "kharif",
+    "rabi",
+    "zaid",
+    "plantation"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sown in winter.",
+   "topic": "Soil and seasons"
+  }
+ ],
+ "7-gees2-2": [
+  {
+   "id": "7-gees2-2.q1",
+   "q": "'Suvarṇabhūmi' means:",
+   "options": [
+    "silver land",
+    "golden land",
+    "green land",
+    "holy land"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Golden land.",
+   "topic": "Suvarṇabhūmi"
+  },
+  {
+   "id": "7-gees2-2.q2",
+   "q": "Which is an island neighbour of India?",
+   "options": [
+    "Nepal",
+    "Sri Lanka",
+    "Bhutan",
+    "Myanmar"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sri Lanka.",
+   "topic": "Neighbours"
+  },
+  {
+   "id": "7-gees2-2.q3",
+   "q": "A stupa usually contains:",
+   "options": [
+    "grain",
+    "sacred relics",
+    "water",
+    "coins"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Relics of the Buddha or monks.",
+   "topic": "Cultural links"
+  },
+  {
+   "id": "7-gees2-2.q4",
+   "q": "Rivers from Bhutan help India with:",
+   "options": [
+    "only fishing",
+    "agriculture and hydroelectricity",
+    "mining",
+    "nothing"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Farming and power.",
+   "topic": "Shared rivers"
+  },
+  {
+   "id": "7-gees2-2.q5",
+   "q": "Which state shares a border with Pakistan?",
+   "options": [
+    "Kerala",
+    "Rajasthan",
+    "Assam",
+    "Odisha"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rajasthan, Punjab, J&K, Ladakh.",
+   "topic": "Neighbours"
+  }
+ ],
+ "7-gees2-3": [
+  {
+   "id": "7-gees2-3.q1",
+   "q": "Harṣha became king in:",
+   "options": [
+    "606 CE",
+    "1191 CE",
+    "320 CE",
+    "712 BCE"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "606 CE at Kannauj.",
+   "topic": "Harṣha"
+  },
+  {
+   "id": "7-gees2-3.q2",
+   "q": "Kannauj is on the river:",
+   "options": [
+    "Narmada",
+    "Ganga",
+    "Kaveri",
+    "Godavari"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "By the Ganga.",
+   "topic": "Harṣha"
+  },
+  {
+   "id": "7-gees2-3.q3",
+   "q": "The tripartite struggle was for control of:",
+   "options": [
+    "Delhi",
+    "Kannauj",
+    "Kanchi",
+    "Patna"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Kannauj.",
+   "topic": "Tripartite struggle"
+  },
+  {
+   "id": "7-gees2-3.q4",
+   "q": "Which was NOT part of the tripartite struggle?",
+   "options": [
+    "Pāla",
+    "Pratihāra",
+    "Rāṣhṭrakūṭa",
+    "Maurya"
+   ],
+   "answer": 3,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The Mauryas were much earlier.",
+   "topic": "Tripartite struggle"
+  },
+  {
+   "id": "7-gees2-3.q5",
+   "q": "A famous centre of learning in this period was:",
+   "options": [
+    "Nālandā",
+    "Hampi",
+    "Agra",
+    "Surat"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nālandā.",
+   "topic": "Learning and invasions"
+  }
+ ],
+ "7-gees2-4": [
+  {
+   "id": "7-gees2-4.q1",
+   "q": "Rājarāja Chola I reigned from:",
+   "options": [
+    "985 to 1014",
+    "1191 to 1192",
+    "606 to 647",
+    "320 to 335"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "985–1014.",
+   "topic": "Cholas"
+  },
+  {
+   "id": "7-gees2-4.q2",
+   "q": "Gangaikoṇḍacholapuram was built by:",
+   "options": [
+    "Rājendra Chola I",
+    "Harṣha",
+    "Prithviraj",
+    "Mahmūd"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "To mark his victory in the north.",
+   "topic": "Cholas"
+  },
+  {
+   "id": "7-gees2-4.q3",
+   "q": "Mahmūd of Ghaznī raided the temple at:",
+   "options": [
+    "Khajuraho",
+    "Somnath",
+    "Madurai",
+    "Puri"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Somnath.",
+   "topic": "Mahmūd of Ghaznī"
+  },
+  {
+   "id": "7-gees2-4.q4",
+   "q": "Prithviraj Chauhan defeated Ghūrī at Tarain in:",
+   "options": [
+    "1191",
+    "1192",
+    "1206",
+    "1025"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "First battle, 1191.",
+   "topic": "Tarain"
+  },
+  {
+   "id": "7-gees2-4.q5",
+   "q": "Khajuraho temples were built by the:",
+   "options": [
+    "Cholas",
+    "Chandellas",
+    "Pālas",
+    "Mauryas"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Chandellas.",
+   "topic": "Tarain"
+  }
+ ],
+ "7-gees2-5": [
+  {
+   "id": "7-gees2-5.q1",
+   "q": "'Vasudhaiva kuṭumbakam' means:",
+   "options": [
+    "India first",
+    "the whole world is family",
+    "strength in war",
+    "one language"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "World as family.",
+   "topic": "Vasudhaiva kuṭumbakam"
+  },
+  {
+   "id": "7-gees2-5.q2",
+   "q": "The Parsis first reached India at:",
+   "options": [
+    "Sanjan",
+    "Cochin",
+    "Surat",
+    "Goa"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sanjan in Gujarat.",
+   "topic": "Jews and Parsis"
+  },
+  {
+   "id": "7-gees2-5.q3",
+   "q": "During World War II India sheltered refugee children from:",
+   "options": [
+    "Japan",
+    "Poland",
+    "Brazil",
+    "Egypt"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Polish refugees.",
+   "topic": "Modern refugees"
+  },
+  {
+   "id": "7-gees2-5.q4",
+   "q": "Hirabai Lobi received the Padma Shri in:",
+   "options": [
+    "2003",
+    "2023",
+    "1993",
+    "2013"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "In 2023.",
+   "topic": "Living together"
+  },
+  {
+   "id": "7-gees2-5.q5",
+   "q": "Jews came to India:",
+   "options": [
+    "once",
+    "in several waves",
+    "never",
+    "only in 2000"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Several waves.",
+   "topic": "Jews and Parsis"
+  }
+ ],
+ "7-gees2-6": [
+  {
+   "id": "7-gees2-6.q1",
+   "q": "C. B. Muthamma was the first woman in the:",
+   "options": [
+    "IPS",
+    "Indian Foreign Service",
+    "Army",
+    "Supreme Court"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "India's first woman IFS officer and ambassador.",
+   "topic": "Civil services"
+  },
+  {
+   "id": "7-gees2-6.q2",
+   "q": "Which part of the state changes through elections?",
+   "options": [
+    "land",
+    "government",
+    "people",
+    "sovereignty"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Governments change.",
+   "topic": "State and government"
+  },
+  {
+   "id": "7-gees2-6.q3",
+   "q": "IPS stands for Indian ___ Service.",
+   "options": [
+    "Public",
+    "Police",
+    "Postal",
+    "Political"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Police.",
+   "topic": "Civil services"
+  },
+  {
+   "id": "7-gees2-6.q4",
+   "q": "Gandhi strongly believed in:",
+   "options": [
+    "centralisation",
+    "decentralisation and self-sufficient villages",
+    "monarchy",
+    "no government"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Village self-rule.",
+   "topic": "Citizens"
+  },
+  {
+   "id": "7-gees2-6.q5",
+   "q": "India, France and the USA are:",
+   "options": [
+    "monarchies",
+    "republics",
+    "theocracies",
+    "colonies"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Republics.",
+   "topic": "State and government"
+  }
+ ],
+ "7-gees2-7": [
+  {
+   "id": "7-gees2-7.q1",
+   "q": "The Golden Quadrilateral connects Delhi, Mumbai, Chennai and:",
+   "options": [
+    "Bengaluru",
+    "Kolkata",
+    "Hyderabad",
+    "Pune"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Kolkata.",
+   "topic": "Roads and bridges"
+  },
+  {
+   "id": "7-gees2-7.q2",
+   "q": "India's longest sea bridge is:",
+   "options": [
+    "Howrah Bridge",
+    "Atal Setu",
+    "Pamban Bridge",
+    "Bandra-Worli"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Atal Setu, Maharashtra.",
+   "topic": "Roads and bridges"
+  },
+  {
+   "id": "7-gees2-7.q3",
+   "q": "The Chenab Rail Bridge is in:",
+   "options": [
+    "Kerala",
+    "Jammu & Kashmir",
+    "Gujarat",
+    "Assam"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Jammu & Kashmir.",
+   "topic": "Rail, ports, airports"
+  },
+  {
+   "id": "7-gees2-7.q4",
+   "q": "Which is an example of infrastructure?",
+   "options": [
+    "a poem",
+    "electricity supply",
+    "a festival",
+    "a game"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Power is basic infrastructure.",
+   "topic": "What is infrastructure"
+  },
+  {
+   "id": "7-gees2-7.q5",
+   "q": "Ports mainly help in:",
+   "options": [
+    "farming",
+    "sea trade",
+    "mining",
+    "education"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Moving goods by sea.",
+   "topic": "Rail, ports, airports"
+  }
+ ],
+ "7-gees2-8": [
+  {
+   "id": "7-gees2-8.q1",
+   "q": "Banks earn money mainly from:",
+   "options": [
+    "printing notes",
+    "the difference between loan and deposit interest",
+    "selling food",
+    "taxes"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Interest spread.",
+   "topic": "Interest"
+  },
+  {
+   "id": "7-gees2-8.q2",
+   "q": "Interest is:",
+   "options": [
+    "a tax",
+    "the amount paid for borrowing or earned on saving",
+    "a fine",
+    "a coin"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Cost of borrowing.",
+   "topic": "Interest"
+  },
+  {
+   "id": "7-gees2-8.q3",
+   "q": "UPI stands for Unified Payments:",
+   "options": [
+    "Index",
+    "Interface",
+    "Income",
+    "Issue"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Interface.",
+   "topic": "Digital payments"
+  },
+  {
+   "id": "7-gees2-8.q4",
+   "q": "Savings kept longer usually:",
+   "options": [
+    "shrink",
+    "grow more with interest",
+    "disappear",
+    "stay the same always"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Interest adds up.",
+   "topic": "Interest"
+  },
+  {
+   "id": "7-gees2-8.q5",
+   "q": "Share prices can:",
+   "options": [
+    "only rise",
+    "rise or fall",
+    "never change",
+    "only fall"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shares carry risk.",
+   "topic": "Investment"
+  }
  ]
 }
