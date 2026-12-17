@@ -104254,5 +104254,1445 @@
    "explain": "स्थान, करण, आभ्यंतर-प्रयत्न।",
    "topic": "वायु की यात्रा"
   }
+ ],
+ "11-keww1-7": [
+  {
+   "id": "11-keww1-7.q1",
+   "q": "Who wrote Glory at Twilight?",
+   "options": [
+    "Bhabani Bhattacharya",
+    "R. K. Narayan",
+    "Ruskin Bond",
+    "Mulk Raj Anand"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Note on the author.",
+   "topic": "The fall"
+  },
+  {
+   "id": "11-keww1-7.q2",
+   "q": "How did Satyajit first rise in the bank?",
+   "options": [
+    "He caught a forger cashing a Rs 2,000 cheque",
+    "He won a lottery",
+    "He married the owner's daughter",
+    "He wrote a famous book"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Satyajit's past.",
+   "topic": "The fall"
+  },
+  {
+   "id": "11-keww1-7.q3",
+   "q": "Whose wedding does Satyajit attend?",
+   "options": [
+    "Beena, Uncle Srinath's daughter",
+    "His own daughter's",
+    "Harish's son's",
+    "The bank owner's"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The visit to Shantipur.",
+   "topic": "The wedding"
+  },
+  {
+   "id": "11-keww1-7.q4",
+   "q": "What does Harish take as security for the loan?",
+   "options": [
+    "Satyajit's house and fish-pond",
+    "Satyajit's car",
+    "Beena's jewellery",
+    "Srinath's farm"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The loan scene.",
+   "topic": "The loan"
+  },
+  {
+   "id": "11-keww1-7.q5",
+   "q": "Which novel won the author the Sahitya Akademi Award?",
+   "options": [
+    "Shadow from Ladakh",
+    "Steel Hawk",
+    "Godaan",
+    "The Guide"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Note on the author.",
+   "topic": "The fall"
+  }
+ ],
+ "11-keww1-9": [
+  {
+   "id": "11-keww1-9.q1",
+   "q": "Who wrote The Peacock?",
+   "options": [
+    "Sujata Bhatt",
+    "Nissim Ezekiel",
+    "A. K. Ramanujan",
+    "Kamala Das"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Note on the poet.",
+   "topic": "A flash of colour"
+  },
+  {
+   "id": "11-keww1-9.q2",
+   "q": "Which colour flash first shows the peacock?",
+   "options": [
+    "Turquoise",
+    "Red",
+    "Black",
+    "White"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The poem's opening.",
+   "topic": "A flash of colour"
+  },
+  {
+   "id": "11-keww1-9.q3",
+   "q": "Which sound stops when the peacock is near?",
+   "options": [
+    "The bees' hum",
+    "The temple bell",
+    "The river",
+    "A train"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The signs in the poem.",
+   "topic": "The signs"
+  },
+  {
+   "id": "11-keww1-9.q4",
+   "q": "Why must the tail 'blink'?",
+   "options": [
+    "Its eye-shaped spots are always open",
+    "It is tired",
+    "It is raining",
+    "It is night"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The closing lines.",
+   "topic": "Tail with eyes"
+  },
+  {
+   "id": "11-keww1-9.q5",
+   "q": "The word 'poetry' comes from a Greek word meaning what?",
+   "options": [
+    "To make",
+    "To sing",
+    "To cry",
+    "To travel"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Introduction to poetry.",
+   "topic": "What poetry is"
+  }
+ ],
+ "11-keww1-14": [
+  {
+   "id": "11-keww1-14.q1",
+   "q": "In which language does Padma Sachdev write?",
+   "options": [
+    "Dogri",
+    "Kashmiri",
+    "Punjabi",
+    "Bengali"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Note on the poet.",
+   "topic": "The poet"
+  },
+  {
+   "id": "11-keww1-14.q2",
+   "q": "Who is the Shahni in the poem?",
+   "options": [
+    "The poet's mother tongue, Dogri",
+    "A queen of Delhi",
+    "Her teacher",
+    "Her sister"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The poem.",
+   "topic": "The Shahni"
+  },
+  {
+   "id": "11-keww1-14.q3",
+   "q": "Which script did Dogri lose?",
+   "options": [
+    "Sharade",
+    "Devanagari",
+    "Roman",
+    "Gurmukhi"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Note on Dogri.",
+   "topic": "Dogri's story"
+  },
+  {
+   "id": "11-keww1-14.q4",
+   "q": "Dogri is now listed in which schedule of the Constitution?",
+   "options": [
+    "Schedule VIII",
+    "Schedule I",
+    "Schedule IV",
+    "Schedule XII"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Note on Dogri.",
+   "topic": "Dogri's story"
+  },
+  {
+   "id": "11-keww1-14.q5",
+   "q": "In whose list is Dogri first mentioned?",
+   "options": [
+    "Amir Khusro's",
+    "Kalidasa's",
+    "Tulsidas's",
+    "Babur's"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Note on Dogri.",
+   "topic": "Dogri's story"
+  }
+ ],
+ "11-keww1-16": [
+  {
+   "id": "11-keww1-16.q1",
+   "q": "Who wrote For Elkana?",
+   "options": [
+    "Nissim Ezekiel",
+    "Sujata Bhatt",
+    "Padma Sachdev",
+    "Ruskin Bond"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Note on the poet.",
+   "topic": "The scene"
+  },
+  {
+   "id": "11-keww1-16.q2",
+   "q": "How old is the son in the poem?",
+   "options": [
+    "Seven",
+    "Two",
+    "Twelve",
+    "Fifteen"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The poem.",
+   "topic": "The child"
+  },
+  {
+   "id": "11-keww1-16.q3",
+   "q": "In which month is the poem set?",
+   "options": [
+    "April",
+    "December",
+    "July",
+    "October"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The poem's opening.",
+   "topic": "The scene"
+  },
+  {
+   "id": "11-keww1-16.q4",
+   "q": "What holds the family together in the poem?",
+   "options": [
+    "The wife's laughter",
+    "The father's anger",
+    "A big dinner",
+    "Music on the radio"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The poem's ending.",
+   "topic": "Discipline"
+  },
+  {
+   "id": "11-keww1-16.q5",
+   "q": "What is the rhyme scheme of a limerick?",
+   "options": [
+    "aabba",
+    "abab",
+    "aabb",
+    "abcd"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Section on limericks.",
+   "topic": "Limerick"
+  }
+ ],
+ "11-keww1-26": [
+  {
+   "id": "11-keww1-26.q1",
+   "q": "Which book is this chapter taken from?",
+   "options": [
+    "Aspects of the Novel",
+    "A Passage to India",
+    "The Arabian Nights",
+    "Pride and Prejudice"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Note on the text.",
+   "topic": "Three voices"
+  },
+  {
+   "id": "11-keww1-26.q2",
+   "q": "How does Forster define a story?",
+   "options": [
+    "A narrative of events in time sequence",
+    "A list of characters",
+    "A poem with rhyme",
+    "A true newspaper report"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Forster's definition.",
+   "topic": "Definition"
+  },
+  {
+   "id": "11-keww1-26.q3",
+   "q": "What is the one merit of a story?",
+   "options": [
+    "Making the audience want to know what happens next",
+    "Being very long",
+    "Having a moral",
+    "Using hard words"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Forster's argument.",
+   "topic": "Definition"
+  },
+  {
+   "id": "11-keww1-26.q4",
+   "q": "Who survived by stopping her tale at a suspenseful moment?",
+   "options": [
+    "Scheherazade",
+    "Emily Bronte",
+    "Cinderella",
+    "Jane Austen"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The Arabian Nights example.",
+   "topic": "Scheherazade"
+  },
+  {
+   "id": "11-keww1-26.q5",
+   "q": "What does Forster say every novel contains?",
+   "options": [
+    "A clock",
+    "A map",
+    "A song",
+    "A villain"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The clock in fiction.",
+   "topic": "The clock"
+  }
+ ],
+ "11-keww1-27": [
+  {
+   "id": "11-keww1-27.q1",
+   "q": "Which dance form did Kumudini Lakhia learn?",
+   "options": [
+    "Kathak",
+    "Bharatanatyam",
+    "Kathakali",
+    "Odissi"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Her training.",
+   "topic": "Learning Kathak"
+  },
+  {
+   "id": "11-keww1-27.q2",
+   "q": "Who said she was 'born to dance'?",
+   "options": [
+    "Her mother",
+    "Ram Gopal",
+    "Her grandmother",
+    "Liaquat Ali"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Childhood.",
+   "topic": "Born to dance"
+  },
+  {
+   "id": "11-keww1-27.q3",
+   "q": "Which dance came from her arguments with her grandmother?",
+   "options": [
+    "Panch Paras",
+    "Duvidha",
+    "Umrao Jaan",
+    "Sur Sangam"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Her choreography.",
+   "topic": "Born to dance"
+  },
+  {
+   "id": "11-keww1-27.q4",
+   "q": "Where did she set up the Kadamb centre?",
+   "options": [
+    "Ahmedabad",
+    "Lahore",
+    "London",
+    "Kolkata"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Later life.",
+   "topic": "Kadamb"
+  },
+  {
+   "id": "11-keww1-27.q5",
+   "q": "In which year did she receive the Padma Shri?",
+   "options": [
+    "1987",
+    "1947",
+    "1962",
+    "2005"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Her awards.",
+   "topic": "Kadamb"
+  }
+ ],
+ "12-lekl1-12": [
+  {
+   "id": "12-lekl1-12.q1",
+   "q": "Who wrote Time and Time Again?",
+   "options": [
+    "A. K. Ramanujan",
+    "Nissim Ezekiel",
+    "Sujata Bhatt",
+    "Kamala Das"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Note on the poet.",
+   "topic": "Many clocks"
+  },
+  {
+   "id": "12-lekl1-12.q2",
+   "q": "What is odd about the city's clocks?",
+   "options": [
+    "Each shows a slightly different time",
+    "They are all stopped",
+    "They have no numbers",
+    "They ring every minute"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The poem's opening.",
+   "topic": "Many clocks"
+  },
+  {
+   "id": "12-lekl1-12.q3",
+   "q": "Which communities' towers are mentioned?",
+   "options": [
+    "Hindu, Christian and Muslim",
+    "Only Hindu",
+    "Only Muslim",
+    "Parsi and Jain"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The towers.",
+   "topic": "Communities"
+  },
+  {
+   "id": "12-lekl1-12.q4",
+   "q": "What is one possible reason a clock is 'eyeless'?",
+   "options": [
+    "A riot",
+    "A festival",
+    "A wedding",
+    "A school exam"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The damaged clock.",
+   "topic": "Eyeless clock"
+  },
+  {
+   "id": "12-lekl1-12.q5",
+   "q": "What larger idea do the clocks stand for?",
+   "options": [
+    "A city divided by quarrels",
+    "A city of rich people",
+    "A city of farmers",
+    "A city by the sea"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Theme of the poem.",
+   "topic": "Shared time"
+  }
+ ],
+ "11-khsk1-8": [
+  {
+   "id": "11-khsk1-8.q1",
+   "q": "यह पाठ किस नाटक से लिया गया है?",
+   "options": [
+    "भारतविजयनाटकम्",
+    "अभिज्ञानशाकुन्तलम्",
+    "स्वप्नवासवदत्तम्",
+    "मृच्छकटिकम्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ-परिचय।",
+   "topic": "स्रोत"
+  },
+  {
+   "id": "11-khsk1-8.q2",
+   "q": "'तन्तुवाय' का अर्थ क्या है?",
+   "options": [
+    "जुलाहा",
+    "सेठ",
+    "सिपाही",
+    "राजा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शब्दार्थ।",
+   "topic": "मोलभाव"
+  },
+  {
+   "id": "11-khsk1-8.q3",
+   "q": "विदेशी ने प्रमाणपत्र किससे प्राप्त किया था?",
+   "options": [
+    "शाहजहाँ से",
+    "अकबर से",
+    "शिवाजी से",
+    "अशोक से"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ-परिचय।",
+   "topic": "प्रमाणपत्र"
+  },
+  {
+   "id": "11-khsk1-8.q4",
+   "q": "पहले जुलाहे को विदेशी ने कितनी मुद्राएँ दीं?",
+   "options": [
+    "पचास",
+    "एक सौ बीस",
+    "सौ",
+    "पाँच"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पहला दृश्य।",
+   "topic": "प्रमाणपत्र"
+  },
+  {
+   "id": "11-khsk1-8.q5",
+   "q": "'कशया' का अर्थ क्या है?",
+   "options": [
+    "कोड़े से",
+    "तलवार से",
+    "हाथ से",
+    "पत्थर से"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शब्दार्थ।",
+   "topic": "विरोध"
+  }
+ ],
+ "11-khsk2-6": [
+  {
+   "id": "11-khsk2-6.q1",
+   "q": "यह पाठ किस काव्य से लिया गया है?",
+   "options": [
+    "भवानी भारती",
+    "रघुवंश",
+    "मेघदूत",
+    "बुद्धचरित"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ-परिचय।",
+   "topic": "रचनाकार"
+  },
+  {
+   "id": "11-khsk2-6.q2",
+   "q": "अरविन्द को किस कारागार में बंदी बनाया गया था?",
+   "options": [
+    "अलीपुर कारागार",
+    "तिहाड़",
+    "अंडमान",
+    "यरवदा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ-परिचय।",
+   "topic": "रचनाकार"
+  },
+  {
+   "id": "11-khsk2-6.q3",
+   "q": "'सुप्तसिंहाः' का अर्थ क्या है?",
+   "options": [
+    "सोए हुए सिंह",
+    "दौड़ते घोड़े",
+    "उड़ते पक्षी",
+    "गरजते बादल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दूसरा श्लोक।",
+   "topic": "माँ की पुकार"
+  },
+  {
+   "id": "11-khsk2-6.q4",
+   "q": "'शतघ्नी' (शतङ्नी) शब्द का अर्थ क्या है?",
+   "options": [
+    "तोप",
+    "तलवार",
+    "धनुष",
+    "ढाल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शब्दार्थ।",
+   "topic": "सबको आह्वान"
+  },
+  {
+   "id": "11-khsk2-6.q5",
+   "q": "'पञ्चनद' किस प्रदेश को कहा गया है?",
+   "options": [
+    "पंजाब",
+    "बंगाल",
+    "केरल",
+    "गुजरात"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सातवाँ श्लोक।",
+   "topic": "सबको आह्वान"
+  }
+ ],
+ "11-khsk2-7": [
+  {
+   "id": "11-khsk2-7.q1",
+   "q": "यह पाठ किस संग्रह से है?",
+   "options": [
+    "तदेव गगनं सैव धरा",
+    "भवानी भारती",
+    "रूपरुद्रीयम्",
+    "पाषाणीकन्या"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ-परिचय।",
+   "topic": "कवि"
+  },
+  {
+   "id": "11-khsk2-7.q2",
+   "q": "श्रीनिवास रथ का जन्म कहाँ हुआ?",
+   "options": [
+    "पुरी",
+    "उज्जैन",
+    "वाराणसी",
+    "दिल्ली"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ-परिचय।",
+   "topic": "कवि"
+  },
+  {
+   "id": "11-khsk2-7.q3",
+   "q": "'कण्टकिनी' का अर्थ क्या है?",
+   "options": [
+    "नागफनी (कैक्टस)",
+    "गुलाब",
+    "कमल",
+    "तुलसी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शब्दार्थ।",
+   "topic": "नागफनी"
+  },
+  {
+   "id": "11-khsk2-7.q4",
+   "q": "'तारकायुद्धसम्भावना' किसकी ओर संकेत करता है?",
+   "options": [
+    "स्टार वार",
+    "खेल प्रतियोगिता",
+    "वर्षा",
+    "त्योहार"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शब्दार्थ।",
+   "topic": "टेक"
+  },
+  {
+   "id": "11-khsk2-7.q5",
+   "q": "गीत का मुख्य संदेश क्या है?",
+   "options": [
+    "तकनीक के मोह में जीवन-मूल्य न भूलें",
+    "विज्ञान छोड़ दें",
+    "केवल यन्त्र अपनाएँ",
+    "नगर छोड़ दें"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ-परिचय।",
+   "topic": "यन्त्रमोह"
+  }
+ ],
+ "11-khsk2-8": [
+  {
+   "id": "11-khsk2-8.q1",
+   "q": "यह एकांकी किस संग्रह से है?",
+   "options": [
+    "रूपरुद्रीयम्",
+    "भवानी भारती",
+    "शिवराजविजय",
+    "भारतविजयनाटकम्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ-परिचय।",
+   "topic": "अर्थ"
+  },
+  {
+   "id": "11-khsk2-8.q2",
+   "q": "भवानीदत्त का पेशा क्या था?",
+   "options": [
+    "हाईकोर्ट के वकील",
+    "डॉक्टर",
+    "व्यापारी",
+    "शिक्षक"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ-परिचय।",
+   "topic": "भवानीदत्त का भेदभाव"
+  },
+  {
+   "id": "11-khsk2-8.q3",
+   "q": "सिन्धु का मित्र कौन था?",
+   "options": [
+    "सोमधर",
+    "हरण",
+    "रामदत्त",
+    "भवानीदत्त"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पहला दृश्य।",
+   "topic": "भवानीदत्त का भेदभाव"
+  },
+  {
+   "id": "11-khsk2-8.q4",
+   "q": "सोमधर सिन्धु को किसमें घर लाया?",
+   "options": [
+    "रिक्शे में",
+    "कार में",
+    "बस में",
+    "नाव में"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अंतिम दृश्य।",
+   "topic": "दुर्घटना"
+  },
+  {
+   "id": "11-khsk2-8.q5",
+   "q": "भवानीदत्त की पत्नी का नाम क्या था?",
+   "options": [
+    "रत्ना",
+    "मेरी",
+    "सीता",
+    "गीता"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पहला दृश्य।",
+   "topic": "बदलाव"
+  }
+ ],
+ "12-lhsk1-3": [
+  {
+   "id": "12-lhsk1-3.q1",
+   "q": "यह पाठ किस ग्रन्थ से लिया गया है?",
+   "options": [
+    "रघुवंश",
+    "मेघदूत",
+    "कुमारसम्भव",
+    "किरातार्जुनीयम्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ-परिचय।",
+   "topic": "स्रोत"
+  },
+  {
+   "id": "12-lhsk1-3.q2",
+   "q": "रघुवंशी कम क्यों बोलते थे?",
+   "options": [
+    "सत्य के लिए",
+    "डर के कारण",
+    "आलस्य से",
+    "क्रोध से"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पहला श्लोक।",
+   "topic": "रघुवंशियों के गुण"
+  },
+  {
+   "id": "12-lhsk1-3.q3",
+   "q": "राजाओं में पहले कौन थे?",
+   "options": [
+    "वैवस्वत मनु",
+    "दिलीप",
+    "रघु",
+    "राम"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चौथा श्लोक।",
+   "topic": "रघुवंशियों के गुण"
+  },
+  {
+   "id": "12-lhsk1-3.q4",
+   "q": "दिलीप के कर लेने की तुलना किससे की गई है?",
+   "options": [
+    "सूर्य के जल खींचने से",
+    "नदी के बहने से",
+    "हवा के चलने से",
+    "पेड़ के फलने से"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सातवाँ श्लोक।",
+   "topic": "सूर्य की उपमा"
+  },
+  {
+   "id": "12-lhsk1-3.q5",
+   "q": "'प्रणवः' का अर्थ क्या है?",
+   "options": [
+    "ओंकार",
+    "राजा",
+    "चन्द्रमा",
+    "सागर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शब्दार्थ।",
+   "topic": "रघुवंशियों के गुण"
+  }
+ ],
+ "12-lhsk1-4": [
+  {
+   "id": "12-lhsk1-4.q1",
+   "q": "'शिवराजविजय' के लेखक कौन हैं?",
+   "options": [
+    "पं. अम्बिकादत्त व्यास",
+    "कालिदास",
+    "बाणभट्ट",
+    "मथुराप्रसाद दीक्षित"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ-परिचय।",
+   "topic": "स्रोत"
+  },
+  {
+   "id": "12-lhsk1-4.q2",
+   "q": "द्वारपाल किस दुर्ग पर पहरा दे रहा था?",
+   "options": [
+    "प्रतापदुर्ग",
+    "रायगढ़",
+    "सिंहगढ़",
+    "पुरन्दर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ का आरम्भ।",
+   "topic": "पहरा"
+  },
+  {
+   "id": "12-lhsk1-4.q3",
+   "q": "'भुशुण्डी' का अर्थ क्या है?",
+   "options": [
+    "बंदूक",
+    "भाला",
+    "ढाल",
+    "घोड़ा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ का आरम्भ।",
+   "topic": "पहरा"
+  },
+  {
+   "id": "12-lhsk1-4.q4",
+   "q": "संन्यासी ने द्वारपाल को क्या देने का लालच दिया?",
+   "options": [
+    "ताँबे को सोना बनाने वाला भस्म",
+    "एक घोड़ा",
+    "एक गाँव",
+    "राजा का पद"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "संवाद।",
+   "topic": "लालच"
+  },
+  {
+   "id": "12-lhsk1-4.q5",
+   "q": "संन्यासी वास्तव में कौन था?",
+   "options": [
+    "श्री गौरसिंह",
+    "औरंगज़ेब",
+    "शिवाजी का शत्रु",
+    "एक चोर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ का अंत।",
+   "topic": "परीक्षा"
+  }
+ ],
+ "12-lhsk2-9": [
+  {
+   "id": "12-lhsk2-9.q1",
+   "q": "यह कथा मूल रूप से किस भाषा में लिखी गई थी?",
+   "options": [
+    "ओड़िया",
+    "मलयालम",
+    "बांग्ला",
+    "तमिल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ-परिचय।",
+   "topic": "स्रोत"
+  },
+  {
+   "id": "12-lhsk2-9.q2",
+   "q": "श्रीनायार किस विभाग में सचिव थे?",
+   "options": [
+    "खाद्य-आपूर्ति विभाग",
+    "शिक्षा विभाग",
+    "रेल विभाग",
+    "वन विभाग"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कथा।",
+   "topic": "कर्मठ अधिकारी"
+  },
+  {
+   "id": "12-lhsk2-9.q3",
+   "q": "श्रीनायार अपना धन किसके पास भेजते थे?",
+   "options": [
+    "सुश्री मेरी के पास",
+    "श्रीदास के पास",
+    "अपने भाई के पास",
+    "बैंक में"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मेरी का पत्र।",
+   "topic": "गुप्त दान"
+  },
+  {
+   "id": "12-lhsk2-9.q4",
+   "q": "अनाथाश्रम में अब कितने बच्चे पलते थे?",
+   "options": [
+    "सौ से अधिक",
+    "दस",
+    "पचास",
+    "एक हज़ार"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मेरी का पत्र।",
+   "topic": "मेरी का पत्र"
+  },
+  {
+   "id": "12-lhsk2-9.q5",
+   "q": "संस्कृत अनुवाद किसने किया?",
+   "options": [
+    "डॉ. नारायण दाश",
+    "चन्द्रशेखर दास वर्मा",
+    "श्रीनिवास रथ",
+    "अभिराज राजेन्द्र मिश्र"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ-परिचय।",
+   "topic": "स्रोत"
+  }
+ ],
+ "8-khel-yatra-1": [
+  {
+   "id": "8-khel-yatra-1.q1",
+   "q": "In Baraf Pani, what does the Upstander say to stop the Bully?",
+   "options": [
+    "Stop, that's not okay!",
+    "Run faster!",
+    "You are out!",
+    "Freeze now!"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity FPE-3.",
+   "topic": "Upstander"
+  },
+  {
+   "id": "8-khel-yatra-1.q2",
+   "q": "What does the Progressive Mass Drill count up to?",
+   "options": [
+    "Eight",
+    "Three",
+    "Twenty",
+    "One hundred"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity FPE-2.",
+   "topic": "Conduction"
+  },
+  {
+   "id": "8-khel-yatra-1.q3",
+   "q": "What did the towel show in the Conduction Relay?",
+   "options": [
+    "It slows heat passing to the hand",
+    "It makes the object heavier",
+    "It makes you run faster",
+    "It changes the object's colour"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity FPE-5.",
+   "topic": "Conduction"
+  },
+  {
+   "id": "8-khel-yatra-1.q4",
+   "q": "Throwing a ball at a target shows which motion?",
+   "options": [
+    "Projectile motion",
+    "Rotational motion",
+    "Linear motion",
+    "No motion"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity FPE-6.",
+   "topic": "Three motions"
+  },
+  {
+   "id": "8-khel-yatra-1.q5",
+   "q": "For how long do you count breaths to find the breathing rate?",
+   "options": [
+    "60 seconds",
+    "5 seconds",
+    "10 minutes",
+    "One hour"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity FPE-7.",
+   "topic": "Breath and pulse"
+  }
+ ],
+ "8-khel-yatra-2": [
+  {
+   "id": "8-khel-yatra-2.q1",
+   "q": "How is BMI calculated?",
+   "options": [
+    "Weight in kg ÷ (height in m)²",
+    "Height ÷ weight",
+    "Weight × age",
+    "Height + weight"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Circle time in MF-9.",
+   "topic": "Fitness tests"
+  },
+  {
+   "id": "8-khel-yatra-2.q2",
+   "q": "Which part of the body does the Crab Crawl Ball Relay build?",
+   "options": [
+    "Core muscles",
+    "Eyesight",
+    "Hearing",
+    "Teeth"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity MF-5.",
+   "topic": "Team relays"
+  },
+  {
+   "id": "8-khel-yatra-2.q3",
+   "q": "In Kick Volleyball, what is used instead of hands?",
+   "options": [
+    "Feet",
+    "Head only",
+    "A racquet",
+    "A stick"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity MF-7.",
+   "topic": "Kick Volleyball"
+  },
+  {
+   "id": "8-khel-yatra-2.q4",
+   "q": "Which test checks agility in the assessment?",
+   "options": [
+    "The T-Test",
+    "600 m run",
+    "Sit and reach",
+    "Push-ups"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Assessment.",
+   "topic": "Fitness tests"
+  },
+  {
+   "id": "8-khel-yatra-2.q5",
+   "q": "In Swasthya Daud, what does the second chaser stand for?",
+   "options": [
+    "The wish to avoid exercise",
+    "Healthy food",
+    "Sleep",
+    "Water"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity MF-9.",
+   "topic": "Swasthya Daud"
+  }
+ ],
+ "8-khel-yatra-3": [
+  {
+   "id": "8-khel-yatra-3.q1",
+   "q": "Which start is used for races up to 400 m?",
+   "options": [
+    "Crouch or sitting start",
+    "Standing start",
+    "Rolling start",
+    "Flying start"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Techniques to start the race.",
+   "topic": "Crouch start"
+  },
+  {
+   "id": "8-khel-yatra-3.q2",
+   "q": "Which foot goes on the front block?",
+   "options": [
+    "The foot of the stronger leg",
+    "Always the left foot",
+    "The weaker foot",
+    "Neither foot"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "FSA-1, On your marks.",
+   "topic": "Crouch start"
+  },
+  {
+   "id": "8-khel-yatra-3.q3",
+   "q": "About what angle should the front knee make in the Set position?",
+   "options": [
+    "About 90 degrees",
+    "About 10 degrees",
+    "About 180 degrees",
+    "About 300 degrees"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "FSA-1, Set position.",
+   "topic": "Crouch start"
+  },
+  {
+   "id": "8-khel-yatra-3.q4",
+   "q": "What are the four phases of the long jump?",
+   "options": [
+    "Approach, take-off, flight, landing",
+    "Grip, swing, release, follow",
+    "Serve, set, spike, block",
+    "Start, turn, dive, finish"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "FSA-4.",
+   "topic": "Long jump"
+  },
+  {
+   "id": "8-khel-yatra-3.q5",
+   "q": "What shape is the high jump approach run?",
+   "options": [
+    "J-shaped",
+    "Circular",
+    "Zigzag",
+    "Straight only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "FSA-9.",
+   "topic": "High jump"
+  }
+ ],
+ "8-khel-yatra-4": [
+  {
+   "id": "8-khel-yatra-4.q1",
+   "q": "What were early names of table tennis?",
+   "options": [
+    "Ping-Pong and Gossima",
+    "Shuttle and Cock",
+    "Squash and Pelota",
+    "Tennis and Fives"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Introduction to the unit.",
+   "topic": "Two grips"
+  },
+  {
+   "id": "8-khel-yatra-4.q2",
+   "q": "Which grip holds the racquet like a pen?",
+   "options": [
+    "Penhold grip",
+    "Shakehand grip",
+    "Fist grip",
+    "Hammer grip"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "TT-1.",
+   "topic": "Two grips"
+  },
+  {
+   "id": "8-khel-yatra-4.q3",
+   "q": "How wide is the table's end line?",
+   "options": [
+    "1.525 m",
+    "5 m",
+    "0.5 m",
+    "10 m"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "TT-2.",
+   "topic": "Two grips"
+  },
+  {
+   "id": "8-khel-yatra-4.q4",
+   "q": "What does a backspin service do to the ball after it bounces?",
+   "options": [
+    "Slows it down",
+    "Makes it jump higher",
+    "Makes it disappear",
+    "Turns it into topspin"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "TT-7.",
+   "topic": "Service spin"
+  },
+  {
+   "id": "8-khel-yatra-4.q5",
+   "q": "Which stroke is used against a high returned ball?",
+   "options": [
+    "Smash",
+    "Push",
+    "Basic service",
+    "Block"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "TT-12.",
+   "topic": "Smash"
+  }
+ ],
+ "8-khel-yatra-5": [
+  {
+   "id": "8-khel-yatra-5.q1",
+   "q": "How many players from each team are on court?",
+   "options": [
+    "Six",
+    "Five",
+    "Eleven",
+    "Two"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Introduction to the unit.",
+   "topic": "Six a side"
+  },
+  {
+   "id": "8-khel-yatra-5.q2",
+   "q": "How many touches may a team use to return the ball?",
+   "options": [
+    "Up to three, not counting a block",
+    "Only one",
+    "Up to five",
+    "As many as needed"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Introduction to the unit.",
+   "topic": "Six a side"
+  },
+  {
+   "id": "8-khel-yatra-5.q3",
+   "q": "What is another name for the underhand pass?",
+   "options": [
+    "Bump pass",
+    "Smash",
+    "Ace",
+    "Penhold"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "VB-1.",
+   "topic": "Underhand pass"
+  },
+  {
+   "id": "8-khel-yatra-5.q4",
+   "q": "Where is a block performed?",
+   "options": [
+    "Close to the net",
+    "At the back line",
+    "Outside the court",
+    "On the bench"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "VB-7.",
+   "topic": "Block and dig"
+  },
+  {
+   "id": "8-khel-yatra-5.q5",
+   "q": "Which skill uses the forearms to save a spike near the floor?",
+   "options": [
+    "Dig",
+    "Overhead serve",
+    "Setting",
+    "Spike"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "VB-8.",
+   "topic": "Block and dig"
+  }
+ ],
+ "8-khel-yatra-6": [
+  {
+   "id": "8-khel-yatra-6.q1",
+   "q": "Which text is the first systematic text of yoga practice?",
+   "options": [
+    "Patanjali's Yoga Sutra",
+    "Gheranda Samhita",
+    "Hatha Pradipika",
+    "Raghuvamsha"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Roots of yoga.",
+   "topic": "Yamas"
+  },
+  {
+   "id": "8-khel-yatra-6.q2",
+   "q": "Which Yama means non-stealing?",
+   "options": [
+    "Asteya",
+    "Satya",
+    "Ahimsa",
+    "Tapas"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Yamas.",
+   "topic": "Yamas"
+  },
+  {
+   "id": "8-khel-yatra-6.q3",
+   "q": "What does Kapalabhati mean?",
+   "options": [
+    "Shining skull",
+    "Pond gesture",
+    "Warrior pose",
+    "Moon breath"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Kapalabhati section.",
+   "topic": "Breath practice"
+  },
+  {
+   "id": "8-khel-yatra-6.q4",
+   "q": "Surya Bhedana Pranayama is breathing through which nostril first?",
+   "options": [
+    "The right nostril",
+    "The left nostril",
+    "Both together",
+    "The mouth"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pranayama section.",
+   "topic": "Breath practice"
+  },
+  {
+   "id": "8-khel-yatra-6.q5",
+   "q": "What does Tadagi Mudra mean?",
+   "options": [
+    "The pond gesture",
+    "The tree pose",
+    "The lion's roar",
+    "The sun salute"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mudra section.",
+   "topic": "Steady and easy"
+  }
  ]
 }
