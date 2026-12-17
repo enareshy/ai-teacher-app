@@ -6815,5 +6815,680 @@
    "Khel Ratna, Arjuna",
    "WHO"
   ]
+ },
+ "12-leec2-1": {
+  "summary": "Microeconomics studies how individual consumers, firms and markets make choices. Because resources are scarce and have alternative uses, every economy must decide what, how and for whom to produce.",
+  "ideas": [
+   "Resources are limited but wants are many, so we must choose.",
+   "What to produce, how to produce, and for whom to produce.",
+   "The PPF shows combinations of two goods an economy can produce with full use of resources.",
+   "The value of the next best alternative given up when making a choice."
+  ],
+  "quiz": [
+   "What does a point inside the PPF show?",
+   "Define opportunity cost with an example."
+  ],
+  "labels": [
+   "Scarcity and choice",
+   "Central problems",
+   "Production possibility frontier",
+   "Opportunity cost"
+  ],
+  "visuals": [
+   "Scarcity",
+   "3 central problems",
+   "PPF curve",
+   "Next best alternative"
+  ]
+ },
+ "12-leec2-2": {
+  "summary": "Consumer behaviour theory explains how a consumer chooses a bundle of goods to get the most satisfaction within a budget. It uses utility analysis and indifference curves, and derives the demand curve.",
+  "ideas": [
+   "Total utility rises at a falling rate; marginal utility diminishes as more units are consumed.",
+   "Shows all bundles a consumer can buy with given income and prices.",
+   "Shows bundles giving equal satisfaction; slope is MRS, convex to origin.",
+   "Law of demand: price and quantity demanded move inversely, other things equal."
+  ],
+  "quiz": [
+   "State the condition for consumer equilibrium using indifference curves.",
+   "Why does a demand curve slope downward?"
+  ],
+  "labels": [
+   "Utility",
+   "Budget line",
+   "Indifference curve",
+   "Demand"
+  ],
+  "visuals": [
+   "Diminishing MU",
+   "Budget line",
+   "Indifference curve",
+   "Downward demand"
+  ]
+ },
+ "12-leec2-3": {
+  "summary": "This chapter studies how firms turn inputs into output and what it costs. It covers the production function, returns to a factor, and short-run and long-run cost curves.",
+  "ideas": [
+   "Shows the maximum output from given inputs: Q = f(L, K).",
+   "In the short run, marginal product first rises, then falls (law of variable proportions).",
+   "TC = TFC + TVC; AC, AVC and MC curves are U-shaped.",
+   "All inputs vary; returns to scale may be increasing, constant or decreasing."
+  ],
+  "quiz": [
+   "Why is the MC curve U-shaped?",
+   "Distinguish between returns to a factor and returns to scale."
+  ],
+  "labels": [
+   "Production function",
+   "Returns to a factor",
+   "Short-run costs",
+   "Long-run"
+  ],
+  "visuals": [
+   "Q = f(L,K)",
+   "Variable proportions",
+   "U-shaped costs",
+   "Returns to scale"
+  ]
+ },
+ "12-leec2-4": {
+  "summary": "Under perfect competition there are many buyers and sellers of a homogeneous product, with free entry and exit. A firm is a price-taker and maximises profit where price equals marginal cost.",
+  "ideas": [
+   "Many firms, identical goods, perfect information, free entry and exit.",
+   "Each firm accepts the market price; its demand (AR=MR) is horizontal.",
+   "Produce where P = MC and MC is rising.",
+   "The firm's supply curve is the rising part of MC above minimum AVC."
+  ],
+  "quiz": [
+   "Why is a perfectly competitive firm a price taker?",
+   "Derive the short-run supply curve of a firm."
+  ],
+  "labels": [
+   "Features",
+   "Price taker",
+   "Profit maximisation",
+   "Supply curve"
+  ],
+  "visuals": [
+   "Many firms",
+   "Horizontal AR",
+   "P = MC",
+   "MC above AVC"
+  ]
+ },
+ "12-leec2-5": {
+  "summary": "Market equilibrium is where market demand equals market supply. Shifts in demand or supply change the equilibrium price and quantity; price ceilings and floors are government interventions.",
+  "ideas": [
+   "Demand = supply at the equilibrium price.",
+   "Excess demand raises price; excess supply lowers it.",
+   "A rise in demand raises both price and quantity; a rise in supply lowers price and raises quantity.",
+   "A price ceiling (below equilibrium) causes shortage; a price floor (above) causes surplus."
+  ],
+  "quiz": [
+   "What happens to equilibrium when demand increases?",
+   "Why does a price ceiling lead to rationing?"
+  ],
+  "labels": [
+   "Equilibrium",
+   "Excess demand/supply",
+   "Shifts",
+   "Price controls"
+  ],
+  "visuals": [
+   "D = S",
+   "Shortage and surplus",
+   "Shifting curves",
+   "Ceiling and floor"
+  ]
+ },
+ "12-leec1-1": {
+  "summary": "Macroeconomics studies the economy as a whole: total output, employment, price level and growth. It emerged strongly after the Great Depression and Keynes's work.",
+  "ideas": [
+   "Macro looks at aggregates like national income and unemployment.",
+   "The 1929 crash and mass unemployment led to Keynesian economics.",
+   "Households, firms, government and the rest of the world interact.",
+   "Production is mainly by private firms for profit, using wage labour."
+  ],
+  "quiz": [
+   "How did the Great Depression influence macroeconomics?",
+   "Name the four sectors of an economy."
+  ],
+  "labels": [
+   "Macro vs micro",
+   "Great Depression",
+   "Sectors",
+   "Capitalist economy"
+  ],
+  "visuals": [
+   "Aggregates",
+   "1929",
+   "Four sectors",
+   "Private enterprise"
+  ]
+ },
+ "12-leec1-2": {
+  "summary": "National income accounting measures the value of goods and services produced in a country. It explains the circular flow of income and three methods: product (value added), income and expenditure.",
+  "ideas": [
+   "Income flows from firms to households and spending flows back.",
+   "Value added, income and expenditure methods give the same GDP.",
+   "GNP = GDP + net factor income from abroad; NNP = GNP − depreciation.",
+   "Real GDP uses constant prices; the GDP deflator = nominal/real × 100."
+  ],
+  "quiz": [
+   "Explain the value added method.",
+   "Why is real GDP a better measure of welfare than nominal GDP?"
+  ],
+  "labels": [
+   "Circular flow",
+   "Three methods",
+   "GDP and GNP",
+   "Real vs nominal"
+  ],
+  "visuals": [
+   "Circular flow",
+   "3 methods",
+   "GDP → GNP → NNP",
+   "GDP deflator"
+  ]
+ },
+ "12-leec1-3": {
+  "summary": "Money solves the problems of barter. This chapter covers functions of money, money supply, how banks create credit, and how the RBI controls money through policy tools.",
+  "ideas": [
+   "Medium of exchange, unit of account, store of value, standard of deferred payment.",
+   "M1 = currency with public + demand deposits (+ other deposits with RBI).",
+   "Banks lend out deposits beyond reserves; money multiplier = 1/CRR.",
+   "Repo rate, reverse repo, CRR, SLR and open market operations."
+  ],
+  "quiz": [
+   "How do commercial banks create money?",
+   "What happens to money supply if the RBI raises CRR?"
+  ],
+  "labels": [
+   "Functions of money",
+   "Money supply",
+   "Credit creation",
+   "RBI tools"
+  ],
+  "visuals": [
+   "4 functions",
+   "M1",
+   "Money multiplier",
+   "Repo and CRR"
+  ]
+ },
+ "12-leec1-4": {
+  "summary": "Keynes showed that output and employment depend on aggregate demand. Equilibrium income is where aggregate demand equals aggregate supply; the investment multiplier explains how spending changes income.",
+  "ideas": [
+   "AD = C + I (+ G + NX); consumption depends on income.",
+   "MPC + MPS = 1; MPC is the share of extra income consumed.",
+   "Income settles where AD = AS, or saving = investment.",
+   "k = 1/(1 − MPC); excess or deficient demand creates inflationary or deflationary gaps."
+  ],
+  "quiz": [
+   "Explain the working of the investment multiplier.",
+   "What is deficient demand and how can it be corrected?"
+  ],
+  "labels": [
+   "Aggregate demand",
+   "Propensities",
+   "Equilibrium",
+   "Multiplier"
+  ],
+  "visuals": [
+   "AD = C + I",
+   "MPC + MPS = 1",
+   "S = I",
+   "k = 1/(1−MPC)"
+  ]
+ },
+ "12-leec1-5": {
+  "summary": "The government budget is a statement of expected receipts and spending for a year. It covers revenue and capital accounts, types of deficits, and how fiscal policy affects the economy.",
+  "ideas": [
+   "Revenue budget (revenue receipts and expenditure) and capital budget.",
+   "Tax and non-tax revenue; capital receipts include borrowing and disinvestment.",
+   "Revenue deficit, fiscal deficit, primary deficit = fiscal deficit − interest payments.",
+   "Government spending and taxes are used to stabilise the economy and redistribute income."
+  ],
+  "quiz": [
+   "Distinguish between revenue and capital expenditure.",
+   "What does a large fiscal deficit indicate?"
+  ],
+  "labels": [
+   "Budget components",
+   "Receipts",
+   "Deficits",
+   "Fiscal policy"
+  ],
+  "visuals": [
+   "Revenue vs capital",
+   "Taxes, borrowing",
+   "Fiscal deficit",
+   "Fiscal policy"
+  ]
+ },
+ "12-leec1-6": {
+  "summary": "An open economy trades goods, services and capital with other countries. The chapter explains the balance of payments, foreign exchange rates and exchange rate systems.",
+  "ideas": [
+   "Records all transactions with the rest of the world: current and capital accounts.",
+   "Trade in goods and services, income and transfers.",
+   "Price of one currency in terms of another, set by demand and supply.",
+   "Fixed, flexible and managed floating rates; depreciation makes exports cheaper."
+  ],
+  "quiz": [
+   "What is included in the current account?",
+   "How does rupee depreciation affect exports?"
+  ],
+  "labels": [
+   "Balance of payments",
+   "Current account",
+   "Exchange rate",
+   "Exchange systems"
+  ],
+  "visuals": [
+   "BoP",
+   "Trade balance",
+   "₹ per $",
+   "Floating rate"
+  ]
+ },
+ "11-keec1-1": {
+  "summary": "At independence India's economy was poor and stagnant after two centuries of colonial rule. Agriculture was backward, industry undeveloped, trade served Britain, and infrastructure was weak.",
+  "ideas": [
+   "Stagnant, low productivity due to zamindari, lack of irrigation and forced commercialisation.",
+   "Handicrafts declined; modern industry was small; no capital goods base.",
+   "India exported raw materials and imported British manufactured goods; export surplus drained wealth.",
+   "High death and birth rates, low literacy; railways built for colonial interests."
+  ],
+  "quiz": [
+   "How did colonial rule harm Indian handicrafts?",
+   "Why was there an export surplus under colonial rule?"
+  ],
+  "labels": [
+   "Agriculture",
+   "Industry",
+   "Foreign trade",
+   "Demography and infrastructure"
+  ],
+  "visuals": [
+   "Zamindari",
+   "Deindustrialisation",
+   "Raw materials out",
+   "Railways"
+  ]
+ },
+ "11-keec1-2": {
+  "summary": "From 1950 to 1990 India followed five-year plans aiming at growth, modernisation, self-reliance and equity. Land reforms and the Green Revolution changed farming, and a large public sector built industry, with import substitution.",
+  "ideas": [
+   "Growth, modernisation, self-reliance and equity.",
+   "Land reforms, land ceilings and the Green Revolution with HYV seeds raised food output.",
+   "Public sector led heavy industry; Industrial Policy Resolution 1956; licensing.",
+   "Inward-looking import substitution with tariffs and quotas."
+  ],
+  "quiz": [
+   "What were the benefits and limits of the Green Revolution?",
+   "Why did India adopt import substitution?"
+  ],
+  "labels": [
+   "Planning goals",
+   "Agriculture",
+   "Industry",
+   "Trade policy"
+  ],
+  "visuals": [
+   "4 goals",
+   "Green Revolution",
+   "Public sector",
+   "Import substitution"
+  ]
+ },
+ "11-keec1-3": {
+  "summary": "In 1991 India faced a balance of payments crisis and began economic reforms: liberalisation, privatisation and globalisation. The chapter assesses their effects on growth, agriculture, industry and employment.",
+  "ideas": [
+   "Foreign exchange reserves fell very low; India borrowed from IMF and World Bank.",
+   "Removing licences, freeing interest rates, opening trade.",
+   "Selling stakes in public enterprises (disinvestment).",
+   "Integration with world economy; WTO, outsourcing and FDI."
+  ],
+  "quiz": [
+   "Why did India introduce reforms in 1991?",
+   "Evaluate the effects of reforms on agriculture."
+  ],
+  "labels": [
+   "1991 crisis",
+   "Liberalisation",
+   "Privatisation",
+   "Globalisation"
+  ],
+  "visuals": [
+   "BoP crisis",
+   "Delicensing",
+   "Disinvestment",
+   "WTO, outsourcing"
+  ]
+ },
+ "11-keec1-4": {
+  "summary": "Human capital is the stock of skills, knowledge and health in people. Education and health spending raise productivity and growth; the chapter reviews India's progress and problems.",
+  "ideas": [
+   "People's skills and health that make them productive.",
+   "Education, health, on-the-job training, migration and information.",
+   "Human capital treats people as means; human development treats well-being as an end.",
+   "Expanding literacy and enrolment, but quality, gender gaps and spending remain issues."
+  ],
+  "quiz": [
+   "How does education raise economic growth?",
+   "Distinguish human capital from human development."
+  ],
+  "labels": [
+   "Human capital",
+   "Sources",
+   "Human development",
+   "India's education"
+  ],
+  "visuals": [
+   "Skills and health",
+   "5 sources",
+   "Means vs end",
+   "Literacy"
+  ]
+ },
+ "11-keec1-5": {
+  "summary": "Rural development improves the lives of people in villages. It covers rural credit, agricultural marketing, diversification, organic farming and sustainable development.",
+  "ideas": [
+   "NABARD, cooperatives, regional rural banks and self-help groups replaced moneylenders.",
+   "Regulated markets, cooperative marketing and storage help farmers get fair prices.",
+   "Animal husbandry, fisheries, horticulture and non-farm jobs reduce risk.",
+   "Farming without chemicals is sustainable and healthy, though yields may be lower."
+  ],
+  "quiz": [
+   "How do self-help groups help rural women?",
+   "Why is diversification of rural activities needed?"
+  ],
+  "labels": [
+   "Rural credit",
+   "Marketing",
+   "Diversification",
+   "Organic farming"
+  ],
+  "visuals": [
+   "NABARD, SHGs",
+   "Regulated mandis",
+   "Dairy, fisheries",
+   "Organic farming"
+  ]
+ },
+ "11-keec1-6": {
+  "summary": "This chapter explains workers, employment and unemployment in India. It covers the workforce, self-employment and wage work, the shift to informal jobs, and types of unemployment.",
+  "ideas": [
+   "Workers include self-employed, regular salaried and casual wage labourers.",
+   "Most workers are in agriculture; services are growing.",
+   "Most jobs are informal, without social security or job protection.",
+   "Disguised, seasonal, open and educated unemployment; schemes like MGNREGA help."
+  ],
+  "quiz": [
+   "What is disguised unemployment?",
+   "Why is the informal sector growing?"
+  ],
+  "labels": [
+   "Workforce",
+   "Sectors",
+   "Informalisation",
+   "Unemployment"
+  ],
+  "visuals": [
+   "3 types of workers",
+   "Primary, secondary, tertiary",
+   "Informal sector",
+   "MGNREGA"
+  ]
+ },
+ "11-keec1-7": {
+  "summary": "Economic growth puts pressure on the environment through pollution and resource depletion. Sustainable development meets present needs without compromising future generations.",
+  "ideas": [
+   "Supplies resources, absorbs waste, sustains life and gives beauty.",
+   "Air and water pollution, land degradation, deforestation and loss of biodiversity.",
+   "Development that meets present needs without harming future generations' ability to meet theirs.",
+   "Renewable energy, LPG and CNG, solar power, organic farming and traditional knowledge."
+  ],
+  "quiz": [
+   "Define sustainable development.",
+   "Suggest two strategies for sustainable development in India."
+  ],
+  "labels": [
+   "Functions of environment",
+   "India's problems",
+   "Sustainable development",
+   "Strategies"
+  ],
+  "visuals": [
+   "4 functions",
+   "Pollution",
+   "Brundtland",
+   "Renewables"
+  ]
+ },
+ "11-keec1-8": {
+  "summary": "This chapter compares the development of India, China and Pakistan since around 1950. It looks at growth strategies, population, sectoral shifts and human development indicators.",
+  "ideas": [
+   "All three began planned development around the same time with similar incomes.",
+   "Great Leap Forward, Cultural Revolution, then 1978 reforms with SEZs and FDI.",
+   "Mixed economy with political instability and dependence on foreign aid and remittances.",
+   "China leads in growth and human development; India's services grew fastest."
+  ],
+  "quiz": [
+   "Why did China grow faster than India after 1978?",
+   "Compare the sectoral structure of India and China."
+  ],
+  "labels": [
+   "Similar starts",
+   "China's path",
+   "Pakistan's path",
+   "Comparison"
+  ],
+  "visuals": [
+   "1947–49 start",
+   "1978 reforms",
+   "Instability",
+   "HDI comparison"
+  ]
+ },
+ "11-kest1-1": {
+  "summary": "Statistics is the collection, organisation, presentation, analysis and interpretation of numerical data. In economics it helps us understand problems and make policy.",
+  "ideas": [
+   "Study of how scarce resources are used to satisfy wants; consumption, production, distribution.",
+   "Plural: numerical facts; singular: methods of handling data.",
+   "Statistics helps describe economic facts precisely and find relationships.",
+   "It deals with aggregates, not individuals, and can be misused."
+  ],
+  "quiz": [
+   "Explain statistics in plural and singular senses.",
+   "Why is statistics important in economics?"
+  ],
+  "labels": [
+   "What is economics",
+   "Statistics",
+   "Importance",
+   "Limitations"
+  ],
+  "visuals": [
+   "Scarcity",
+   "Data and methods",
+   "Policy making",
+   "Limits"
+  ]
+ },
+ "11-kest1-2": {
+  "summary": "Data can be primary (collected first-hand) or secondary (already published). This chapter explains surveys, questionnaires, interviews, census vs sample, and sampling methods.",
+  "ideas": [
+   "Primary: collected by you; secondary: from published sources like NSSO or Census.",
+   "Questionnaires, personal interviews, mail and telephone surveys.",
+   "Census covers every unit; a sample covers a representative part.",
+   "Random sampling gives every unit an equal chance; errors can be sampling or non-sampling."
+  ],
+  "quiz": [
+   "Give two qualities of a good questionnaire.",
+   "Distinguish between census and sample methods."
+  ],
+  "labels": [
+   "Primary vs secondary",
+   "Collection tools",
+   "Census vs sample",
+   "Sampling"
+  ],
+  "visuals": [
+   "Primary/secondary",
+   "Questionnaire",
+   "Census and sample",
+   "Random sample"
+  ]
+ },
+ "11-kest1-3": {
+  "summary": "Raw data is organised into classes for easy understanding. This chapter covers classification, variables, frequency distributions, class intervals and tally marks.",
+  "ideas": [
+   "Grouping data by common features: chronological, spatial, qualitative, quantitative.",
+   "Continuous (any value) or discrete (whole numbers).",
+   "Shows how many observations fall in each class.",
+   "Exclusive and inclusive methods; class mark = (upper + lower)/2."
+  ],
+  "quiz": [
+   "Distinguish between continuous and discrete variables.",
+   "How is a class mark calculated?"
+  ],
+  "labels": [
+   "Classification",
+   "Variables",
+   "Frequency distribution",
+   "Class intervals"
+  ],
+  "visuals": [
+   "Classification",
+   "Continuous/discrete",
+   "Frequency table",
+   "Class mark"
+  ]
+ },
+ "11-kest1-4": {
+  "summary": "Data is presented in text, tables and diagrams so it can be understood quickly. This chapter covers tables, bar diagrams, pie charts, histograms, frequency polygons and line graphs.",
+  "ideas": [
+   "Rows and columns with title, captions, stubs and source.",
+   "Simple, multiple and component bars compare categories.",
+   "A circle divided into sectors showing parts of a whole.",
+   "Histogram, frequency polygon and ogive show distributions; line graphs show time series."
+  ],
+  "quiz": [
+   "When is a pie chart suitable?",
+   "Distinguish between a histogram and a bar diagram."
+  ],
+  "labels": [
+   "Tables",
+   "Bar diagrams",
+   "Pie chart",
+   "Frequency diagrams"
+  ],
+  "visuals": [
+   "Table parts",
+   "Bar chart",
+   "Pie chart",
+   "Histogram"
+  ]
+ },
+ "11-kest1-5": {
+  "summary": "Measures of central tendency give one value to represent a data set. This chapter explains the arithmetic mean, median and mode, how to calculate them and when to use each.",
+  "ideas": [
+   "Sum of values divided by their number; affected by extreme values.",
+   "The middle value when data is arranged in order; not affected by extremes.",
+   "The most frequent value.",
+   "Mode ≈ 3 Median − 2 Mean for moderately skewed data; quartiles divide data in four."
+  ],
+  "quiz": [
+   "Why is the median better than the mean for income data?",
+   "Find the mode of 2, 3, 3, 5, 7."
+  ],
+  "labels": [
+   "Arithmetic mean",
+   "Median",
+   "Mode",
+   "Relationship"
+  ],
+  "visuals": [
+   "Mean = Σx/N",
+   "Middle value",
+   "Most frequent",
+   "Mode = 3Md − 2M"
+  ]
+ },
+ "11-kest1-6": {
+  "summary": "Correlation measures the direction and strength of the relationship between two variables. The chapter covers scatter diagrams, Karl Pearson's coefficient and Spearman's rank correlation.",
+  "ideas": [
+   "Shows whether two variables move together (positive) or opposite (negative).",
+   "Plotting pairs shows the pattern visually.",
+   "Ranges from −1 to +1; 0 means no linear relationship.",
+   "Spearman's method uses ranks, useful for qualities like beauty or honesty."
+  ],
+  "quiz": [
+   "What does r = −1 mean?",
+   "When is rank correlation used?"
+  ],
+  "labels": [
+   "Correlation",
+   "Scatter diagram",
+   "Karl Pearson's r",
+   "Rank correlation"
+  ],
+  "visuals": [
+   "Co-movement",
+   "Scatter plot",
+   "r between −1 and 1",
+   "Spearman's rank"
+  ]
+ },
+ "11-kest1-7": {
+  "summary": "Index numbers measure changes in a group of related variables over time, such as prices. The chapter explains simple and weighted indices, CPI, WPI and IIP, and their uses.",
+  "ideas": [
+   "A relative measure of change compared with a base year (=100).",
+   "Laspeyres uses base-year quantities; Paasche uses current-year quantities.",
+   "CPI for consumer prices, WPI for wholesale prices, IIP for industrial production, Sensex for shares.",
+   "Measuring inflation, revising wages (dearness allowance) and policy making."
+  ],
+  "quiz": [
+   "What is the use of the consumer price index?",
+   "Distinguish Laspeyres and Paasche indices."
+  ],
+  "labels": [
+   "Index number",
+   "Weighted indices",
+   "Important indices",
+   "Uses"
+  ],
+  "visuals": [
+   "Base year = 100",
+   "Laspeyres, Paasche",
+   "CPI, WPI, IIP",
+   "Inflation"
+  ]
+ },
+ "11-kest1-8": {
+  "summary": "This chapter brings together the statistical tools by guiding students through a project: choosing a topic, collecting data, organising and presenting it, analysing and drawing conclusions.",
+  "ideas": [
+   "Pick a clear, practical question such as a consumer awareness survey.",
+   "Prepare a questionnaire and survey a sample.",
+   "Tabulate data and use charts and graphs.",
+   "Use averages, percentages and correlation to draw conclusions and suggestions."
+  ],
+  "quiz": [
+   "List the steps of a statistical project.",
+   "Why is a sample used in a student project?"
+  ],
+  "labels": [
+   "Choosing a topic",
+   "Collecting data",
+   "Organising and presenting",
+   "Analysis and conclusion"
+  ],
+  "visuals": [
+   "Topic",
+   "Questionnaire",
+   "Tables and charts",
+   "Conclusion"
+  ]
  }
 }

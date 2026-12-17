@@ -19510,5 +19510,1949 @@
    "explain": "World Health Organization.",
    "topic": "Health agencies"
   }
+ ],
+ "12-leec2-1": [
+  {
+   "id": "12-leec2-1.q1",
+   "q": "The basic economic problem arises from:",
+   "options": [
+    "Scarcity",
+    "Plenty",
+    "Money",
+    "Banks"
+   ],
+   "answer": 0,
+   "hint": "Limited resources.",
+   "explain": "Scarcity of resources with alternative uses.",
+   "topic": "Scarcity and choice"
+  },
+  {
+   "id": "12-leec2-1.q2",
+   "q": "'For whom to produce' is about:",
+   "options": [
+    "Distribution of output",
+    "Technique",
+    "Quantity",
+    "Prices of inputs"
+   ],
+   "answer": 0,
+   "hint": "Who gets it.",
+   "explain": "How output is distributed.",
+   "topic": "Central problems"
+  },
+  {
+   "id": "12-leec2-1.q3",
+   "q": "A point inside the PPF shows:",
+   "options": [
+    "Underuse of resources",
+    "Impossible output",
+    "Full employment",
+    "Growth"
+   ],
+   "answer": 0,
+   "hint": "Inefficiency.",
+   "explain": "Resources are not fully used.",
+   "topic": "Production possibility frontier"
+  },
+  {
+   "id": "12-leec2-1.q4",
+   "q": "The PPF is usually:",
+   "options": [
+    "Concave to origin",
+    "Convex to origin",
+    "A vertical line",
+    "A circle"
+   ],
+   "answer": 0,
+   "hint": "Rising MRT.",
+   "explain": "Concave to the origin.",
+   "topic": "Production possibility frontier"
+  },
+  {
+   "id": "12-leec2-1.q5",
+   "q": "Opportunity cost is:",
+   "options": [
+    "Value of next best alternative forgone",
+    "Total cost",
+    "Money price",
+    "Sunk cost"
+   ],
+   "answer": 0,
+   "hint": "Given up.",
+   "explain": "The next best alternative given up.",
+   "topic": "Opportunity cost"
+  }
+ ],
+ "12-leec2-2": [
+  {
+   "id": "12-leec2-2.q1",
+   "q": "Law of diminishing marginal utility says MU:",
+   "options": [
+    "Falls as consumption rises",
+    "Rises always",
+    "Is constant",
+    "Is negative always"
+   ],
+   "answer": 0,
+   "hint": "Each extra unit.",
+   "explain": "Marginal utility falls with more units.",
+   "topic": "Utility"
+  },
+  {
+   "id": "12-leec2-2.q2",
+   "q": "Slope of the budget line equals:",
+   "options": [
+    "-Px/Py",
+    "MRS",
+    "Income",
+    "Px+Py"
+   ],
+   "answer": 0,
+   "hint": "Price ratio.",
+   "explain": "Negative of the price ratio.",
+   "topic": "Budget line"
+  },
+  {
+   "id": "12-leec2-2.q3",
+   "q": "Consumer equilibrium (IC approach) is where:",
+   "options": [
+    "MRS = Px/Py",
+    "MU = 0",
+    "Income = 0",
+    "Price = 0"
+   ],
+   "answer": 0,
+   "hint": "Tangency.",
+   "explain": "MRS equals the price ratio.",
+   "topic": "Indifference curve"
+  },
+  {
+   "id": "12-leec2-2.q4",
+   "q": "Indifference curves are usually:",
+   "options": [
+    "Convex to origin",
+    "Concave",
+    "Vertical",
+    "Upward sloping"
+   ],
+   "answer": 0,
+   "hint": "Diminishing MRS.",
+   "explain": "Convex to the origin.",
+   "topic": "Indifference curve"
+  },
+  {
+   "id": "12-leec2-2.q5",
+   "q": "A rise in price normally causes quantity demanded to:",
+   "options": [
+    "Fall",
+    "Rise",
+    "Stay same",
+    "Double"
+   ],
+   "answer": 0,
+   "hint": "Law of demand.",
+   "explain": "Fall.",
+   "topic": "Demand"
+  }
+ ],
+ "12-leec2-3": [
+  {
+   "id": "12-leec2-3.q1",
+   "q": "Total cost equals:",
+   "options": [
+    "TFC + TVC",
+    "TFC − TVC",
+    "AC × MC",
+    "Price × Q"
+   ],
+   "answer": 0,
+   "hint": "Fixed plus variable.",
+   "explain": "TFC plus TVC.",
+   "topic": "Short-run costs"
+  },
+  {
+   "id": "12-leec2-3.q2",
+   "q": "In the short run, at least one input is:",
+   "options": [
+    "Fixed",
+    "Variable",
+    "Zero",
+    "Free"
+   ],
+   "answer": 0,
+   "hint": "Plant size.",
+   "explain": "Fixed.",
+   "topic": "Returns to a factor"
+  },
+  {
+   "id": "12-leec2-3.q3",
+   "q": "When MP is falling, TP:",
+   "options": [
+    "Rises at a falling rate",
+    "Falls",
+    "Is constant",
+    "Is zero"
+   ],
+   "answer": 0,
+   "hint": "Diminishing returns.",
+   "explain": "Rises at a decreasing rate.",
+   "topic": "Returns to a factor"
+  },
+  {
+   "id": "12-leec2-3.q4",
+   "q": "MC cuts AC at:",
+   "options": [
+    "AC's minimum point",
+    "AC's maximum",
+    "The origin",
+    "Never"
+   ],
+   "answer": 0,
+   "hint": "Relation.",
+   "explain": "The minimum point of AC.",
+   "topic": "Short-run costs"
+  },
+  {
+   "id": "12-leec2-3.q5",
+   "q": "Doubling all inputs and more than doubling output is:",
+   "options": [
+    "Increasing returns to scale",
+    "Constant returns",
+    "Decreasing returns",
+    "No returns"
+   ],
+   "answer": 0,
+   "hint": "Long run.",
+   "explain": "Increasing returns to scale.",
+   "topic": "Long-run"
+  }
+ ],
+ "12-leec2-4": [
+  {
+   "id": "12-leec2-4.q1",
+   "q": "Under perfect competition, products are:",
+   "options": [
+    "Homogeneous",
+    "Differentiated",
+    "Unique",
+    "Branded"
+   ],
+   "answer": 0,
+   "hint": "Identical.",
+   "explain": "Homogeneous.",
+   "topic": "Features"
+  },
+  {
+   "id": "12-leec2-4.q2",
+   "q": "For a price-taking firm, AR equals:",
+   "options": [
+    "MR",
+    "TC",
+    "AVC",
+    "Zero"
+   ],
+   "answer": 0,
+   "hint": "Constant price.",
+   "explain": "MR (both equal price).",
+   "topic": "Price taker"
+  },
+  {
+   "id": "12-leec2-4.q3",
+   "q": "Profit-maximising condition:",
+   "options": [
+    "P = MC, MC rising",
+    "P = AC",
+    "MR = 0",
+    "TR = 0"
+   ],
+   "answer": 0,
+   "hint": "Equality.",
+   "explain": "Price equals rising MC.",
+   "topic": "Profit maximisation"
+  },
+  {
+   "id": "12-leec2-4.q4",
+   "q": "A firm shuts down in the short run if price is below:",
+   "options": [
+    "Minimum AVC",
+    "Minimum AC",
+    "MC",
+    "AR"
+   ],
+   "answer": 0,
+   "hint": "Shutdown point.",
+   "explain": "Minimum AVC.",
+   "topic": "Supply curve"
+  },
+  {
+   "id": "12-leec2-4.q5",
+   "q": "In the long run, firms earn:",
+   "options": [
+    "Normal profit",
+    "Supernormal profit",
+    "Losses",
+    "Nothing"
+   ],
+   "answer": 0,
+   "hint": "Free entry.",
+   "explain": "Only normal profit.",
+   "topic": "Supply curve"
+  }
+ ],
+ "12-leec2-5": [
+  {
+   "id": "12-leec2-5.q1",
+   "q": "At equilibrium:",
+   "options": [
+    "Demand = supply",
+    "Demand > supply",
+    "Supply > demand",
+    "Price = 0"
+   ],
+   "answer": 0,
+   "hint": "Balance.",
+   "explain": "Quantity demanded equals supplied.",
+   "topic": "Equilibrium"
+  },
+  {
+   "id": "12-leec2-5.q2",
+   "q": "Excess demand causes price to:",
+   "options": [
+    "Rise",
+    "Fall",
+    "Stay",
+    "Vanish"
+   ],
+   "answer": 0,
+   "hint": "Shortage.",
+   "explain": "Rise.",
+   "topic": "Excess demand/supply"
+  },
+  {
+   "id": "12-leec2-5.q3",
+   "q": "An increase in supply (demand fixed) makes price:",
+   "options": [
+    "Fall",
+    "Rise",
+    "Stay same",
+    "Double"
+   ],
+   "answer": 0,
+   "hint": "More goods.",
+   "explain": "Fall.",
+   "topic": "Shifts"
+  },
+  {
+   "id": "12-leec2-5.q4",
+   "q": "A price ceiling below equilibrium leads to:",
+   "options": [
+    "Shortage",
+    "Surplus",
+    "No change",
+    "Lower demand"
+   ],
+   "answer": 0,
+   "hint": "Maximum price.",
+   "explain": "Shortage.",
+   "topic": "Price controls"
+  },
+  {
+   "id": "12-leec2-5.q5",
+   "q": "Minimum support price for farmers is a:",
+   "options": [
+    "Price floor",
+    "Price ceiling",
+    "Tax",
+    "Subsidy only"
+   ],
+   "answer": 0,
+   "hint": "Above equilibrium.",
+   "explain": "Price floor.",
+   "topic": "Price controls"
+  }
+ ],
+ "12-leec1-1": [
+  {
+   "id": "12-leec1-1.q1",
+   "q": "Macroeconomics studies:",
+   "options": [
+    "The whole economy",
+    "One firm",
+    "One consumer",
+    "One market"
+   ],
+   "answer": 0,
+   "hint": "Aggregates.",
+   "explain": "The economy as a whole.",
+   "topic": "Macro vs micro"
+  },
+  {
+   "id": "12-leec1-1.q2",
+   "q": "Keynes's General Theory appeared in:",
+   "options": [
+    "1936",
+    "1776",
+    "1991",
+    "1950"
+   ],
+   "answer": 0,
+   "hint": "After Depression.",
+   "explain": "1936.",
+   "topic": "Great Depression"
+  },
+  {
+   "id": "12-leec1-1.q3",
+   "q": "The Great Depression began in:",
+   "options": [
+    "1929",
+    "1947",
+    "1919",
+    "2008"
+   ],
+   "answer": 0,
+   "hint": "Wall Street crash.",
+   "explain": "1929.",
+   "topic": "Great Depression"
+  },
+  {
+   "id": "12-leec1-1.q4",
+   "q": "Unemployment is a:",
+   "options": [
+    "Macro variable",
+    "Micro variable only",
+    "Not economics",
+    "Firm variable"
+   ],
+   "answer": 0,
+   "hint": "Aggregate.",
+   "explain": "Macroeconomic variable.",
+   "topic": "Macro vs micro"
+  },
+  {
+   "id": "12-leec1-1.q5",
+   "q": "Sector that trades with the domestic economy from outside:",
+   "options": [
+    "Rest of the world",
+    "Households",
+    "Firms",
+    "Government"
+   ],
+   "answer": 0,
+   "hint": "Foreign.",
+   "explain": "The rest of the world.",
+   "topic": "Sectors"
+  }
+ ],
+ "12-leec1-2": [
+  {
+   "id": "12-leec1-2.q1",
+   "q": "GNP equals GDP plus:",
+   "options": [
+    "Net factor income from abroad",
+    "Depreciation",
+    "Taxes",
+    "Subsidies"
+   ],
+   "answer": 0,
+   "hint": "Residents abroad.",
+   "explain": "Net factor income from abroad.",
+   "topic": "GDP and GNP"
+  },
+  {
+   "id": "12-leec1-2.q2",
+   "q": "NNP equals GNP minus:",
+   "options": [
+    "Depreciation",
+    "Taxes",
+    "Exports",
+    "Imports"
+   ],
+   "answer": 0,
+   "hint": "Wear and tear.",
+   "explain": "Depreciation.",
+   "topic": "GDP and GNP"
+  },
+  {
+   "id": "12-leec1-2.q3",
+   "q": "To avoid double counting, we count:",
+   "options": [
+    "Value added",
+    "Intermediate goods",
+    "All sales",
+    "Only exports"
+   ],
+   "answer": 0,
+   "hint": "Final value.",
+   "explain": "Value added (or final goods only).",
+   "topic": "Three methods"
+  },
+  {
+   "id": "12-leec1-2.q4",
+   "q": "GDP at constant prices is:",
+   "options": [
+    "Real GDP",
+    "Nominal GDP",
+    "GNP",
+    "NDP"
+   ],
+   "answer": 0,
+   "hint": "Base year.",
+   "explain": "Real GDP.",
+   "topic": "Real vs nominal"
+  },
+  {
+   "id": "12-leec1-2.q5",
+   "q": "Expenditure method adds C + I + G +:",
+   "options": [
+    "(X − M)",
+    "Depreciation",
+    "Taxes",
+    "Wages"
+   ],
+   "answer": 0,
+   "hint": "Net exports.",
+   "explain": "Net exports (X − M).",
+   "topic": "Three methods"
+  }
+ ],
+ "12-leec1-3": [
+  {
+   "id": "12-leec1-3.q1",
+   "q": "Main drawback of barter:",
+   "options": [
+    "Double coincidence of wants",
+    "Too much money",
+    "Inflation",
+    "Banks"
+   ],
+   "answer": 0,
+   "hint": "Matching wants.",
+   "explain": "Lack of double coincidence of wants.",
+   "topic": "Functions of money"
+  },
+  {
+   "id": "12-leec1-3.q2",
+   "q": "Money multiplier equals:",
+   "options": [
+    "1/CRR",
+    "CRR",
+    "SLR × 2",
+    "Repo rate"
+   ],
+   "answer": 0,
+   "hint": "Reserves.",
+   "explain": "1 divided by the reserve ratio.",
+   "topic": "Credit creation"
+  },
+  {
+   "id": "12-leec1-3.q3",
+   "q": "The central bank of India is:",
+   "options": [
+    "RBI",
+    "SBI",
+    "SEBI",
+    "NABARD"
+   ],
+   "answer": 0,
+   "hint": "Mint Street.",
+   "explain": "Reserve Bank of India.",
+   "topic": "RBI tools"
+  },
+  {
+   "id": "12-leec1-3.q4",
+   "q": "Raising the repo rate tends to:",
+   "options": [
+    "Reduce money supply",
+    "Increase money supply",
+    "Have no effect",
+    "Abolish banks"
+   ],
+   "answer": 0,
+   "hint": "Costlier borrowing.",
+   "explain": "Reduce money supply.",
+   "topic": "RBI tools"
+  },
+  {
+   "id": "12-leec1-3.q5",
+   "q": "Money as unit of account means:",
+   "options": [
+    "Measuring value",
+    "Hoarding",
+    "Lending",
+    "Printing"
+   ],
+   "answer": 0,
+   "hint": "Prices.",
+   "explain": "It measures the value of goods.",
+   "topic": "Functions of money"
+  }
+ ],
+ "12-leec1-4": [
+  {
+   "id": "12-leec1-4.q1",
+   "q": "MPC + MPS equals:",
+   "options": [
+    "1",
+    "0",
+    "MPC × MPS",
+    "Income"
+   ],
+   "answer": 0,
+   "hint": "Extra income.",
+   "explain": "1.",
+   "topic": "Propensities"
+  },
+  {
+   "id": "12-leec1-4.q2",
+   "q": "If MPC = 0.8, the multiplier is:",
+   "options": [
+    "5",
+    "4",
+    "8",
+    "2"
+   ],
+   "answer": 0,
+   "hint": "1/(1−0.8).",
+   "explain": "5.",
+   "topic": "Multiplier"
+  },
+  {
+   "id": "12-leec1-4.q3",
+   "q": "Equilibrium income is where:",
+   "options": [
+    "AD = AS",
+    "AD > AS",
+    "S > I",
+    "C = 0"
+   ],
+   "answer": 0,
+   "hint": "Balance.",
+   "explain": "Aggregate demand equals aggregate supply.",
+   "topic": "Equilibrium"
+  },
+  {
+   "id": "12-leec1-4.q4",
+   "q": "Excess demand leads to:",
+   "options": [
+    "Inflationary gap",
+    "Deflationary gap",
+    "Unemployment",
+    "Recession"
+   ],
+   "answer": 0,
+   "hint": "Too much demand.",
+   "explain": "An inflationary gap.",
+   "topic": "Multiplier"
+  },
+  {
+   "id": "12-leec1-4.q5",
+   "q": "Autonomous consumption is consumption when income is:",
+   "options": [
+    "Zero",
+    "Maximum",
+    "Doubled",
+    "Taxed"
+   ],
+   "answer": 0,
+   "hint": "Minimum.",
+   "explain": "Zero.",
+   "topic": "Aggregate demand"
+  }
+ ],
+ "12-leec1-5": [
+  {
+   "id": "12-leec1-5.q1",
+   "q": "Fiscal deficit equals total expenditure minus:",
+   "options": [
+    "Total receipts excluding borrowing",
+    "Taxes only",
+    "Interest",
+    "Grants"
+   ],
+   "answer": 0,
+   "hint": "Borrowing need.",
+   "explain": "Total receipts other than borrowings.",
+   "topic": "Deficits"
+  },
+  {
+   "id": "12-leec1-5.q2",
+   "q": "Primary deficit equals fiscal deficit minus:",
+   "options": [
+    "Interest payments",
+    "Subsidies",
+    "Taxes",
+    "Grants"
+   ],
+   "answer": 0,
+   "hint": "Past debt.",
+   "explain": "Interest payments.",
+   "topic": "Deficits"
+  },
+  {
+   "id": "12-leec1-5.q3",
+   "q": "Income tax is a:",
+   "options": [
+    "Direct tax",
+    "Indirect tax",
+    "Non-tax receipt",
+    "Capital receipt"
+   ],
+   "answer": 0,
+   "hint": "Paid by earner.",
+   "explain": "Direct tax.",
+   "topic": "Receipts"
+  },
+  {
+   "id": "12-leec1-5.q4",
+   "q": "Borrowing by government is a:",
+   "options": [
+    "Capital receipt",
+    "Revenue receipt",
+    "Tax",
+    "Grant"
+   ],
+   "answer": 0,
+   "hint": "Creates liability.",
+   "explain": "Capital receipt.",
+   "topic": "Receipts"
+  },
+  {
+   "id": "12-leec1-5.q5",
+   "q": "Using taxes and spending to manage the economy is:",
+   "options": [
+    "Fiscal policy",
+    "Monetary policy",
+    "Trade policy",
+    "Labour policy"
+   ],
+   "answer": 0,
+   "hint": "Government budget.",
+   "explain": "Fiscal policy.",
+   "topic": "Fiscal policy"
+  }
+ ],
+ "12-leec1-6": [
+  {
+   "id": "12-leec1-6.q1",
+   "q": "Trade in goods is recorded in the:",
+   "options": [
+    "Current account",
+    "Capital account",
+    "Budget",
+    "Bank account"
+   ],
+   "answer": 0,
+   "hint": "Visible trade.",
+   "explain": "Current account.",
+   "topic": "Current account"
+  },
+  {
+   "id": "12-leec1-6.q2",
+   "q": "Foreign investment flows go to the:",
+   "options": [
+    "Capital account",
+    "Current account",
+    "Revenue account",
+    "Trade account"
+   ],
+   "answer": 0,
+   "hint": "Assets.",
+   "explain": "Capital account.",
+   "topic": "Balance of payments"
+  },
+  {
+   "id": "12-leec1-6.q3",
+   "q": "If ₹ per $ rises from 80 to 85, the rupee has:",
+   "options": [
+    "Depreciated",
+    "Appreciated",
+    "Stayed same",
+    "Doubled"
+   ],
+   "answer": 0,
+   "hint": "More rupees per dollar.",
+   "explain": "Depreciated.",
+   "topic": "Exchange rate"
+  },
+  {
+   "id": "12-leec1-6.q4",
+   "q": "Rupee depreciation makes Indian exports:",
+   "options": [
+    "Cheaper abroad",
+    "Costlier abroad",
+    "Illegal",
+    "Unchanged"
+   ],
+   "answer": 0,
+   "hint": "Price for foreigners.",
+   "explain": "Cheaper for foreign buyers.",
+   "topic": "Exchange systems"
+  },
+  {
+   "id": "12-leec1-6.q5",
+   "q": "India's exchange rate system is:",
+   "options": [
+    "Managed floating",
+    "Fully fixed",
+    "Gold standard",
+    "Barter"
+   ],
+   "answer": 0,
+   "hint": "RBI intervenes.",
+   "explain": "Managed floating.",
+   "topic": "Exchange systems"
+  }
+ ],
+ "11-keec1-1": [
+  {
+   "id": "11-keec1-1.q1",
+   "q": "The land system that harmed farmers was:",
+   "options": [
+    "Zamindari",
+    "Cooperative",
+    "Collective",
+    "Corporate"
+   ],
+   "answer": 0,
+   "hint": "Landlords.",
+   "explain": "Zamindari system.",
+   "topic": "Agriculture"
+  },
+  {
+   "id": "11-keec1-1.q2",
+   "q": "Indian handicrafts declined due to:",
+   "options": [
+    "Competition from British machine goods",
+    "Lack of demand abroad only",
+    "Wars",
+    "Floods"
+   ],
+   "answer": 0,
+   "hint": "Industrial revolution.",
+   "explain": "Cheap British factory goods.",
+   "topic": "Industry"
+  },
+  {
+   "id": "11-keec1-1.q3",
+   "q": "India mainly exported:",
+   "options": [
+    "Raw materials",
+    "Machinery",
+    "Cars",
+    "Software"
+   ],
+   "answer": 0,
+   "hint": "Cotton, jute.",
+   "explain": "Raw materials.",
+   "topic": "Foreign trade"
+  },
+  {
+   "id": "11-keec1-1.q4",
+   "q": "Railways under British rule mainly served:",
+   "options": [
+    "Colonial trade and administration",
+    "Local farmers",
+    "Tourism",
+    "Defence of villages"
+   ],
+   "answer": 0,
+   "hint": "Ports.",
+   "explain": "Colonial economic and political interests.",
+   "topic": "Demography and infrastructure"
+  },
+  {
+   "id": "11-keec1-1.q5",
+   "q": "At independence, the main occupation was:",
+   "options": [
+    "Agriculture",
+    "Industry",
+    "Services",
+    "Mining"
+   ],
+   "answer": 0,
+   "hint": "Rural India.",
+   "explain": "Agriculture.",
+   "topic": "Agriculture"
+  }
+ ],
+ "11-keec1-2": [
+  {
+   "id": "11-keec1-2.q1",
+   "q": "India's planning was modelled partly on the:",
+   "options": [
+    "Soviet Union",
+    "USA",
+    "Japan",
+    "Britain"
+   ],
+   "answer": 0,
+   "hint": "Mahalanobis.",
+   "explain": "Soviet Union's planning.",
+   "topic": "Planning goals"
+  },
+  {
+   "id": "11-keec1-2.q2",
+   "q": "HYV seeds were the key to the:",
+   "options": [
+    "Green Revolution",
+    "White Revolution",
+    "Blue Revolution",
+    "Industrial Revolution"
+   ],
+   "answer": 0,
+   "hint": "Food grains.",
+   "explain": "Green Revolution.",
+   "topic": "Agriculture"
+  },
+  {
+   "id": "11-keec1-2.q3",
+   "q": "The Industrial Policy Resolution was passed in:",
+   "options": [
+    "1956",
+    "1991",
+    "1947",
+    "1969"
+   ],
+   "answer": 0,
+   "hint": "Second plan.",
+   "explain": "1956.",
+   "topic": "Industry"
+  },
+  {
+   "id": "11-keec1-2.q4",
+   "q": "Protecting domestic industry by restricting imports is:",
+   "options": [
+    "Import substitution",
+    "Export promotion",
+    "Liberalisation",
+    "Privatisation"
+   ],
+   "answer": 0,
+   "hint": "Inward-looking.",
+   "explain": "Import substitution.",
+   "topic": "Trade policy"
+  },
+  {
+   "id": "11-keec1-2.q5",
+   "q": "Land ceilings aimed to:",
+   "options": [
+    "Reduce concentration of land",
+    "Increase land prices",
+    "Help zamindars",
+    "Stop farming"
+   ],
+   "answer": 0,
+   "hint": "Equity.",
+   "explain": "Reduce concentration of land ownership.",
+   "topic": "Agriculture"
+  }
+ ],
+ "11-keec1-3": [
+  {
+   "id": "11-keec1-3.q1",
+   "q": "The 1991 crisis was mainly a:",
+   "options": [
+    "Balance of payments crisis",
+    "Food crisis",
+    "War",
+    "Flood"
+   ],
+   "answer": 0,
+   "hint": "Reserves.",
+   "explain": "Balance of payments crisis.",
+   "topic": "1991 crisis"
+  },
+  {
+   "id": "11-keec1-3.q2",
+   "q": "Selling government shares in PSUs is:",
+   "options": [
+    "Disinvestment",
+    "Nationalisation",
+    "Taxation",
+    "Subsidy"
+   ],
+   "answer": 0,
+   "hint": "Privatisation.",
+   "explain": "Disinvestment.",
+   "topic": "Privatisation"
+  },
+  {
+   "id": "11-keec1-3.q3",
+   "q": "India joined WTO in:",
+   "options": [
+    "1995",
+    "1991",
+    "2001",
+    "1985"
+   ],
+   "answer": 0,
+   "hint": "Founded that year.",
+   "explain": "1995.",
+   "topic": "Globalisation"
+  },
+  {
+   "id": "11-keec1-3.q4",
+   "q": "Removing industrial licences is part of:",
+   "options": [
+    "Liberalisation",
+    "Globalisation only",
+    "Nationalisation",
+    "Planning"
+   ],
+   "answer": 0,
+   "hint": "Freeing rules.",
+   "explain": "Liberalisation.",
+   "topic": "Liberalisation"
+  },
+  {
+   "id": "11-keec1-3.q5",
+   "q": "Outsourcing of call centres to India is an outcome of:",
+   "options": [
+    "Globalisation",
+    "Land reform",
+    "Green Revolution",
+    "Zamindari"
+   ],
+   "answer": 0,
+   "hint": "World links.",
+   "explain": "Globalisation.",
+   "topic": "Globalisation"
+  }
+ ],
+ "11-keec1-4": [
+  {
+   "id": "11-keec1-4.q1",
+   "q": "Human capital includes:",
+   "options": [
+    "Skills and health",
+    "Factories",
+    "Roads",
+    "Money"
+   ],
+   "answer": 0,
+   "hint": "In people.",
+   "explain": "Skills, knowledge and health.",
+   "topic": "Human capital"
+  },
+  {
+   "id": "11-keec1-4.q2",
+   "q": "Spending on education is an:",
+   "options": [
+    "Investment",
+    "Wasteful cost",
+    "Tax",
+    "Loan"
+   ],
+   "answer": 0,
+   "hint": "Future returns.",
+   "explain": "Investment in human capital.",
+   "topic": "Sources"
+  },
+  {
+   "id": "11-keec1-4.q3",
+   "q": "On-the-job training is a source of:",
+   "options": [
+    "Human capital",
+    "Physical capital",
+    "Land",
+    "Natural resources"
+   ],
+   "answer": 0,
+   "hint": "Skills.",
+   "explain": "Human capital.",
+   "topic": "Sources"
+  },
+  {
+   "id": "11-keec1-4.q4",
+   "q": "Human development sees well-being as:",
+   "options": [
+    "An end in itself",
+    "Only a means",
+    "Unimportant",
+    "A tax"
+   ],
+   "answer": 0,
+   "hint": "Goal.",
+   "explain": "An end in itself.",
+   "topic": "Human development"
+  },
+  {
+   "id": "11-keec1-4.q5",
+   "q": "One problem in India's education is:",
+   "options": [
+    "Gender gap in literacy",
+    "Too many teachers",
+    "Too few students",
+    "No schools at all"
+   ],
+   "answer": 0,
+   "hint": "Inequality.",
+   "explain": "Gender gaps in literacy.",
+   "topic": "India's education"
+  }
+ ],
+ "11-keec1-5": [
+  {
+   "id": "11-keec1-5.q1",
+   "q": "The apex body for rural credit:",
+   "options": [
+    "NABARD",
+    "SEBI",
+    "RBI only",
+    "SIDBI"
+   ],
+   "answer": 0,
+   "hint": "1982.",
+   "explain": "NABARD.",
+   "topic": "Rural credit"
+  },
+  {
+   "id": "11-keec1-5.q2",
+   "q": "SHG stands for:",
+   "options": [
+    "Self-Help Group",
+    "State Health Group",
+    "School Help Group",
+    "Small Home Group"
+   ],
+   "answer": 0,
+   "hint": "Microcredit.",
+   "explain": "Self-Help Group.",
+   "topic": "Rural credit"
+  },
+  {
+   "id": "11-keec1-5.q3",
+   "q": "Operation Flood is linked to:",
+   "options": [
+    "Dairy (milk)",
+    "Fish",
+    "Wheat",
+    "Cotton"
+   ],
+   "answer": 0,
+   "hint": "White Revolution.",
+   "explain": "Milk production.",
+   "topic": "Diversification"
+  },
+  {
+   "id": "11-keec1-5.q4",
+   "q": "Organic farming avoids:",
+   "options": [
+    "Chemical fertilisers and pesticides",
+    "Water",
+    "Seeds",
+    "Sunlight"
+   ],
+   "answer": 0,
+   "hint": "Natural inputs.",
+   "explain": "Chemical fertilisers and pesticides.",
+   "topic": "Organic farming"
+  },
+  {
+   "id": "11-keec1-5.q5",
+   "q": "Regulated markets help farmers by:",
+   "options": [
+    "Ensuring fair prices",
+    "Raising taxes",
+    "Banning sales",
+    "Fixing rain"
+   ],
+   "answer": 0,
+   "hint": "Mandis.",
+   "explain": "Ensuring fair prices and practices.",
+   "topic": "Marketing"
+  }
+ ],
+ "11-keec1-6": [
+  {
+   "id": "11-keec1-6.q1",
+   "q": "Disguised unemployment means:",
+   "options": [
+    "More workers than needed",
+    "No work at all",
+    "Only seasonal work",
+    "High wages"
+   ],
+   "answer": 0,
+   "hint": "Zero marginal product.",
+   "explain": "More people working than needed.",
+   "topic": "Unemployment"
+  },
+  {
+   "id": "11-keec1-6.q2",
+   "q": "Most Indian workers are:",
+   "options": [
+    "Self-employed",
+    "Regular salaried",
+    "Government employees",
+    "Foreign"
+   ],
+   "answer": 0,
+   "hint": "Farmers, traders.",
+   "explain": "Self-employed.",
+   "topic": "Workforce"
+  },
+  {
+   "id": "11-keec1-6.q3",
+   "q": "Informal workers usually lack:",
+   "options": [
+    "Social security",
+    "Work",
+    "Wages entirely",
+    "Skills"
+   ],
+   "answer": 0,
+   "hint": "Protection.",
+   "explain": "Social security benefits.",
+   "topic": "Informalisation"
+  },
+  {
+   "id": "11-keec1-6.q4",
+   "q": "MGNREGA guarantees:",
+   "options": [
+    "100 days of wage work",
+    "Free housing",
+    "Pensions",
+    "Loans"
+   ],
+   "answer": 0,
+   "hint": "Rural jobs.",
+   "explain": "100 days of wage employment a year.",
+   "topic": "Unemployment"
+  },
+  {
+   "id": "11-keec1-6.q5",
+   "q": "Seasonal unemployment is common in:",
+   "options": [
+    "Agriculture",
+    "IT",
+    "Banking",
+    "Teaching"
+   ],
+   "answer": 0,
+   "hint": "Crop cycles.",
+   "explain": "Agriculture.",
+   "topic": "Unemployment"
+  }
+ ],
+ "11-keec1-7": [
+  {
+   "id": "11-keec1-7.q1",
+   "q": "Sustainable development balances present needs with:",
+   "options": [
+    "Future generations",
+    "Only profit",
+    "Imports",
+    "Wars"
+   ],
+   "answer": 0,
+   "hint": "Brundtland.",
+   "explain": "Needs of future generations.",
+   "topic": "Sustainable development"
+  },
+  {
+   "id": "11-keec1-7.q2",
+   "q": "A renewable energy source:",
+   "options": [
+    "Solar",
+    "Coal",
+    "Petrol",
+    "Diesel"
+   ],
+   "answer": 0,
+   "hint": "Never ends.",
+   "explain": "Solar energy.",
+   "topic": "Strategies"
+  },
+  {
+   "id": "11-keec1-7.q3",
+   "q": "When resource extraction exceeds regeneration, the environment faces:",
+   "options": [
+    "Crisis",
+    "Growth",
+    "Balance",
+    "No change"
+   ],
+   "answer": 0,
+   "hint": "Carrying capacity.",
+   "explain": "An environmental crisis.",
+   "topic": "Functions of environment"
+  },
+  {
+   "id": "11-keec1-7.q4",
+   "q": "CNG in Delhi buses helped reduce:",
+   "options": [
+    "Air pollution",
+    "Water pollution",
+    "Noise only",
+    "Soil erosion"
+   ],
+   "answer": 0,
+   "hint": "Clean fuel.",
+   "explain": "Air pollution.",
+   "topic": "Strategies"
+  },
+  {
+   "id": "11-keec1-7.q5",
+   "q": "A function of the environment:",
+   "options": [
+    "Absorbs waste",
+    "Prints money",
+    "Builds roads",
+    "Sets prices"
+   ],
+   "answer": 0,
+   "hint": "Sink.",
+   "explain": "It absorbs waste.",
+   "topic": "Functions of environment"
+  }
+ ],
+ "11-keec1-8": [
+  {
+   "id": "11-keec1-8.q1",
+   "q": "China began economic reforms in:",
+   "options": [
+    "1978",
+    "1991",
+    "1947",
+    "1988"
+   ],
+   "answer": 0,
+   "hint": "Deng Xiaoping.",
+   "explain": "1978.",
+   "topic": "China's path"
+  },
+  {
+   "id": "11-keec1-8.q2",
+   "q": "China's one-child policy was a:",
+   "options": [
+    "Population control measure",
+    "Trade policy",
+    "Tax",
+    "Farm policy"
+   ],
+   "answer": 0,
+   "hint": "Demography.",
+   "explain": "Population control measure.",
+   "topic": "Comparison"
+  },
+  {
+   "id": "11-keec1-8.q3",
+   "q": "India's fastest growing sector after reforms:",
+   "options": [
+    "Services",
+    "Agriculture",
+    "Mining",
+    "Fishing"
+   ],
+   "answer": 0,
+   "hint": "IT.",
+   "explain": "Services.",
+   "topic": "Comparison"
+  },
+  {
+   "id": "11-keec1-8.q4",
+   "q": "SEZs in China attracted:",
+   "options": [
+    "Foreign investment",
+    "Tourists only",
+    "Farmers",
+    "Refugees"
+   ],
+   "answer": 0,
+   "hint": "Special zones.",
+   "explain": "Foreign direct investment.",
+   "topic": "China's path"
+  },
+  {
+   "id": "11-keec1-8.q5",
+   "q": "Pakistan's growth was hurt by:",
+   "options": [
+    "Political instability",
+    "Too much FDI",
+    "Excess rain",
+    "Space programme"
+   ],
+   "answer": 0,
+   "hint": "Governance.",
+   "explain": "Political instability.",
+   "topic": "Pakistan's path"
+  }
+ ],
+ "11-kest1-1": [
+  {
+   "id": "11-kest1-1.q1",
+   "q": "Statistics in singular sense means:",
+   "options": [
+    "Methods of handling data",
+    "Numerical facts",
+    "Opinions",
+    "Laws"
+   ],
+   "answer": 0,
+   "hint": "Science.",
+   "explain": "Statistical methods.",
+   "topic": "Statistics"
+  },
+  {
+   "id": "11-kest1-1.q2",
+   "q": "Statistics deals with:",
+   "options": [
+    "Aggregates",
+    "Single individuals only",
+    "Feelings",
+    "Fiction"
+   ],
+   "answer": 0,
+   "hint": "Groups.",
+   "explain": "Aggregates of facts.",
+   "topic": "Limitations"
+  },
+  {
+   "id": "11-kest1-1.q3",
+   "q": "A main economic activity is:",
+   "options": [
+    "Consumption",
+    "Sleeping",
+    "Drawing",
+    "Singing"
+   ],
+   "answer": 0,
+   "hint": "Use of goods.",
+   "explain": "Consumption.",
+   "topic": "What is economics"
+  },
+  {
+   "id": "11-kest1-1.q4",
+   "q": "Statistics helps policy by:",
+   "options": [
+    "Giving precise data",
+    "Hiding facts",
+    "Avoiding numbers",
+    "Guessing"
+   ],
+   "answer": 0,
+   "hint": "Evidence.",
+   "explain": "Providing precise data.",
+   "topic": "Importance"
+  },
+  {
+   "id": "11-kest1-1.q5",
+   "q": "A limitation of statistics:",
+   "options": [
+    "Can be misused",
+    "Never useful",
+    "Always exact",
+    "No numbers"
+   ],
+   "answer": 0,
+   "hint": "Misleading.",
+   "explain": "It can be misused.",
+   "topic": "Limitations"
+  }
+ ],
+ "11-kest1-2": [
+  {
+   "id": "11-kest1-2.q1",
+   "q": "Data collected first-hand is:",
+   "options": [
+    "Primary",
+    "Secondary",
+    "Tertiary",
+    "Old"
+   ],
+   "answer": 0,
+   "hint": "Original.",
+   "explain": "Primary data.",
+   "topic": "Primary vs secondary"
+  },
+  {
+   "id": "11-kest1-2.q2",
+   "q": "India's population count every 10 years is a:",
+   "options": [
+    "Census",
+    "Sample",
+    "Pilot",
+    "Guess"
+   ],
+   "answer": 0,
+   "hint": "Every person.",
+   "explain": "Census.",
+   "topic": "Census vs sample"
+  },
+  {
+   "id": "11-kest1-2.q3",
+   "q": "In random sampling every unit has:",
+   "options": [
+    "Equal chance",
+    "No chance",
+    "Double chance",
+    "Fixed rank"
+   ],
+   "answer": 0,
+   "hint": "Lottery.",
+   "explain": "An equal chance of selection.",
+   "topic": "Sampling"
+  },
+  {
+   "id": "11-kest1-2.q4",
+   "q": "NSSO data used by a researcher is:",
+   "options": [
+    "Secondary",
+    "Primary",
+    "Fake",
+    "Census"
+   ],
+   "answer": 0,
+   "hint": "Published.",
+   "explain": "Secondary data.",
+   "topic": "Primary vs secondary"
+  },
+  {
+   "id": "11-kest1-2.q5",
+   "q": "A trial survey before the main survey is a:",
+   "options": [
+    "Pilot survey",
+    "Census",
+    "Index",
+    "Mean"
+   ],
+   "answer": 0,
+   "hint": "Test.",
+   "explain": "Pilot survey.",
+   "topic": "Collection tools"
+  }
+ ],
+ "11-kest1-3": [
+  {
+   "id": "11-kest1-3.q1",
+   "q": "Number of students in a class is a:",
+   "options": [
+    "Discrete variable",
+    "Continuous variable",
+    "Attribute",
+    "Constant"
+   ],
+   "answer": 0,
+   "hint": "Whole numbers.",
+   "explain": "Discrete variable.",
+   "topic": "Variables"
+  },
+  {
+   "id": "11-kest1-3.q2",
+   "q": "Height is a:",
+   "options": [
+    "Continuous variable",
+    "Discrete variable",
+    "Attribute",
+    "Constant"
+   ],
+   "answer": 0,
+   "hint": "Any value.",
+   "explain": "Continuous variable.",
+   "topic": "Variables"
+  },
+  {
+   "id": "11-kest1-3.q3",
+   "q": "Class mark of 10–20 is:",
+   "options": [
+    "15",
+    "10",
+    "20",
+    "30"
+   ],
+   "answer": 0,
+   "hint": "Mid-point.",
+   "explain": "15.",
+   "topic": "Class intervals"
+  },
+  {
+   "id": "11-kest1-3.q4",
+   "q": "Classification by region is:",
+   "options": [
+    "Spatial",
+    "Chronological",
+    "Qualitative",
+    "Quantitative"
+   ],
+   "answer": 0,
+   "hint": "Place.",
+   "explain": "Spatial classification.",
+   "topic": "Classification"
+  },
+  {
+   "id": "11-kest1-3.q5",
+   "q": "Tally marks are used to count:",
+   "options": [
+    "Frequencies",
+    "Means",
+    "Indexes",
+    "Ratios"
+   ],
+   "answer": 0,
+   "hint": "Counting.",
+   "explain": "Frequencies.",
+   "topic": "Frequency distribution"
+  }
+ ],
+ "11-kest1-4": [
+  {
+   "id": "11-kest1-4.q1",
+   "q": "A circle divided into sectors is a:",
+   "options": [
+    "Pie chart",
+    "Histogram",
+    "Ogive",
+    "Table"
+   ],
+   "answer": 0,
+   "hint": "Parts of whole.",
+   "explain": "Pie chart.",
+   "topic": "Pie chart"
+  },
+  {
+   "id": "11-kest1-4.q2",
+   "q": "A histogram is drawn for:",
+   "options": [
+    "Continuous frequency distributions",
+    "Pie data",
+    "Text only",
+    "Single numbers"
+   ],
+   "answer": 0,
+   "hint": "Adjacent bars.",
+   "explain": "Continuous frequency distributions.",
+   "topic": "Frequency diagrams"
+  },
+  {
+   "id": "11-kest1-4.q3",
+   "q": "Cumulative frequency curve is called:",
+   "options": [
+    "Ogive",
+    "Polygon",
+    "Bar",
+    "Pie"
+   ],
+   "answer": 0,
+   "hint": "Less than/more than.",
+   "explain": "Ogive.",
+   "topic": "Frequency diagrams"
+  },
+  {
+   "id": "11-kest1-4.q4",
+   "q": "Data over time is best shown by:",
+   "options": [
+    "Line graph",
+    "Pie chart",
+    "Ogive",
+    "Map"
+   ],
+   "answer": 0,
+   "hint": "Time series.",
+   "explain": "A line graph (arithmetic line graph).",
+   "topic": "Frequency diagrams"
+  },
+  {
+   "id": "11-kest1-4.q5",
+   "q": "The heading of a table's rows is called the:",
+   "options": [
+    "Stub",
+    "Caption",
+    "Footnote",
+    "Title"
+   ],
+   "answer": 0,
+   "hint": "Left column.",
+   "explain": "Stub.",
+   "topic": "Tables"
+  }
+ ],
+ "11-kest1-5": [
+  {
+   "id": "11-kest1-5.q1",
+   "q": "Mean of 2, 4, 6 is:",
+   "options": [
+    "4",
+    "6",
+    "12",
+    "3"
+   ],
+   "answer": 0,
+   "hint": "Sum/number.",
+   "explain": "4.",
+   "topic": "Arithmetic mean"
+  },
+  {
+   "id": "11-kest1-5.q2",
+   "q": "Median of 3, 7, 1, 9, 5 is:",
+   "options": [
+    "5",
+    "7",
+    "3",
+    "9"
+   ],
+   "answer": 0,
+   "hint": "Order first.",
+   "explain": "5.",
+   "topic": "Median"
+  },
+  {
+   "id": "11-kest1-5.q3",
+   "q": "Mode of 2, 3, 3, 5, 7 is:",
+   "options": [
+    "3",
+    "2",
+    "5",
+    "7"
+   ],
+   "answer": 0,
+   "hint": "Most frequent.",
+   "explain": "3.",
+   "topic": "Mode"
+  },
+  {
+   "id": "11-kest1-5.q4",
+   "q": "The measure most affected by extreme values:",
+   "options": [
+    "Mean",
+    "Median",
+    "Mode",
+    "Quartile"
+   ],
+   "answer": 0,
+   "hint": "Uses all values.",
+   "explain": "The mean.",
+   "topic": "Arithmetic mean"
+  },
+  {
+   "id": "11-kest1-5.q5",
+   "q": "Empirical relation: Mode =",
+   "options": [
+    "3 Median − 2 Mean",
+    "2 Median − 3 Mean",
+    "Mean + Median",
+    "Median/2"
+   ],
+   "answer": 0,
+   "hint": "Formula.",
+   "explain": "3 Median minus 2 Mean.",
+   "topic": "Relationship"
+  }
+ ],
+ "11-kest1-6": [
+  {
+   "id": "11-kest1-6.q1",
+   "q": "Correlation coefficient lies between:",
+   "options": [
+    "−1 and +1",
+    "0 and 100",
+    "−10 and 10",
+    "0 and 1 only"
+   ],
+   "answer": 0,
+   "hint": "Range.",
+   "explain": "−1 and +1.",
+   "topic": "Karl Pearson's r"
+  },
+  {
+   "id": "11-kest1-6.q2",
+   "q": "r = 0 means:",
+   "options": [
+    "No linear correlation",
+    "Perfect positive",
+    "Perfect negative",
+    "Causation"
+   ],
+   "answer": 0,
+   "hint": "No pattern.",
+   "explain": "No linear relationship.",
+   "topic": "Karl Pearson's r"
+  },
+  {
+   "id": "11-kest1-6.q3",
+   "q": "Price and demand usually have:",
+   "options": [
+    "Negative correlation",
+    "Positive correlation",
+    "No relation",
+    "Perfect positive"
+   ],
+   "answer": 0,
+   "hint": "Law of demand.",
+   "explain": "Negative correlation.",
+   "topic": "Correlation"
+  },
+  {
+   "id": "11-kest1-6.q4",
+   "q": "Correlation between beauty ranks uses:",
+   "options": [
+    "Spearman's rank method",
+    "Pearson only",
+    "Mean",
+    "Mode"
+   ],
+   "answer": 0,
+   "hint": "Qualitative.",
+   "explain": "Spearman's rank correlation.",
+   "topic": "Rank correlation"
+  },
+  {
+   "id": "11-kest1-6.q5",
+   "q": "Correlation does not imply:",
+   "options": [
+    "Causation",
+    "Relationship",
+    "Direction",
+    "Strength"
+   ],
+   "answer": 0,
+   "hint": "Caution.",
+   "explain": "Causation.",
+   "topic": "Correlation"
+  }
+ ],
+ "11-kest1-7": [
+  {
+   "id": "11-kest1-7.q1",
+   "q": "Base year index value is:",
+   "options": [
+    "100",
+    "0",
+    "1",
+    "50"
+   ],
+   "answer": 0,
+   "hint": "Reference.",
+   "explain": "100.",
+   "topic": "Index number"
+  },
+  {
+   "id": "11-kest1-7.q2",
+   "q": "Laspeyres index uses weights from the:",
+   "options": [
+    "Base year",
+    "Current year",
+    "Average",
+    "No weights"
+   ],
+   "answer": 0,
+   "hint": "Base quantities.",
+   "explain": "Base year quantities.",
+   "topic": "Weighted indices"
+  },
+  {
+   "id": "11-kest1-7.q3",
+   "q": "Inflation for consumers is measured by:",
+   "options": [
+    "CPI",
+    "IIP",
+    "Sensex",
+    "GDP"
+   ],
+   "answer": 0,
+   "hint": "Retail prices.",
+   "explain": "Consumer Price Index.",
+   "topic": "Important indices"
+  },
+  {
+   "id": "11-kest1-7.q4",
+   "q": "IIP measures:",
+   "options": [
+    "Industrial production",
+    "Wages",
+    "Imports",
+    "Rainfall"
+   ],
+   "answer": 0,
+   "hint": "Factories.",
+   "explain": "Industrial production.",
+   "topic": "Important indices"
+  },
+  {
+   "id": "11-kest1-7.q5",
+   "q": "Sensex is an index of:",
+   "options": [
+    "Share prices",
+    "Food prices",
+    "Rainfall",
+    "Population"
+   ],
+   "answer": 0,
+   "hint": "BSE.",
+   "explain": "Share prices on the Bombay Stock Exchange.",
+   "topic": "Important indices"
+  }
+ ],
+ "11-kest1-8": [
+  {
+   "id": "11-kest1-8.q1",
+   "q": "The first step of a project is:",
+   "options": [
+    "Identifying the problem",
+    "Drawing graphs",
+    "Writing conclusions",
+    "Printing"
+   ],
+   "answer": 0,
+   "hint": "Start.",
+   "explain": "Identifying the problem or topic.",
+   "topic": "Choosing a topic"
+  },
+  {
+   "id": "11-kest1-8.q2",
+   "q": "A questionnaire is used to:",
+   "options": [
+    "Collect data",
+    "Present data",
+    "Analyse data",
+    "Delete data"
+   ],
+   "answer": 0,
+   "hint": "Survey.",
+   "explain": "Collect data.",
+   "topic": "Collecting data"
+  },
+  {
+   "id": "11-kest1-8.q3",
+   "q": "Bar diagrams are used during:",
+   "options": [
+    "Presentation",
+    "Collection",
+    "Topic choice",
+    "Sampling"
+   ],
+   "answer": 0,
+   "hint": "Visuals.",
+   "explain": "Presentation of data.",
+   "topic": "Organising and presenting"
+  },
+  {
+   "id": "11-kest1-8.q4",
+   "q": "A student project usually uses:",
+   "options": [
+    "A sample",
+    "A full census",
+    "No data",
+    "Only opinions"
+   ],
+   "answer": 0,
+   "hint": "Time and cost.",
+   "explain": "A sample.",
+   "topic": "Collecting data"
+  },
+  {
+   "id": "11-kest1-8.q5",
+   "q": "Conclusions should be based on:",
+   "options": [
+    "Analysed data",
+    "Guesswork",
+    "Rumour",
+    "Colour"
+   ],
+   "answer": 0,
+   "hint": "Evidence.",
+   "explain": "The analysed data.",
+   "topic": "Analysis and conclusion"
+  }
  ]
 }
