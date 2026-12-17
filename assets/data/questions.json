@@ -23038,5 +23038,2381 @@
    "explain": "Proof.",
    "topic": "Consumer responsibilities"
   }
+ ],
+ "11-keps1-1": [
+  {
+   "id": "11-keps1-1.q1",
+   "q": "Political theory deals with ideas like:",
+   "options": [
+    "Freedom and equality",
+    "Chemical reactions",
+    "Planets",
+    "Accounts"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Values.",
+   "topic": "Political theory"
+  },
+  {
+   "id": "11-keps1-1.q2",
+   "q": "Politics involves:",
+   "options": [
+    "Collective decision making",
+    "Only elections",
+    "Only fighting",
+    "Only parties"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Broad.",
+   "topic": "What politics is"
+  },
+  {
+   "id": "11-keps1-1.q3",
+   "q": "Gandhi, Ambedkar and Nehru are discussed as:",
+   "options": [
+    "Political thinkers",
+    "Scientists",
+    "Economists only",
+    "Athletes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ideas.",
+   "topic": "Putting into practice"
+  },
+  {
+   "id": "11-keps1-1.q4",
+   "q": "Studying political theory helps us:",
+   "options": [
+    "Examine our beliefs",
+    "Avoid thinking",
+    "Memorise dates only",
+    "Ignore laws"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Reasoning.",
+   "topic": "Why study it"
+  },
+  {
+   "id": "11-keps1-1.q5",
+   "q": "A constitution reflects:",
+   "options": [
+    "Political ideas",
+    "Only geography",
+    "Weather",
+    "Sports"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Values.",
+   "topic": "Putting into practice"
+  }
+ ],
+ "11-keps1-2": [
+  {
+   "id": "11-keps1-2.q1",
+   "q": "The harm principle was given by:",
+   "options": [
+    "J.S. Mill",
+    "Marx",
+    "Plato",
+    "Rousseau"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "On Liberty.",
+   "topic": "Harm principle"
+  },
+  {
+   "id": "11-keps1-2.q2",
+   "q": "Negative liberty means:",
+   "options": [
+    "Freedom from interference",
+    "Ability to vote",
+    "Right to property",
+    "Duty to state"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Non-interference.",
+   "topic": "Negative and positive liberty"
+  },
+  {
+   "id": "11-keps1-2.q3",
+   "q": "Nelson Mandela's book about freedom:",
+   "options": [
+    "Long Walk to Freedom",
+    "Hind Swaraj",
+    "Republic",
+    "Leviathan"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Autobiography.",
+   "topic": "Meaning"
+  },
+  {
+   "id": "11-keps1-2.q4",
+   "q": "Restrictions on freedom should be:",
+   "options": [
+    "Reasonable",
+    "Unlimited",
+    "Random",
+    "None at all"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Justified.",
+   "topic": "Free speech"
+  },
+  {
+   "id": "11-keps1-2.q5",
+   "q": "Positive liberty is about:",
+   "options": [
+    "Conditions for self-development",
+    "No law",
+    "Only property",
+    "Only religion"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Enabling.",
+   "topic": "Negative and positive liberty"
+  }
+ ],
+ "11-keps1-3": [
+  {
+   "id": "11-keps1-3.q1",
+   "q": "Equal right to vote is:",
+   "options": [
+    "Political equality",
+    "Economic equality",
+    "Social equality",
+    "Natural equality"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Voting.",
+   "topic": "Types"
+  },
+  {
+   "id": "11-keps1-3.q2",
+   "q": "Reservations in India are an example of:",
+   "options": [
+    "Affirmative action",
+    "Laissez-faire",
+    "Monarchy",
+    "Censorship"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Special help.",
+   "topic": "Promoting equality"
+  },
+  {
+   "id": "11-keps1-3.q3",
+   "q": "Feminism seeks equality between:",
+   "options": [
+    "Men and women",
+    "States",
+    "Parties",
+    "Companies"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Gender.",
+   "topic": "Approaches"
+  },
+  {
+   "id": "11-keps1-3.q4",
+   "q": "Equality does NOT mean:",
+   "options": [
+    "Identical treatment in all cases",
+    "Equal rights",
+    "Equal opportunity",
+    "Equal dignity"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Differences can be fair.",
+   "topic": "Meaning"
+  },
+  {
+   "id": "11-keps1-3.q5",
+   "q": "Socialism focuses on reducing:",
+   "options": [
+    "Economic inequality",
+    "Voting rights",
+    "Free speech",
+    "Religion"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Wealth gaps.",
+   "topic": "Approaches"
+  }
+ ],
+ "11-keps1-4": [
+  {
+   "id": "11-keps1-4.q1",
+   "q": "Veil of ignorance was proposed by:",
+   "options": [
+    "John Rawls",
+    "Plato",
+    "Mill",
+    "Hobbes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Theory of Justice.",
+   "topic": "Rawls"
+  },
+  {
+   "id": "11-keps1-4.q2",
+   "q": "Paying more for harder work reflects:",
+   "options": [
+    "Proportionate justice",
+    "Equal treatment",
+    "Special needs",
+    "Charity"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Reward effort.",
+   "topic": "Three principles"
+  },
+  {
+   "id": "11-keps1-4.q3",
+   "q": "Ramps for wheelchair users reflect:",
+   "options": [
+    "Special needs",
+    "Proportionality",
+    "Equal pay",
+    "Market"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Recognition.",
+   "topic": "Three principles"
+  },
+  {
+   "id": "11-keps1-4.q4",
+   "q": "Justice means giving each person:",
+   "options": [
+    "Their due",
+    "The same money",
+    "Nothing",
+    "Everything"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fairness.",
+   "topic": "Justice"
+  },
+  {
+   "id": "11-keps1-4.q5",
+   "q": "Rawls wanted rules that help the:",
+   "options": [
+    "Worst-off",
+    "Richest",
+    "Rulers only",
+    "Majority only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fairness.",
+   "topic": "Rawls"
+  }
+ ],
+ "11-keps1-5": [
+  {
+   "id": "11-keps1-5.q1",
+   "q": "Right to vote is a:",
+   "options": [
+    "Political right",
+    "Economic right",
+    "Cultural right",
+    "Natural duty"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Elections.",
+   "topic": "Kinds"
+  },
+  {
+   "id": "11-keps1-5.q2",
+   "q": "Universal Declaration of Human Rights was adopted in:",
+   "options": [
+    "1948",
+    "1919",
+    "1950",
+    "1975"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "UN.",
+   "topic": "Kinds"
+  },
+  {
+   "id": "11-keps1-5.q3",
+   "q": "Rights are claims recognised by:",
+   "options": [
+    "Society and state",
+    "Only individuals",
+    "Only companies",
+    "None"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Recognition.",
+   "topic": "What rights are"
+  },
+  {
+   "id": "11-keps1-5.q4",
+   "q": "Respecting others' rights is a:",
+   "options": [
+    "Responsibility",
+    "Right",
+    "Privilege",
+    "Option"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Duty.",
+   "topic": "Responsibilities"
+  },
+  {
+   "id": "11-keps1-5.q5",
+   "q": "Natural rights are believed to come from:",
+   "options": [
+    "Human nature/God",
+    "Parliament",
+    "Courts",
+    "Markets"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Inherent.",
+   "topic": "Sources"
+  }
+ ],
+ "11-keps1-6": [
+  {
+   "id": "11-keps1-6.q1",
+   "q": "Citizenship means:",
+   "options": [
+    "Full membership of a state",
+    "Living abroad",
+    "Paying fees",
+    "Owning land"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Definition.",
+   "topic": "Meaning"
+  },
+  {
+   "id": "11-keps1-6.q2",
+   "q": "People forced to flee their country are:",
+   "options": [
+    "Refugees",
+    "Tourists",
+    "Diplomats",
+    "Migrants only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Persecution.",
+   "topic": "Citizen and nation"
+  },
+  {
+   "id": "11-keps1-6.q3",
+   "q": "Global citizenship stresses:",
+   "options": [
+    "Common humanity",
+    "Only one nation",
+    "Isolation",
+    "War"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Humanity.",
+   "topic": "Global citizenship"
+  },
+  {
+   "id": "11-keps1-6.q4",
+   "q": "T.H. Marshall described citizenship rights as civil, political and:",
+   "options": [
+    "Social",
+    "Military",
+    "Religious",
+    "Economic only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Three.",
+   "topic": "Equal rights"
+  },
+  {
+   "id": "11-keps1-6.q5",
+   "q": "Equal citizenship requires:",
+   "options": [
+    "Equal rights for all citizens",
+    "Rights for some",
+    "No rights",
+    "Only duties"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fairness.",
+   "topic": "Equal rights"
+  }
+ ],
+ "11-keps1-7": [
+  {
+   "id": "11-keps1-7.q1",
+   "q": "A nation is held together mainly by:",
+   "options": [
+    "Shared beliefs and history",
+    "Only language",
+    "Only religion",
+    "Only race"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shared ideas.",
+   "topic": "Nation"
+  },
+  {
+   "id": "11-keps1-7.q2",
+   "q": "The right of a nation to govern itself:",
+   "options": [
+    "Self-determination",
+    "Imperialism",
+    "Monarchy",
+    "Censorship"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Freedom.",
+   "topic": "Self-determination"
+  },
+  {
+   "id": "11-keps1-7.q3",
+   "q": "Indian nationalism helped fight:",
+   "options": [
+    "Colonial rule",
+    "Democracy",
+    "Elections",
+    "Education"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "British.",
+   "topic": "Nationalism's two faces"
+  },
+  {
+   "id": "11-keps1-7.q4",
+   "q": "Accepting many cultures within a nation is:",
+   "options": [
+    "Pluralism",
+    "Exclusion",
+    "Fascism",
+    "Autarky"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Diversity.",
+   "topic": "Pluralism"
+  },
+  {
+   "id": "11-keps1-7.q5",
+   "q": "Rabindranath Tagore criticised:",
+   "options": [
+    "Narrow nationalism",
+    "Education",
+    "Art",
+    "Poetry"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Humanism.",
+   "topic": "Nationalism's two faces"
+  }
+ ],
+ "11-keps1-8": [
+  {
+   "id": "11-keps1-8.q1",
+   "q": "Indian secularism follows:",
+   "options": [
+    "Principled distance",
+    "Total separation",
+    "State religion",
+    "No religious freedom"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Flexible.",
+   "topic": "Indian model"
+  },
+  {
+   "id": "11-keps1-8.q2",
+   "q": "Abolition of untouchability is an example of:",
+   "options": [
+    "State intervention to promote equality",
+    "Religious ban",
+    "Western secularism",
+    "Theocracy"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Reform.",
+   "topic": "Indian model"
+  },
+  {
+   "id": "11-keps1-8.q3",
+   "q": "A state with an official religion is:",
+   "options": [
+    "Theocratic",
+    "Secular",
+    "Federal",
+    "Liberal"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Religion rules.",
+   "topic": "Western model"
+  },
+  {
+   "id": "11-keps1-8.q4",
+   "q": "Secularism opposes:",
+   "options": [
+    "Domination of one religion",
+    "All religions",
+    "Festivals",
+    "Prayer"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Equality.",
+   "topic": "Meaning"
+  },
+  {
+   "id": "11-keps1-8.q5",
+   "q": "The word 'secular' was added to the Preamble in:",
+   "options": [
+    "1976",
+    "1950",
+    "1947",
+    "1991"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "42nd Amendment.",
+   "topic": "Criticisms"
+  }
+ ],
+ "11-keps2-1": [
+  {
+   "id": "11-keps2-1.q1",
+   "q": "Chairman of the Drafting Committee:",
+   "options": [
+    "B.R. Ambedkar",
+    "Nehru",
+    "Rajendra Prasad",
+    "Patel"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Father of Constitution.",
+   "topic": "Constituent Assembly"
+  },
+  {
+   "id": "11-keps2-1.q2",
+   "q": "The Constitution came into force on:",
+   "options": [
+    "26 January 1950",
+    "15 August 1947",
+    "26 November 1949",
+    "2 October 1950"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Republic Day.",
+   "topic": "Making of it"
+  },
+  {
+   "id": "11-keps2-1.q3",
+   "q": "President of the Constituent Assembly:",
+   "options": [
+    "Rajendra Prasad",
+    "Ambedkar",
+    "Nehru",
+    "Azad"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "First President.",
+   "topic": "Constituent Assembly"
+  },
+  {
+   "id": "11-keps2-1.q4",
+   "q": "Directive Principles were borrowed from:",
+   "options": [
+    "Ireland",
+    "USA",
+    "UK",
+    "France"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Irish model.",
+   "topic": "Borrowed features"
+  },
+  {
+   "id": "11-keps2-1.q5",
+   "q": "A constitution limits the power of:",
+   "options": [
+    "Government",
+    "Citizens only",
+    "Courts only",
+    "Media"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rule of law.",
+   "topic": "Why a constitution"
+  }
+ ],
+ "11-keps2-2": [
+  {
+   "id": "11-keps2-2.q1",
+   "q": "Ambedkar called which right the 'heart and soul'?",
+   "options": [
+    "Right to Constitutional Remedies",
+    "Right to Equality",
+    "Right to Freedom",
+    "Right to Property"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Article 32.",
+   "topic": "Constitutional remedies"
+  },
+  {
+   "id": "11-keps2-2.q2",
+   "q": "A writ to produce a detained person in court:",
+   "options": [
+    "Habeas corpus",
+    "Mandamus",
+    "Quo warranto",
+    "Certiorari"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Body.",
+   "topic": "Constitutional remedies"
+  },
+  {
+   "id": "11-keps2-2.q3",
+   "q": "Directive Principles are:",
+   "options": [
+    "Not enforceable in courts",
+    "Enforceable",
+    "Fundamental Rights",
+    "Laws"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Guidelines.",
+   "topic": "Directive Principles"
+  },
+  {
+   "id": "11-keps2-2.q4",
+   "q": "Fundamental Duties were added by the:",
+   "options": [
+    "42nd Amendment",
+    "44th Amendment",
+    "1st Amendment",
+    "73rd Amendment"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1976.",
+   "topic": "Fundamental Duties"
+  },
+  {
+   "id": "11-keps2-2.q5",
+   "q": "Right to Property is now a:",
+   "options": [
+    "Legal right",
+    "Fundamental right",
+    "Duty",
+    "Directive"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "44th Amendment.",
+   "topic": "Fundamental Rights"
+  }
+ ],
+ "11-keps2-3": [
+  {
+   "id": "11-keps2-3.q1",
+   "q": "Lok Sabha elections use:",
+   "options": [
+    "First past the post",
+    "Proportional representation",
+    "Lottery",
+    "Nomination"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Plurality.",
+   "topic": "Electoral systems"
+  },
+  {
+   "id": "11-keps2-3.q2",
+   "q": "Rajya Sabha members are elected by:",
+   "options": [
+    "Proportional representation by MLAs",
+    "Direct vote",
+    "Lottery",
+    "President"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Indirect.",
+   "topic": "Electoral systems"
+  },
+  {
+   "id": "11-keps2-3.q3",
+   "q": "Voting age in India:",
+   "options": [
+    "18",
+    "21",
+    "25",
+    "16"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "61st Amendment.",
+   "topic": "Why FPTP in India"
+  },
+  {
+   "id": "11-keps2-3.q4",
+   "q": "Elections in India are conducted by the:",
+   "options": [
+    "Election Commission",
+    "Supreme Court",
+    "Parliament",
+    "President"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Independent body.",
+   "topic": "Election Commission"
+  },
+  {
+   "id": "11-keps2-3.q5",
+   "q": "Reserved seats are for:",
+   "options": [
+    "SCs and STs",
+    "Only women",
+    "Only rich",
+    "Ministers"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Representation.",
+   "topic": "Reserved constituencies"
+  }
+ ],
+ "11-keps2-4": [
+  {
+   "id": "11-keps2-4.q1",
+   "q": "Real executive power in India rests with:",
+   "options": [
+    "Prime Minister and Council of Ministers",
+    "President",
+    "Governor",
+    "Chief Justice"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Parliamentary.",
+   "topic": "Prime Minister"
+  },
+  {
+   "id": "11-keps2-4.q2",
+   "q": "The President is elected by:",
+   "options": [
+    "Electoral college",
+    "People directly",
+    "Lok Sabha only",
+    "Supreme Court"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Indirect.",
+   "topic": "President"
+  },
+  {
+   "id": "11-keps2-4.q3",
+   "q": "Council of Ministers is responsible to:",
+   "options": [
+    "Lok Sabha",
+    "Rajya Sabha",
+    "President",
+    "Judiciary"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Collective responsibility.",
+   "topic": "Prime Minister"
+  },
+  {
+   "id": "11-keps2-4.q4",
+   "q": "The USA has a:",
+   "options": [
+    "Presidential executive",
+    "Parliamentary executive",
+    "Monarchy",
+    "Military rule"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Separate.",
+   "topic": "Types"
+  },
+  {
+   "id": "11-keps2-4.q5",
+   "q": "IAS officers are part of the:",
+   "options": [
+    "Bureaucracy",
+    "Judiciary",
+    "Legislature",
+    "Press"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Civil service.",
+   "topic": "Bureaucracy"
+  }
+ ],
+ "11-keps2-5": [
+  {
+   "id": "11-keps2-5.q1",
+   "q": "Money bills can be introduced only in:",
+   "options": [
+    "Lok Sabha",
+    "Rajya Sabha",
+    "Either house",
+    "Supreme Court"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "People's house.",
+   "topic": "Law making"
+  },
+  {
+   "id": "11-keps2-5.q2",
+   "q": "Rajya Sabha represents:",
+   "options": [
+    "States",
+    "Only cities",
+    "Only President",
+    "Courts"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Council of States.",
+   "topic": "Bicameral"
+  },
+  {
+   "id": "11-keps2-5.q3",
+   "q": "A motion to remove the government is a:",
+   "options": [
+    "No-confidence motion",
+    "Adjournment",
+    "Zero hour",
+    "Bill"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Lok Sabha.",
+   "topic": "Control"
+  },
+  {
+   "id": "11-keps2-5.q4",
+   "q": "Final step for a bill to become law:",
+   "options": [
+    "President's assent",
+    "PM's signature",
+    "Court approval",
+    "Governor's assent"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Assent.",
+   "topic": "Law making"
+  },
+  {
+   "id": "11-keps2-5.q5",
+   "q": "The first hour of sitting for questions is:",
+   "options": [
+    "Question hour",
+    "Zero hour",
+    "Recess",
+    "Budget hour"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Questions.",
+   "topic": "Control"
+  }
+ ],
+ "11-keps2-6": [
+  {
+   "id": "11-keps2-6.q1",
+   "q": "The highest court in India:",
+   "options": [
+    "Supreme Court",
+    "High Court",
+    "District Court",
+    "Lok Adalat"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Apex.",
+   "topic": "Structure"
+  },
+  {
+   "id": "11-keps2-6.q2",
+   "q": "Power to examine constitutionality of laws:",
+   "options": [
+    "Judicial review",
+    "Impeachment",
+    "Veto",
+    "Ordinance"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Review.",
+   "topic": "Judicial activism"
+  },
+  {
+   "id": "11-keps2-6.q3",
+   "q": "PIL stands for:",
+   "options": [
+    "Public Interest Litigation",
+    "Private Individual Law",
+    "Police Investigation Law",
+    "Public Income Levy"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Social cause.",
+   "topic": "Judicial activism"
+  },
+  {
+   "id": "11-keps2-6.q4",
+   "q": "Judges can be removed only by:",
+   "options": [
+    "Impeachment by Parliament",
+    "PM's order",
+    "President alone",
+    "Election"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Independence.",
+   "topic": "Independence"
+  },
+  {
+   "id": "11-keps2-6.q5",
+   "q": "President seeking Supreme Court's opinion uses:",
+   "options": [
+    "Advisory jurisdiction",
+    "Original jurisdiction",
+    "Appellate jurisdiction",
+    "Writ jurisdiction"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Article 143.",
+   "topic": "Jurisdiction"
+  }
+ ],
+ "11-keps2-7": [
+  {
+   "id": "11-keps2-7.q1",
+   "q": "Defence is on the:",
+   "options": [
+    "Union List",
+    "State List",
+    "Concurrent List",
+    "Residuary"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "National.",
+   "topic": "Division of powers"
+  },
+  {
+   "id": "11-keps2-7.q2",
+   "q": "Police is on the:",
+   "options": [
+    "State List",
+    "Union List",
+    "Concurrent List",
+    "None"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Law and order.",
+   "topic": "Division of powers"
+  },
+  {
+   "id": "11-keps2-7.q3",
+   "q": "Education is on the:",
+   "options": [
+    "Concurrent List",
+    "Union List",
+    "State List",
+    "Residuary"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Both.",
+   "topic": "Division of powers"
+  },
+  {
+   "id": "11-keps2-7.q4",
+   "q": "Residuary powers lie with:",
+   "options": [
+    "Union",
+    "States",
+    "Panchayats",
+    "Courts"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Strong centre.",
+   "topic": "Strong centre"
+  },
+  {
+   "id": "11-keps2-7.q5",
+   "q": "Article 356 deals with:",
+   "options": [
+    "President's rule in states",
+    "Elections",
+    "Rights",
+    "Budget"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Emergency.",
+   "topic": "Tensions"
+  }
+ ],
+ "11-keps2-8": [
+  {
+   "id": "11-keps2-8.q1",
+   "q": "The 73rd Amendment deals with:",
+   "options": [
+    "Panchayats",
+    "Municipalities",
+    "Parliament",
+    "Courts"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rural.",
+   "topic": "73rd Amendment"
+  },
+  {
+   "id": "11-keps2-8.q2",
+   "q": "The 74th Amendment deals with:",
+   "options": [
+    "Urban local bodies",
+    "Panchayats",
+    "Rights",
+    "Elections to Lok Sabha"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Urban.",
+   "topic": "74th Amendment"
+  },
+  {
+   "id": "11-keps2-8.q3",
+   "q": "Minimum reservation for women in local bodies:",
+   "options": [
+    "One-third",
+    "Half always",
+    "One-fourth",
+    "None"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "33%.",
+   "topic": "Reservations"
+  },
+  {
+   "id": "11-keps2-8.q4",
+   "q": "The lowest tier of panchayati raj:",
+   "options": [
+    "Gram panchayat",
+    "Zila parishad",
+    "Block samiti",
+    "State assembly"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Village.",
+   "topic": "73rd Amendment"
+  },
+  {
+   "id": "11-keps2-8.q5",
+   "q": "Local government elections are held every:",
+   "options": [
+    "5 years",
+    "10 years",
+    "3 years",
+    "Never"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Regular.",
+   "topic": "73rd Amendment"
+  }
+ ],
+ "11-keps2-9": [
+  {
+   "id": "11-keps2-9.q1",
+   "q": "The basic structure doctrine came from:",
+   "options": [
+    "Kesavananda Bharati case",
+    "Golaknath case",
+    "Minerva Mills only",
+    "Maneka Gandhi case"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1973.",
+   "topic": "Basic structure"
+  },
+  {
+   "id": "11-keps2-9.q2",
+   "q": "Amendment procedure is in Article:",
+   "options": [
+    "368",
+    "32",
+    "356",
+    "370"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Amendments.",
+   "topic": "Amendment"
+  },
+  {
+   "id": "11-keps2-9.q3",
+   "q": "Parliament cannot amend the:",
+   "options": [
+    "Basic structure",
+    "Any part",
+    "Schedules",
+    "Lists"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Limit.",
+   "topic": "Basic structure"
+  },
+  {
+   "id": "11-keps2-9.q4",
+   "q": "A constitution that adapts is called:",
+   "options": [
+    "Living",
+    "Rigid only",
+    "Dead",
+    "Unwritten"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Evolves.",
+   "topic": "Living document"
+  },
+  {
+   "id": "11-keps2-9.q5",
+   "q": "Some amendments need ratification by:",
+   "options": [
+    "Half of the states",
+    "All courts",
+    "President only",
+    "UN"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Federal features.",
+   "topic": "Amendment"
+  }
+ ],
+ "11-keps2-10": [
+  {
+   "id": "11-keps2-10.q1",
+   "q": "The Preamble begins with:",
+   "options": [
+    "We, the people of India",
+    "India is",
+    "The President",
+    "Parliament"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sovereignty of people.",
+   "topic": "Preamble"
+  },
+  {
+   "id": "11-keps2-10.q2",
+   "q": "'Fraternity' means:",
+   "options": [
+    "Brotherhood",
+    "Equality",
+    "Freedom",
+    "Justice"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Unity.",
+   "topic": "Core values"
+  },
+  {
+   "id": "11-keps2-10.q3",
+   "q": "India is a:",
+   "options": [
+    "Sovereign, socialist, secular, democratic republic",
+    "Monarchy",
+    "Theocracy",
+    "Dictatorship"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Preamble.",
+   "topic": "Preamble"
+  },
+  {
+   "id": "11-keps2-10.q4",
+   "q": "Respect for minorities is part of the Constitution's:",
+   "options": [
+    "Philosophy",
+    "Budget",
+    "Lists",
+    "Schedules"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Diversity.",
+   "topic": "Core values"
+  },
+  {
+   "id": "11-keps2-10.q5",
+   "q": "One criticism of the Constitution:",
+   "options": [
+    "It is bulky",
+    "It is too short",
+    "It has no rights",
+    "It has no Preamble"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Length.",
+   "topic": "Criticisms"
+  }
+ ],
+ "12-leps1-1": [
+  {
+   "id": "12-leps1-1.q1",
+   "q": "The Soviet Union disintegrated in:",
+   "options": [
+    "1991",
+    "1989",
+    "1945",
+    "2001"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "End of Cold War.",
+   "topic": "Disintegration"
+  },
+  {
+   "id": "12-leps1-1.q2",
+   "q": "Glasnost means:",
+   "options": [
+    "Openness",
+    "Restructuring",
+    "War",
+    "Trade"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Gorbachev.",
+   "topic": "Gorbachev"
+  },
+  {
+   "id": "12-leps1-1.q3",
+   "q": "Number of countries formed from USSR:",
+   "options": [
+    "15",
+    "10",
+    "5",
+    "20"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Republics.",
+   "topic": "Disintegration"
+  },
+  {
+   "id": "12-leps1-1.q4",
+   "q": "The sudden shift to capitalism was called:",
+   "options": [
+    "Shock therapy",
+    "Perestroika",
+    "Détente",
+    "NAM"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rapid.",
+   "topic": "Shock therapy"
+  },
+  {
+   "id": "12-leps1-1.q5",
+   "q": "The Berlin Wall fell in:",
+   "options": [
+    "1989",
+    "1991",
+    "1961",
+    "1975"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Germany.",
+   "topic": "Disintegration"
+  }
+ ],
+ "12-leps1-2": [
+  {
+   "id": "12-leps1-2.q1",
+   "q": "The EU's common currency:",
+   "options": [
+    "Euro",
+    "Dollar",
+    "Pound",
+    "Yen"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Eurozone.",
+   "topic": "European Union"
+  },
+  {
+   "id": "12-leps1-2.q2",
+   "q": "ASEAN was formed in:",
+   "options": [
+    "1967",
+    "1991",
+    "1945",
+    "2001"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bangkok Declaration.",
+   "topic": "ASEAN"
+  },
+  {
+   "id": "12-leps1-2.q3",
+   "q": "China began economic reforms in:",
+   "options": [
+    "1978",
+    "1949",
+    "1991",
+    "1962"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Deng.",
+   "topic": "China's rise"
+  },
+  {
+   "id": "12-leps1-2.q4",
+   "q": "A global technology leader in Asia:",
+   "options": [
+    "Japan",
+    "Nepal",
+    "Bhutan",
+    "Afghanistan"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Electronics.",
+   "topic": "Japan and South Korea"
+  },
+  {
+   "id": "12-leps1-2.q5",
+   "q": "The EU began as the:",
+   "options": [
+    "European Economic Community",
+    "NATO",
+    "SEATO",
+    "UN"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1957.",
+   "topic": "European Union"
+  }
+ ],
+ "12-leps1-3": [
+  {
+   "id": "12-leps1-3.q1",
+   "q": "SAARC was formed in:",
+   "options": [
+    "1985",
+    "1971",
+    "1991",
+    "2001"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dhaka.",
+   "topic": "Cooperation"
+  },
+  {
+   "id": "12-leps1-3.q2",
+   "q": "Bangladesh became independent in:",
+   "options": [
+    "1971",
+    "1947",
+    "1965",
+    "1975"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Liberation war.",
+   "topic": "Democracy"
+  },
+  {
+   "id": "12-leps1-3.q3",
+   "q": "Sri Lanka's ethnic conflict involved the:",
+   "options": [
+    "LTTE",
+    "Maoists",
+    "Taliban",
+    "IRA"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tamil.",
+   "topic": "Conflicts"
+  },
+  {
+   "id": "12-leps1-3.q4",
+   "q": "SAFTA is about:",
+   "options": [
+    "Free trade",
+    "Defence",
+    "Water",
+    "Elections"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Trade.",
+   "topic": "Cooperation"
+  },
+  {
+   "id": "12-leps1-3.q5",
+   "q": "Nepal became a federal democratic republic in:",
+   "options": [
+    "2008",
+    "1990",
+    "1950",
+    "2015"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Monarchy ended.",
+   "topic": "Democracy"
+  }
+ ],
+ "12-leps1-4": [
+  {
+   "id": "12-leps1-4.q1",
+   "q": "The UN was founded in:",
+   "options": [
+    "1945",
+    "1919",
+    "1950",
+    "1991"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "After WWII.",
+   "topic": "UN"
+  },
+  {
+   "id": "12-leps1-4.q2",
+   "q": "Permanent members of the Security Council:",
+   "options": [
+    "5",
+    "10",
+    "15",
+    "3"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "P5.",
+   "topic": "Security Council"
+  },
+  {
+   "id": "12-leps1-4.q3",
+   "q": "The veto power is held by:",
+   "options": [
+    "Permanent members",
+    "All members",
+    "General Assembly",
+    "Secretary-General"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "P5.",
+   "topic": "Security Council"
+  },
+  {
+   "id": "12-leps1-4.q4",
+   "q": "Body dealing with nuclear energy:",
+   "options": [
+    "IAEA",
+    "WTO",
+    "IMF",
+    "WHO"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Atomic.",
+   "topic": "Other bodies"
+  },
+  {
+   "id": "12-leps1-4.q5",
+   "q": "India seeks a permanent seat in the:",
+   "options": [
+    "Security Council",
+    "World Bank",
+    "WTO",
+    "IMF"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Reform.",
+   "topic": "Reform"
+  }
+ ],
+ "12-leps1-5": [
+  {
+   "id": "12-leps1-5.q1",
+   "q": "Preventing war by threat of punishment:",
+   "options": [
+    "Deterrence",
+    "Defence",
+    "Alliance",
+    "Balance"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fear of retaliation.",
+   "topic": "Traditional security"
+  },
+  {
+   "id": "12-leps1-5.q2",
+   "q": "Human security focuses on:",
+   "options": [
+    "People",
+    "Only borders",
+    "Only armies",
+    "Only weapons"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Individuals.",
+   "topic": "Non-traditional security"
+  },
+  {
+   "id": "12-leps1-5.q3",
+   "q": "An example of non-traditional threat:",
+   "options": [
+    "Pandemic",
+    "Tank invasion",
+    "Naval blockade",
+    "Missile attack"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Health.",
+   "topic": "New threats"
+  },
+  {
+   "id": "12-leps1-5.q4",
+   "q": "The NPT is about:",
+   "options": [
+    "Nuclear non-proliferation",
+    "Trade",
+    "Climate",
+    "Space"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Weapons.",
+   "topic": "Cooperation"
+  },
+  {
+   "id": "12-leps1-5.q5",
+   "q": "India's nuclear doctrine includes:",
+   "options": [
+    "No first use",
+    "First strike",
+    "No weapons ever",
+    "Selling weapons"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Policy.",
+   "topic": "Cooperation"
+  }
+ ],
+ "12-leps1-6": [
+  {
+   "id": "12-leps1-6.q1",
+   "q": "The Earth Summit was held in:",
+   "options": [
+    "Rio de Janeiro, 1992",
+    "Kyoto, 1997",
+    "Paris, 2015",
+    "Delhi, 2002"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Brazil.",
+   "topic": "Earth Summit"
+  },
+  {
+   "id": "12-leps1-6.q2",
+   "q": "The Kyoto Protocol is about:",
+   "options": [
+    "Greenhouse gas reduction",
+    "Trade",
+    "Nuclear arms",
+    "Refugees"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Climate.",
+   "topic": "CBDR"
+  },
+  {
+   "id": "12-leps1-6.q3",
+   "q": "CBDR says that responsibilities differ between:",
+   "options": [
+    "Developed and developing countries",
+    "Men and women",
+    "Cities and villages",
+    "Parties"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Equity.",
+   "topic": "CBDR"
+  },
+  {
+   "id": "12-leps1-6.q4",
+   "q": "Shared resources like oceans are:",
+   "options": [
+    "Global commons",
+    "Private property",
+    "State property only",
+    "Corporate"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Commons.",
+   "topic": "Global concern"
+  },
+  {
+   "id": "12-leps1-6.q5",
+   "q": "Paris Agreement was adopted in:",
+   "options": [
+    "2015",
+    "1992",
+    "2005",
+    "2020"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "COP21.",
+   "topic": "Earth Summit"
+  }
+ ],
+ "12-leps1-7": [
+  {
+   "id": "12-leps1-7.q1",
+   "q": "A major driver of globalisation:",
+   "options": [
+    "Technology",
+    "Isolation",
+    "Wars",
+    "Tariffs"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Internet.",
+   "topic": "Causes"
+  },
+  {
+   "id": "12-leps1-7.q2",
+   "q": "Cultural globalisation leading to sameness is:",
+   "options": [
+    "Homogenisation",
+    "Heterogenisation",
+    "Localisation",
+    "Nationalism"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "McDonaldisation.",
+   "topic": "Consequences"
+  },
+  {
+   "id": "12-leps1-7.q3",
+   "q": "India's economic reforms began in:",
+   "options": [
+    "1991",
+    "1947",
+    "1971",
+    "2001"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "LPG.",
+   "topic": "Resistance"
+  },
+  {
+   "id": "12-leps1-7.q4",
+   "q": "The World Social Forum opposes:",
+   "options": [
+    "Neo-liberal globalisation",
+    "Education",
+    "Democracy",
+    "Health"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Resistance.",
+   "topic": "Resistance"
+  },
+  {
+   "id": "12-leps1-7.q5",
+   "q": "Globalisation involves flows of goods, capital, ideas and:",
+   "options": [
+    "People",
+    "Rivers",
+    "Mountains",
+    "Weather"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Migration.",
+   "topic": "Meaning"
+  }
+ ],
+ "12-leps2-1": [
+  {
+   "id": "12-leps2-1.q1",
+   "q": "Integration of princely states was led by:",
+   "options": [
+    "Sardar Patel",
+    "Nehru",
+    "Ambedkar",
+    "Gandhi"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Iron Man.",
+   "topic": "Princely states"
+  },
+  {
+   "id": "12-leps2-1.q2",
+   "q": "First linguistic state:",
+   "options": [
+    "Andhra Pradesh",
+    "Kerala",
+    "Punjab",
+    "Gujarat"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Potti Sriramulu.",
+   "topic": "Linguistic states"
+  },
+  {
+   "id": "12-leps2-1.q3",
+   "q": "Partition created India and:",
+   "options": [
+    "Pakistan",
+    "Nepal",
+    "Burma",
+    "Sri Lanka"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1947.",
+   "topic": "Partition"
+  },
+  {
+   "id": "12-leps2-1.q4",
+   "q": "States Reorganisation Act was passed in:",
+   "options": [
+    "1956",
+    "1947",
+    "1965",
+    "1950"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "SRC report.",
+   "topic": "Linguistic states"
+  },
+  {
+   "id": "12-leps2-1.q5",
+   "q": "Hyderabad was integrated through:",
+   "options": [
+    "Police action",
+    "Referendum only",
+    "Purchase",
+    "Election"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1948.",
+   "topic": "Hyderabad, Manipur, Junagadh"
+  }
+ ],
+ "12-leps2-2": [
+  {
+   "id": "12-leps2-2.q1",
+   "q": "First general elections were held in:",
+   "options": [
+    "1951–52",
+    "1947",
+    "1950",
+    "1957"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Universal suffrage.",
+   "topic": "First elections"
+  },
+  {
+   "id": "12-leps2-2.q2",
+   "q": "First Chief Election Commissioner:",
+   "options": [
+    "Sukumar Sen",
+    "T.N. Seshan",
+    "Nehru",
+    "Patel"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1950.",
+   "topic": "First elections"
+  },
+  {
+   "id": "12-leps2-2.q3",
+   "q": "Communist government first elected in Kerala in:",
+   "options": [
+    "1957",
+    "1967",
+    "1952",
+    "1977"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "EMS.",
+   "topic": "Opposition"
+  },
+  {
+   "id": "12-leps2-2.q4",
+   "q": "Congress was described as a:",
+   "options": [
+    "Social and ideological coalition",
+    "Military group",
+    "Regional party",
+    "Business"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Broad.",
+   "topic": "Factions"
+  },
+  {
+   "id": "12-leps2-2.q5",
+   "q": "Bharatiya Jana Sangh was founded by:",
+   "options": [
+    "Syama Prasad Mukherjee",
+    "Nehru",
+    "Lohia",
+    "Rajaji"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1951.",
+   "topic": "Opposition"
+  }
+ ],
+ "12-leps2-3": [
+  {
+   "id": "12-leps2-3.q1",
+   "q": "The Planning Commission was set up in:",
+   "options": [
+    "1950",
+    "1947",
+    "1956",
+    "1965"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Resolution.",
+   "topic": "Planning Commission"
+  },
+  {
+   "id": "12-leps2-3.q2",
+   "q": "Second plan stressed:",
+   "options": [
+    "Heavy industry",
+    "Agriculture only",
+    "Tourism",
+    "Services"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mahalanobis.",
+   "topic": "Plans"
+  },
+  {
+   "id": "12-leps2-3.q3",
+   "q": "India's economic model:",
+   "options": [
+    "Mixed economy",
+    "Pure capitalism",
+    "Pure communism",
+    "Feudalism"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Both sectors.",
+   "topic": "Development choices"
+  },
+  {
+   "id": "12-leps2-3.q4",
+   "q": "The Planning Commission was replaced by:",
+   "options": [
+    "NITI Aayog",
+    "RBI",
+    "SEBI",
+    "Finance Commission"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "2015.",
+   "topic": "Planning Commission"
+  },
+  {
+   "id": "12-leps2-3.q5",
+   "q": "The Green Revolution mainly increased:",
+   "options": [
+    "Wheat and rice output",
+    "Cars",
+    "Steel",
+    "Software"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Food.",
+   "topic": "Key outcomes"
+  }
+ ],
+ "12-leps2-4": [
+  {
+   "id": "12-leps2-4.q1",
+   "q": "Panchsheel was signed with:",
+   "options": [
+    "China",
+    "Pakistan",
+    "USA",
+    "USSR"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1954.",
+   "topic": "China"
+  },
+  {
+   "id": "12-leps2-4.q2",
+   "q": "India-China war took place in:",
+   "options": [
+    "1962",
+    "1965",
+    "1971",
+    "1999"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Border.",
+   "topic": "China"
+  },
+  {
+   "id": "12-leps2-4.q3",
+   "q": "The Shimla Agreement was signed in:",
+   "options": [
+    "1972",
+    "1965",
+    "1999",
+    "1947"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "After 1971.",
+   "topic": "Pakistan"
+  },
+  {
+   "id": "12-leps2-4.q4",
+   "q": "India's first nuclear test was in:",
+   "options": [
+    "1974",
+    "1998",
+    "1962",
+    "1984"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pokhran-I.",
+   "topic": "Nuclear policy"
+  },
+  {
+   "id": "12-leps2-4.q5",
+   "q": "Non-Aligned Movement was founded in:",
+   "options": [
+    "1961",
+    "1947",
+    "1955",
+    "1971"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Belgrade.",
+   "topic": "Non-alignment"
+  }
+ ],
+ "12-leps2-5": [
+  {
+   "id": "12-leps2-5.q1",
+   "q": "Nehru died in:",
+   "options": [
+    "1964",
+    "1966",
+    "1971",
+    "1962"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Succession.",
+   "topic": "Succession"
+  },
+  {
+   "id": "12-leps2-5.q2",
+   "q": "The 'Jai Jawan Jai Kisan' slogan was given by:",
+   "options": [
+    "Lal Bahadur Shastri",
+    "Indira Gandhi",
+    "Nehru",
+    "Morarji Desai"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1965.",
+   "topic": "Succession"
+  },
+  {
+   "id": "12-leps2-5.q3",
+   "q": "Congress split in:",
+   "options": [
+    "1969",
+    "1977",
+    "1967",
+    "1980"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "O and R.",
+   "topic": "Split"
+  },
+  {
+   "id": "12-leps2-5.q4",
+   "q": "'Garibi Hatao' was the slogan of:",
+   "options": [
+    "Indira Gandhi",
+    "Nehru",
+    "Shastri",
+    "JP"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1971.",
+   "topic": "Restoration"
+  },
+  {
+   "id": "12-leps2-5.q5",
+   "q": "Banks were nationalised in:",
+   "options": [
+    "1969",
+    "1991",
+    "1951",
+    "1980"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "14 banks.",
+   "topic": "Restoration"
+  }
+ ],
+ "12-leps2-6": [
+  {
+   "id": "12-leps2-6.q1",
+   "q": "The Emergency was declared in:",
+   "options": [
+    "1975",
+    "1977",
+    "1971",
+    "1980"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "June.",
+   "topic": "Emergency declared"
+  },
+  {
+   "id": "12-leps2-6.q2",
+   "q": "The leader of the 1974 movement:",
+   "options": [
+    "Jayaprakash Narayan",
+    "Morarji Desai",
+    "Charan Singh",
+    "Advani"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "JP.",
+   "topic": "Background"
+  },
+  {
+   "id": "12-leps2-6.q3",
+   "q": "First non-Congress PM:",
+   "options": [
+    "Morarji Desai",
+    "Charan Singh",
+    "V.P. Singh",
+    "Vajpayee"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1977.",
+   "topic": "1977 elections"
+  },
+  {
+   "id": "12-leps2-6.q4",
+   "q": "During the Emergency, the press faced:",
+   "options": [
+    "Censorship",
+    "More freedom",
+    "Subsidies",
+    "No change"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Restrictions.",
+   "topic": "Effects"
+  },
+  {
+   "id": "12-leps2-6.q5",
+   "q": "The Emergency was imposed under Article:",
+   "options": [
+    "352",
+    "356",
+    "360",
+    "370"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "National emergency.",
+   "topic": "Emergency declared"
+  }
+ ],
+ "12-leps2-7": [
+  {
+   "id": "12-leps2-7.q1",
+   "q": "Article 370 was about:",
+   "options": [
+    "Special status of J&K",
+    "Emergency",
+    "Elections",
+    "Rights"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Abrogated 2019.",
+   "topic": "Jammu and Kashmir"
+  },
+  {
+   "id": "12-leps2-7.q2",
+   "q": "The Mizo Accord was signed in:",
+   "options": [
+    "1986",
+    "1971",
+    "1999",
+    "1950"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Laldenga.",
+   "topic": "North-East"
+  },
+  {
+   "id": "12-leps2-7.q3",
+   "q": "Anandpur Sahib Resolution relates to:",
+   "options": [
+    "Punjab",
+    "Assam",
+    "Kerala",
+    "Gujarat"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Akali Dal.",
+   "topic": "Punjab"
+  },
+  {
+   "id": "12-leps2-7.q4",
+   "q": "The Dravidian movement emerged in:",
+   "options": [
+    "Tamil Nadu",
+    "Punjab",
+    "Bihar",
+    "Assam"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "South.",
+   "topic": "Regional diversity"
+  },
+  {
+   "id": "12-leps2-7.q5",
+   "q": "The Assam movement was against:",
+   "options": [
+    "Illegal immigration",
+    "Taxes",
+    "Education",
+    "Railways"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Outsiders.",
+   "topic": "North-East"
+  }
+ ],
+ "12-leps2-8": [
+  {
+   "id": "12-leps2-8.q1",
+   "q": "The Mandal Commission was about:",
+   "options": [
+    "OBC reservations",
+    "Elections",
+    "Language",
+    "Defence"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1990.",
+   "topic": "Mandal"
+  },
+  {
+   "id": "12-leps2-8.q2",
+   "q": "Coalition era began around:",
+   "options": [
+    "1989",
+    "1952",
+    "1971",
+    "2014"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "V.P. Singh.",
+   "topic": "Era of coalitions"
+  },
+  {
+   "id": "12-leps2-8.q3",
+   "q": "NDA was led by the:",
+   "options": [
+    "BJP",
+    "Congress",
+    "CPI",
+    "BSP"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Alliance.",
+   "topic": "Hindutva"
+  },
+  {
+   "id": "12-leps2-8.q4",
+   "q": "UPA governed India from:",
+   "options": [
+    "2004 to 2014",
+    "1998 to 2004",
+    "1977 to 1980",
+    "2014 to 2019"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Congress-led.",
+   "topic": "New consensus"
+  },
+  {
+   "id": "12-leps2-8.q5",
+   "q": "A party winning a full majority in 2014:",
+   "options": [
+    "BJP",
+    "Congress",
+    "Janata Dal",
+    "SP"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Single party.",
+   "topic": "New consensus"
+  }
  ]
 }

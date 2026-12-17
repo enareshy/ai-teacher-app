@@ -8040,5 +8040,830 @@
    "3 tiers",
    "ISI, Agmark"
   ]
+ },
+ "11-keps1-1": {
+  "summary": "Political theory studies ideas like freedom, equality, justice and democracy that shape how we live together. It helps us think clearly about our values and the rules of society.",
+  "ideas": [
+   "Politics is how a society makes collective decisions and resolves conflicts.",
+   "Examines the meaning of concepts like freedom, equality and justice.",
+   "Ideas guide constitutions, laws and public debate.",
+   "It helps citizens reason about fairness and their own beliefs."
+  ],
+  "quiz": [
+   "Why should students study political theory?",
+   "Give an example of a political concept used in daily life."
+  ],
+  "labels": [
+   "What politics is",
+   "Political theory",
+   "Putting into practice",
+   "Why study it"
+  ],
+  "visuals": [
+   "Collective decisions",
+   "Concepts",
+   "Theory to practice",
+   "Reasoning"
+  ]
+ },
+ "11-keps1-2": {
+  "summary": "Freedom means the absence of unjust constraints and the ability to develop oneself. The chapter explains negative and positive liberty, the harm principle and limits on freedom.",
+  "ideas": [
+   "Freedom is both absence of external constraints and conditions to develop one's potential.",
+   "Negative: area free from interference; positive: ability to act and grow.",
+   "J.S. Mill: freedom may be limited only to prevent harm to others.",
+   "A core freedom, but can face reasonable restrictions."
+  ],
+  "quiz": [
+   "Distinguish negative and positive liberty.",
+   "Explain Mill's harm principle."
+  ],
+  "labels": [
+   "Meaning",
+   "Negative and positive liberty",
+   "Harm principle",
+   "Free speech"
+  ],
+  "visuals": [
+   "Freedom",
+   "Two concepts",
+   "Mill",
+   "Expression"
+  ]
+ },
+ "11-keps1-3": {
+  "summary": "Equality means equal treatment and equal opportunity, not identical outcomes. The chapter covers political, social and economic equality and ways to promote it, including affirmative action.",
+  "ideas": [
+   "Equal moral worth of all; removing unjust differences.",
+   "Political, social and economic equality.",
+   "Liberalism, socialism and feminism look at equality differently.",
+   "Laws, formal equality and affirmative action (like reservations)."
+  ],
+  "quiz": [
+   "Why is equality of opportunity important?",
+   "Explain affirmative action with an Indian example."
+  ],
+  "labels": [
+   "Meaning",
+   "Types",
+   "Approaches",
+   "Promoting equality"
+  ],
+  "visuals": [
+   "Equal worth",
+   "3 dimensions",
+   "Ideologies",
+   "Affirmative action"
+  ]
+ },
+ "11-keps1-4": {
+  "summary": "Social justice is about fair distribution of goods and opportunities. The chapter explains equal treatment of equals, proportionate justice, special needs, and Rawls's theory of justice.",
+  "ideas": [
+   "Giving each person their due.",
+   "Equal treatment, proportionality (reward effort), recognition of special needs.",
+   "Veil of ignorance: choose rules without knowing your place in society.",
+   "Free markets vs state intervention debate."
+  ],
+  "quiz": [
+   "Explain Rawls's veil of ignorance.",
+   "What are the three principles of justice?"
+  ],
+  "labels": [
+   "Justice",
+   "Three principles",
+   "Rawls",
+   "Pursuing justice"
+  ],
+  "visuals": [
+   "Due share",
+   "3 principles",
+   "Veil of ignorance",
+   "Markets vs state"
+  ]
+ },
+ "11-keps1-5": {
+  "summary": "Rights are claims recognised by society and the state that protect our dignity and freedom. The chapter explains sources of rights, kinds of rights and the link between rights and responsibilities.",
+  "ideas": [
+   "Justified claims essential for a dignified life.",
+   "Natural rights, human dignity and legal recognition.",
+   "Political, economic, cultural rights; human rights are universal.",
+   "Rights require us to respect others' rights and the common good."
+  ],
+  "quiz": [
+   "Why do rights come with responsibilities?",
+   "Give examples of political and economic rights."
+  ],
+  "labels": [
+   "What rights are",
+   "Sources",
+   "Kinds",
+   "Responsibilities"
+  ],
+  "visuals": [
+   "Claims",
+   "Sources",
+   "Kinds",
+   "Duties"
+  ]
+ },
+ "11-keps1-6": {
+  "summary": "Citizenship is full and equal membership of a political community with rights and duties. The chapter discusses equal rights, migrants, refugees, and the idea of global citizenship.",
+  "ideas": [
+   "Full and equal membership of a state with rights and obligations.",
+   "Citizens should have equal civil, political and social rights.",
+   "Debates on who belongs; migrants and refugees.",
+   "Concern for humanity beyond national borders."
+  ],
+  "quiz": [
+   "What rights and duties does citizenship involve?",
+   "What is global citizenship?"
+  ],
+  "labels": [
+   "Meaning",
+   "Equal rights",
+   "Citizen and nation",
+   "Global citizenship"
+  ],
+  "visuals": [
+   "Membership",
+   "Equality",
+   "Belonging",
+   "World citizen"
+  ]
+ },
+ "11-keps1-7": {
+  "summary": "Nationalism is a sense of shared identity among people who see themselves as a nation. The chapter discusses nations, self-determination, nationalism and pluralism.",
+  "ideas": [
+   "A community bound by shared beliefs, history, territory and political ideals.",
+   "Nations claim the right to govern themselves.",
+   "It united people against colonialism but can also cause conflict.",
+   "Accepting diverse identities within a nation; tolerance and rights for minorities."
+  ],
+  "quiz": [
+   "Explain self-determination.",
+   "How can nationalism be both positive and negative?"
+  ],
+  "labels": [
+   "Nation",
+   "Self-determination",
+   "Nationalism's two faces",
+   "Pluralism"
+  ],
+  "visuals": [
+   "Imagined community",
+   "Self-rule",
+   "Unity and conflict",
+   "Diversity"
+  ]
+ },
+ "11-keps1-8": {
+  "summary": "Secularism separates religion from state power and treats all religions equally. Indian secularism means principled distance: the state may intervene to protect equality and freedom within and among religions.",
+  "ideas": [
+   "Opposing domination by one religion and promoting equality among religions.",
+   "Strict separation of church and state.",
+   "Principled distance; the state can reform religious practices (e.g., ban untouchability).",
+   "Accused of being anti-religious or vote-bank politics; still vital for diversity."
+  ],
+  "quiz": [
+   "How is Indian secularism different from the Western model?",
+   "Why is secularism important in a diverse society?"
+  ],
+  "labels": [
+   "Meaning",
+   "Western model",
+   "Indian model",
+   "Criticisms"
+  ],
+  "visuals": [
+   "Equality of religions",
+   "Wall of separation",
+   "Principled distance",
+   "Debates"
+  ]
+ },
+ "11-keps2-1": {
+  "summary": "A constitution is a set of basic rules that decides how a country is governed. The Indian Constitution was framed by the Constituent Assembly between 1946 and 1949 and came into force on 26 January 1950.",
+  "ideas": [
+   "It coordinates society, limits power, defines government and expresses aspirations.",
+   "Elected indirectly; Dr Ambedkar chaired the Drafting Committee.",
+   "Took nearly three years; drew on the freedom movement and other constitutions.",
+   "Parliamentary system (UK), fundamental rights (USA), DPSP (Ireland)."
+  ],
+  "quiz": [
+   "What are the functions of a constitution?",
+   "Why is the Indian Constitution considered legitimate?"
+  ],
+  "labels": [
+   "Why a constitution",
+   "Constituent Assembly",
+   "Making of it",
+   "Borrowed features"
+  ],
+  "visuals": [
+   "Functions",
+   "Ambedkar",
+   "1946–49",
+   "Borrowed ideas"
+  ]
+ },
+ "11-keps2-2": {
+  "summary": "The Constitution guarantees Fundamental Rights that protect citizens against the state. It also contains Directive Principles to guide policy and Fundamental Duties for citizens.",
+  "ideas": [
+   "Equality, freedom, against exploitation, religion, cultural and educational, constitutional remedies.",
+   "Article 32 lets citizens go to the Supreme Court; writs like habeas corpus.",
+   "Guidelines for welfare policies; not enforceable in court.",
+   "Added in 1976; respect the Constitution, protect the environment, etc."
+  ],
+  "quiz": [
+   "Why did Ambedkar call Article 32 the heart of the Constitution?",
+   "Distinguish Fundamental Rights and Directive Principles."
+  ],
+  "labels": [
+   "Fundamental Rights",
+   "Constitutional remedies",
+   "Directive Principles",
+   "Fundamental Duties"
+  ],
+  "visuals": [
+   "6 rights",
+   "Article 32",
+   "DPSP",
+   "Duties"
+  ]
+ },
+ "11-keps2-3": {
+  "summary": "Elections let people choose representatives. India uses the first-past-the-post system for Lok Sabha, reserved constituencies, universal adult franchise and an independent Election Commission.",
+  "ideas": [
+   "FPTP: candidate with most votes wins; proportional representation gives seats by vote share.",
+   "Simple, gives stable governments and a link between voter and representative.",
+   "Seats reserved for SCs and STs to ensure representation.",
+   "Independent body that conducts free and fair elections."
+  ],
+  "quiz": [
+   "Compare FPTP and proportional representation.",
+   "What are the functions of the Election Commission?"
+  ],
+  "labels": [
+   "Electoral systems",
+   "Why FPTP in India",
+   "Reserved constituencies",
+   "Election Commission"
+  ],
+  "visuals": [
+   "FPTP vs PR",
+   "Simplicity",
+   "Reservation",
+   "EC"
+  ]
+ },
+ "11-keps2-4": {
+  "summary": "The executive implements laws and policies. India has a parliamentary executive: the President is the head of state, while real power lies with the Prime Minister and Council of Ministers, supported by the bureaucracy.",
+  "ideas": [
+   "Presidential (USA) and parliamentary (India, UK) executives.",
+   "Nominal head; acts on the advice of the Council of Ministers; some discretionary powers.",
+   "Real executive; leads Cabinet; collectively responsible to Lok Sabha.",
+   "Permanent civil servants (IAS, IPS) implement policies."
+  ],
+  "quiz": [
+   "Why is the President called a nominal executive?",
+   "Explain collective responsibility."
+  ],
+  "labels": [
+   "Types",
+   "President",
+   "Prime Minister",
+   "Bureaucracy"
+  ],
+  "visuals": [
+   "Two types",
+   "Nominal head",
+   "PM",
+   "Civil services"
+  ]
+ },
+ "11-keps2-5": {
+  "summary": "Parliament makes laws, controls the executive and represents people. It has two houses: Lok Sabha and Rajya Sabha. The chapter explains how a bill becomes law and how Parliament checks the government.",
+  "ideas": [
+   "Lok Sabha (people) and Rajya Sabha (states).",
+   "Law making, control of executive, financial control, representation, debate.",
+   "Bill passes both houses, then gets President's assent; money bills start in Lok Sabha.",
+   "Question hour, zero hour, no-confidence motion, committees."
+  ],
+  "quiz": [
+   "How does a bill become a law?",
+   "How does Parliament control the executive?"
+  ],
+  "labels": [
+   "Bicameral",
+   "Functions",
+   "Law making",
+   "Control"
+  ],
+  "visuals": [
+   "Two houses",
+   "Functions",
+   "Bill to law",
+   "Question hour"
+  ]
+ },
+ "11-keps2-6": {
+  "summary": "The judiciary protects the Constitution and the rule of law. India has an integrated, independent judiciary with the Supreme Court at the top, powers of judicial review and tools like public interest litigation.",
+  "ideas": [
+   "Judges have secure tenure and salaries; removal only by impeachment.",
+   "Supreme Court, High Courts, subordinate courts.",
+   "Original, appellate, advisory and writ jurisdiction.",
+   "PIL and judicial review protect rights; courts can strike down unconstitutional laws."
+  ],
+  "quiz": [
+   "What is judicial review?",
+   "How has PIL increased access to justice?"
+  ],
+  "labels": [
+   "Independence",
+   "Structure",
+   "Jurisdiction",
+   "Judicial activism"
+  ],
+  "visuals": [
+   "Independent judges",
+   "Pyramid",
+   "Jurisdiction",
+   "PIL"
+  ]
+ },
+ "11-keps2-7": {
+  "summary": "Federalism divides power between the Union and states. India is a federation with a strong centre, with power divided through Union, State and Concurrent lists.",
+  "ideas": [
+   "Two levels of government with their own powers.",
+   "Union List, State List, Concurrent List; residuary powers with the Union.",
+   "Emergency powers, Governor's role, single citizenship, all-India services.",
+   "Demands for autonomy, Article 356, inter-state disputes."
+  ],
+  "quiz": [
+   "Why did India choose a strong centre?",
+   "Explain the three lists."
+  ],
+  "labels": [
+   "Federalism",
+   "Division of powers",
+   "Strong centre",
+   "Tensions"
+  ],
+  "visuals": [
+   "Two levels",
+   "3 lists",
+   "Strong centre",
+   "Centre-state"
+  ]
+ },
+ "11-keps2-8": {
+  "summary": "Local governments bring democracy to villages and towns. The 73rd and 74th Amendments (1992) gave constitutional status to panchayats and municipalities with elections, reservations and funds.",
+  "ideas": [
+   "Local problems are best solved by local people.",
+   "Three-tier panchayati raj: gram, block, district; regular elections.",
+   "Municipalities for urban areas.",
+   "One-third seats for women; reservation for SCs/STs."
+  ],
+  "quiz": [
+   "Describe the three tiers of panchayati raj.",
+   "Why were the 73rd and 74th Amendments important?"
+  ],
+  "labels": [
+   "Why local government",
+   "73rd Amendment",
+   "74th Amendment",
+   "Reservations"
+  ],
+  "visuals": [
+   "Grassroots",
+   "Panchayati raj",
+   "Urban bodies",
+   "Women's seats"
+  ]
+ },
+ "11-keps2-9": {
+  "summary": "The Constitution is a living document that adapts through amendments and judicial interpretation while keeping its basic structure. The chapter explains amendment procedures and the basic structure doctrine.",
+  "ideas": [
+   "Article 368: some by simple majority, others by special majority and some need state ratification.",
+   "To meet changing needs and correct problems.",
+   "Kesavananda Bharati (1973): Parliament cannot change the basic structure.",
+   "Courts' interpretations and political practice keep it relevant."
+  ],
+  "quiz": [
+   "Explain the basic structure doctrine.",
+   "Why is the Constitution called a living document?"
+  ],
+  "labels": [
+   "Amendment",
+   "Why amend",
+   "Basic structure",
+   "Living document"
+  ],
+  "visuals": [
+   "Article 368",
+   "Change",
+   "Kesavananda",
+   "Living"
+  ]
+ },
+ "11-keps2-10": {
+  "summary": "The Constitution has a philosophy: freedom, equality, justice, fraternity, secularism, federalism and respect for diversity. The Preamble expresses these values.",
+  "ideas": [
+   "Sovereign, socialist, secular, democratic republic; justice, liberty, equality, fraternity.",
+   "Individual freedom, social justice, respect for minorities, secularism.",
+   "Faith in deliberation and compromise.",
+   "Called bulky, unrepresentative or alien by some; still widely accepted."
+  ],
+  "quiz": [
+   "What values does the Preamble express?",
+   "Why is the Constitution's philosophy important?"
+  ],
+  "labels": [
+   "Preamble",
+   "Core values",
+   "Procedural achievements",
+   "Criticisms"
+  ],
+  "visuals": [
+   "Preamble",
+   "Values",
+   "Deliberation",
+   "Criticisms"
+  ]
+ },
+ "12-leps1-1": {
+  "summary": "The Cold War ended when the Soviet Union collapsed in 1991, ending the bipolar world. The chapter covers the Soviet system, Gorbachev's reforms, shock therapy and the consequences for India.",
+  "ideas": [
+   "Planned economy, one-party rule; strong but bureaucratic and stagnant.",
+   "Perestroika (restructuring) and glasnost (openness) sparked change.",
+   "USSR broke into 15 countries in 1991.",
+   "Rapid shift to capitalism caused hardship; India kept ties with Russia."
+  ],
+  "quiz": [
+   "Why did the Soviet Union disintegrate?",
+   "What was shock therapy and its effects?"
+  ],
+  "labels": [
+   "Soviet system",
+   "Gorbachev",
+   "Disintegration",
+   "Shock therapy"
+  ],
+  "visuals": [
+   "USSR",
+   "Perestroika, glasnost",
+   "1991",
+   "Shock therapy"
+  ]
+ },
+ "12-leps1-2": {
+  "summary": "After the Cold War new centres of power emerged: the European Union, ASEAN, China, Japan and South Korea. They are important economically and politically.",
+  "ideas": [
+   "Economic and political union with a common currency (euro).",
+   "Association of Southeast Asian Nations; the ASEAN Way stresses informal cooperation.",
+   "Economic reforms since 1978 made China a major power.",
+   "Technology and economic strength."
+  ],
+  "quiz": [
+   "How did the EU evolve?",
+   "What is the ASEAN Way?"
+  ],
+  "labels": [
+   "European Union",
+   "ASEAN",
+   "China's rise",
+   "Japan and South Korea"
+  ],
+  "visuals": [
+   "EU",
+   "ASEAN",
+   "China",
+   "Japan, Korea"
+  ]
+ },
+ "12-leps1-3": {
+  "summary": "South Asia includes India, Pakistan, Bangladesh, Nepal, Sri Lanka, Bhutan and the Maldives. The chapter covers democracy in these countries, conflicts, and regional cooperation through SAARC.",
+  "ideas": [
+   "Varied experiences: military rule in Pakistan, monarchy to democracy in Nepal.",
+   "India-Pakistan (Kashmir), ethnic conflict in Sri Lanka.",
+   "SAARC formed in 1985; SAFTA for trade.",
+   "US and China influence the region."
+  ],
+  "quiz": [
+   "What are the main conflicts in South Asia?",
+   "Assess SAARC's role in regional cooperation."
+  ],
+  "labels": [
+   "Democracy",
+   "Conflicts",
+   "Cooperation",
+   "Outside powers"
+  ],
+  "visuals": [
+   "Democracy",
+   "Conflicts",
+   "SAARC",
+   "External powers"
+  ]
+ },
+ "12-leps1-4": {
+  "summary": "International organisations like the United Nations help countries cooperate on peace, development and human rights. The chapter covers the UN's structure, reform debates and other bodies like IMF, World Bank, WTO and IAEA.",
+  "ideas": [
+   "Founded 1945 to maintain peace; General Assembly, Security Council, etc.",
+   "Five permanent members with veto power: USA, UK, France, Russia, China.",
+   "Demands to expand the Security Council; India seeks permanent membership.",
+   "IMF, World Bank, WTO, IAEA, Amnesty International, Human Rights Watch."
+  ],
+  "quiz": [
+   "Why is UN reform needed?",
+   "Explain the role of the Security Council."
+  ],
+  "labels": [
+   "UN",
+   "Security Council",
+   "Reform",
+   "Other bodies"
+  ],
+  "visuals": [
+   "UN 1945",
+   "P5 veto",
+   "UN reform",
+   "Agencies"
+  ]
+ },
+ "12-leps1-5": {
+  "summary": "Security means freedom from threats. Traditional security focuses on military threats to states; non-traditional security includes terrorism, human rights, poverty, health and environment.",
+  "ideas": [
+   "Protecting the state from military attack: deterrence, defence, balance of power, alliances.",
+   "Human security: freedom from want and fear.",
+   "Terrorism, global poverty, epidemics, migration, climate change.",
+   "Arms control, disarmament and global cooperation; India's nuclear policy."
+  ],
+  "quiz": [
+   "Distinguish traditional and non-traditional security.",
+   "Why does global poverty threaten security?"
+  ],
+  "labels": [
+   "Traditional security",
+   "Non-traditional security",
+   "New threats",
+   "Cooperation"
+  ],
+  "visuals": [
+   "Military",
+   "Human security",
+   "New threats",
+   "Cooperation"
+  ]
+ },
+ "12-leps1-6": {
+  "summary": "Environmental issues became global politics. The chapter covers the Earth Summit, common property resources, common but differentiated responsibilities, India's stand and indigenous peoples.",
+  "ideas": [
+   "Pollution, climate change and resource depletion cross borders.",
+   "Rio 1992 promoted sustainable development; Agenda 21.",
+   "Common but differentiated responsibilities: developed nations should do more.",
+   "Conflicts over oil, water; rights of indigenous communities."
+  ],
+  "quiz": [
+   "Explain common but differentiated responsibilities.",
+   "Why are resources a cause of conflict?"
+  ],
+  "labels": [
+   "Global concern",
+   "Earth Summit",
+   "CBDR",
+   "Resources and indigenous people"
+  ],
+  "visuals": [
+   "Global",
+   "Rio 1992",
+   "CBDR",
+   "Resource geopolitics"
+  ]
+ },
+ "12-leps1-7": {
+  "summary": "Globalisation is the flow of ideas, capital, goods and people across the world. The chapter covers its causes, economic, political and cultural effects, India's experience and resistance to it.",
+  "ideas": [
+   "Worldwide interconnectedness through flows.",
+   "Technology like the internet and transport, plus policy changes.",
+   "Economic growth but inequality; cultural homogenisation and heterogenisation.",
+   "World Social Forum and anti-globalisation movements."
+  ],
+  "quiz": [
+   "What are the cultural effects of globalisation?",
+   "How has India been affected by globalisation?"
+  ],
+  "labels": [
+   "Meaning",
+   "Causes",
+   "Consequences",
+   "Resistance"
+  ],
+  "visuals": [
+   "Flows",
+   "Technology",
+   "Effects",
+   "WSF"
+  ]
+ },
+ "12-leps2-1": {
+  "summary": "After independence India faced the challenges of building a nation: partition, integrating princely states and reorganising states on a linguistic basis.",
+  "ideas": [
+   "Division into India and Pakistan caused violence and huge migration.",
+   "Sardar Patel integrated over 500 states through diplomacy and firmness.",
+   "Special cases resolved through negotiation or police action.",
+   "States Reorganisation Commission (1953); Andhra Pradesh first in 1953."
+  ],
+  "quiz": [
+   "How were princely states integrated?",
+   "Why were states reorganised on linguistic lines?"
+  ],
+  "labels": [
+   "Partition",
+   "Princely states",
+   "Hyderabad, Manipur, Junagadh",
+   "Linguistic states"
+  ],
+  "visuals": [
+   "1947",
+   "Patel",
+   "Special cases",
+   "Linguistic states"
+  ]
+ },
+ "12-leps2-2": {
+  "summary": "In the first decades after independence the Congress party dominated Indian politics. The chapter covers the first elections, the nature of Congress dominance and opposition parties.",
+  "ideas": [
+   "1951–52 elections were a huge democratic exercise with universal adult franchise.",
+   "Congress won most seats; it was a social and ideological coalition.",
+   "Socialists, Communists, Bharatiya Jana Sangh, Swatantra Party.",
+   "Groups within Congress allowed different views."
+  ],
+  "quiz": [
+   "Why did Congress dominate early elections?",
+   "What was the role of opposition parties?"
+  ],
+  "labels": [
+   "First elections",
+   "Congress dominance",
+   "Opposition",
+   "Factions"
+  ],
+  "visuals": [
+   "1952",
+   "One-party dominance",
+   "Opposition",
+   "Factions"
+  ]
+ },
+ "12-leps2-3": {
+  "summary": "India chose planned development after independence. The chapter covers the debate on development models, the Planning Commission, five-year plans, the Green Revolution and key controversies.",
+  "ideas": [
+   "Capitalist vs socialist models; India chose a mixed economy.",
+   "Set up in 1950; prepared five-year plans.",
+   "First plan focused on agriculture; second (Mahalanobis) on heavy industry.",
+   "Green Revolution raised food output; regional inequalities remained."
+  ],
+  "quiz": [
+   "Why did India adopt a mixed economy?",
+   "Compare the first and second five-year plans."
+  ],
+  "labels": [
+   "Development choices",
+   "Planning Commission",
+   "Plans",
+   "Key outcomes"
+  ],
+  "visuals": [
+   "Mixed economy",
+   "Planning Commission",
+   "Five-year plans",
+   "Green Revolution"
+  ]
+ },
+ "12-leps2-4": {
+  "summary": "India's foreign policy after independence was based on non-alignment, peace and friendly relations. The chapter covers Nehru's role, wars with China (1962) and Pakistan (1965, 1971), and India's nuclear policy.",
+  "ideas": [
+   "Not joining either Cold War bloc; NAM founded 1961.",
+   "Panchsheel (1954), then the 1962 war.",
+   "Wars of 1965 and 1971; Tashkent and Shimla agreements.",
+   "Tests in 1974 and 1998; no first use."
+  ],
+  "quiz": [
+   "What was the policy of non-alignment?",
+   "What led to the 1962 war with China?"
+  ],
+  "labels": [
+   "Non-alignment",
+   "China",
+   "Pakistan",
+   "Nuclear policy"
+  ],
+  "visuals": [
+   "NAM",
+   "1962 war",
+   "Shimla 1972",
+   "Pokhran"
+  ]
+ },
+ "12-leps2-5": {
+  "summary": "In the 1960s Congress faced challenges: Nehru's death, succession, the 1967 elections and the Congress split. Indira Gandhi restored Congress dominance in 1971 with the slogan 'Garibi Hatao'.",
+  "ideas": [
+   "After Nehru (1964), Shastri and then Indira Gandhi became PM.",
+   "Congress lost several states; coalition governments emerged.",
+   "Congress split in 1969 into Congress (O) and Congress (R).",
+   "1971 victory with 'Garibi Hatao'; bank nationalisation."
+  ],
+  "quiz": [
+   "Why were the 1967 elections called a political earthquake?",
+   "How did Indira Gandhi restore Congress dominance?"
+  ],
+  "labels": [
+   "Succession",
+   "1967 elections",
+   "Split",
+   "Restoration"
+  ],
+  "visuals": [
+   "Succession",
+   "Political earthquake",
+   "1969 split",
+   "Garibi Hatao"
+  ]
+ },
+ "12-leps2-6": {
+  "summary": "The Emergency (1975–77) was a crisis of democracy. The chapter explains its background, what happened during it, the 1977 elections and lessons learnt.",
+  "ideas": [
+   "Economic troubles, JP movement, court ruling against Indira Gandhi's election.",
+   "25 June 1975 under Article 352 on grounds of internal disturbance.",
+   "Rights suspended, press censored, opponents jailed, forced sterilisation.",
+   "Janata Party won; first non-Congress government at the Centre."
+  ],
+  "quiz": [
+   "Why was the Emergency declared?",
+   "What lessons did the Emergency teach Indian democracy?"
+  ],
+  "labels": [
+   "Background",
+   "Emergency declared",
+   "Effects",
+   "1977 elections"
+  ],
+  "visuals": [
+   "JP movement",
+   "1975",
+   "Censorship",
+   "Janata Party"
+  ]
+ },
+ "12-leps2-7": {
+  "summary": "Regions in India have expressed aspirations for autonomy and identity. The chapter discusses Jammu and Kashmir, Punjab, the North-East and Dravidian movements, and how democracy accommodated them.",
+  "ideas": [
+   "India's approach balanced unity with diversity.",
+   "Special status (Article 370) until 2019; conflict and militancy.",
+   "Anandpur Sahib Resolution, militancy in 1980s, accord in 1985.",
+   "Demands for autonomy and secession; accords like Mizo Accord 1986."
+  ],
+  "quiz": [
+   "How did India respond to regional aspirations?",
+   "Explain the Mizo Accord."
+  ],
+  "labels": [
+   "Regional diversity",
+   "Jammu and Kashmir",
+   "Punjab",
+   "North-East"
+  ],
+  "visuals": [
+   "Unity in diversity",
+   "J&K",
+   "Punjab",
+   "Mizo Accord"
+  ]
+ },
+ "12-leps2-8": {
+  "summary": "Since 1989 Indian politics has seen coalition governments, the rise of OBC politics, Hindutva, economic reforms and a new consensus. The chapter reviews recent developments up to recent elections.",
+  "ideas": [
+   "From 1989, no single party dominated for decades; NDA and UPA coalitions.",
+   "OBC reservations after the Mandal Commission (1990).",
+   "Rise of the BJP; Ayodhya dispute.",
+   "Economic reforms, role of regional parties, majority governments since 2014."
+  ],
+  "quiz": [
+   "What changes came with the era of coalitions?",
+   "Explain the impact of the Mandal Commission."
+  ],
+  "labels": [
+   "Era of coalitions",
+   "Mandal",
+   "Hindutva",
+   "New consensus"
+  ],
+  "visuals": [
+   "Coalitions",
+   "Mandal",
+   "BJP",
+   "2014"
+  ]
  }
 }
