@@ -21454,5 +21454,1589 @@
    "explain": "The analysed data.",
    "topic": "Analysis and conclusion"
   }
+ ],
+ "11-kebs1-1": [
+  {
+   "id": "11-kebs1-1.q1",
+   "q": "Business is mainly carried on to earn:",
+   "options": [
+    "Profit",
+    "Votes",
+    "Fame only",
+    "Charity"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Profit.",
+   "topic": "Business"
+  },
+  {
+   "id": "11-kebs1-1.q2",
+   "q": "Mining is an example of:",
+   "options": [
+    "Extractive industry",
+    "Genetic industry",
+    "Commerce",
+    "Service only"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Extracts from nature.",
+   "topic": "Industry"
+  },
+  {
+   "id": "11-kebs1-1.q3",
+   "q": "Banking and insurance are:",
+   "options": [
+    "Auxiliaries to trade",
+    "Primary industry",
+    "Manufacturing",
+    "Professions"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Help trade.",
+   "topic": "Commerce"
+  },
+  {
+   "id": "11-kebs1-1.q4",
+   "q": "Business risk arises from:",
+   "options": [
+    "Uncertainty",
+    "Certainty",
+    "Laws only",
+    "Weather only"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Unknown future.",
+   "topic": "Business"
+  },
+  {
+   "id": "11-kebs1-1.q5",
+   "q": "Supplying quality goods at fair prices is a:",
+   "options": [
+    "Social objective",
+    "Economic objective only",
+    "Legal requirement only",
+    "Hobby"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Responsibility.",
+   "topic": "Objectives"
+  }
+ ],
+ "11-kebs1-2": [
+  {
+   "id": "11-kebs1-2.q1",
+   "q": "Liability in a sole proprietorship is:",
+   "options": [
+    "Unlimited",
+    "Limited",
+    "Zero",
+    "Shared with state"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Personal assets at risk.",
+   "topic": "Sole proprietorship"
+  },
+  {
+   "id": "11-kebs1-2.q2",
+   "q": "Joint Hindu Family business is managed by the:",
+   "options": [
+    "Karta",
+    "Chairman",
+    "Partner",
+    "Secretary"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Eldest member.",
+   "topic": "Sole proprietorship"
+  },
+  {
+   "id": "11-kebs1-2.q3",
+   "q": "'One member, one vote' applies to:",
+   "options": [
+    "Cooperative society",
+    "Company",
+    "Partnership",
+    "Sole trader"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Democratic.",
+   "topic": "Cooperative"
+  },
+  {
+   "id": "11-kebs1-2.q4",
+   "q": "A company continues even if members die because of:",
+   "options": [
+    "Perpetual succession",
+    "Unlimited liability",
+    "Partnership deed",
+    "Sole ownership"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Separate entity.",
+   "topic": "Company"
+  },
+  {
+   "id": "11-kebs1-2.q5",
+   "q": "The written agreement among partners is the:",
+   "options": [
+    "Partnership deed",
+    "Prospectus",
+    "Memorandum",
+    "Charter"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Terms.",
+   "topic": "Partnership"
+  }
+ ],
+ "11-kebs1-3": [
+  {
+   "id": "11-kebs1-3.q1",
+   "q": "Indian Railways is a:",
+   "options": [
+    "Departmental undertaking",
+    "Private company",
+    "Cooperative",
+    "Partnership"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Run by ministry.",
+   "topic": "Public sector forms"
+  },
+  {
+   "id": "11-kebs1-3.q2",
+   "q": "A government company has government shareholding of at least:",
+   "options": [
+    "51%",
+    "10%",
+    "25%",
+    "100% only"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Majority.",
+   "topic": "Public sector forms"
+  },
+  {
+   "id": "11-kebs1-3.q3",
+   "q": "A statutory corporation is created by:",
+   "options": [
+    "Special Act of Parliament",
+    "Partnership deed",
+    "Will",
+    "Board decision"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Law.",
+   "topic": "Public sector forms"
+  },
+  {
+   "id": "11-kebs1-3.q4",
+   "q": "MNC stands for:",
+   "options": [
+    "Multinational corporation",
+    "Multi-national cooperative",
+    "Main national company",
+    "Market net corporation"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Global.",
+   "topic": "Global enterprises and JVs"
+  },
+  {
+   "id": "11-kebs1-3.q5",
+   "q": "Partnership between government and private firms is:",
+   "options": [
+    "PPP",
+    "PSU",
+    "MNC",
+    "SHG"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Public-private.",
+   "topic": "Global enterprises and JVs"
+  }
+ ],
+ "11-kebs1-4": [
+  {
+   "id": "11-kebs1-4.q1",
+   "q": "The insurance principle requiring full disclosure:",
+   "options": [
+    "Utmost good faith",
+    "Subrogation",
+    "Contribution",
+    "Mitigation"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Honesty.",
+   "topic": "Insurance principles"
+  },
+  {
+   "id": "11-kebs1-4.q2",
+   "q": "Indemnity does NOT apply to:",
+   "options": [
+    "Life insurance",
+    "Fire insurance",
+    "Marine insurance",
+    "Motor insurance"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Life can't be valued.",
+   "topic": "Types of insurance"
+  },
+  {
+   "id": "11-kebs1-4.q3",
+   "q": "UPI is a form of:",
+   "options": [
+    "E-banking",
+    "Warehousing",
+    "Insurance",
+    "Transport"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Digital payment.",
+   "topic": "Banking"
+  },
+  {
+   "id": "11-kebs1-4.q4",
+   "q": "Warehousing removes the hindrance of:",
+   "options": [
+    "Time",
+    "Place",
+    "Knowledge",
+    "Risk"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Storage.",
+   "topic": "Warehousing and transport"
+  },
+  {
+   "id": "11-kebs1-4.q5",
+   "q": "Transport removes the hindrance of:",
+   "options": [
+    "Place",
+    "Time",
+    "Finance",
+    "Risk"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Movement.",
+   "topic": "Warehousing and transport"
+  }
+ ],
+ "11-kebs1-5": [
+  {
+   "id": "11-kebs1-5.q1",
+   "q": "Selling directly to consumers online is:",
+   "options": [
+    "B2C",
+    "B2B",
+    "C2C",
+    "Intra-B"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Business to consumer.",
+   "topic": "E-business"
+  },
+  {
+   "id": "11-kebs1-5.q2",
+   "q": "Consumers selling to consumers (like a resale site) is:",
+   "options": [
+    "C2C",
+    "B2B",
+    "B2C",
+    "G2B"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Peer.",
+   "topic": "E-business"
+  },
+  {
+   "id": "11-kebs1-5.q3",
+   "q": "A risk of e-business:",
+   "options": [
+    "Fraud and hacking",
+    "Too much paper",
+    "Long queues",
+    "No internet"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Security.",
+   "topic": "Online security"
+  },
+  {
+   "id": "11-kebs1-5.q4",
+   "q": "BPO stands for:",
+   "options": [
+    "Business Process Outsourcing",
+    "Business Product Order",
+    "Bank Post Office",
+    "Basic Profit Output"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Call centres.",
+   "topic": "Outsourcing"
+  },
+  {
+   "id": "11-kebs1-5.q5",
+   "q": "Outsourcing helps firms focus on:",
+   "options": [
+    "Core activities",
+    "Non-core only",
+    "Taxes",
+    "Advertising only"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Specialise.",
+   "topic": "Outsourcing"
+  }
+ ],
+ "11-kebs1-6": [
+  {
+   "id": "11-kebs1-6.q1",
+   "q": "Fair wages and safe workplace are responsibility towards:",
+   "options": [
+    "Employees",
+    "Consumers",
+    "Government",
+    "Competitors"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Workers.",
+   "topic": "Towards whom"
+  },
+  {
+   "id": "11-kebs1-6.q2",
+   "q": "Paying taxes honestly is responsibility towards:",
+   "options": [
+    "Government",
+    "Employees",
+    "Consumers",
+    "Suppliers"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "State.",
+   "topic": "Towards whom"
+  },
+  {
+   "id": "11-kebs1-6.q3",
+   "q": "Reducing pollution is part of:",
+   "options": [
+    "Environmental protection",
+    "Marketing",
+    "Accounting",
+    "Recruitment"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Green.",
+   "topic": "Environment"
+  },
+  {
+   "id": "11-kebs1-6.q4",
+   "q": "Business ethics requires:",
+   "options": [
+    "Honesty and fairness",
+    "Cheating",
+    "Hoarding",
+    "Adulteration"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Moral.",
+   "topic": "Business ethics"
+  },
+  {
+   "id": "11-kebs1-6.q5",
+   "q": "CSR stands for:",
+   "options": [
+    "Corporate Social Responsibility",
+    "Company Sales Ratio",
+    "Central Stock Reserve",
+    "Customer Service Rule"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Responsibility.",
+   "topic": "Social responsibility"
+  }
+ ],
+ "11-kebs1-7": [
+  {
+   "id": "11-kebs1-7.q1",
+   "q": "The charter of a company is its:",
+   "options": [
+    "Memorandum of Association",
+    "Articles",
+    "Prospectus",
+    "Balance sheet"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Defines objects.",
+   "topic": "Key documents"
+  },
+  {
+   "id": "11-kebs1-7.q2",
+   "q": "Internal rules are in the:",
+   "options": [
+    "Articles of Association",
+    "Memorandum",
+    "Prospectus",
+    "Deed"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Management rules.",
+   "topic": "Key documents"
+  },
+  {
+   "id": "11-kebs1-7.q3",
+   "q": "Inviting the public to buy shares is done through a:",
+   "options": [
+    "Prospectus",
+    "Memorandum",
+    "Certificate",
+    "Deed"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Offer document.",
+   "topic": "Capital subscription"
+  },
+  {
+   "id": "11-kebs1-7.q4",
+   "q": "Those who conceive and start a company are:",
+   "options": [
+    "Promoters",
+    "Directors",
+    "Auditors",
+    "Creditors"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "First stage.",
+   "topic": "Promotion"
+  },
+  {
+   "id": "11-kebs1-7.q5",
+   "q": "A company becomes a legal entity after receiving:",
+   "options": [
+    "Certificate of Incorporation",
+    "Prospectus",
+    "Licence",
+    "Loan"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Registrar.",
+   "topic": "Incorporation"
+  }
+ ],
+ "11-kebs1-8": [
+  {
+   "id": "11-kebs1-8.q1",
+   "q": "Equity shareholders are the company's:",
+   "options": [
+    "Owners",
+    "Creditors",
+    "Customers",
+    "Suppliers"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Ownership.",
+   "topic": "Owners' funds"
+  },
+  {
+   "id": "11-kebs1-8.q2",
+   "q": "Debenture holders are:",
+   "options": [
+    "Creditors",
+    "Owners",
+    "Directors",
+    "Promoters"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Lenders.",
+   "topic": "Borrowed funds"
+  },
+  {
+   "id": "11-kebs1-8.q3",
+   "q": "Ploughing back profits is:",
+   "options": [
+    "Retained earnings",
+    "Debenture",
+    "Trade credit",
+    "Loan"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Internal.",
+   "topic": "Owners' funds"
+  },
+  {
+   "id": "11-kebs1-8.q4",
+   "q": "Credit given by suppliers is:",
+   "options": [
+    "Trade credit",
+    "Bank loan",
+    "Equity",
+    "ADR"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Buy now pay later.",
+   "topic": "Borrowed funds"
+  },
+  {
+   "id": "11-kebs1-8.q5",
+   "q": "GDR is a source of:",
+   "options": [
+    "International finance",
+    "Domestic loan",
+    "Grant",
+    "Tax"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Global.",
+   "topic": "International sources"
+  }
+ ],
+ "11-kebs1-9": [
+  {
+   "id": "11-kebs1-9.q1",
+   "q": "MSMEs are classified on investment and:",
+   "options": [
+    "Turnover",
+    "Location only",
+    "Owner's age",
+    "Colour"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Two criteria.",
+   "topic": "MSME definition"
+  },
+  {
+   "id": "11-kebs1-9.q2",
+   "q": "MSMEs are important for:",
+   "options": [
+    "Employment",
+    "Only luxury goods",
+    "Only defence",
+    "Space"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Labour intensive.",
+   "topic": "Role"
+  },
+  {
+   "id": "11-kebs1-9.q3",
+   "q": "A common problem of small firms:",
+   "options": [
+    "Lack of finance",
+    "Too much capital",
+    "Excess profit",
+    "Monopoly"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Funds.",
+   "topic": "Problems"
+  },
+  {
+   "id": "11-kebs1-9.q4",
+   "q": "SIDBI provides:",
+   "options": [
+    "Finance to small industries",
+    "Weather data",
+    "Passports",
+    "Railways"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Bank.",
+   "topic": "Support and entrepreneurship"
+  },
+  {
+   "id": "11-kebs1-9.q5",
+   "q": "A key quality of an entrepreneur:",
+   "options": [
+    "Risk-taking",
+    "Avoiding change",
+    "Fear",
+    "Laziness"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Innovation.",
+   "topic": "Support and entrepreneurship"
+  }
+ ],
+ "11-kebs1-10": [
+  {
+   "id": "11-kebs1-10.q1",
+   "q": "Selling to final consumers is:",
+   "options": [
+    "Retail trade",
+    "Wholesale trade",
+    "Export",
+    "Import"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "End users.",
+   "topic": "Retailers"
+  },
+  {
+   "id": "11-kebs1-10.q2",
+   "q": "Hawkers are:",
+   "options": [
+    "Itinerant retailers",
+    "Wholesalers",
+    "Manufacturers",
+    "Banks"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Move around.",
+   "topic": "Retailers"
+  },
+  {
+   "id": "11-kebs1-10.q3",
+   "q": "Multiple shops of one firm in many places are:",
+   "options": [
+    "Chain stores",
+    "Departmental stores",
+    "Hawkers",
+    "Fairs"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Same brand.",
+   "topic": "Retailers"
+  },
+  {
+   "id": "11-kebs1-10.q4",
+   "q": "GST was introduced in India in:",
+   "options": [
+    "2017",
+    "2001",
+    "1991",
+    "2010"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "July 1.",
+   "topic": "GST"
+  },
+  {
+   "id": "11-kebs1-10.q5",
+   "q": "Wholesalers buy in:",
+   "options": [
+    "Large quantities",
+    "Single units",
+    "No quantity",
+    "Retail packs only"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Bulk.",
+   "topic": "Wholesalers"
+  }
+ ],
+ "11-kebs1-11": [
+  {
+   "id": "11-kebs1-11.q1",
+   "q": "A bank's guarantee of payment to the exporter is a:",
+   "options": [
+    "Letter of credit",
+    "Bill of lading",
+    "Shipping bill",
+    "Invoice"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Payment security.",
+   "topic": "Documents"
+  },
+  {
+   "id": "11-kebs1-11.q2",
+   "q": "A document issued by a shipping company acknowledging goods is a:",
+   "options": [
+    "Bill of lading",
+    "Letter of credit",
+    "Mate's receipt only",
+    "Prospectus"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Shipment.",
+   "topic": "Documents"
+  },
+  {
+   "id": "11-kebs1-11.q3",
+   "q": "Franchising is common in:",
+   "options": [
+    "Services like fast food",
+    "Mining",
+    "Farming",
+    "Defence"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Brand use.",
+   "topic": "Modes of entry"
+  },
+  {
+   "id": "11-kebs1-11.q4",
+   "q": "WTO was set up in:",
+   "options": [
+    "1995",
+    "1945",
+    "1991",
+    "2005"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Replaced GATT.",
+   "topic": "Institutions"
+  },
+  {
+   "id": "11-kebs1-11.q5",
+   "q": "A wholly owned subsidiary is owned:",
+   "options": [
+    "100% by the parent company",
+    "By government",
+    "By workers",
+    "Jointly 50-50"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Full control.",
+   "topic": "Modes of entry"
+  }
+ ],
+ "12-lebs1-1": [
+  {
+   "id": "12-lebs1-1.q1",
+   "q": "Completing work on time is:",
+   "options": [
+    "Effectiveness",
+    "Efficiency",
+    "Planning",
+    "Control"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Achieving goals.",
+   "topic": "Effective and efficient"
+  },
+  {
+   "id": "12-lebs1-1.q2",
+   "q": "Management is needed in all organisations, so it is:",
+   "options": [
+    "Pervasive",
+    "Rigid",
+    "Optional",
+    "Static"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Universal.",
+   "topic": "Characteristics"
+  },
+  {
+   "id": "12-lebs1-1.q3",
+   "q": "CEO belongs to:",
+   "options": [
+    "Top level",
+    "Middle level",
+    "Supervisory level",
+    "Workers"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Highest.",
+   "topic": "Levels"
+  },
+  {
+   "id": "12-lebs1-1.q4",
+   "q": "The force binding all functions is:",
+   "options": [
+    "Coordination",
+    "Staffing",
+    "Control",
+    "Direction"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Essence.",
+   "topic": "Functions and coordination"
+  },
+  {
+   "id": "12-lebs1-1.q5",
+   "q": "Management functions begin with:",
+   "options": [
+    "Planning",
+    "Controlling",
+    "Staffing",
+    "Directing"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "First step.",
+   "topic": "Functions and coordination"
+  }
+ ],
+ "12-lebs1-2": [
+  {
+   "id": "12-lebs1-2.q1",
+   "q": "Fayol is known as the father of:",
+   "options": [
+    "General management",
+    "Scientific management",
+    "Marketing",
+    "Accounting"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "14 principles.",
+   "topic": "Fayol's principles"
+  },
+  {
+   "id": "12-lebs1-2.q2",
+   "q": "One employee should receive orders from one boss:",
+   "options": [
+    "Unity of command",
+    "Unity of direction",
+    "Scalar chain",
+    "Order"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "One superior.",
+   "topic": "Fayol's principles"
+  },
+  {
+   "id": "12-lebs1-2.q3",
+   "q": "Taylor is known as the father of:",
+   "options": [
+    "Scientific management",
+    "General management",
+    "HRM",
+    "Finance"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Engineer.",
+   "topic": "Taylor's principles"
+  },
+  {
+   "id": "12-lebs1-2.q4",
+   "q": "Finding the best way to do a job uses:",
+   "options": [
+    "Method study",
+    "Fatigue study",
+    "Scalar chain",
+    "Equity"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Technique.",
+   "topic": "Taylor's techniques"
+  },
+  {
+   "id": "12-lebs1-2.q5",
+   "q": "The formal line of authority from top to bottom:",
+   "options": [
+    "Scalar chain",
+    "Esprit de corps",
+    "Order",
+    "Discipline"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Chain.",
+   "topic": "Fayol's principles"
+  }
+ ],
+ "12-lebs1-3": [
+  {
+   "id": "12-lebs1-3.q1",
+   "q": "A change in tax laws is a:",
+   "options": [
+    "Legal/economic factor",
+    "Social factor",
+    "Technological factor",
+    "Natural factor"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Rules.",
+   "topic": "Dimensions"
+  },
+  {
+   "id": "12-lebs1-3.q2",
+   "q": "Rising health awareness is a:",
+   "options": [
+    "Social factor",
+    "Political factor",
+    "Legal factor",
+    "Economic factor"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "People's values.",
+   "topic": "Dimensions"
+  },
+  {
+   "id": "12-lebs1-3.q3",
+   "q": "The environment keeps changing, so it is:",
+   "options": [
+    "Dynamic",
+    "Static",
+    "Fixed",
+    "Simple"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Change.",
+   "topic": "Features"
+  },
+  {
+   "id": "12-lebs1-3.q4",
+   "q": "Demonetisation in India happened in:",
+   "options": [
+    "2016",
+    "1991",
+    "2008",
+    "2020"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "November.",
+   "topic": "1991 reforms"
+  },
+  {
+   "id": "12-lebs1-3.q5",
+   "q": "Understanding environment helps identify:",
+   "options": [
+    "Opportunities",
+    "Only costs",
+    "Nothing",
+    "Salaries"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Benefits.",
+   "topic": "Importance"
+  }
+ ],
+ "12-lebs1-4": [
+  {
+   "id": "12-lebs1-4.q1",
+   "q": "Planning is the:",
+   "options": [
+    "Primary function of management",
+    "Last function",
+    "Optional function",
+    "Function of workers only"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "First.",
+   "topic": "Importance"
+  },
+  {
+   "id": "12-lebs1-4.q2",
+   "q": "Assumptions about the future in planning are:",
+   "options": [
+    "Premises",
+    "Rules",
+    "Budgets",
+    "Methods"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Forecasts.",
+   "topic": "Process"
+  },
+  {
+   "id": "12-lebs1-4.q3",
+   "q": "'No smoking in the factory' is a:",
+   "options": [
+    "Rule",
+    "Policy",
+    "Strategy",
+    "Budget"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Specific, no flexibility.",
+   "topic": "Types of plans"
+  },
+  {
+   "id": "12-lebs1-4.q4",
+   "q": "A plan expressed in numbers is a:",
+   "options": [
+    "Budget",
+    "Policy",
+    "Method",
+    "Objective"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Quantitative.",
+   "topic": "Types of plans"
+  },
+  {
+   "id": "12-lebs1-4.q5",
+   "q": "A limitation of planning:",
+   "options": [
+    "It is time-consuming",
+    "It gives direction",
+    "It reduces waste",
+    "It sets standards"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Cost.",
+   "topic": "Limitations"
+  }
+ ],
+ "12-lebs1-5": [
+  {
+   "id": "12-lebs1-5.q1",
+   "q": "Grouping activities by product lines is:",
+   "options": [
+    "Divisional structure",
+    "Functional structure",
+    "Informal",
+    "Matrix"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Products.",
+   "topic": "Structures"
+  },
+  {
+   "id": "12-lebs1-5.q2",
+   "q": "Informal communication is often called the:",
+   "options": [
+    "Grapevine",
+    "Scalar chain",
+    "Budget",
+    "Policy"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Rumour network.",
+   "topic": "Formal and informal"
+  },
+  {
+   "id": "12-lebs1-5.q3",
+   "q": "In delegation, which cannot be delegated?",
+   "options": [
+    "Accountability",
+    "Authority",
+    "Responsibility for tasks",
+    "Work"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Ultimately with superior.",
+   "topic": "Delegation and decentralisation"
+  },
+  {
+   "id": "12-lebs1-5.q4",
+   "q": "Spreading authority to lower levels across the organisation is:",
+   "options": [
+    "Decentralisation",
+    "Centralisation",
+    "Planning",
+    "Staffing"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Systematic.",
+   "topic": "Delegation and decentralisation"
+  },
+  {
+   "id": "12-lebs1-5.q5",
+   "q": "Organising helps by:",
+   "options": [
+    "Clarifying roles",
+    "Removing goals",
+    "Stopping work",
+    "Raising taxes"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Clarity.",
+   "topic": "Process"
+  }
+ ],
+ "12-lebs1-6": [
+  {
+   "id": "12-lebs1-6.q1",
+   "q": "Searching for and encouraging candidates to apply is:",
+   "options": [
+    "Recruitment",
+    "Selection",
+    "Training",
+    "Placement"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Positive process.",
+   "topic": "Recruitment"
+  },
+  {
+   "id": "12-lebs1-6.q2",
+   "q": "Choosing the best candidate is:",
+   "options": [
+    "Selection",
+    "Recruitment",
+    "Induction",
+    "Promotion"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Negative process.",
+   "topic": "Selection process"
+  },
+  {
+   "id": "12-lebs1-6.q3",
+   "q": "Promotion is an:",
+   "options": [
+    "Internal source of recruitment",
+    "External source",
+    "Training method",
+    "Test"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Within firm.",
+   "topic": "Recruitment"
+  },
+  {
+   "id": "12-lebs1-6.q4",
+   "q": "Training on a replica of actual equipment away from work is:",
+   "options": [
+    "Vestibule training",
+    "Apprenticeship",
+    "Coaching",
+    "Internship"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Simulated.",
+   "topic": "Training and development"
+  },
+  {
+   "id": "12-lebs1-6.q5",
+   "q": "Staffing begins with estimating:",
+   "options": [
+    "Manpower requirements",
+    "Profits",
+    "Taxes",
+    "Sales"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Planning.",
+   "topic": "Importance"
+  }
+ ],
+ "12-lebs1-7": [
+  {
+   "id": "12-lebs1-7.q1",
+   "q": "Highest need in Maslow's hierarchy:",
+   "options": [
+    "Self-actualisation",
+    "Safety",
+    "Esteem",
+    "Physiological"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Top.",
+   "topic": "Motivation"
+  },
+  {
+   "id": "12-lebs1-7.q2",
+   "q": "A leader who takes all decisions alone is:",
+   "options": [
+    "Autocratic",
+    "Democratic",
+    "Laissez-faire",
+    "Free-rein"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Boss-centred.",
+   "topic": "Leadership"
+  },
+  {
+   "id": "12-lebs1-7.q3",
+   "q": "Bonus is a:",
+   "options": [
+    "Financial incentive",
+    "Non-financial incentive",
+    "Barrier",
+    "Leadership style"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Money.",
+   "topic": "Motivation"
+  },
+  {
+   "id": "12-lebs1-7.q4",
+   "q": "Wrong translation causing confusion is a:",
+   "options": [
+    "Semantic barrier",
+    "Psychological barrier",
+    "Personal barrier",
+    "Organisational barrier"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Language.",
+   "topic": "Communication"
+  },
+  {
+   "id": "12-lebs1-7.q5",
+   "q": "Directing starts:",
+   "options": [
+    "Action in the organisation",
+    "Planning only",
+    "Hiring",
+    "Auditing"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Initiates.",
+   "topic": "Supervision"
+  }
+ ],
+ "12-lebs1-8": [
+  {
+   "id": "12-lebs1-8.q1",
+   "q": "The first step in controlling is:",
+   "options": [
+    "Setting standards",
+    "Corrective action",
+    "Measurement",
+    "Comparison"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Benchmark.",
+   "topic": "Process"
+  },
+  {
+   "id": "12-lebs1-8.q2",
+   "q": "Paying attention only to significant deviations is:",
+   "options": [
+    "Management by exception",
+    "Critical point control",
+    "Budgeting",
+    "Planning"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Exception.",
+   "topic": "Management by exception"
+  },
+  {
+   "id": "12-lebs1-8.q3",
+   "q": "Controlling is:",
+   "options": [
+    "Both forward- and backward-looking",
+    "Only forward",
+    "Only past",
+    "Not needed"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Both.",
+   "topic": "Planning and controlling"
+  },
+  {
+   "id": "12-lebs1-8.q4",
+   "q": "Controlling ensures:",
+   "options": [
+    "Goals are achieved",
+    "Goals are changed",
+    "Workers leave",
+    "Profits fall"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Purpose.",
+   "topic": "Importance"
+  },
+  {
+   "id": "12-lebs1-8.q5",
+   "q": "Planning and controlling are:",
+   "options": [
+    "Interrelated",
+    "Unrelated",
+    "Opposite",
+    "The same"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Twins.",
+   "topic": "Planning and controlling"
+  }
+ ],
+ "12-lebs2-1": [
+  {
+   "id": "12-lebs2-1.q1",
+   "q": "Choosing a long-term investment project is a:",
+   "options": [
+    "Investment (capital budgeting) decision",
+    "Dividend decision",
+    "Financing decision",
+    "Marketing decision"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Long term.",
+   "topic": "Three decisions"
+  },
+  {
+   "id": "12-lebs2-1.q2",
+   "q": "Deciding debt vs equity is a:",
+   "options": [
+    "Financing decision",
+    "Dividend decision",
+    "Investment decision",
+    "Staffing decision"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Sources.",
+   "topic": "Three decisions"
+  },
+  {
+   "id": "12-lebs2-1.q3",
+   "q": "Working capital equals current assets minus:",
+   "options": [
+    "Current liabilities",
+    "Fixed assets",
+    "Equity",
+    "Debentures"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Formula.",
+   "topic": "Fixed and working capital"
+  },
+  {
+   "id": "12-lebs2-1.q4",
+   "q": "Trading on equity is beneficial when ROI is:",
+   "options": [
+    "Greater than rate of interest",
+    "Less than interest",
+    "Zero",
+    "Negative"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Leverage.",
+   "topic": "Capital structure"
+  },
+  {
+   "id": "12-lebs2-1.q5",
+   "q": "Main aim of financial management:",
+   "options": [
+    "Wealth maximisation",
+    "Cost maximisation",
+    "Debt maximisation",
+    "Tax maximisation"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Shareholder value.",
+   "topic": "Financial planning"
+  }
+ ],
+ "12-lebs2-2": [
+  {
+   "id": "12-lebs2-2.q1",
+   "q": "The 4 Ps are Product, Price, Place and:",
+   "options": [
+    "Promotion",
+    "People",
+    "Profit",
+    "Production"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Communication.",
+   "topic": "Promotion"
+  },
+  {
+   "id": "12-lebs2-2.q2",
+   "q": "Giving a product a name or symbol is:",
+   "options": [
+    "Branding",
+    "Labelling",
+    "Pricing",
+    "Packaging"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Identity.",
+   "topic": "Product"
+  },
+  {
+   "id": "12-lebs2-2.q3",
+   "q": "Channels of distribution are part of:",
+   "options": [
+    "Place",
+    "Price",
+    "Product",
+    "Promotion"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Reaching customers.",
+   "topic": "Price and place"
+  },
+  {
+   "id": "12-lebs2-2.q4",
+   "q": "Buy one get one free is:",
+   "options": [
+    "Sales promotion",
+    "Advertising",
+    "Publicity",
+    "Personal selling"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Short-term incentive.",
+   "topic": "Promotion"
+  },
+  {
+   "id": "12-lebs2-2.q5",
+   "q": "Paid, impersonal communication is:",
+   "options": [
+    "Advertising",
+    "Personal selling",
+    "Public relations",
+    "Packaging"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Media.",
+   "topic": "Promotion"
+  }
+ ],
+ "12-lebs2-3": [
+  {
+   "id": "12-lebs2-3.q1",
+   "q": "The current consumer law is the Consumer Protection Act of:",
+   "options": [
+    "2019",
+    "1986",
+    "1991",
+    "2005"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Replaced 1986 Act.",
+   "topic": "Importance"
+  },
+  {
+   "id": "12-lebs2-3.q2",
+   "q": "The right to know quality, quantity and price is the right to:",
+   "options": [
+    "Information",
+    "Safety",
+    "Choice",
+    "Be heard"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Labels.",
+   "topic": "Rights"
+  },
+  {
+   "id": "12-lebs2-3.q3",
+   "q": "The three-tier redressal bodies are called:",
+   "options": [
+    "Commissions",
+    "Courts of law only",
+    "Police",
+    "Panchayats"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "District/State/National.",
+   "topic": "Redressal"
+  },
+  {
+   "id": "12-lebs2-3.q4",
+   "q": "ISI mark certifies:",
+   "options": [
+    "Industrial products",
+    "Farm produce",
+    "Gold only",
+    "Medicines only"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "BIS.",
+   "topic": "Consumer responsibilities"
+  },
+  {
+   "id": "12-lebs2-3.q5",
+   "q": "A consumer should always ask for a:",
+   "options": [
+    "Cash memo/bill",
+    "Discount",
+    "Free gift",
+    "Delay"
+   ],
+   "answer": 0,
+   "hint": "Think about the key idea.",
+   "explain": "Proof.",
+   "topic": "Consumer responsibilities"
+  }
  ]
 }

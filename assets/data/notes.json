@@ -7490,5 +7490,555 @@
    "Tables and charts",
    "Conclusion"
   ]
+ },
+ "11-kebs1-1": {
+  "summary": "Business is any economic activity done regularly to earn profit by producing or exchanging goods and services. It includes industry and commerce, where commerce covers trade and the services that help it.",
+  "ideas": [
+   "A regular economic activity aimed at profit, involving risk and uncertainty.",
+   "Primary (extractive, genetic), secondary (manufacturing, construction) and tertiary.",
+   "Trade plus auxiliaries: transport, banking, insurance, warehousing, advertising.",
+   "Economic (profit, growth) and social (quality goods, fair dealing, employment)."
+  ],
+  "quiz": [
+   "Distinguish between business, profession and employment.",
+   "Explain the auxiliaries to trade."
+  ],
+  "labels": [
+   "Business",
+   "Industry",
+   "Commerce",
+   "Objectives"
+  ],
+  "visuals": [
+   "Profit and risk",
+   "Industry types",
+   "Trade + aids",
+   "Objectives"
+  ]
+ },
+ "11-kebs1-2": {
+  "summary": "Business can be organised as a sole proprietorship, Joint Hindu Family business, partnership, cooperative society or joint stock company. Each differs in ownership, liability, control and continuity.",
+  "ideas": [
+   "Owned and run by one person with unlimited liability.",
+   "Two or more partners share profit; usually unlimited liability; LLP limits it.",
+   "Voluntary association for mutual help; one member one vote.",
+   "Separate legal entity with limited liability and perpetual succession."
+  ],
+  "quiz": [
+   "Compare sole proprietorship and partnership.",
+   "Why is a company said to have perpetual succession?"
+  ],
+  "labels": [
+   "Sole proprietorship",
+   "Partnership",
+   "Cooperative",
+   "Company"
+  ],
+  "visuals": [
+   "One owner",
+   "Partners",
+   "Mutual help",
+   "Limited liability"
+  ]
+ },
+ "11-kebs1-3": {
+  "summary": "Enterprises can be private, public or global. Public enterprises include departmental undertakings, statutory corporations and government companies; global enterprises (MNCs) operate in many countries.",
+  "ideas": [
+   "Owned by individuals or groups for profit.",
+   "Departmental undertaking, statutory corporation, government company (51%+ govt share).",
+   "After 1991, public sector reforms: disinvestment, MoUs, fewer reserved industries.",
+   "MNCs have huge resources and advanced technology; joint ventures and PPP combine partners."
+  ],
+  "quiz": [
+   "Explain the three forms of public enterprises.",
+   "What are the features of multinational corporations?"
+  ],
+  "labels": [
+   "Private sector",
+   "Public sector forms",
+   "Changing role",
+   "Global enterprises and JVs"
+  ],
+  "visuals": [
+   "Private",
+   "3 forms",
+   "Reforms",
+   "MNCs, JVs, PPP"
+  ]
+ },
+ "11-kebs1-4": {
+  "summary": "Business services support trade: banking, insurance, communication, transport and warehousing. The chapter explains types of banks, e-banking, principles of insurance and kinds of warehouses.",
+  "ideas": [
+   "Commercial banks accept deposits and lend; e-banking includes NEFT, RTGS and UPI.",
+   "Utmost good faith, insurable interest, indemnity, subrogation, contribution, mitigation, proximate cause.",
+   "Life, fire and marine insurance.",
+   "Warehouses store goods and smooth supply; transport removes the hindrance of place."
+  ],
+  "quiz": [
+   "Explain the principle of indemnity.",
+   "What are the benefits of e-banking?"
+  ],
+  "labels": [
+   "Banking",
+   "Insurance principles",
+   "Types of insurance",
+   "Warehousing and transport"
+  ],
+  "visuals": [
+   "E-banking",
+   "7 principles",
+   "Life, fire, marine",
+   "Warehouses"
+  ]
+ },
+ "11-kebs1-5": {
+  "summary": "New ways of doing business include e-business and outsourcing. E-business uses the internet for buying, selling and dealing; outsourcing hands non-core work to outside specialists.",
+  "ideas": [
+   "Business through the internet: B2B, B2C, C2C, intra-B.",
+   "Easy, cheap and global, but needs security and lacks personal touch.",
+   "Risks like hacking and fraud are handled with encryption and digital signatures.",
+   "Contracting out non-core work (BPO, KPO) to focus on core activities."
+  ],
+  "quiz": [
+   "Explain B2B and B2C commerce with examples.",
+   "Why do firms outsource?"
+  ],
+  "labels": [
+   "E-business",
+   "Benefits and limits",
+   "Online security",
+   "Outsourcing"
+  ],
+  "visuals": [
+   "Online business",
+   "Pros and cons",
+   "Security",
+   "BPO"
+  ]
+ },
+ "11-kebs1-6": {
+  "summary": "Business has responsibilities towards owners, workers, consumers, government and society. Business ethics means doing business in a morally right way, and protecting the environment is part of it.",
+  "ideas": [
+   "Obligation to act in ways that benefit society, beyond profit.",
+   "Shareholders, employees, consumers, government and community.",
+   "Business should reduce pollution and conserve resources.",
+   "Honesty, fairness, top management commitment and employee involvement."
+  ],
+  "quiz": [
+   "Explain the case for social responsibility.",
+   "Name the elements of business ethics."
+  ],
+  "labels": [
+   "Social responsibility",
+   "Towards whom",
+   "Environment",
+   "Business ethics"
+  ],
+  "visuals": [
+   "Beyond profit",
+   "Stakeholders",
+   "Green business",
+   "Ethics"
+  ]
+ },
+ "11-kebs1-7": {
+  "summary": "Forming a company involves promotion, incorporation and capital subscription (for public companies). Promoters prepare key documents like the Memorandum and Articles of Association.",
+  "ideas": [
+   "Promoters identify the idea, study feasibility and prepare documents.",
+   "Filing documents with the Registrar to get the Certificate of Incorporation.",
+   "Memorandum of Association (objects, powers) and Articles of Association (internal rules).",
+   "Public companies raise funds via prospectus and allotment of shares."
+  ],
+  "quiz": [
+   "Distinguish between MoA and AoA.",
+   "What are the functions of promoters?"
+  ],
+  "labels": [
+   "Promotion",
+   "Incorporation",
+   "Key documents",
+   "Capital subscription"
+  ],
+  "visuals": [
+   "Promoters",
+   "Certificate of Incorporation",
+   "MoA and AoA",
+   "Prospectus"
+  ]
+ },
+ "11-kebs1-8": {
+  "summary": "Businesses need funds for fixed and working capital. Sources include owners' funds and borrowed funds: equity and preference shares, retained earnings, debentures, loans, trade credit and international sources.",
+  "ideas": [
+   "Fixed capital for assets; working capital for daily operations.",
+   "Equity shares, preference shares and retained earnings.",
+   "Debentures, bank loans, public deposits, trade credit.",
+   "ADR, GDR, foreign currency loans and FCCBs."
+  ],
+  "quiz": [
+   "Compare equity shares and debentures.",
+   "What factors affect the choice of source of finance?"
+  ],
+  "labels": [
+   "Need for finance",
+   "Owners' funds",
+   "Borrowed funds",
+   "International sources"
+  ],
+  "visuals": [
+   "Fixed vs working",
+   "Equity",
+   "Debentures",
+   "ADR/GDR"
+  ]
+ },
+ "11-kebs1-9": {
+  "summary": "Micro, small and medium enterprises (MSMEs) play a big role in jobs and exports. The chapter covers their definition, role, problems, government support and entrepreneurship.",
+  "ideas": [
+   "Classified by investment and turnover limits as micro, small or medium.",
+   "Large employer, balanced regional growth, exports and use of local resources.",
+   "Finance, raw materials, marketing, technology and competition.",
+   "NSIC, SIDBI, schemes and the qualities of entrepreneurs: innovation, risk-taking."
+  ],
+  "quiz": [
+   "Explain the role of MSMEs in India.",
+   "What are the main problems of small businesses?"
+  ],
+  "labels": [
+   "MSME definition",
+   "Role",
+   "Problems",
+   "Support and entrepreneurship"
+  ],
+  "visuals": [
+   "Investment + turnover",
+   "Jobs",
+   "Problems",
+   "Entrepreneur"
+  ]
+ },
+ "11-kebs1-10": {
+  "summary": "Internal trade is buying and selling within a country. It covers wholesale and retail trade, types of retailers, and GST.",
+  "ideas": [
+   "Trade within national borders, needing no customs duties.",
+   "Buy in bulk from producers and sell to retailers; provide credit, storage.",
+   "Itinerant (hawkers, peddlers) and fixed shops; large scale: departmental stores, chains, malls.",
+   "Goods and Services Tax, a single indirect tax replacing many taxes since 2017."
+  ],
+  "quiz": [
+   "Explain services of wholesalers to manufacturers.",
+   "Distinguish departmental stores and chain stores."
+  ],
+  "labels": [
+   "Internal trade",
+   "Wholesalers",
+   "Retailers",
+   "GST"
+  ],
+  "visuals": [
+   "Within country",
+   "Bulk",
+   "Retail types",
+   "One nation one tax"
+  ]
+ },
+ "11-kebs1-11": {
+  "summary": "International business is trade and investment across countries. The chapter covers modes of entry, export-import procedures, documents, foreign trade promotion and organisations like WTO.",
+  "ideas": [
+   "Exporting, licensing, franchising, contract manufacturing, joint ventures, wholly owned subsidiaries.",
+   "Order, letter of credit, licence, pre-shipment finance, customs, shipment, payment.",
+   "Bill of lading, shipping bill, certificate of origin, letter of credit.",
+   "WTO, IMF and World Bank support global trade and finance."
+  ],
+  "quiz": [
+   "Explain licensing and franchising.",
+   "What is the role of a letter of credit?"
+  ],
+  "labels": [
+   "Modes of entry",
+   "Export procedure",
+   "Documents",
+   "Institutions"
+  ],
+  "visuals": [
+   "Entry modes",
+   "Export steps",
+   "Documents",
+   "WTO"
+  ]
+ },
+ "12-lebs1-1": {
+  "summary": "Management is the process of getting things done effectively and efficiently through others. It is goal-oriented, pervasive, continuous and has levels and functions.",
+  "ideas": [
+   "Effectiveness = achieving goals; efficiency = using fewest resources.",
+   "Goal-oriented, pervasive, multidimensional, continuous, group activity, dynamic, intangible.",
+   "Top, middle and supervisory (lower) levels.",
+   "Planning, organising, staffing, directing, controlling; coordination is the essence."
+  ],
+  "quiz": [
+   "Is management an art, science or profession? Explain.",
+   "Why is coordination the essence of management?"
+  ],
+  "labels": [
+   "Effective and efficient",
+   "Characteristics",
+   "Levels",
+   "Functions and coordination"
+  ],
+  "visuals": [
+   "Effective vs efficient",
+   "Features",
+   "3 levels",
+   "POSDC"
+  ]
+ },
+ "12-lebs1-2": {
+  "summary": "Principles of management are general guidelines for decision making. The chapter covers Fayol's 14 principles and Taylor's scientific management techniques.",
+  "ideas": [
+   "Principles are universal, general, flexible and mainly behavioural.",
+   "Division of work, authority-responsibility, unity of command, scalar chain, order, equity, etc.",
+   "Science not rule of thumb, harmony, cooperation, development of each person.",
+   "Functional foremanship, standardisation, time/motion/fatigue study, differential piece wage."
+  ],
+  "quiz": [
+   "Explain unity of command and unity of direction.",
+   "What is functional foremanship?"
+  ],
+  "labels": [
+   "Nature",
+   "Fayol's principles",
+   "Taylor's principles",
+   "Taylor's techniques"
+  ],
+  "visuals": [
+   "General guidelines",
+   "14 principles",
+   "Scientific management",
+   "Time study"
+  ]
+ },
+ "12-lebs1-3": {
+  "summary": "The business environment is the total of external forces that affect a business. It includes economic, social, technological, political and legal factors, and India's 1991 reforms (LPG) changed it greatly.",
+  "ideas": [
+   "Helps spot opportunities and threats, and plan.",
+   "Economic, social, technological, political and legal (PESTL).",
+   "Totality of forces, dynamic, uncertain, complex, relative.",
+   "Liberalisation, privatisation, globalisation and demonetisation (2016) affected business."
+  ],
+  "quiz": [
+   "Explain the dimensions of business environment.",
+   "How did liberalisation affect Indian business?"
+  ],
+  "labels": [
+   "Importance",
+   "Dimensions",
+   "Features",
+   "1991 reforms"
+  ],
+  "visuals": [
+   "Opportunities and threats",
+   "PESTL",
+   "Dynamic",
+   "LPG"
+  ]
+ },
+ "12-lebs1-4": {
+  "summary": "Planning is deciding in advance what to do, how and who will do it. It bridges where we are and where we want to be. The chapter covers the planning process, its limits and types of plans.",
+  "ideas": [
+   "Gives direction, reduces uncertainty, avoids waste, sets standards for control.",
+   "Set objectives, develop premises, identify and evaluate alternatives, select, implement, follow up.",
+   "Rigid, costly, time-consuming, may reduce creativity.",
+   "Objectives, strategy, policy, procedure, method, rule, programme, budget."
+  ],
+  "quiz": [
+   "Describe the steps in the planning process.",
+   "Distinguish between a policy and a procedure."
+  ],
+  "labels": [
+   "Importance",
+   "Process",
+   "Limitations",
+   "Types of plans"
+  ],
+  "visuals": [
+   "Direction",
+   "Planning steps",
+   "Limits",
+   "Plan types"
+  ]
+ },
+ "12-lebs1-5": {
+  "summary": "Organising arranges people, tasks and resources to carry out plans. It involves identifying work, departmentalisation, assigning duties and setting authority relationships; structures can be functional or divisional, formal or informal.",
+  "ideas": [
+   "Identify work, group into departments, assign duties, establish reporting relationships.",
+   "Functional (by function) and divisional (by product/region).",
+   "Formal: official structure; informal: social network that arises naturally.",
+   "Delegation passes authority to subordinates; decentralisation spreads it across levels."
+  ],
+  "quiz": [
+   "Compare functional and divisional structures.",
+   "Distinguish delegation and decentralisation."
+  ],
+  "labels": [
+   "Process",
+   "Structures",
+   "Formal and informal",
+   "Delegation and decentralisation"
+  ],
+  "visuals": [
+   "Steps",
+   "Functional vs divisional",
+   "Grapevine",
+   "Delegation"
+  ]
+ },
+ "12-lebs1-6": {
+  "summary": "Staffing means filling and keeping positions filled with the right people. It covers manpower planning, recruitment, selection, placement, training and development, and is part of human resource management.",
+  "ideas": [
+   "Right person for the right job improves performance and satisfaction.",
+   "Searching for candidates from internal (promotion, transfer) and external sources.",
+   "Screening, tests, interview, reference checks, medical exam, job offer, contract.",
+   "Training improves job skills; methods include apprenticeship, vestibule and internship."
+  ],
+  "quiz": [
+   "Explain the steps in the selection process.",
+   "Distinguish training and development."
+  ],
+  "labels": [
+   "Importance",
+   "Recruitment",
+   "Selection process",
+   "Training and development"
+  ],
+  "visuals": [
+   "Right person",
+   "Recruitment",
+   "Selection",
+   "Training"
+  ]
+ },
+ "12-lebs1-7": {
+  "summary": "Directing means instructing, guiding, motivating and leading people. Its elements are supervision, motivation, leadership and communication.",
+  "ideas": [
+   "Overseeing subordinates' work on the spot.",
+   "Maslow's hierarchy: physiological, safety, social, esteem, self-actualisation; financial and non-financial incentives.",
+   "Influencing people to work willingly; styles: autocratic, democratic, laissez-faire.",
+   "Formal and informal channels; barriers can be semantic, psychological, organisational."
+  ],
+  "quiz": [
+   "Explain Maslow's need hierarchy.",
+   "What are the barriers to effective communication?"
+  ],
+  "labels": [
+   "Supervision",
+   "Motivation",
+   "Leadership",
+   "Communication"
+  ],
+  "visuals": [
+   "Supervisor",
+   "Maslow",
+   "Leadership styles",
+   "Communication"
+  ]
+ },
+ "12-lebs1-8": {
+  "summary": "Controlling compares actual performance with standards and takes corrective action. It ensures goals are met and resources are used well; techniques include budgetary control and ratio analysis.",
+  "ideas": [
+   "Achieves goals, uses resources well, improves motivation and discipline.",
+   "Set standards, measure performance, compare, analyse deviations, take corrective action.",
+   "Focus only on significant deviations; critical point control on key areas.",
+   "Planning without control is meaningless; control without planning is blind."
+  ],
+  "quiz": [
+   "Explain the steps in the controlling process.",
+   "How are planning and controlling related?"
+  ],
+  "labels": [
+   "Importance",
+   "Process",
+   "Management by exception",
+   "Planning and controlling"
+  ],
+  "visuals": [
+   "Importance",
+   "Control process",
+   "Exception",
+   "Twins"
+  ]
+ },
+ "12-lebs2-1": {
+  "summary": "Financial management deals with getting and using funds efficiently. It covers investment, financing and dividend decisions, financial planning, capital structure, and fixed and working capital.",
+  "ideas": [
+   "Investment (where to invest), financing (debt vs equity), dividend (distribute or retain).",
+   "Estimating funds needed and their timing.",
+   "Mix of debt and equity; financial leverage raises EPS when ROI > interest rate.",
+   "Fixed capital for long-term assets; working capital = current assets − current liabilities."
+  ],
+  "quiz": [
+   "Explain the three financial decisions.",
+   "What factors affect working capital needs?"
+  ],
+  "labels": [
+   "Three decisions",
+   "Financial planning",
+   "Capital structure",
+   "Fixed and working capital"
+  ],
+  "visuals": [
+   "3 decisions",
+   "Financial planning",
+   "Debt vs equity",
+   "Working capital"
+  ]
+ },
+ "12-lebs2-2": {
+  "summary": "Marketing identifies customer needs and satisfies them profitably. The chapter covers marketing philosophies and the marketing mix: product, price, place and promotion.",
+  "ideas": [
+   "Focus on customer needs and satisfaction, not just selling.",
+   "Includes branding, packaging and labelling.",
+   "Price depends on cost, demand and competition; place covers channels and physical distribution.",
+   "Advertising, personal selling, sales promotion and public relations."
+  ],
+  "quiz": [
+   "Explain the elements of the marketing mix.",
+   "Distinguish advertising and personal selling."
+  ],
+  "labels": [
+   "Marketing concept",
+   "Product",
+   "Price and place",
+   "Promotion"
+  ],
+  "visuals": [
+   "Customer first",
+   "Branding",
+   "Channels",
+   "Promotion mix"
+  ]
+ },
+ "12-lebs2-3": {
+  "summary": "Consumer protection safeguards buyers from unfair trade practices. The Consumer Protection Act, 2019 gives consumers rights and a three-tier system of commissions to resolve complaints.",
+  "ideas": [
+   "Consumers face adulteration, false claims and poor service; protection ensures fair business.",
+   "Right to safety, information, choice, be heard, seek redressal and consumer education.",
+   "District, State and National Commissions based on value of goods/services.",
+   "Buy standard products (ISI, Agmark), ask for bills, read labels."
+  ],
+  "quiz": [
+   "List the rights of consumers under the Act.",
+   "What should a consumer do to protect themselves?"
+  ],
+  "labels": [
+   "Importance",
+   "Rights",
+   "Redressal",
+   "Consumer responsibilities"
+  ],
+  "visuals": [
+   "Why protect",
+   "6 rights",
+   "3 tiers",
+   "ISI, Agmark"
+  ]
  }
 }
