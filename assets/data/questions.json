@@ -101446,5 +101446,2813 @@
    "explain": "पथिक का उत्तर।",
    "topic": "दशमः त्वम् असि"
   }
+ ],
+ "8-kaushal-bodh-1": [
+  {
+   "id": "8-kaushal-bodh-1.q1",
+   "q": "What does 'hydro' mean in hydroponics?",
+   "options": [
+    "Water",
+    "Soil",
+    "Light",
+    "Air"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Opening of the project.",
+   "topic": "Soilless growing"
+  },
+  {
+   "id": "8-kaushal-bodh-1.q2",
+   "q": "About when are microgreens harvested?",
+   "options": [
+    "At about 10 days",
+    "After 2 hours",
+    "After 3 months",
+    "After one year"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 2.",
+   "topic": "Microgreens"
+  },
+  {
+   "id": "8-kaushal-bodh-1.q3",
+   "q": "Which container is used for the wick method?",
+   "options": [
+    "A 2 L PET bottle",
+    "A clay pot of soil",
+    "A glass jar of sand",
+    "A metal drum"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 3.",
+   "topic": "Three systems"
+  },
+  {
+   "id": "8-kaushal-bodh-1.q4",
+   "q": "What is the ideal pH range for the nutrient solution?",
+   "options": [
+    "About 6.5 to 7.0",
+    "About 1 to 2",
+    "About 10 to 12",
+    "Exactly 14"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 7.",
+   "topic": "Water checks"
+  },
+  {
+   "id": "8-kaushal-bodh-1.q5",
+   "q": "What can you add if the pH goes above 7?",
+   "options": [
+    "Vinegar or citric acid",
+    "More salt",
+    "Sugar",
+    "Soap"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 7.",
+   "topic": "Water checks"
+  }
+ ],
+ "8-kaushal-bodh-2": [
+  {
+   "id": "8-kaushal-bodh-2.q1",
+   "q": "Which law protects animals from cruelty in India?",
+   "options": [
+    "Prevention of Cruelty to Animals Act, 1960",
+    "Right to Education Act",
+    "Motor Vehicles Act",
+    "Forest Rights Act"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Opening of the project.",
+   "topic": "Livestock"
+  },
+  {
+   "id": "8-kaushal-bodh-2.q2",
+   "q": "In Schaeffer's formula for a goat, what do you divide by?",
+   "options": [
+    "600",
+    "330",
+    "100",
+    "12"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 5.",
+   "topic": "Schaeffer's formula"
+  },
+  {
+   "id": "8-kaushal-bodh-2.q3",
+   "q": "Silage is made by which kind of fermentation?",
+   "options": [
+    "Lactic acid fermentation",
+    "Alcohol fermentation",
+    "Burning",
+    "Freezing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 7.",
+   "topic": "Silage"
+  },
+  {
+   "id": "8-kaushal-bodh-2.q4",
+   "q": "Who should take the animal's temperature?",
+   "options": [
+    "A vet",
+    "Any child",
+    "A shopkeeper",
+    "Nobody"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 4.",
+   "topic": "Health record"
+  },
+  {
+   "id": "8-kaushal-bodh-2.q5",
+   "q": "Which festival honours cattle in Maharashtra?",
+   "options": [
+    "Bendur or Pola",
+    "Onam",
+    "Bihu",
+    "Lohri"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Opening of the project.",
+   "topic": "Livestock"
+  }
+ ],
+ "8-kaushal-bodh-3": [
+  {
+   "id": "8-kaushal-bodh-3.q1",
+   "q": "Which wooden palace in Tamil Nadu is about 400 years old?",
+   "options": [
+    "Padmanabhapuram Palace",
+    "Hawa Mahal",
+    "Mysore Palace",
+    "Red Fort"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Opening of the project.",
+   "topic": "Wooden heritage"
+  },
+  {
+   "id": "8-kaushal-bodh-3.q2",
+   "q": "If your fingernail leaves a mark on wood, the wood is most likely:",
+   "options": [
+    "Softwood",
+    "Hardwood",
+    "Metal",
+    "Plastic"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Types of wood.",
+   "topic": "Hard or soft"
+  },
+  {
+   "id": "8-kaushal-bodh-3.q3",
+   "q": "Which of these is a wood joint?",
+   "options": [
+    "Mitre joint",
+    "Knee joint",
+    "Ball joint",
+    "Hinge bone"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Joints.",
+   "topic": "Joints"
+  },
+  {
+   "id": "8-kaushal-bodh-3.q4",
+   "q": "What is used to smooth wood before varnishing?",
+   "options": [
+    "Sandpaper",
+    "Water",
+    "Paint",
+    "Salt"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Finishing.",
+   "topic": "Finishing"
+  },
+  {
+   "id": "8-kaushal-bodh-3.q5",
+   "q": "Babool and mango wood are examples of:",
+   "options": [
+    "Hardwood",
+    "Softwood",
+    "Plywood",
+    "Bamboo"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Types of wood.",
+   "topic": "Hard or soft"
+  }
+ ],
+ "8-kaushal-bodh-4": [
+  {
+   "id": "8-kaushal-bodh-4.q1",
+   "q": "Which leg of an LED is the anode?",
+   "options": [
+    "The longer leg",
+    "The shorter leg",
+    "Both legs",
+    "Neither leg"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Components.",
+   "topic": "Parts"
+  },
+  {
+   "id": "8-kaushal-bodh-4.q2",
+   "q": "What does an adapter do?",
+   "options": [
+    "Changes AC power to DC",
+    "Stores water",
+    "Measures height",
+    "Makes sound"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Components.",
+   "topic": "Parts"
+  },
+  {
+   "id": "8-kaushal-bodh-4.q3",
+   "q": "In a street light that turns on at dusk, what is the input?",
+   "options": [
+    "A light sensor (LDR) sensing darkness",
+    "The bulb lighting up",
+    "The pole",
+    "The road"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 5.",
+   "topic": "Input-process-output"
+  },
+  {
+   "id": "8-kaushal-bodh-4.q4",
+   "q": "What is a breadboard used for?",
+   "options": [
+    "Building circuits without soldering",
+    "Making bread",
+    "Storing batteries",
+    "Cutting wood"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Components.",
+   "topic": "Parts"
+  },
+  {
+   "id": "8-kaushal-bodh-4.q5",
+   "q": "Which is an example of automation in nature?",
+   "options": [
+    "The heartbeat",
+    "Writing a letter",
+    "Riding a bicycle",
+    "Painting a wall"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Opening of the project.",
+   "topic": "Automation"
+  }
+ ],
+ "8-kaushal-bodh-5": [
+  {
+   "id": "8-kaushal-bodh-5.q1",
+   "q": "About how much water does a tap running for 5 minutes waste?",
+   "options": [
+    "About 45 L",
+    "About 1 L",
+    "About 500 L",
+    "None"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Opening of the project.",
+   "topic": "Why audit"
+  },
+  {
+   "id": "8-kaushal-bodh-5.q2",
+   "q": "What amount per person per day is prescribed for urban areas (2025)?",
+   "options": [
+    "135 L",
+    "10 L",
+    "1000 L",
+    "55 ml"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 5.",
+   "topic": "Benchmark"
+  },
+  {
+   "id": "8-kaushal-bodh-5.q3",
+   "q": "About how much water does an RO filter waste for each 1 L it cleans?",
+   "options": [
+    "About 3 L",
+    "About 30 L",
+    "None",
+    "About 0.1 L"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Did you know.",
+   "topic": "Why audit"
+  },
+  {
+   "id": "8-kaushal-bodh-5.q4",
+   "q": "Rainfall figures collected from a weather office are called:",
+   "options": [
+    "Secondary data",
+    "Primary data",
+    "Guesswork",
+    "Fiction"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 4.",
+   "topic": "Hidden waste"
+  },
+  {
+   "id": "8-kaushal-bodh-5.q5",
+   "q": "What should you do before entering a home for the survey?",
+   "options": [
+    "Take permission",
+    "Walk straight in",
+    "Climb the wall",
+    "Bring a tap"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Safety.",
+   "topic": "Wastage points"
+  }
+ ],
+ "8-kaushal-bodh-6": [
+  {
+   "id": "8-kaushal-bodh-6.q1",
+   "q": "When did the first newspaper advertisements appear in India?",
+   "options": [
+    "1780, in the Bengal Gazette",
+    "1947, on radio",
+    "2000, on the internet",
+    "1600, on stone"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Did you know.",
+   "topic": "Two kinds"
+  },
+  {
+   "id": "8-kaushal-bodh-6.q2",
+   "q": "What is a tagline?",
+   "options": [
+    "A short memorable phrase for a brand",
+    "A price list",
+    "A bill",
+    "A map"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 2.",
+   "topic": "Logo and tagline"
+  },
+  {
+   "id": "8-kaushal-bodh-6.q3",
+   "q": "What does the call to action do?",
+   "options": [
+    "Tells the audience what to do next",
+    "Plays the music",
+    "Shows the logo only",
+    "Gives the price of paper"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 2.",
+   "topic": "Logo and tagline"
+  },
+  {
+   "id": "8-kaushal-bodh-6.q4",
+   "q": "A polio vaccination poster is which kind of advertisement?",
+   "options": [
+    "Social",
+    "Commercial",
+    "Secret",
+    "Illegal"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 1.",
+   "topic": "Two kinds"
+  },
+  {
+   "id": "8-kaushal-bodh-6.q5",
+   "q": "What should you ask the business owner at the end?",
+   "options": [
+    "Whether they would use the advertisement",
+    "Their bank password",
+    "To pay for your lunch",
+    "Nothing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 7.",
+   "topic": "Making it"
+  }
+ ],
+ "8-kaushal-bodh-7": [
+  {
+   "id": "8-kaushal-bodh-7.q1",
+   "q": "Why is planning important for Kaushal Mela?",
+   "options": [
+    "It saves time and resources and keeps things smooth",
+    "It makes the event longer",
+    "It is not needed",
+    "It replaces the projects"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Opening of the project.",
+   "topic": "Why plan"
+  },
+  {
+   "id": "8-kaushal-bodh-7.q2",
+   "q": "How do you mark a task that is delayed on the tracker?",
+   "options": [
+    "Mark it red",
+    "Tear it off",
+    "Write it twice",
+    "Ignore it"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Table 7.1.",
+   "topic": "Track tasks"
+  },
+  {
+   "id": "8-kaushal-bodh-7.q3",
+   "q": "Which of these is a basic detail to record first?",
+   "options": [
+    "The date and venue",
+    "The colour of the anchor's shirt",
+    "The number of clouds",
+    "Your bus number"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Table 7.1.",
+   "topic": "Basic details"
+  },
+  {
+   "id": "8-kaushal-bodh-7.q4",
+   "q": "What should be set up in case someone is hurt?",
+   "options": [
+    "A first-aid station",
+    "A music stage",
+    "A ticket counter",
+    "A sweet shop"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Table 7.1.",
+   "topic": "On the day"
+  },
+  {
+   "id": "8-kaushal-bodh-7.q5",
+   "q": "What is the last task after the Mela ends?",
+   "options": [
+    "Cleaning up and returning equipment",
+    "Sending new invitations",
+    "Building new stalls",
+    "Starting registration"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Table 7.1.",
+   "topic": "On the day"
+  }
+ ],
+ "8-hekr1-1": [
+  {
+   "id": "8-hekr1-1.q1",
+   "q": "What is used in a rehearsed reading?",
+   "options": [
+    "Only the actors' voices reading the script",
+    "Big sets and costumes",
+    "Make-up and props",
+    "Puppets"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rehearsed reading.",
+   "topic": "Play reading"
+  },
+  {
+   "id": "8-hekr1-1.q2",
+   "q": "Who added shanta as the ninth rasa?",
+   "options": [
+    "Abhinava Gupta",
+    "Kalidasa",
+    "Tulsidas",
+    "Bharata's student Tandu"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Opening verse.",
+   "topic": "Play reading"
+  },
+  {
+   "id": "8-hekr1-1.q3",
+   "q": "What does the Nāṭyaśhāstra call acting through speech?",
+   "options": [
+    "Vāchika abhinaya",
+    "Angika abhinaya",
+    "Aharya abhinaya",
+    "Nritta"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Voice subsystems.",
+   "topic": "Three voice systems"
+  },
+  {
+   "id": "8-hekr1-1.q4",
+   "q": "Which part of the body holds the vocal cords?",
+   "options": [
+    "The voice box (larynx)",
+    "The lungs",
+    "The nose",
+    "The diaphragm"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Three voice subsystems.",
+   "topic": "Three voice systems"
+  },
+  {
+   "id": "8-hekr1-1.q5",
+   "q": "Why do actors practise tongue twisters?",
+   "options": [
+    "To improve clarity of speech",
+    "To learn dance steps",
+    "To memorise maths",
+    "To design costumes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 1.1.",
+   "topic": "Vāchika abhinaya"
+  }
+ ],
+ "8-hekr1-2": [
+  {
+   "id": "8-hekr1-2.q1",
+   "q": "What did ancient Indian writers call drama?",
+   "options": [
+    "Drushya kavya, visible poetry",
+    "Silent prose",
+    "Moving pictures",
+    "Spoken song"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Play scripts in ancient India.",
+   "topic": "Daśha Rūpaka"
+  },
+  {
+   "id": "8-hekr1-2.q2",
+   "q": "Which kind of drama is a one-act comedy?",
+   "options": [
+    "Prahasana",
+    "Nataka",
+    "Dima",
+    "Samavakara"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Daśha Rūpaka.",
+   "topic": "Daśha Rūpaka"
+  },
+  {
+   "id": "8-hekr1-2.q3",
+   "q": "According to the Nāṭyaśhāstra, the first script was about:",
+   "options": [
+    "The churning of the ocean (Amrita Manthana)",
+    "The Ramayana war",
+    "A school picnic",
+    "The Kurukshetra war"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Do you know.",
+   "topic": "Daśha Rūpaka"
+  },
+  {
+   "id": "8-hekr1-2.q4",
+   "q": "What are the three parts of the three-act structure?",
+   "options": [
+    "Setup, confrontation, resolution",
+    "Song, dance, mime",
+    "Start, pause, stop",
+    "Morning, noon, night"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Types of scripts.",
+   "topic": "Modern scripts"
+  },
+  {
+   "id": "8-hekr1-2.q5",
+   "q": "A script with only actions and stage directions is a:",
+   "options": [
+    "Mime script",
+    "Musical script",
+    "Dialogue script",
+    "Narrative script"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 2.1.",
+   "topic": "Four styles"
+  }
+ ],
+ "8-hekr1-3": [
+  {
+   "id": "8-hekr1-3.q1",
+   "q": "How long should the class's play be?",
+   "options": [
+    "30 to 40 minutes",
+    "5 minutes",
+    "3 hours",
+    "A whole day"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Scene 1.",
+   "topic": "The brief"
+  },
+  {
+   "id": "8-hekr1-3.q2",
+   "q": "Which story did the class finally choose?",
+   "options": [
+    "A Himalayan folktale about a wise old woman",
+    "Harry Potter",
+    "A cricket match",
+    "A science fair"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Scene 1.",
+   "topic": "The brief"
+  },
+  {
+   "id": "8-hekr1-3.q3",
+   "q": "What does projecting your stage voice mean?",
+   "options": [
+    "Speaking so all can hear, without screaming",
+    "Shouting as loud as possible",
+    "Whispering",
+    "Using a phone"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rehearsals.",
+   "topic": "Rehearsals"
+  },
+  {
+   "id": "8-hekr1-3.q4",
+   "q": "Who saved the show when Aditya was hurt?",
+   "options": [
+    "Nandini, by taking his line",
+    "The chief guest",
+    "Nobody",
+    "The principal"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Show day.",
+   "topic": "Show day"
+  },
+  {
+   "id": "8-hekr1-3.q5",
+   "q": "What is the main thing theatre needs, according to the chapter?",
+   "options": [
+    "Dedication and enthusiasm",
+    "Expensive sets",
+    "A large hall",
+    "Famous actors"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Opening of the chapter.",
+   "topic": "Teams"
+  }
+ ],
+ "8-hekr1-4": [
+  {
+   "id": "8-hekr1-4.q1",
+   "q": "Which is good audience behaviour?",
+   "options": [
+    "Watching quietly and applauding at the end",
+    "Talking on the phone",
+    "Walking around during the show",
+    "Laughing at mistakes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Being a good audience.",
+   "topic": "Good audience"
+  },
+  {
+   "id": "8-hekr1-4.q2",
+   "q": "In the Nāṭyaśhāstra, appreciation through the body includes:",
+   "options": [
+    "Clapping and standing up",
+    "Writing a letter only",
+    "Leaving early",
+    "Booing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Chapter 27 verse.",
+   "topic": "Nāṭyaśhāstra, chapter 27"
+  },
+  {
+   "id": "8-hekr1-4.q3",
+   "q": "What is a review?",
+   "options": [
+    "Careful observation, reflection and feedback on a work",
+    "A price list",
+    "A list of faults only",
+    "A ticket"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Review.",
+   "topic": "Review"
+  },
+  {
+   "id": "8-hekr1-4.q4",
+   "q": "A review written by the performers about their own show is a:",
+   "options": [
+    "Self-review",
+    "Peer review",
+    "News report",
+    "Advertisement"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Types of reviews.",
+   "topic": "Review"
+  },
+  {
+   "id": "8-hekr1-4.q5",
+   "q": "Besides plays, reviews can be written for:",
+   "options": [
+    "Books, products and sports",
+    "Only films",
+    "Nothing else",
+    "Only songs"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Review.",
+   "topic": "Review"
+  }
+ ],
+ "8-hekr1-5": [
+  {
+   "id": "8-hekr1-5.q1",
+   "q": "Which are the three main elements of music in this chapter?",
+   "options": [
+    "Melody, rhythm and lyrics",
+    "Loud, soft and silent",
+    "Drum, flute and veena",
+    "Morning, noon and night"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 5.1.",
+   "topic": "Three elements"
+  },
+  {
+   "id": "8-hekr1-5.q2",
+   "q": "What is konnakkol?",
+   "options": [
+    "The rhythm language of Carnatic music",
+    "A folk dance",
+    "A string instrument",
+    "A type of raga"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 5.5.",
+   "topic": "Konnakkol"
+  },
+  {
+   "id": "8-hekr1-5.q3",
+   "q": "How many beats does adi tala have?",
+   "options": [
+    "8",
+    "4",
+    "7",
+    "16"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 5.5.",
+   "topic": "Konnakkol"
+  },
+  {
+   "id": "8-hekr1-5.q4",
+   "q": "Singing different notes together to make a pleasant sound is called:",
+   "options": [
+    "Harmony",
+    "Solo",
+    "Silence",
+    "Tempo"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 5.3.",
+   "topic": "Range and harmony"
+  },
+  {
+   "id": "8-hekr1-5.q5",
+   "q": "Who founded the Maihar Band?",
+   "options": [
+    "Ustad Allauddin Khan",
+    "Ravi Shankar",
+    "Zakir Husain",
+    "Tansen"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ensemble.",
+   "topic": "Ensemble"
+  }
+ ],
+ "8-hekr1-6": [
+  {
+   "id": "8-hekr1-6.q1",
+   "q": "Sound is produced by:",
+   "options": [
+    "Vibration",
+    "Colour",
+    "Silence",
+    "Light"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Science of sound.",
+   "topic": "Vibration"
+  },
+  {
+   "id": "8-hekr1-6.q2",
+   "q": "Tightening a sitar's tuning peg makes the pitch:",
+   "options": [
+    "Higher",
+    "Lower",
+    "Disappear",
+    "Louder only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Frequency.",
+   "topic": "Vibration"
+  },
+  {
+   "id": "8-hekr1-6.q3",
+   "q": "What is timbre?",
+   "options": [
+    "The tone or colour of a sound",
+    "The speed of a song",
+    "The number of singers",
+    "The length of a flute"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Timbre.",
+   "topic": "Vibration"
+  },
+  {
+   "id": "8-hekr1-6.q4",
+   "q": "Which instrument did Annapurna Devi master?",
+   "options": [
+    "Surbahar",
+    "Tabla",
+    "Veena",
+    "Shehnai"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Musicians and instruments.",
+   "topic": "Masters"
+  },
+  {
+   "id": "8-hekr1-6.q5",
+   "q": "Who popularised the bansuri as a concert instrument?",
+   "options": [
+    "Pannalal Ghosh",
+    "Doraiswamy Iyengar",
+    "Ravindra Jain",
+    "Allauddin Khan"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Musicians and instruments.",
+   "topic": "Masters"
+  }
+ ],
+ "8-hekr1-7": [
+  {
+   "id": "8-hekr1-7.q1",
+   "q": "How many main talas are there in the Carnatic sapta tala system?",
+   "options": [
+    "7",
+    "3",
+    "10",
+    "16"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Carnatic music.",
+   "topic": "Sapta talas"
+  },
+  {
+   "id": "8-hekr1-7.q2",
+   "q": "Which anga is a clap and finger counts?",
+   "options": [
+    "Laghu",
+    "Drutam",
+    "Anudrutam",
+    "Pallavi"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Angas of a tala.",
+   "topic": "Angas"
+  },
+  {
+   "id": "8-hekr1-7.q3",
+   "q": "Who composed 'Sri Gananatham Bhajare'?",
+   "options": [
+    "Muthuswami Dikshitar",
+    "Tulsidas",
+    "Mirabai",
+    "Kabir"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sri Gananatham Bhajare.",
+   "topic": "Sri Gananatham"
+  },
+  {
+   "id": "8-hekr1-7.q4",
+   "q": "What are the three main parts of a kriti?",
+   "options": [
+    "Pallavi, anupallavi and charanam",
+    "Sthayi, antara, tihai",
+    "Aroha, avaroha, pakad",
+    "Laghu, drutam, anudrutam"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sri Gananatham Bhajare.",
+   "topic": "Sri Gananatham"
+  },
+  {
+   "id": "8-hekr1-7.q5",
+   "q": "Which saint is linked with Sufi qawwali in this chapter?",
+   "options": [
+    "Khwaja Moinuddin Chishti",
+    "Purandara Dasa",
+    "Tulsidas",
+    "Muthuswami Dikshitar"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bhakti sangeet and Sufi qawwali.",
+   "topic": "Asavari and bhakti"
+  }
+ ],
+ "8-hekr1-8": [
+  {
+   "id": "8-hekr1-8.q1",
+   "q": "Ravindra Jain composed music for which TV series?",
+   "options": [
+    "Ramayan",
+    "Mahabharat cartoon",
+    "A cricket show",
+    "News"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Inspiring artists.",
+   "topic": "Overcoming barriers"
+  },
+  {
+   "id": "8-hekr1-8.q2",
+   "q": "How many musical pillars does the Vijaya Vittala Temple at Hampi have?",
+   "options": [
+    "56",
+    "5",
+    "100",
+    "12"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Musical pillars.",
+   "topic": "Musical pillars"
+  },
+  {
+   "id": "8-hekr1-8.q3",
+   "q": "Which temple has a stone staircase that gives musical notes?",
+   "options": [
+    "Airavateshwara temple, Darasuram",
+    "Red Fort",
+    "Taj Mahal",
+    "Gateway of India"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Musical pillars.",
+   "topic": "Musical pillars"
+  },
+  {
+   "id": "8-hekr1-8.q4",
+   "q": "Why do musical pillars produce notes?",
+   "options": [
+    "Resonant stone vibrates at clear frequencies",
+    "They have speakers inside",
+    "Wind blows through them",
+    "They are made of metal"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "How do these pillars work.",
+   "topic": "Musical pillars"
+  },
+  {
+   "id": "8-hekr1-8.q5",
+   "q": "Konark Sun Temple is in which state?",
+   "options": [
+    "Odisha",
+    "Karnataka",
+    "Kerala",
+    "Gujarat"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Musical monuments.",
+   "topic": "Musical monuments"
+  }
+ ],
+ "8-hekr1-9": [
+  {
+   "id": "8-hekr1-9.q1",
+   "q": "Which musicians perform 'Nimbooda Nimbooda' traditionally?",
+   "options": [
+    "Langa and Manganiar musicians",
+    "Carnatic violinists",
+    "Western orchestras",
+    "Bhangra drummers only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 9.1.",
+   "topic": "Folk to film"
+  },
+  {
+   "id": "8-hekr1-9.q2",
+   "q": "What does the song 'Rind posh maal' describe?",
+   "options": [
+    "The beauty of Kashmir",
+    "A desert storm",
+    "A cricket match",
+    "A city traffic jam"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Meaning.",
+   "topic": "Folk to film"
+  },
+  {
+   "id": "8-hekr1-9.q3",
+   "q": "What is a jingle?",
+   "options": [
+    "A short catchy song that helps people remember a brand",
+    "A long classical piece",
+    "A type of drum",
+    "A dance step"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 9.2.",
+   "topic": "Jingles"
+  },
+  {
+   "id": "8-hekr1-9.q4",
+   "q": "A tune that plays whenever a certain film character appears is a:",
+   "options": [
+    "Theme",
+    "Tihai",
+    "Pakad",
+    "Tanpura"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Applications of music.",
+   "topic": "Music in media"
+  },
+  {
+   "id": "8-hekr1-9.q5",
+   "q": "Which is a career in music besides performing?",
+   "options": [
+    "Sound engineer",
+    "Pilot",
+    "Farmer",
+    "Lawyer"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 9.4.",
+   "topic": "Careers"
+  }
+ ],
+ "8-hekr1-10": [
+  {
+   "id": "8-hekr1-10.q1",
+   "q": "What does 'prāna' mean?",
+   "options": [
+    "The vital breath of life",
+    "A dance costume",
+    "A drum",
+    "A stage"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Breath in dance.",
+   "topic": "Breath"
+  },
+  {
+   "id": "8-hekr1-10.q2",
+   "q": "When does the body stretch and expand better in dance?",
+   "options": [
+    "While breathing in",
+    "While breathing out",
+    "While holding the breath",
+    "Only when sitting"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Breath in dance.",
+   "topic": "Breath"
+  },
+  {
+   "id": "8-hekr1-10.q3",
+   "q": "Every movement starts and ends with:",
+   "options": [
+    "Stillness",
+    "A jump",
+    "A spin",
+    "Music"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Elements of dance.",
+   "topic": "Stillness and motion"
+  },
+  {
+   "id": "8-hekr1-10.q4",
+   "q": "Who wrote the Sangīta Ratnākara?",
+   "options": [
+    "Sharangadeva",
+    "Bharata Muni",
+    "Nandikeśhvara",
+    "Kalidasa"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "History trivia.",
+   "topic": "Dance texts"
+  },
+  {
+   "id": "8-hekr1-10.q5",
+   "q": "In which year was the Nāṭyaśhāstra added to UNESCO's Memory of the World Register?",
+   "options": [
+    "2025",
+    "1947",
+    "1990",
+    "2010"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "History trivia.",
+   "topic": "Dance texts"
+  }
+ ],
+ "8-hekr1-11": [
+  {
+   "id": "8-hekr1-11.q1",
+   "q": "Bharatanatyam comes from which state?",
+   "options": [
+    "Tamil Nadu",
+    "Assam",
+    "Manipur",
+    "Odisha"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bharatanatyam.",
+   "topic": "Eight forms"
+  },
+  {
+   "id": "8-hekr1-11.q2",
+   "q": "What does 'Kathak' mean?",
+   "options": [
+    "Storytelling",
+    "Painted face",
+    "Drum dance",
+    "Temple pillar"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Kathak.",
+   "topic": "Eight forms"
+  },
+  {
+   "id": "8-hekr1-11.q3",
+   "q": "In Kathakali, green face paint usually shows:",
+   "options": [
+    "Heroes",
+    "Villains",
+    "Animals",
+    "Musicians"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Kathakali.",
+   "topic": "Postures"
+  },
+  {
+   "id": "8-hekr1-11.q4",
+   "q": "Pung cholom belongs to which dance form?",
+   "options": [
+    "Manipuri",
+    "Kathak",
+    "Sattriya",
+    "Kuchipudi"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Manipuri.",
+   "topic": "Special features"
+  },
+  {
+   "id": "8-hekr1-11.q5",
+   "q": "Sattriya was first performed in monasteries called:",
+   "options": [
+    "Sattras",
+    "Gharanas",
+    "Banis",
+    "Mandirs of Kerala"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sattriya.",
+   "topic": "Special features"
+  }
+ ],
+ "8-hekr1-12": [
+  {
+   "id": "8-hekr1-12.q1",
+   "q": "Single-hand gestures are called:",
+   "options": [
+    "Asamyuta hastas",
+    "Samyuta hastas",
+    "Mudras of the feet",
+    "Talas"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Communicating through dance.",
+   "topic": "Hastas"
+  },
+  {
+   "id": "8-hekr1-12.q2",
+   "q": "How many samyuta hastas does the shloka list?",
+   "options": [
+    "23",
+    "28",
+    "8",
+    "64"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Samyuta hasta shloka.",
+   "topic": "Hastas"
+  },
+  {
+   "id": "8-hekr1-12.q3",
+   "q": "Who wrote the Abhinaya Darpaṇam?",
+   "options": [
+    "Nandikeśhvara",
+    "Bharata Muni",
+    "Sharangadeva",
+    "Kalidasa"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shloka source.",
+   "topic": "Hastas"
+  },
+  {
+   "id": "8-hekr1-12.q4",
+   "q": "What is bhāva?",
+   "options": [
+    "The first instant feeling",
+    "A drum beat",
+    "A costume",
+    "A stage light"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Expressing emotions.",
+   "topic": "Bhāva and rasa"
+  },
+  {
+   "id": "8-hekr1-12.q5",
+   "q": "Who use movement as a form of therapy?",
+   "options": [
+    "Psychologists and physiotherapists",
+    "Bankers",
+    "Pilots",
+    "Cashiers"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dance for well-being.",
+   "topic": "Healing"
+  }
+ ],
+ "8-hekr1-13": [
+  {
+   "id": "8-hekr1-13.q1",
+   "q": "Which martial art comes from Kerala?",
+   "options": [
+    "Kalaripayattu",
+    "Thang-Ta",
+    "Gatka",
+    "Silambam of Assam"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Integration of allied forms.",
+   "topic": "Martial arts"
+  },
+  {
+   "id": "8-hekr1-13.q2",
+   "q": "What does Thang-Ta mean?",
+   "options": [
+    "The art of sword and spear",
+    "The dance of rain",
+    "Drum and flute",
+    "Sun and moon"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Thang-Ta.",
+   "topic": "Martial arts"
+  },
+  {
+   "id": "8-hekr1-13.q3",
+   "q": "Who combined Kalaripayattu and yoga with Bharatanatyam?",
+   "options": [
+    "Chandralekha",
+    "Ravindra Jain",
+    "Pannalal Ghosh",
+    "Tulsidas"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Martial arts used in dance.",
+   "topic": "Innovators"
+  },
+  {
+   "id": "8-hekr1-13.q4",
+   "q": "Kumudini Lakhia brought which change to Kathak?",
+   "options": [
+    "Group choreography and new themes",
+    "Painted faces",
+    "Brass plates",
+    "Puppets"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Examples of innovation.",
+   "topic": "Innovators"
+  },
+  {
+   "id": "8-hekr1-13.q5",
+   "q": "What does inclusivity in dance mean?",
+   "options": [
+    "Bringing everyone together, whatever their ability or gender",
+    "Only experts may dance",
+    "Only boys may dance",
+    "Dancing alone"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Inclusivity.",
+   "topic": "Dance for all"
+  }
+ ],
+ "8-hekr1-14": [
+  {
+   "id": "8-hekr1-14.q1",
+   "q": "What was dance-drama called in ancient texts?",
+   "options": [
+    "Nāṭya",
+    "Nritta",
+    "Tala",
+    "Raga"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Opening of the chapter.",
+   "topic": "Three terms"
+  },
+  {
+   "id": "8-hekr1-14.q2",
+   "q": "Who received the Nāṭya Veda from Brahma?",
+   "options": [
+    "Bharata Muni",
+    "Usha",
+    "Tandu",
+    "King Bana"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Origin of dance.",
+   "topic": "Origin story"
+  },
+  {
+   "id": "8-hekr1-14.q3",
+   "q": "Which vigorous dance did Tandu teach?",
+   "options": [
+    "Tandava",
+    "Lasya",
+    "Garba",
+    "Bihu"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Origin of dance.",
+   "topic": "Origin story"
+  },
+  {
+   "id": "8-hekr1-14.q4",
+   "q": "Who taught lasya to Usha?",
+   "options": [
+    "Devi Parvati",
+    "Brahma",
+    "Bharata's students",
+    "The gopis"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Origin of dance.",
+   "topic": "Origin story"
+  },
+  {
+   "id": "8-hekr1-14.q5",
+   "q": "What is the first phase of creating a dance production?",
+   "options": [
+    "Planning and pre-production",
+    "Taking bows",
+    "Selling tickets",
+    "Cleaning the stage"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Once upon a dance.",
+   "topic": "Production phases"
+  }
+ ],
+ "8-hekr1-15": [
+  {
+   "id": "8-hekr1-15.q1",
+   "q": "According to the Chitrasutra, how many basic colours are there?",
+   "options": [
+    "5",
+    "3",
+    "7",
+    "12"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Opening verse.",
+   "topic": "Five basic colours"
+  },
+  {
+   "id": "8-hekr1-15.q2",
+   "q": "What is the smallest element in a visual?",
+   "options": [
+    "A point",
+    "A line",
+    "A shape",
+    "Space"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Elements.",
+   "topic": "Elements"
+  },
+  {
+   "id": "8-hekr1-15.q3",
+   "q": "Adding white to a colour makes a:",
+   "options": [
+    "Tint",
+    "Shade",
+    "Form",
+    "Line"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Value or tone.",
+   "topic": "Elements"
+  },
+  {
+   "id": "8-hekr1-15.q4",
+   "q": "Making one element stand out is called:",
+   "options": [
+    "Emphasis",
+    "Balance",
+    "Unity",
+    "Space"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Principles.",
+   "topic": "Principles"
+  },
+  {
+   "id": "8-hekr1-15.q5",
+   "q": "Who painted 'Mother and Child' in tempera?",
+   "options": [
+    "Jamini Roy",
+    "Meera Mukherjee",
+    "S. H. Raza",
+    "Ravi Varma"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Principles.",
+   "topic": "Tints and shades"
+  }
+ ],
+ "8-hekr1-16": [
+  {
+   "id": "8-hekr1-16.q1",
+   "q": "Around when did objects become the main subject of artworks?",
+   "options": [
+    "Around the 16th century",
+    "In the Stone Age",
+    "In the 21st century only",
+    "Never"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Opening of the chapter.",
+   "topic": "Objects as symbols"
+  },
+  {
+   "id": "8-hekr1-16.q2",
+   "q": "Why should the backdrop be a single plain colour?",
+   "options": [
+    "So it does not distract from the objects",
+    "To hide the objects",
+    "Because it is cheaper",
+    "To add many patterns"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 16.1, step 2.",
+   "topic": "Arranging"
+  },
+  {
+   "id": "8-hekr1-16.q3",
+   "q": "How many objects should you choose for the still life?",
+   "options": [
+    "Three to four",
+    "Ten to twelve",
+    "Only one",
+    "Twenty"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 16.1, step 1.",
+   "topic": "Arranging"
+  },
+  {
+   "id": "8-hekr1-16.q4",
+   "q": "Why is light allowed to fall from one side?",
+   "options": [
+    "To create tones and shadows",
+    "To make everything flat",
+    "To save electricity",
+    "To hide colours"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Light and shadow.",
+   "topic": "Arranging"
+  },
+  {
+   "id": "8-hekr1-16.q5",
+   "q": "Which technique uses dots to show shading?",
+   "options": [
+    "Stippling",
+    "Weaving",
+    "Knotting",
+    "Papier-mâché"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 16.2.",
+   "topic": "Light and shade"
+  }
+ ],
+ "8-hekr1-17": [
+  {
+   "id": "8-hekr1-17.q1",
+   "q": "Where is the horizon line in a perspective drawing?",
+   "options": [
+    "At the viewer's eye level",
+    "At the bottom of the page",
+    "At the top of the page",
+    "Anywhere"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Introduction to perspective.",
+   "topic": "Perspective"
+  },
+  {
+   "id": "8-hekr1-17.q2",
+   "q": "Parallel lines in perspective appear to meet at the:",
+   "options": [
+    "Vanishing point",
+    "Starting point",
+    "Middle of the road",
+    "Edge of the paper"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Introduction to perspective.",
+   "topic": "Perspective"
+  },
+  {
+   "id": "8-hekr1-17.q3",
+   "q": "Which stepwell is shown on the 100 rupee note?",
+   "options": [
+    "Rani ki Vav, Patan",
+    "Chand Baori",
+    "Agrasen ki Baoli",
+    "Adalaj"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Perspective example.",
+   "topic": "Horizon and vanishing point"
+  },
+  {
+   "id": "8-hekr1-17.q4",
+   "q": "In the Tālamāna system, one tāla equals:",
+   "options": [
+    "The length of an adult hand",
+    "One foot",
+    "One metre",
+    "One finger"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tālamāna Paddhati.",
+   "topic": "Head as a unit"
+  },
+  {
+   "id": "8-hekr1-17.q5",
+   "q": "What is made in Activity 17.1 to study a scene?",
+   "options": [
+    "A viewing grid on a transparent sheet",
+    "A clay model",
+    "A paper fan",
+    "A puppet"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 17.1.",
+   "topic": "Tālamāna"
+  }
+ ],
+ "8-hekr1-18": [
+  {
+   "id": "8-hekr1-18.q1",
+   "q": "Living root bridges are found in which state?",
+   "options": [
+    "Meghalaya",
+    "Rajasthan",
+    "Goa",
+    "Punjab"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 18.1.",
+   "topic": "Tie and link"
+  },
+  {
+   "id": "8-hekr1-18.q2",
+   "q": "What is papier-mâché made from?",
+   "options": [
+    "Paper, water and glue",
+    "Clay and sand",
+    "Wood and nails",
+    "Wax and oil"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 18.3.",
+   "topic": "Pulp and paint"
+  },
+  {
+   "id": "8-hekr1-18.q3",
+   "q": "How big should the base cloth for the quilt be at least?",
+   "options": [
+    "30 cm × 30 cm",
+    "5 cm × 5 cm",
+    "1 m × 1 m",
+    "10 cm × 10 cm"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Learn to sew patches.",
+   "topic": "Patch and match"
+  },
+  {
+   "id": "8-hekr1-18.q4",
+   "q": "Which stitch is used to quilt the patches onto the base?",
+   "options": [
+    "Running stitch",
+    "Chain mail",
+    "Cross-hatching",
+    "Stippling"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Learn to sew patches.",
+   "topic": "Patch and match"
+  },
+  {
+   "id": "8-hekr1-18.q5",
+   "q": "Twisting, knotting and weaving are used to make:",
+   "options": [
+    "Baskets, handloom cloth and charpoys",
+    "Glass bottles",
+    "Steel pipes",
+    "Plastic toys"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 18.1.",
+   "topic": "Tie and link"
+  }
+ ],
+ "8-hekr1-19": [
+  {
+   "id": "8-hekr1-19.q1",
+   "q": "How many students should be in each campaign group?",
+   "options": [
+    "4 to 5",
+    "1",
+    "20",
+    "50"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 19.1.",
+   "topic": "Choose a subject"
+  },
+  {
+   "id": "8-hekr1-19.q2",
+   "q": "How long should the campaign title be?",
+   "options": [
+    "5 to 7 words",
+    "One letter",
+    "50 words",
+    "A full page"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 19.3.",
+   "topic": "Collect and organise"
+  },
+  {
+   "id": "8-hekr1-19.q3",
+   "q": "Who made the documentary 'The Inner Eye'?",
+   "options": [
+    "Satyajit Ray",
+    "Jamini Roy",
+    "Ravi Shankar",
+    "Uday Shankar"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Do you know.",
+   "topic": "Collect and organise"
+  },
+  {
+   "id": "8-hekr1-19.q4",
+   "q": "Which of these is a campaign material?",
+   "options": [
+    "A poster or flier",
+    "A cooking pot",
+    "A school bag",
+    "A bicycle"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Opening of the chapter.",
+   "topic": "Purpose"
+  },
+  {
+   "id": "8-hekr1-19.q5",
+   "q": "When using the internet for research, you should:",
+   "options": [
+    "Do it under adult supervision",
+    "Share your password",
+    "Copy everything",
+    "Skip checking"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 19.2.",
+   "topic": "Choose a subject"
+  }
+ ],
+ "8-hsde1-1": [
+  {
+   "id": "8-hsde1-1.q1",
+   "q": "‘संगच्छध्वं संवदध्वम्’ मंत्र किस वेद से लिया गया है?",
+   "options": [
+    "ऋग्वेद",
+    "सामवेद",
+    "यजुर्वेद",
+    "अथर्ववेद"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ के अनुसार यह संज्ञान-सूक्त ऋग्वेद का है।",
+   "topic": "संज्ञान-सूक्त"
+  },
+  {
+   "id": "8-hsde1-1.q2",
+   "q": "‘संवदध्वम्’ का अर्थ क्या है?",
+   "options": [
+    "एक स्वर में बोलो",
+    "अलग-अलग चलो",
+    "चुप रहो",
+    "खेलो"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शब्दार्थ तालिका।",
+   "topic": "मंत्रों का भाव"
+  },
+  {
+   "id": "8-hsde1-1.q3",
+   "q": "वेद की कितनी संहिताएँ हैं?",
+   "options": [
+    "चार",
+    "तीन",
+    "छह",
+    "दो"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "ऋग्, यजुः, साम, अथर्व।",
+   "topic": "संज्ञान-सूक्त"
+  },
+  {
+   "id": "8-hsde1-1.q4",
+   "q": "‘सम्’ उपसर्ग लगने पर गम् धातु के रूप किस पद में बनते हैं?",
+   "options": [
+    "आत्मनेपद",
+    "परस्मैपद",
+    "उभयपद",
+    "कोई नहीं"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सम् + गच्छति = संगच्छते।",
+   "topic": "व्याकरण"
+  },
+  {
+   "id": "8-hsde1-1.q5",
+   "q": "छात्रों का दल खेल में क्यों जीता?",
+   "options": [
+    "आपसी सहयोग और तालमेल के कारण",
+    "भाग्य से",
+    "विरोधी दल नहीं आया",
+    "नियम तोड़कर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ का आरंभिक संवाद।",
+   "topic": "खेल से सीख"
+  }
+ ],
+ "8-hsde1-2": [
+  {
+   "id": "8-hsde1-2.q1",
+   "q": "कबूतरों के राजा का नाम क्या था?",
+   "options": [
+    "चित्रग्रीव",
+    "हिरण्यक",
+    "सुधीर",
+    "दिनेश"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "हितोपदेश की कथा।",
+   "topic": "चित्रग्रीव की सीख"
+  },
+  {
+   "id": "8-hsde1-2.q2",
+   "q": "हिरण्यक कौन था?",
+   "options": [
+    "चूहों का राजा",
+    "कबूतरों का राजा",
+    "व्याध",
+    "एक बालक"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "गंडकी के तट पर चित्रवन में रहता था।",
+   "topic": "चित्रग्रीव की सीख"
+  },
+  {
+   "id": "8-hsde1-2.q3",
+   "q": "कथा की मुख्य सीख क्या है?",
+   "options": [
+    "छोटी चीज़ों का संगठन भी काम सिद्ध करता है",
+    "अकेले रहना अच्छा है",
+    "भोजन पहले खाओ",
+    "जाल से मत डरो"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ का शीर्षक।",
+   "topic": "एकता की शक्ति"
+  },
+  {
+   "id": "8-hsde1-2.q4",
+   "q": "चित्रग्रीव ने हिरण्यक से पहले किसके बंधन काटने को कहा?",
+   "options": [
+    "अपने आश्रित कबूतरों के",
+    "अपने",
+    "व्याध के",
+    "किसी के नहीं"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "आश्रितवात्सल्य।",
+   "topic": "एकता की शक्ति"
+  },
+  {
+   "id": "8-hsde1-2.q5",
+   "q": "‘अवलोक्य’ में कौन-सा प्रत्यय है?",
+   "options": [
+    "ल्यप्",
+    "क्त्वा",
+    "तुमुन्",
+    "शतृ"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अव + लोक् + ल्यप्।",
+   "topic": "मित्र हिरण्यक"
+  }
+ ],
+ "8-hsde1-3": [
+  {
+   "id": "8-hsde1-3.q1",
+   "q": "‘सुभाषित’ का अर्थ क्या है?",
+   "options": [
+    "सुंदर ढंग से कहे गए वचन",
+    "कठिन शब्द",
+    "गीत",
+    "कहानी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सुष्ठु भाषितानि।",
+   "topic": "सुभाषित"
+  },
+  {
+   "id": "8-hsde1-3.q2",
+   "q": "श्लोक के अनुसार वसंत का गुण कौन जानता है?",
+   "options": [
+    "कोयल",
+    "कौआ",
+    "चूहा",
+    "सिंह"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दूसरा श्लोक।",
+   "topic": "गुणी गुण जाने"
+  },
+  {
+   "id": "8-hsde1-3.q3",
+   "q": "सोने की परख कितने उपायों से होती है?",
+   "options": [
+    "चार",
+    "दो",
+    "आठ",
+    "छह"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "घिसना, काटना, तपाना, पीटना।",
+   "topic": "विनम्रता"
+  },
+  {
+   "id": "8-hsde1-3.q4",
+   "q": "मनुष्य को कितने गुण चमकाते हैं?",
+   "options": [
+    "आठ",
+    "चार",
+    "छह",
+    "दस"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाँचवाँ श्लोक।",
+   "topic": "विनम्रता"
+  },
+  {
+   "id": "8-hsde1-3.q5",
+   "q": "‘अनुद्धताः’ में कौन-सा समास है?",
+   "options": [
+    "नञ् तत्पुरुष",
+    "अव्ययीभाव",
+    "द्वंद्व",
+    "बहुव्रीहि"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "न उद्धताः।",
+   "topic": "चार कसौटियाँ"
+  }
+ ],
+ "8-hsde1-4": [
+  {
+   "id": "8-hsde1-4.q1",
+   "q": "गोपबंधु दास को कौन-सी उपाधि मिली?",
+   "options": [
+    "उत्कलमणि",
+    "देशबंधु",
+    "लोकमान्य",
+    "महात्मा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "प्रफुल्लचंद्र राय ने दी।",
+   "topic": "उत्कलमणि"
+  },
+  {
+   "id": "8-hsde1-4.q2",
+   "q": "गोपबंधु किस विद्यालय के अध्यापक थे?",
+   "options": [
+    "सत्यवादी वन विद्यालय",
+    "शांतिनिकेतन",
+    "काशी विद्यापीठ",
+    "गुरुकुल कांगड़ी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ के अनुसार।",
+   "topic": "शिक्षक और सेनानी"
+  },
+  {
+   "id": "8-hsde1-4.q3",
+   "q": "गोपबंधु द्वारा शुरू किए दैनिक पत्र का नाम क्या है?",
+   "options": [
+    "समाज",
+    "केसरी",
+    "यंग इंडिया",
+    "प्रजावाणी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सौ से अधिक वर्षों से छप रहा है।",
+   "topic": "उत्कलमणि"
+  },
+  {
+   "id": "8-hsde1-4.q4",
+   "q": "गोपबंधु ने भोज के समय क्या किया?",
+   "options": [
+    "अपना भोजन भूखे भिक्षुक को खिला दिया",
+    "जल्दी भोजन समाप्त किया",
+    "सभा छोड़ दी",
+    "गीत गाया"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ का प्रसंग।",
+   "topic": "करुणा"
+  },
+  {
+   "id": "8-hsde1-4.q5",
+   "q": "कारावास में गोपबंधु ने किस भाषा में पुस्तकें लिखीं?",
+   "options": [
+    "ओड़िआ",
+    "संस्कृत",
+    "अंग्रेज़ी",
+    "बांग्ला"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बन्दीर आत्मकथा आदि।",
+   "topic": "जेल में लेखन"
+  }
+ ],
+ "8-hsde1-5": [
+  {
+   "id": "8-hsde1-5.q1",
+   "q": "गीता-जयंती महोत्सव कहाँ हुआ?",
+   "options": [
+    "कुरुक्षेत्र",
+    "अयोध्या",
+    "मथुरा",
+    "द्वारका"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ का आरंभ।",
+   "topic": "गीता क्या है"
+  },
+  {
+   "id": "8-hsde1-5.q2",
+   "q": "गीता का उपदेश किसने किसे दिया?",
+   "options": [
+    "श्रीकृष्ण ने अर्जुन को",
+    "अर्जुन ने कृष्ण को",
+    "व्यास ने भीष्म को",
+    "रमेश ने पिता को"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पिता का उत्तर।",
+   "topic": "गीता क्या है"
+  },
+  {
+   "id": "8-hsde1-5.q3",
+   "q": "क्रोध से सबसे पहले क्या उत्पन्न होता है?",
+   "options": [
+    "सम्मोह (मोह)",
+    "बुद्धि-नाश",
+    "शांति",
+    "ज्ञान"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दूसरा श्लोक।",
+   "topic": "क्रोध की सीढ़ी"
+  },
+  {
+   "id": "8-hsde1-5.q4",
+   "q": "ज्ञान किन उपायों से प्राप्त करना चाहिए?",
+   "options": [
+    "प्रणाम, प्रश्न और सेवा से",
+    "धन से",
+    "क्रोध से",
+    "नींद से"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "तीसरा श्लोक।",
+   "topic": "स्थितप्रज्ञ"
+  },
+  {
+   "id": "8-hsde1-5.q5",
+   "q": "‘क्रोधात्’ में कौन-सी विभक्ति है?",
+   "options": [
+    "पंचमी",
+    "सप्तमी",
+    "द्वितीया",
+    "षष्ठी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कारण अर्थ में पंचमी।",
+   "topic": "प्रिय भक्त"
+  }
+ ],
+ "8-hsde1-6": [
+  {
+   "id": "8-hsde1-6.q1",
+   "q": "छात्र किस संग्रहालय में गए?",
+   "options": [
+    "प्रधानमंत्री संग्रहालय, नई दिल्ली",
+    "राष्ट्रीय संग्रहालय, मुंबई",
+    "विज्ञान संग्रहालय, कोलकाता",
+    "सालारजंग संग्रहालय"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ के अनुसार।",
+   "topic": "संग्रहालय"
+  },
+  {
+   "id": "8-hsde1-6.q2",
+   "q": "‘डिजी-लॉकर’ में क्या रखा जाता है?",
+   "options": [
+    "आधार और प्रमाणपत्र जैसे दस्तावेज़",
+    "पैसे",
+    "कपड़े",
+    "खिलौने"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "यशिका का कथन।",
+   "topic": "रोज़ का जीवन"
+  },
+  {
+   "id": "8-hsde1-6.q3",
+   "q": "राजमार्ग पर अपने-आप टोल किससे चुकता है?",
+   "options": [
+    "फ़ास्टैग",
+    "यूपीआई",
+    "दीक्षा",
+    "जेम"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अथर्व का कथन।",
+   "topic": "रोज़ का जीवन"
+  },
+  {
+   "id": "8-hsde1-6.q4",
+   "q": "‘दीक्षा’ और ‘स्वयम्’ किस क्षेत्र के पटल हैं?",
+   "options": [
+    "शिक्षा",
+    "कृषि",
+    "व्यापार",
+    "स्वास्थ्य"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शिक्षक का कथन।",
+   "topic": "शिक्षा और कृषि"
+  },
+  {
+   "id": "8-hsde1-6.q5",
+   "q": "लोग प्रायः किस कारण से साइबर अपराध के शिकार होते हैं?",
+   "options": [
+    "लोभ या भय से",
+    "पढ़ाई से",
+    "खेल से",
+    "व्यायाम से"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ का अंतिम भाग।",
+   "topic": "साइबर सुरक्षा"
+  }
+ ],
+ "8-hsde1-7": [
+  {
+   "id": "8-hsde1-7.q1",
+   "q": "संस्कृत दिवस कब मनाया जाता है?",
+   "options": [
+    "श्रावणी पूर्णिमा को",
+    "दीपावली को",
+    "होली को",
+    "गणतंत्र दिवस को"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ का संवाद।",
+   "topic": "संस्कृत दिवस"
+  },
+  {
+   "id": "8-hsde1-7.q2",
+   "q": "गीत में संस्कृत को किसकी तरह बताया गया है?",
+   "options": [
+    "सुंदर ज्ञान-पेटी (मञ्जूषा)",
+    "कठिन पहेली",
+    "पुराना खेल",
+    "एक नदी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पहला पद।",
+   "topic": "ज्ञान की पेटी"
+  },
+  {
+   "id": "8-hsde1-7.q3",
+   "q": "इनमें से कौन-सा कवि गीत में आया है?",
+   "options": [
+    "कालिदास",
+    "तुलसीदास",
+    "कबीर",
+    "सूरदास"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दूसरा पद।",
+   "topic": "ज्ञान की पेटी"
+  },
+  {
+   "id": "8-hsde1-7.q4",
+   "q": "संस्कृत काव्यशास्त्र में कितने रस हैं?",
+   "options": [
+    "नौ",
+    "सात",
+    "पाँच",
+    "बारह"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चौथा पद।",
+   "topic": "महान रचनाकार"
+  },
+  {
+   "id": "8-hsde1-7.q5",
+   "q": "‘पोषणस्य क्षमता’ का समस्त पद क्या है?",
+   "options": [
+    "पोषणक्षमता",
+    "क्षमतापोषण",
+    "पोषणम्",
+    "सुरभाषा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "समास।",
+   "topic": "नौ रस और विज्ञान"
+  }
+ ],
+ "8-hsde1-8": [
+  {
+   "id": "8-hsde1-8.q1",
+   "q": "‘सात बहनों’ का ‘भाई’ कौन-सा राज्य कहलाता है?",
+   "options": [
+    "सिक्किम",
+    "असम",
+    "त्रिपुरा",
+    "मणिपुर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "श्लोक के अनुसार।",
+   "topic": "आठ राज्य"
+  },
+  {
+   "id": "8-hsde1-8.q2",
+   "q": "पाठ के अनुसार देश में कितने राज्य हैं?",
+   "options": [
+    "28",
+    "29",
+    "25",
+    "30"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "स्वरा का उत्तर।",
+   "topic": "आठ राज्य"
+  },
+  {
+   "id": "8-hsde1-8.q3",
+   "q": "पूर्वोत्तर में कौन-सा उद्योग सबसे प्रमुख है?",
+   "options": [
+    "बाँस-उद्योग",
+    "लोहा-उद्योग",
+    "कपास-उद्योग",
+    "जहाज़-उद्योग"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अध्यापिका का कथन।",
+   "topic": "बाँस"
+  },
+  {
+   "id": "8-hsde1-8.q4",
+   "q": "‘ईशानी’ दिशा कौन-सी है?",
+   "options": [
+    "उत्तर-पूर्व",
+    "दक्षिण-पूर्व",
+    "उत्तर-पश्चिम",
+    "दक्षिण-पश्चिम"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दस दिशाएँ।",
+   "topic": "बाँस"
+  },
+  {
+   "id": "8-hsde1-8.q5",
+   "q": "इनमें से कौन-सी जनजाति पूर्वोत्तर में रहती है?",
+   "options": [
+    "खासी",
+    "भील",
+    "गोंड",
+    "संथाल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ के अनुसार।",
+   "topic": "लोग"
+  }
+ ],
+ "8-hsde1-9": [
+  {
+   "id": "8-hsde1-9.q1",
+   "q": "‘कोऽरुक्’ का अर्थ क्या है?",
+   "options": [
+    "कौन स्वस्थ है?",
+    "कौन भूखा है?",
+    "कौन वैद्य है?",
+    "कौन पक्षी है?"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "वाग्भट का उत्तर।",
+   "topic": "शुक रूप में धन्वंतरि"
+  },
+  {
+   "id": "8-hsde1-9.q2",
+   "q": "धन्वंतरि ने किसका रूप धारण किया?",
+   "options": [
+    "तोते (शुक) का",
+    "कौए का",
+    "मोर का",
+    "हंस का"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कथा का आरंभ।",
+   "topic": "शुक रूप में धन्वंतरि"
+  },
+  {
+   "id": "8-hsde1-9.q3",
+   "q": "वाग्भट ने कितने सूत्र रूप उत्तर दिए?",
+   "options": [
+    "तीन",
+    "दो",
+    "पाँच",
+    "छह"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "हितभुक्, मितभुक्, ऋतुभुक्।",
+   "topic": "वाग्भट का उत्तर"
+  },
+  {
+   "id": "8-hsde1-9.q4",
+   "q": "‘मितभुक्’ का अर्थ क्या है?",
+   "options": [
+    "सीमित मात्रा में खाने वाला",
+    "ऋतु के अनुसार खाने वाला",
+    "बहुत खाने वाला",
+    "न खाने वाला"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शब्दार्थ।",
+   "topic": "वाग्भट का उत्तर"
+  },
+  {
+   "id": "8-hsde1-9.q5",
+   "q": "विशेषण का लिंग, वचन और विभक्ति किसके अनुसार होते हैं?",
+   "options": [
+    "विशेष्य के",
+    "क्रिया के",
+    "कर्ता के",
+    "धातु के"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "व्याकरण नियम।",
+   "topic": "दिनचर्या"
+  }
+ ],
+ "8-hsde1-10": [
+  {
+   "id": "8-hsde1-10.q1",
+   "q": "कथा किस ग्रंथ से ली गई है?",
+   "options": [
+    "हितोपदेश",
+    "पंचतंत्र",
+    "रामायण",
+    "महाभारत"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ परिचय।",
+   "topic": "वीरवर का आगमन"
+  },
+  {
+   "id": "8-hsde1-10.q2",
+   "q": "वीरवर ने प्रतिदिन कितना वेतन माँगा?",
+   "options": [
+    "चार सौ स्वर्णमुद्राएँ",
+    "सौ स्वर्णमुद्राएँ",
+    "एक हज़ार",
+    "दस"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "राजा से संवाद।",
+   "topic": "वेतन का बँटवारा"
+  },
+  {
+   "id": "8-hsde1-10.q3",
+   "q": "वीरवर ने अपने साधन क्या बताए?",
+   "options": [
+    "दो भुजाएँ और तलवार",
+    "घोड़ा और रथ",
+    "धन और सेना",
+    "धनुष और बाण"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "राजा से संवाद।",
+   "topic": "वेतन का बँटवारा"
+  },
+  {
+   "id": "8-hsde1-10.q4",
+   "q": "रोती हुई स्त्री कौन थी?",
+   "options": [
+    "राजा शूद्रक की राजलक्ष्मी",
+    "वीरवर की पत्नी",
+    "देवी सर्वमंगला",
+    "एक दासी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "वीरवर से संवाद।",
+   "topic": "आधी रात"
+  },
+  {
+   "id": "8-hsde1-10.q5",
+   "q": "संस्कृत में भूतकाल के लिए प्रायः कौन-सा लकार प्रयोग होता है?",
+   "options": [
+    "लङ्",
+    "लट्",
+    "लोट्",
+    "लृट्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "व्याकरण।",
+   "topic": "कठिन उपाय"
+  }
+ ],
+ "8-hsde1-11": [
+  {
+   "id": "8-hsde1-11.q1",
+   "q": "‘सन्निमित्ते वरं त्यागः’ का अर्थ क्या है?",
+   "options": [
+    "अच्छे कारण के लिए त्याग श्रेष्ठ है",
+    "त्याग कभी न करो",
+    "धन सबसे बड़ा है",
+    "युद्ध श्रेष्ठ है"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शक्तिधर का कथन।",
+   "topic": "सन्निमित्ते वरं त्यागः"
+  },
+  {
+   "id": "8-hsde1-11.q2",
+   "q": "वीरवर के पुत्र का नाम क्या था?",
+   "options": [
+    "शक्तिधर",
+    "वीरवती",
+    "शूद्रक",
+    "वेदरता"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ के अनुसार।",
+   "topic": "परिवार की निष्ठा"
+  },
+  {
+   "id": "8-hsde1-11.q3",
+   "q": "राजा ने वीरवर को कौन-सा प्रदेश दिया?",
+   "options": [
+    "कर्णाट प्रदेश",
+    "कलिंग",
+    "मगध",
+    "काशी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ का अंत।",
+   "topic": "राजा का त्याग"
+  },
+  {
+   "id": "8-hsde1-11.q4",
+   "q": "सब किस देवी के मंदिर गए?",
+   "options": [
+    "सर्वमंगला",
+    "सरस्वती",
+    "लक्ष्मी",
+    "दुर्गा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठ के अनुसार।",
+   "topic": "राजा का त्याग"
+  },
+  {
+   "id": "8-hsde1-11.q5",
+   "q": "‘बालकेन ग्रामः गम्यते’ किस वाच्य का वाक्य है?",
+   "options": [
+    "कर्मवाच्य",
+    "कर्तृवाच्य",
+    "भाववाच्य",
+    "कोई नहीं"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कर्ता में तृतीया, कर्म में प्रथमा।",
+   "topic": "सुखद अंत"
+  }
+ ],
+ "8-hsde1-12": [
+  {
+   "id": "8-hsde1-12.q1",
+   "q": "वृत्रासुर के यज्ञ में क्या बदलने से अर्थ बदल गया?",
+   "options": [
+    "मंत्र का स्वर",
+    "यज्ञ का स्थान",
+    "पुरोहित",
+    "आहुति का समय"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कथा।",
+   "topic": "वृत्रासुर की कथा"
+  },
+  {
+   "id": "8-hsde1-12.q2",
+   "q": "‘श्वजन’ का अर्थ क्या है?",
+   "options": [
+    "कुत्ता",
+    "अपना आदमी",
+    "पूरा",
+    "एक बार"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पहला श्लोक।",
+   "topic": "एक वर्ण का अंतर"
+  },
+  {
+   "id": "8-hsde1-12.q3",
+   "q": "उच्चारण के लिए किस प्राणी का उदाहरण दिया गया है?",
+   "options": [
+    "बाघिन",
+    "गाय",
+    "हाथी",
+    "तोता"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दूसरा श्लोक।",
+   "topic": "एक वर्ण का अंतर"
+  },
+  {
+   "id": "8-hsde1-12.q4",
+   "q": "इनमें से कौन-सा अच्छे पाठक का गुण है?",
+   "options": [
+    "माधुर्य",
+    "सिर हिलाकर पढ़ना",
+    "बहुत जल्दी पढ़ना",
+    "धीमा स्वर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चौथा श्लोक।",
+   "topic": "बाघिन का उदाहरण"
+  },
+  {
+   "id": "8-hsde1-12.q5",
+   "q": "उच्चारण से संबंधित वेदांग कौन-सा है?",
+   "options": [
+    "शिक्षा",
+    "कल्प",
+    "ज्योतिष",
+    "छंद"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "छह वेदांग।",
+   "topic": "पाठक के गुण-दोष"
+  }
+ ],
+ "8-hsde1-13": [
+  {
+   "id": "8-hsde1-13.q1",
+   "q": "मुख में कितने उच्चारण-स्थान बताए गए हैं?",
+   "options": [
+    "छह",
+    "चार",
+    "आठ",
+    "दो"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कंठ, तालु, मूर्धा, दंत, ओष्ठ, नासिका।",
+   "topic": "छह स्थान"
+  },
+  {
+   "id": "8-hsde1-13.q2",
+   "q": "कंठ-बिल किस तंत्र का भाग है?",
+   "options": [
+    "ध्वनि तंत्र",
+    "वायु-बल तंत्र",
+    "मांसपेशी-बल तंत्र",
+    "पाचन तंत्र"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चार तंत्र।",
+   "topic": "चार तंत्र"
+  },
+  {
+   "id": "8-hsde1-13.q3",
+   "q": "स्थान को समझाने के लिए किस वाद्य का उदाहरण दिया गया है?",
+   "options": [
+    "बाँसुरी (मुरली)",
+    "तबला",
+    "सितार",
+    "ढोल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "स्थान का उदाहरण।",
+   "topic": "स्थान और करण"
+  },
+  {
+   "id": "8-hsde1-13.q4",
+   "q": "दंत्य वर्णों में करण क्या होता है?",
+   "options": [
+    "जीभ का अग्र भाग",
+    "होंठ",
+    "नाक",
+    "कंठ"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "करण का विवरण।",
+   "topic": "स्थान और करण"
+  },
+  {
+   "id": "8-hsde1-13.q5",
+   "q": "वर्ण बनने के तीन तत्त्वों में इनमें से कौन है?",
+   "options": [
+    "करण",
+    "लिपि",
+    "कलम",
+    "कागज़"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "स्थान, करण, आभ्यंतर-प्रयत्न।",
+   "topic": "वायु की यात्रा"
+  }
  ]
 }
