@@ -56,6 +56,28 @@ void main() {
     expect(covered, 49);
   });
 
+  test('every Class 11 and 12 Physics, Chemistry, Maths and Biology chapter has notes and 5 checked questions', () async {
+    final cat = await Catalogue.load();
+    var covered = 0;
+    for (final cl in cat.classes.where((c) => c.number == 11 || c.number == 12)) {
+      for (final s in cl.subjects) {
+        for (final b in s.books.where((b) => RegExp(r'^1[12]-(ke|le)(ph|ch|mh|bo)[12]$').hasMatch(b.id))) {
+          for (final ch in b.chapters) {
+            expect(cat.notes[ch.id], isNotNull, reason: 'notes for ${ch.id}');
+            expect(cat.notes[ch.id]!.ideas.length, 4, reason: ch.id);
+            final qs = cat.questions[ch.id];
+            expect(qs?.length, 5, reason: 'questions for ${ch.id}');
+            for (final q in qs!) {
+              expect(q.options.toSet().length, 4, reason: q.id);
+            }
+            covered++;
+          }
+        }
+      }
+    }
+    expect(covered, 106);
+  });
+
   test('US STEM has grades 1 to 12, with OpenStax books credited', () async {
     final cat = await Catalogue.load();
     expect([for (final c in cat.usClasses) c.number], List.generate(12, (i) => i + 1));

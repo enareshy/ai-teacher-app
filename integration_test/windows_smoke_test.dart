@@ -195,8 +195,8 @@ void main() {
     final err = tester.takeException();
     if (err != null) diag('NOTES EXCEPTION $err');
 
-    // Chapters whose notes and questions were added for every Class 10 core subject.
-    for (final id in ['10-jesc1-11', '10-jess2-3']) {
+    // Chapters whose notes and questions were written into the app (Class 10 core, Class 11-12 science and maths).
+    for (final id in ['10-jesc1-11', '10-jess2-3', '12-leph1-1', '11-kebo1-8']) {
       await tester.pumpWidget(MultiProvider(
         providers: providers,
         child: MaterialApp(

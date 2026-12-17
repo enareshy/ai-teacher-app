@@ -93,8 +93,8 @@ nothing to buy and no ads.
 | `assets/data/videos.json` | Curated videos per chapter (easy to extend, see SETUP.md). |
 | `assets/data/us_catalogue.json` | US STEM: Grades 1 to 12, 362 chapters, 13 OpenStax books with their section lists and licences. |
 | `assets/stem/` | Three OpenStax chapters bundled so they open offline (Physics ch. 2, Concepts of Biology ch. 1, Prealgebra ch. 1). Other chapters load from OpenStax's public source on first open. |
-| `assets/data/notes.json` | Hand-written study notes for 56 chapters: all 49 of Class 10 Maths, Science and Social Science, plus 4 Class 8 Science and 3 US STEM chapters, with mind-map labels and a worked example per idea. 8 NCERT chapters also have Hindi. |
-| `assets/data/questions.json` | 280 practice questions (5 each for the same 56 chapters), written in our own words. Other chapters get questions from the teacher server, or from `make-packs --export-app`. |
+| `assets/data/notes.json` | Hand-written study notes for 162 chapters: all 49 of Class 10 Maths, Science and Social Science, all 106 of Class 11 and 12 Physics, Chemistry, Maths and Biology, plus 4 Class 8 Science and 3 US STEM chapters, with mind-map labels and a worked example per idea. 8 NCERT chapters also have Hindi. |
+| `assets/data/questions.json` | 810 practice questions (5 each for the same 162 chapters), written in our own words. Other chapters get questions from the teacher server, or from `make-packs --export-app`. |
 | `tool/build_assets.py` | Rebuilds the asset files from the catalogue research files. |
 | `tool/build_us_catalogue.py` | Rebuilds the US STEM catalogue from OpenStax collection files. |
 | `tool/merge_content.py` | Adds notes, questions and ready answers made by `make-packs --export-app` to the app's data. |

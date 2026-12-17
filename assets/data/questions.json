@@ -4030,5 +4030,7637 @@
    "explain": "COPRA was passed in 1986.",
    "topic": "COPRA"
   }
+ ],
+ "11-kebo1-1": [
+  {
+   "id": "11-kebo1-1.q1",
+   "q": "Binomial nomenclature was given by:",
+   "options": [
+    "Darwin",
+    "Linnaeus",
+    "Mendel",
+    "Whittaker"
+   ],
+   "answer": 1,
+   "hint": "Two names.",
+   "explain": "Carolus Linnaeus.",
+   "topic": "Binomial nomenclature"
+  },
+  {
+   "id": "11-kebo1-1.q2",
+   "q": "The lowest taxonomic rank is:",
+   "options": [
+    "genus",
+    "species",
+    "family",
+    "kingdom"
+   ],
+   "answer": 1,
+   "hint": "Most specific.",
+   "explain": "Species.",
+   "topic": "Taxonomic hierarchy"
+  },
+  {
+   "id": "11-kebo1-1.q3",
+   "q": "The scientific name of mango is:",
+   "options": [
+    "Homo sapiens",
+    "Mangifera indica",
+    "Felis leo",
+    "Panthera tigris"
+   ],
+   "answer": 1,
+   "hint": "Genus Mangifera.",
+   "explain": "Mangifera indica.",
+   "topic": "Binomial nomenclature"
+  },
+  {
+   "id": "11-kebo1-1.q4",
+   "q": "A store of dried pressed plant specimens is a:",
+   "options": [
+    "museum",
+    "herbarium",
+    "zoo",
+    "key"
+   ],
+   "answer": 1,
+   "hint": "Plants.",
+   "explain": "Herbarium.",
+   "topic": "Taxonomic aids"
+  },
+  {
+   "id": "11-kebo1-1.q5",
+   "q": "A defining feature of all living things is:",
+   "options": [
+    "growth",
+    "movement",
+    "metabolism",
+    "colour"
+   ],
+   "answer": 2,
+   "hint": "Chemical reactions.",
+   "explain": "Metabolism.",
+   "topic": "What is living"
+  }
+ ],
+ "11-kebo1-2": [
+  {
+   "id": "11-kebo1-2.q1",
+   "q": "The five kingdom system was given by:",
+   "options": [
+    "Linnaeus",
+    "Whittaker",
+    "Darwin",
+    "Haeckel"
+   ],
+   "answer": 1,
+   "hint": "1969.",
+   "explain": "R.H. Whittaker.",
+   "topic": "Five kingdoms"
+  },
+  {
+   "id": "11-kebo1-2.q2",
+   "q": "Bacteria belong to:",
+   "options": [
+    "Protista",
+    "Monera",
+    "Fungi",
+    "Plantae"
+   ],
+   "answer": 1,
+   "hint": "Prokaryotes.",
+   "explain": "Monera.",
+   "topic": "Monera and Protista"
+  },
+  {
+   "id": "11-kebo1-2.q3",
+   "q": "Fungal cell walls are made of:",
+   "options": [
+    "cellulose",
+    "chitin",
+    "protein",
+    "lipid"
+   ],
+   "answer": 1,
+   "hint": "Also in insects.",
+   "explain": "Chitin.",
+   "topic": "Fungi"
+  },
+  {
+   "id": "11-kebo1-2.q4",
+   "q": "Lichens are an association of:",
+   "options": [
+    "algae and fungi",
+    "bacteria and virus",
+    "plants and animals",
+    "two fungi"
+   ],
+   "answer": 0,
+   "hint": "Mutualism.",
+   "explain": "Algae and fungi.",
+   "topic": "Viruses and lichens"
+  },
+  {
+   "id": "11-kebo1-2.q5",
+   "q": "Viruses are:",
+   "options": [
+    "cellular",
+    "non-cellular",
+    "plants",
+    "fungi"
+   ],
+   "answer": 1,
+   "hint": "Need a host.",
+   "explain": "Non-cellular.",
+   "topic": "Viruses and lichens"
+  }
+ ],
+ "11-kebo1-3": [
+  {
+   "id": "11-kebo1-3.q1",
+   "q": "The first terrestrial plants with vascular tissue are:",
+   "options": [
+    "algae",
+    "bryophytes",
+    "pteridophytes",
+    "angiosperms"
+   ],
+   "answer": 2,
+   "hint": "Ferns.",
+   "explain": "Pteridophytes.",
+   "topic": "Pteridophytes"
+  },
+  {
+   "id": "11-kebo1-3.q2",
+   "q": "Pine is a:",
+   "options": [
+    "angiosperm",
+    "gymnosperm",
+    "fern",
+    "moss"
+   ],
+   "answer": 1,
+   "hint": "Naked seeds.",
+   "explain": "Gymnosperm.",
+   "topic": "Gymnosperms and angiosperms"
+  },
+  {
+   "id": "11-kebo1-3.q3",
+   "q": "'Amphibians of the plant kingdom' are:",
+   "options": [
+    "algae",
+    "bryophytes",
+    "pteridophytes",
+    "gymnosperms"
+   ],
+   "answer": 1,
+   "hint": "Need water to reproduce.",
+   "explain": "Bryophytes.",
+   "topic": "Algae and bryophytes"
+  },
+  {
+   "id": "11-kebo1-3.q4",
+   "q": "Seeds enclosed in fruits are found in:",
+   "options": [
+    "gymnosperms",
+    "angiosperms",
+    "ferns",
+    "algae"
+   ],
+   "answer": 1,
+   "hint": "Flowering plants.",
+   "explain": "Angiosperms.",
+   "topic": "Gymnosperms and angiosperms"
+  },
+  {
+   "id": "11-kebo1-3.q5",
+   "q": "In the plant life cycle, the gametophyte is:",
+   "options": [
+    "diploid",
+    "haploid",
+    "triploid",
+    "tetraploid"
+   ],
+   "answer": 1,
+   "hint": "Makes gametes.",
+   "explain": "Haploid.",
+   "topic": "Life cycles"
+  }
+ ],
+ "11-kebo1-4": [
+  {
+   "id": "11-kebo1-4.q1",
+   "q": "The largest animal phylum is:",
+   "options": [
+    "Mollusca",
+    "Arthropoda",
+    "Chordata",
+    "Annelida"
+   ],
+   "answer": 1,
+   "hint": "Insects.",
+   "explain": "Arthropoda.",
+   "topic": "Non-chordates"
+  },
+  {
+   "id": "11-kebo1-4.q2",
+   "q": "Earthworm belongs to:",
+   "options": [
+    "Annelida",
+    "Arthropoda",
+    "Mollusca",
+    "Cnidaria"
+   ],
+   "answer": 0,
+   "hint": "Segmented worm.",
+   "explain": "Annelida.",
+   "topic": "Non-chordates"
+  },
+  {
+   "id": "11-kebo1-4.q3",
+   "q": "A notochord is found in:",
+   "options": [
+    "insects",
+    "chordates",
+    "sponges",
+    "snails"
+   ],
+   "answer": 1,
+   "hint": "Key feature.",
+   "explain": "Chordates.",
+   "topic": "Chordates"
+  },
+  {
+   "id": "11-kebo1-4.q4",
+   "q": "Starfish adults show:",
+   "options": [
+    "bilateral symmetry",
+    "radial symmetry",
+    "no symmetry",
+    "spherical symmetry"
+   ],
+   "answer": 1,
+   "hint": "Echinoderm.",
+   "explain": "Radial symmetry.",
+   "topic": "Basis of classification"
+  },
+  {
+   "id": "11-kebo1-4.q5",
+   "q": "Birds belong to the class:",
+   "options": [
+    "Reptilia",
+    "Aves",
+    "Mammalia",
+    "Amphibia"
+   ],
+   "answer": 1,
+   "hint": "Feathers.",
+   "explain": "Aves.",
+   "topic": "Vertebrate classes"
+  }
+ ],
+ "11-kebo1-5": [
+  {
+   "id": "11-kebo1-5.q1",
+   "q": "Potato is a modified:",
+   "options": [
+    "root",
+    "stem",
+    "leaf",
+    "fruit"
+   ],
+   "answer": 1,
+   "hint": "Has eyes (buds).",
+   "explain": "Stem.",
+   "topic": "Root and stem"
+  },
+  {
+   "id": "11-kebo1-5.q2",
+   "q": "Parallel venation is found in:",
+   "options": [
+    "dicots",
+    "monocots",
+    "ferns",
+    "mosses"
+   ],
+   "answer": 1,
+   "hint": "Like grass.",
+   "explain": "Monocots.",
+   "topic": "Leaf"
+  },
+  {
+   "id": "11-kebo1-5.q3",
+   "q": "The male part of a flower is the:",
+   "options": [
+    "gynoecium",
+    "androecium",
+    "calyx",
+    "corolla"
+   ],
+   "answer": 1,
+   "hint": "Stamens.",
+   "explain": "Androecium.",
+   "topic": "Flower"
+  },
+  {
+   "id": "11-kebo1-5.q4",
+   "q": "A fruit develops from the:",
+   "options": [
+    "ovule",
+    "ovary",
+    "petal",
+    "stigma"
+   ],
+   "answer": 1,
+   "hint": "After fertilisation.",
+   "explain": "Ovary.",
+   "topic": "Fruit and seed"
+  },
+  {
+   "id": "11-kebo1-5.q5",
+   "q": "Carrot is a modified:",
+   "options": [
+    "stem",
+    "tap root",
+    "leaf",
+    "fibrous root"
+   ],
+   "answer": 1,
+   "hint": "Stores food.",
+   "explain": "Tap root.",
+   "topic": "Root and stem"
+  }
+ ],
+ "11-kebo1-6": [
+  {
+   "id": "11-kebo1-6.q1",
+   "q": "Xylem transports:",
+   "options": [
+    "food",
+    "water and minerals",
+    "hormones only",
+    "air"
+   ],
+   "answer": 1,
+   "hint": "Upward flow.",
+   "explain": "Water and minerals.",
+   "topic": "Permanent tissues"
+  },
+  {
+   "id": "11-kebo1-6.q2",
+   "q": "Meristems responsible for growth in length are:",
+   "options": [
+    "lateral",
+    "apical",
+    "cork",
+    "phloem"
+   ],
+   "answer": 1,
+   "hint": "At tips.",
+   "explain": "Apical meristems.",
+   "topic": "Meristematic tissues"
+  },
+  {
+   "id": "11-kebo1-6.q3",
+   "q": "Vascular bundles in monocot stems are:",
+   "options": [
+    "open",
+    "closed",
+    "absent",
+    "radial"
+   ],
+   "answer": 1,
+   "hint": "No cambium.",
+   "explain": "Closed.",
+   "topic": "Tissue systems"
+  },
+  {
+   "id": "11-kebo1-6.q4",
+   "q": "Annual rings are formed by:",
+   "options": [
+    "primary growth",
+    "secondary growth",
+    "leaves",
+    "roots"
+   ],
+   "answer": 1,
+   "hint": "Cambium activity.",
+   "explain": "Secondary growth.",
+   "topic": "Secondary growth"
+  },
+  {
+   "id": "11-kebo1-6.q5",
+   "q": "A tissue that gives flexible support in young stems:",
+   "options": [
+    "parenchyma",
+    "collenchyma",
+    "sclerenchyma",
+    "xylem"
+   ],
+   "answer": 1,
+   "hint": "Thick corners.",
+   "explain": "Collenchyma.",
+   "topic": "Permanent tissues"
+  }
+ ],
+ "11-kebo1-7": [
+  {
+   "id": "11-kebo1-7.q1",
+   "q": "Blood is a type of:",
+   "options": [
+    "epithelial tissue",
+    "connective tissue",
+    "muscle tissue",
+    "nerve tissue"
+   ],
+   "answer": 1,
+   "hint": "Fluid matrix.",
+   "explain": "Connective tissue.",
+   "topic": "Connective tissue"
+  },
+  {
+   "id": "11-kebo1-7.q2",
+   "q": "Muscle found only in the heart:",
+   "options": [
+    "skeletal",
+    "smooth",
+    "cardiac",
+    "striated voluntary"
+   ],
+   "answer": 2,
+   "hint": "Never tires.",
+   "explain": "Cardiac muscle.",
+   "topic": "Muscle and nerve"
+  },
+  {
+   "id": "11-kebo1-7.q3",
+   "q": "Flat thin epithelial cells are:",
+   "options": [
+    "cuboidal",
+    "squamous",
+    "columnar",
+    "ciliated"
+   ],
+   "answer": 1,
+   "hint": "Like tiles.",
+   "explain": "Squamous.",
+   "topic": "Epithelial tissue"
+  },
+  {
+   "id": "11-kebo1-7.q4",
+   "q": "Underwater, a frog breathes through its:",
+   "options": [
+    "lungs",
+    "skin",
+    "gills",
+    "mouth only"
+   ],
+   "answer": 1,
+   "hint": "Cutaneous respiration.",
+   "explain": "Skin.",
+   "topic": "Frog"
+  },
+  {
+   "id": "11-kebo1-7.q5",
+   "q": "Cells that carry impulses are:",
+   "options": [
+    "neurons",
+    "osteocytes",
+    "erythrocytes",
+    "adipocytes"
+   ],
+   "answer": 0,
+   "hint": "Nerve cells.",
+   "explain": "Neurons.",
+   "topic": "Muscle and nerve"
+  }
+ ],
+ "11-kebo1-8": [
+  {
+   "id": "11-kebo1-8.q1",
+   "q": "The powerhouse of the cell is the:",
+   "options": [
+    "nucleus",
+    "mitochondrion",
+    "ribosome",
+    "Golgi"
+   ],
+   "answer": 1,
+   "hint": "ATP.",
+   "explain": "Mitochondrion.",
+   "topic": "Organelles"
+  },
+  {
+   "id": "11-kebo1-8.q2",
+   "q": "Prokaryotic cells lack:",
+   "options": [
+    "ribosomes",
+    "a membrane-bound nucleus",
+    "DNA",
+    "cell membrane"
+   ],
+   "answer": 1,
+   "hint": "Nucleoid only.",
+   "explain": "A true nucleus.",
+   "topic": "Prokaryotes vs eukaryotes"
+  },
+  {
+   "id": "11-kebo1-8.q3",
+   "q": "The cell membrane is described by the:",
+   "options": [
+    "fluid mosaic model",
+    "lock and key model",
+    "Bohr model",
+    "double helix"
+   ],
+   "answer": 0,
+   "hint": "Singer and Nicolson.",
+   "explain": "Fluid mosaic model.",
+   "topic": "Membrane"
+  },
+  {
+   "id": "11-kebo1-8.q4",
+   "q": "'Cells arise from pre-existing cells' was said by:",
+   "options": [
+    "Schwann",
+    "Virchow",
+    "Hooke",
+    "Brown"
+   ],
+   "answer": 1,
+   "hint": "Omnis cellula e cellula.",
+   "explain": "Rudolf Virchow.",
+   "topic": "Cell theory"
+  },
+  {
+   "id": "11-kebo1-8.q5",
+   "q": "Proteins are made on:",
+   "options": [
+    "lysosomes",
+    "ribosomes",
+    "vacuoles",
+    "centrioles"
+   ],
+   "answer": 1,
+   "hint": "Protein factories.",
+   "explain": "Ribosomes.",
+   "topic": "Organelles"
+  }
+ ],
+ "11-kebo1-9": [
+  {
+   "id": "11-kebo1-9.q1",
+   "q": "Enzymes are mostly:",
+   "options": [
+    "lipids",
+    "proteins",
+    "sugars",
+    "nucleic acids"
+   ],
+   "answer": 1,
+   "hint": "Biocatalysts.",
+   "explain": "Proteins.",
+   "topic": "Enzymes"
+  },
+  {
+   "id": "11-kebo1-9.q2",
+   "q": "The monomer of proteins is:",
+   "options": [
+    "glucose",
+    "amino acid",
+    "nucleotide",
+    "fatty acid"
+   ],
+   "answer": 1,
+   "hint": "Building block.",
+   "explain": "Amino acid.",
+   "topic": "Proteins"
+  },
+  {
+   "id": "11-kebo1-9.q3",
+   "q": "Cellulose is a polymer of:",
+   "options": [
+    "amino acids",
+    "glucose",
+    "nucleotides",
+    "fatty acids"
+   ],
+   "answer": 1,
+   "hint": "Polysaccharide.",
+   "explain": "Glucose.",
+   "topic": "Polysaccharides and nucleic acids"
+  },
+  {
+   "id": "11-kebo1-9.q4",
+   "q": "Enzymes speed reactions by:",
+   "options": [
+    "raising activation energy",
+    "lowering activation energy",
+    "adding heat",
+    "changing products"
+   ],
+   "answer": 1,
+   "hint": "Catalysis.",
+   "explain": "Lowering activation energy.",
+   "topic": "Enzymes"
+  },
+  {
+   "id": "11-kebo1-9.q5",
+   "q": "Nucleic acids are polymers of:",
+   "options": [
+    "amino acids",
+    "nucleotides",
+    "sugars only",
+    "lipids"
+   ],
+   "answer": 1,
+   "hint": "DNA, RNA.",
+   "explain": "Nucleotides.",
+   "topic": "Polysaccharides and nucleic acids"
+  }
+ ],
+ "11-kebo1-10": [
+  {
+   "id": "11-kebo1-10.q1",
+   "q": "DNA replication happens in the:",
+   "options": [
+    "G1 phase",
+    "S phase",
+    "G2 phase",
+    "M phase"
+   ],
+   "answer": 1,
+   "hint": "Synthesis.",
+   "explain": "S phase.",
+   "topic": "Cell cycle"
+  },
+  {
+   "id": "11-kebo1-10.q2",
+   "q": "Mitosis produces:",
+   "options": [
+    "4 haploid cells",
+    "2 identical diploid cells",
+    "2 haploid cells",
+    "4 diploid cells"
+   ],
+   "answer": 1,
+   "hint": "Equational division.",
+   "explain": "Two identical cells.",
+   "topic": "Mitosis"
+  },
+  {
+   "id": "11-kebo1-10.q3",
+   "q": "Crossing over occurs in:",
+   "options": [
+    "mitosis",
+    "prophase I of meiosis",
+    "interphase",
+    "telophase II"
+   ],
+   "answer": 1,
+   "hint": "Pachytene.",
+   "explain": "Prophase I.",
+   "topic": "Meiosis"
+  },
+  {
+   "id": "11-kebo1-10.q4",
+   "q": "Chromosomes line up at the equator during:",
+   "options": [
+    "prophase",
+    "metaphase",
+    "anaphase",
+    "telophase"
+   ],
+   "answer": 1,
+   "hint": "Middle.",
+   "explain": "Metaphase.",
+   "topic": "Mitosis"
+  },
+  {
+   "id": "11-kebo1-10.q5",
+   "q": "Meiosis is needed to:",
+   "options": [
+    "repair wounds",
+    "form gametes",
+    "grow",
+    "copy DNA"
+   ],
+   "answer": 1,
+   "hint": "Halves chromosomes.",
+   "explain": "Form gametes.",
+   "topic": "Significance"
+  }
+ ],
+ "11-kebo1-11": [
+  {
+   "id": "11-kebo1-11.q1",
+   "q": "The oxygen released comes from:",
+   "options": [
+    "CO₂",
+    "water",
+    "glucose",
+    "chlorophyll"
+   ],
+   "answer": 1,
+   "hint": "Photolysis.",
+   "explain": "Water.",
+   "topic": "Light reaction"
+  },
+  {
+   "id": "11-kebo1-11.q2",
+   "q": "The Calvin cycle takes place in the:",
+   "options": [
+    "thylakoid",
+    "stroma",
+    "cytoplasm",
+    "mitochondria"
+   ],
+   "answer": 1,
+   "hint": "Dark reaction.",
+   "explain": "Stroma.",
+   "topic": "Site and pigments"
+  },
+  {
+   "id": "11-kebo1-11.q3",
+   "q": "The CO₂-fixing enzyme in C3 plants:",
+   "options": [
+    "PEP carboxylase",
+    "RuBisCO",
+    "ATP synthase",
+    "amylase"
+   ],
+   "answer": 1,
+   "hint": "Most abundant protein.",
+   "explain": "RuBisCO.",
+   "topic": "Calvin cycle"
+  },
+  {
+   "id": "11-kebo1-11.q4",
+   "q": "Kranz anatomy is found in:",
+   "options": [
+    "C3 plants",
+    "C4 plants",
+    "CAM only",
+    "algae"
+   ],
+   "answer": 1,
+   "hint": "Like maize.",
+   "explain": "C4 plants.",
+   "topic": "C4 and photorespiration"
+  },
+  {
+   "id": "11-kebo1-11.q5",
+   "q": "Light reactions produce:",
+   "options": [
+    "glucose",
+    "ATP and NADPH",
+    "CO₂",
+    "starch"
+   ],
+   "answer": 1,
+   "hint": "Energy carriers.",
+   "explain": "ATP and NADPH.",
+   "topic": "Light reaction"
+  }
+ ],
+ "11-kebo1-12": [
+  {
+   "id": "11-kebo1-12.q1",
+   "q": "Glycolysis happens in the:",
+   "options": [
+    "mitochondria",
+    "cytoplasm",
+    "chloroplast",
+    "nucleus"
+   ],
+   "answer": 1,
+   "hint": "Outside organelles.",
+   "explain": "Cytoplasm.",
+   "topic": "Glycolysis"
+  },
+  {
+   "id": "11-kebo1-12.q2",
+   "q": "Yeast fermentation gives:",
+   "options": [
+    "lactic acid",
+    "ethanol and CO₂",
+    "glucose",
+    "oxygen"
+   ],
+   "answer": 1,
+   "hint": "Bread and wine.",
+   "explain": "Ethanol and CO₂.",
+   "topic": "Fermentation"
+  },
+  {
+   "id": "11-kebo1-12.q3",
+   "q": "The Krebs cycle occurs in the:",
+   "options": [
+    "cytoplasm",
+    "mitochondrial matrix",
+    "stroma",
+    "nucleus"
+   ],
+   "answer": 1,
+   "hint": "Inside mitochondria.",
+   "explain": "Mitochondrial matrix.",
+   "topic": "Aerobic respiration"
+  },
+  {
+   "id": "11-kebo1-12.q4",
+   "q": "RQ of carbohydrates is:",
+   "options": [
+    "0.7",
+    "1",
+    "0.9",
+    "2"
+   ],
+   "answer": 1,
+   "hint": "Equal CO₂ and O₂.",
+   "explain": "1.",
+   "topic": "Respiratory quotient"
+  },
+  {
+   "id": "11-kebo1-12.q5",
+   "q": "Most ATP is produced by:",
+   "options": [
+    "glycolysis",
+    "fermentation",
+    "electron transport chain",
+    "Calvin cycle"
+   ],
+   "answer": 2,
+   "hint": "Oxidative phosphorylation.",
+   "explain": "The electron transport chain.",
+   "topic": "Aerobic respiration"
+  }
+ ],
+ "11-kebo1-13": [
+  {
+   "id": "11-kebo1-13.q1",
+   "q": "The hormone that ripens fruits:",
+   "options": [
+    "auxin",
+    "ethylene",
+    "cytokinin",
+    "gibberellin"
+   ],
+   "answer": 1,
+   "hint": "A gas.",
+   "explain": "Ethylene.",
+   "topic": "Inhibitors"
+  },
+  {
+   "id": "11-kebo1-13.q2",
+   "q": "Abscisic acid is called the:",
+   "options": [
+    "growth hormone",
+    "stress hormone",
+    "flowering hormone",
+    "ripening hormone"
+   ],
+   "answer": 1,
+   "hint": "Closes stomata.",
+   "explain": "Stress hormone.",
+   "topic": "Inhibitors"
+  },
+  {
+   "id": "11-kebo1-13.q3",
+   "q": "Apical dominance is caused by:",
+   "options": [
+    "auxin",
+    "ethylene",
+    "ABA",
+    "cytokinin"
+   ],
+   "answer": 0,
+   "hint": "From the shoot tip.",
+   "explain": "Auxin.",
+   "topic": "Promoters"
+  },
+  {
+   "id": "11-kebo1-13.q4",
+   "q": "Flowering in response to day length is:",
+   "options": [
+    "vernalisation",
+    "photoperiodism",
+    "phototropism",
+    "dormancy"
+   ],
+   "answer": 1,
+   "hint": "Photo + period.",
+   "explain": "Photoperiodism.",
+   "topic": "Photoperiodism and vernalisation"
+  },
+  {
+   "id": "11-kebo1-13.q5",
+   "q": "Cytokinins mainly promote:",
+   "options": [
+    "cell division",
+    "fruit ripening",
+    "dormancy",
+    "leaf fall"
+   ],
+   "answer": 0,
+   "hint": "Cytokinesis.",
+   "explain": "Cell division.",
+   "topic": "Promoters"
+  }
+ ],
+ "11-kebo1-14": [
+  {
+   "id": "11-kebo1-14.q1",
+   "q": "Gas exchange in lungs happens in the:",
+   "options": [
+    "trachea",
+    "alveoli",
+    "bronchi",
+    "larynx"
+   ],
+   "answer": 1,
+   "hint": "Tiny sacs.",
+   "explain": "Alveoli.",
+   "topic": "Respiratory system"
+  },
+  {
+   "id": "11-kebo1-14.q2",
+   "q": "During inspiration the diaphragm:",
+   "options": [
+    "relaxes and rises",
+    "contracts and flattens",
+    "stays still",
+    "folds"
+   ],
+   "answer": 1,
+   "hint": "Increases volume.",
+   "explain": "It contracts and flattens.",
+   "topic": "Breathing"
+  },
+  {
+   "id": "11-kebo1-14.q3",
+   "q": "Most CO₂ is carried in blood as:",
+   "options": [
+    "carbaminohaemoglobin",
+    "bicarbonate",
+    "dissolved gas",
+    "oxyhaemoglobin"
+   ],
+   "answer": 1,
+   "hint": "About 70%.",
+   "explain": "Bicarbonate ions.",
+   "topic": "Exchange and transport"
+  },
+  {
+   "id": "11-kebo1-14.q4",
+   "q": "The breathing rhythm centre is in the:",
+   "options": [
+    "cerebrum",
+    "medulla",
+    "heart",
+    "lungs"
+   ],
+   "answer": 1,
+   "hint": "Brain stem.",
+   "explain": "Medulla oblongata.",
+   "topic": "Regulation and disorders"
+  },
+  {
+   "id": "11-kebo1-14.q5",
+   "q": "Asthma involves:",
+   "options": [
+    "bone loss",
+    "narrowed airways",
+    "kidney failure",
+    "high sugar"
+   ],
+   "answer": 1,
+   "hint": "Wheezing.",
+   "explain": "Inflamed, narrowed bronchi.",
+   "topic": "Regulation and disorders"
+  }
+ ],
+ "11-kebo1-15": [
+  {
+   "id": "11-kebo1-15.q1",
+   "q": "The pacemaker of the heart is the:",
+   "options": [
+    "AV node",
+    "SA node",
+    "bundle of His",
+    "ventricle"
+   ],
+   "answer": 1,
+   "hint": "Starts the beat.",
+   "explain": "SA node.",
+   "topic": "Heart"
+  },
+  {
+   "id": "11-kebo1-15.q2",
+   "q": "Universal blood donor group is:",
+   "options": [
+    "A",
+    "B",
+    "AB",
+    "O"
+   ],
+   "answer": 3,
+   "hint": "No A or B antigens.",
+   "explain": "O.",
+   "topic": "Blood groups"
+  },
+  {
+   "id": "11-kebo1-15.q3",
+   "q": "Clotting is helped by:",
+   "options": [
+    "RBCs",
+    "platelets",
+    "plasma only",
+    "lymph"
+   ],
+   "answer": 1,
+   "hint": "Thrombocytes.",
+   "explain": "Platelets.",
+   "topic": "Blood"
+  },
+  {
+   "id": "11-kebo1-15.q4",
+   "q": "The number of heart chambers in humans:",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "hint": "Two atria, two ventricles.",
+   "explain": "Four.",
+   "topic": "Heart"
+  },
+  {
+   "id": "11-kebo1-15.q5",
+   "q": "Blood going to the lungs and back is the:",
+   "options": [
+    "systemic circulation",
+    "pulmonary circulation",
+    "portal circulation",
+    "lymph"
+   ],
+   "answer": 1,
+   "hint": "Lungs.",
+   "explain": "Pulmonary circulation.",
+   "topic": "Double circulation"
+  }
+ ],
+ "11-kebo1-16": [
+  {
+   "id": "11-kebo1-16.q1",
+   "q": "The functional unit of the kidney is the:",
+   "options": [
+    "neuron",
+    "nephron",
+    "alveolus",
+    "villus"
+   ],
+   "answer": 1,
+   "hint": "Filters blood.",
+   "explain": "Nephron.",
+   "topic": "Nephron"
+  },
+  {
+   "id": "11-kebo1-16.q2",
+   "q": "Humans are mainly:",
+   "options": [
+    "ammonotelic",
+    "ureotelic",
+    "uricotelic",
+    "none"
+   ],
+   "answer": 1,
+   "hint": "Urea.",
+   "explain": "Ureotelic.",
+   "topic": "Types of waste"
+  },
+  {
+   "id": "11-kebo1-16.q3",
+   "q": "ADH acts to:",
+   "options": [
+    "increase urine volume",
+    "decrease urine volume",
+    "raise sugar",
+    "digest food"
+   ],
+   "answer": 1,
+   "hint": "Saves water.",
+   "explain": "It reduces urine volume.",
+   "topic": "Regulation and disorders"
+  },
+  {
+   "id": "11-kebo1-16.q4",
+   "q": "Filtration of blood happens in the:",
+   "options": [
+    "loop of Henle",
+    "glomerulus",
+    "collecting duct",
+    "ureter"
+   ],
+   "answer": 1,
+   "hint": "Capillary knot.",
+   "explain": "Glomerulus.",
+   "topic": "Urine formation"
+  },
+  {
+   "id": "11-kebo1-16.q5",
+   "q": "Artificial kidney treatment is called:",
+   "options": [
+    "dialysis",
+    "transfusion",
+    "vaccination",
+    "surgery only"
+   ],
+   "answer": 0,
+   "hint": "Haemodialysis.",
+   "explain": "Dialysis.",
+   "topic": "Regulation and disorders"
+  }
+ ],
+ "11-kebo1-17": [
+  {
+   "id": "11-kebo1-17.q1",
+   "q": "Number of bones in an adult human:",
+   "options": [
+    "206",
+    "300",
+    "106",
+    "212"
+   ],
+   "answer": 0,
+   "hint": "Standard count.",
+   "explain": "206.",
+   "topic": "Skeleton"
+  },
+  {
+   "id": "11-kebo1-17.q2",
+   "q": "Muscle contraction involves sliding of:",
+   "options": [
+    "actin and myosin",
+    "DNA strands",
+    "nerves",
+    "bones"
+   ],
+   "answer": 0,
+   "hint": "Filaments.",
+   "explain": "Actin and myosin.",
+   "topic": "Muscle contraction"
+  },
+  {
+   "id": "11-kebo1-17.q3",
+   "q": "The knee is a:",
+   "options": [
+    "ball and socket joint",
+    "hinge joint",
+    "pivot joint",
+    "fixed joint"
+   ],
+   "answer": 1,
+   "hint": "One direction.",
+   "explain": "Hinge joint.",
+   "topic": "Joints and disorders"
+  },
+  {
+   "id": "11-kebo1-17.q4",
+   "q": "Osteoporosis causes:",
+   "options": [
+    "strong bones",
+    "brittle bones",
+    "muscle growth",
+    "joint fusion"
+   ],
+   "answer": 1,
+   "hint": "Low bone mass.",
+   "explain": "Brittle bones.",
+   "topic": "Joints and disorders"
+  },
+  {
+   "id": "11-kebo1-17.q5",
+   "q": "The skull and vertebral column form the:",
+   "options": [
+    "appendicular skeleton",
+    "axial skeleton",
+    "pelvic girdle",
+    "limbs"
+   ],
+   "answer": 1,
+   "hint": "Body's axis.",
+   "explain": "Axial skeleton.",
+   "topic": "Skeleton"
+  }
+ ],
+ "11-kebo1-18": [
+  {
+   "id": "11-kebo1-18.q1",
+   "q": "Balance is controlled by the:",
+   "options": [
+    "cerebrum",
+    "cerebellum",
+    "medulla",
+    "hypothalamus"
+   ],
+   "answer": 1,
+   "hint": "Little brain.",
+   "explain": "Cerebellum.",
+   "topic": "CNS"
+  },
+  {
+   "id": "11-kebo1-18.q2",
+   "q": "Depolarisation of a neuron is due to entry of:",
+   "options": [
+    "K⁺",
+    "Na⁺",
+    "Ca²⁺",
+    "Cl⁻"
+   ],
+   "answer": 1,
+   "hint": "Sodium.",
+   "explain": "Na⁺ entry.",
+   "topic": "Nerve impulse"
+  },
+  {
+   "id": "11-kebo1-18.q3",
+   "q": "A reflex arc passes through the:",
+   "options": [
+    "cerebrum",
+    "spinal cord",
+    "heart",
+    "stomach"
+   ],
+   "answer": 1,
+   "hint": "Fast response.",
+   "explain": "Spinal cord.",
+   "topic": "Reflexes and senses"
+  },
+  {
+   "id": "11-kebo1-18.q4",
+   "q": "The light-sensitive layer of the eye is the:",
+   "options": [
+    "cornea",
+    "retina",
+    "lens",
+    "iris"
+   ],
+   "answer": 1,
+   "hint": "Rods and cones.",
+   "explain": "Retina.",
+   "topic": "Reflexes and senses"
+  },
+  {
+   "id": "11-kebo1-18.q5",
+   "q": "Myelinated nerve fibres conduct impulses:",
+   "options": [
+    "slower",
+    "faster",
+    "not at all",
+    "only backwards"
+   ],
+   "answer": 1,
+   "hint": "Saltatory.",
+   "explain": "Faster.",
+   "topic": "Neuron"
+  }
+ ],
+ "11-kebo1-19": [
+  {
+   "id": "11-kebo1-19.q1",
+   "q": "Insulin is made by the:",
+   "options": [
+    "liver",
+    "pancreas",
+    "thyroid",
+    "adrenal"
+   ],
+   "answer": 1,
+   "hint": "Islets of Langerhans.",
+   "explain": "Pancreas.",
+   "topic": "Key hormones"
+  },
+  {
+   "id": "11-kebo1-19.q2",
+   "q": "The gland called the master gland:",
+   "options": [
+    "thyroid",
+    "pituitary",
+    "adrenal",
+    "pineal"
+   ],
+   "answer": 1,
+   "hint": "Controls others.",
+   "explain": "Pituitary.",
+   "topic": "Master glands"
+  },
+  {
+   "id": "11-kebo1-19.q3",
+   "q": "Iodine is needed to make:",
+   "options": [
+    "insulin",
+    "thyroxine",
+    "adrenaline",
+    "melatonin"
+   ],
+   "answer": 1,
+   "hint": "Thyroid hormone.",
+   "explain": "Thyroxine.",
+   "topic": "Key hormones"
+  },
+  {
+   "id": "11-kebo1-19.q4",
+   "q": "Adrenaline is secreted by the:",
+   "options": [
+    "adrenal medulla",
+    "pancreas",
+    "thyroid",
+    "testes"
+   ],
+   "answer": 0,
+   "hint": "Emergency hormone.",
+   "explain": "Adrenal medulla.",
+   "topic": "Key hormones"
+  },
+  {
+   "id": "11-kebo1-19.q5",
+   "q": "Steroid hormones act by:",
+   "options": [
+    "staying outside the cell",
+    "entering the cell and acting on genes",
+    "only cAMP",
+    "blocking blood"
+   ],
+   "answer": 1,
+   "hint": "Lipid soluble.",
+   "explain": "They enter the cell and affect genes.",
+   "topic": "Mechanism"
+  }
+ ],
+ "11-kech1-1": [
+  {
+   "id": "11-kech1-1.q1",
+   "q": "Avogadro's number is:",
+   "options": [
+    "6.022 × 10²³",
+    "3 × 10⁸",
+    "9.8",
+    "1.6 × 10⁻¹⁹"
+   ],
+   "answer": 0,
+   "hint": "Particles in a mole.",
+   "explain": "6.022 × 10²³.",
+   "topic": "Mole concept"
+  },
+  {
+   "id": "11-kech1-1.q2",
+   "q": "Molar mass of water is:",
+   "options": [
+    "16 g",
+    "18 g",
+    "20 g",
+    "10 g"
+   ],
+   "answer": 1,
+   "hint": "2 + 16.",
+   "explain": "18 g/mol.",
+   "topic": "Mole concept"
+  },
+  {
+   "id": "11-kech1-1.q3",
+   "q": "The reactant used up first is the:",
+   "options": [
+    "excess reagent",
+    "limiting reagent",
+    "catalyst",
+    "product"
+   ],
+   "answer": 1,
+   "hint": "It limits product.",
+   "explain": "Limiting reagent.",
+   "topic": "Stoichiometry"
+  },
+  {
+   "id": "11-kech1-1.q4",
+   "q": "Molecular formula = n × :",
+   "options": [
+    "atomic mass",
+    "empirical formula",
+    "molar mass",
+    "valency"
+   ],
+   "answer": 1,
+   "hint": "Whole multiple.",
+   "explain": "Empirical formula.",
+   "topic": "Formulae"
+  },
+  {
+   "id": "11-kech1-1.q5",
+   "q": "Mass is neither created nor destroyed in a reaction. This is the law of:",
+   "options": [
+    "definite proportions",
+    "conservation of mass",
+    "multiple proportions",
+    "gaseous volumes"
+   ],
+   "answer": 1,
+   "hint": "Lavoisier.",
+   "explain": "Conservation of mass.",
+   "topic": "Matter and laws"
+  }
+ ],
+ "11-kech1-2": [
+  {
+   "id": "11-kech1-2.q1",
+   "q": "Rutherford's experiment showed that the atom has:",
+   "options": [
+    "no nucleus",
+    "a small dense nucleus",
+    "electrons in the nucleus",
+    "uniform charge"
+   ],
+   "answer": 1,
+   "hint": "Most alpha particles passed through.",
+   "explain": "A small dense nucleus.",
+   "topic": "Subatomic particles"
+  },
+  {
+   "id": "11-kech1-2.q2",
+   "q": "Energy of the hydrogen electron in n = 1 is:",
+   "options": [
+    "−13.6 eV",
+    "0 eV",
+    "13.6 eV",
+    "−3.4 eV"
+   ],
+   "answer": 0,
+   "hint": "Ground state.",
+   "explain": "−13.6 eV.",
+   "topic": "Bohr model"
+  },
+  {
+   "id": "11-kech1-2.q3",
+   "q": "de Broglie wavelength is:",
+   "options": [
+    "h/mv",
+    "mv/h",
+    "hv",
+    "h/λ"
+   ],
+   "answer": 0,
+   "hint": "Matter waves.",
+   "explain": "λ = h/mv.",
+   "topic": "Quantum mechanics"
+  },
+  {
+   "id": "11-kech1-2.q4",
+   "q": "No two electrons can have all four quantum numbers the same. This is:",
+   "options": [
+    "Hund's rule",
+    "Pauli exclusion principle",
+    "Aufbau",
+    "Heisenberg"
+   ],
+   "answer": 1,
+   "hint": "Exclusion.",
+   "explain": "Pauli exclusion principle.",
+   "topic": "Quantum numbers and filling"
+  },
+  {
+   "id": "11-kech1-2.q5",
+   "q": "Maximum electrons in a p subshell:",
+   "options": [
+    "2",
+    "6",
+    "10",
+    "14"
+   ],
+   "answer": 1,
+   "hint": "3 orbitals × 2.",
+   "explain": "Six.",
+   "topic": "Quantum numbers and filling"
+  }
+ ],
+ "11-kech1-3": [
+  {
+   "id": "11-kech1-3.q1",
+   "q": "The modern periodic table is based on:",
+   "options": [
+    "atomic mass",
+    "atomic number",
+    "density",
+    "valency"
+   ],
+   "answer": 1,
+   "hint": "Moseley.",
+   "explain": "Atomic number.",
+   "topic": "Periodic law"
+  },
+  {
+   "id": "11-kech1-3.q2",
+   "q": "Across a period, atomic radius:",
+   "options": [
+    "increases",
+    "decreases",
+    "stays same",
+    "doubles"
+   ],
+   "answer": 1,
+   "hint": "Stronger nuclear pull.",
+   "explain": "It decreases.",
+   "topic": "Atomic radius"
+  },
+  {
+   "id": "11-kech1-3.q3",
+   "q": "The most electronegative element is:",
+   "options": [
+    "oxygen",
+    "chlorine",
+    "fluorine",
+    "nitrogen"
+   ],
+   "answer": 2,
+   "hint": "Top right.",
+   "explain": "Fluorine.",
+   "topic": "Ionisation and electronegativity"
+  },
+  {
+   "id": "11-kech1-3.q4",
+   "q": "Transition elements are in the:",
+   "options": [
+    "s-block",
+    "p-block",
+    "d-block",
+    "f-block"
+   ],
+   "answer": 2,
+   "hint": "Groups 3–12.",
+   "explain": "d-block.",
+   "topic": "Blocks"
+  },
+  {
+   "id": "11-kech1-3.q5",
+   "q": "Down a group, ionisation enthalpy:",
+   "options": [
+    "increases",
+    "decreases",
+    "stays same",
+    "becomes zero"
+   ],
+   "answer": 1,
+   "hint": "Electrons farther away.",
+   "explain": "It decreases.",
+   "topic": "Ionisation and electronegativity"
+  }
+ ],
+ "11-kech1-4": [
+  {
+   "id": "11-kech1-4.q1",
+   "q": "Shape of CH₄ is:",
+   "options": [
+    "linear",
+    "trigonal planar",
+    "tetrahedral",
+    "octahedral"
+   ],
+   "answer": 2,
+   "hint": "sp³.",
+   "explain": "Tetrahedral.",
+   "topic": "VSEPR"
+  },
+  {
+   "id": "11-kech1-4.q2",
+   "q": "Hybridisation of carbon in ethyne (C₂H₂):",
+   "options": [
+    "sp",
+    "sp²",
+    "sp³",
+    "sp³d"
+   ],
+   "answer": 0,
+   "hint": "Linear.",
+   "explain": "sp.",
+   "topic": "Hybridisation"
+  },
+  {
+   "id": "11-kech1-4.q3",
+   "q": "Bond order of O₂ is:",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "2.5"
+   ],
+   "answer": 1,
+   "hint": "(10 − 6)/2.",
+   "explain": "2.",
+   "topic": "MO theory and H-bonds"
+  },
+  {
+   "id": "11-kech1-4.q4",
+   "q": "NaCl has a:",
+   "options": [
+    "covalent bond",
+    "ionic bond",
+    "metallic bond",
+    "hydrogen bond"
+   ],
+   "answer": 1,
+   "hint": "Electron transfer.",
+   "explain": "Ionic bond.",
+   "topic": "Bond types"
+  },
+  {
+   "id": "11-kech1-4.q5",
+   "q": "High boiling point of water is due to:",
+   "options": [
+    "ionic bonds",
+    "hydrogen bonding",
+    "metallic bonds",
+    "no bonds"
+   ],
+   "answer": 1,
+   "hint": "O–H...O.",
+   "explain": "Hydrogen bonding.",
+   "topic": "MO theory and H-bonds"
+  }
+ ],
+ "11-kech1-5": [
+  {
+   "id": "11-kech1-5.q1",
+   "q": "A reaction is spontaneous when:",
+   "options": [
+    "ΔG > 0",
+    "ΔG < 0",
+    "ΔG = 0",
+    "ΔH > 0 always"
+   ],
+   "answer": 1,
+   "hint": "Gibbs energy.",
+   "explain": "ΔG < 0.",
+   "topic": "Spontaneity"
+  },
+  {
+   "id": "11-kech1-5.q2",
+   "q": "An exothermic reaction has:",
+   "options": [
+    "ΔH > 0",
+    "ΔH < 0",
+    "ΔH = 0",
+    "ΔS = 0"
+   ],
+   "answer": 1,
+   "hint": "Releases heat.",
+   "explain": "ΔH < 0.",
+   "topic": "First law and enthalpy"
+  },
+  {
+   "id": "11-kech1-5.q3",
+   "q": "A system that exchanges neither energy nor matter is:",
+   "options": [
+    "open",
+    "closed",
+    "isolated",
+    "adiabatic only"
+   ],
+   "answer": 2,
+   "hint": "Thermos flask ideal.",
+   "explain": "Isolated.",
+   "topic": "System and state"
+  },
+  {
+   "id": "11-kech1-5.q4",
+   "q": "Hess's law is based on enthalpy being a:",
+   "options": [
+    "path function",
+    "state function",
+    "vector",
+    "constant"
+   ],
+   "answer": 1,
+   "hint": "Path independent.",
+   "explain": "A state function.",
+   "topic": "Hess's law"
+  },
+  {
+   "id": "11-kech1-5.q5",
+   "q": "ΔG equals:",
+   "options": [
+    "ΔH + TΔS",
+    "ΔH − TΔS",
+    "TΔS − ΔH",
+    "ΔU"
+   ],
+   "answer": 1,
+   "hint": "Gibbs equation.",
+   "explain": "ΔG = ΔH − TΔS.",
+   "topic": "Spontaneity"
+  }
+ ],
+ "11-kech1-6": [
+  {
+   "id": "11-kech1-6.q1",
+   "q": "pH of a solution with [H⁺] = 10⁻³ M is:",
+   "options": [
+    "3",
+    "−3",
+    "11",
+    "7"
+   ],
+   "answer": 0,
+   "hint": "−log.",
+   "explain": "pH = 3.",
+   "topic": "Acids, bases and pH"
+  },
+  {
+   "id": "11-kech1-6.q2",
+   "q": "Adding more reactant at equilibrium shifts the reaction:",
+   "options": [
+    "backward",
+    "forward",
+    "nowhere",
+    "stops it"
+   ],
+   "answer": 1,
+   "hint": "Le Chatelier.",
+   "explain": "Forward.",
+   "topic": "Le Chatelier's principle"
+  },
+  {
+   "id": "11-kech1-6.q3",
+   "q": "Kw at 298 K is:",
+   "options": [
+    "10⁻⁷",
+    "10⁻¹⁴",
+    "10⁷",
+    "1"
+   ],
+   "answer": 1,
+   "hint": "[H⁺][OH⁻].",
+   "explain": "10⁻¹⁴.",
+   "topic": "Acids, bases and pH"
+  },
+  {
+   "id": "11-kech1-6.q4",
+   "q": "A Brønsted-Lowry acid is a:",
+   "options": [
+    "proton donor",
+    "proton acceptor",
+    "electron donor",
+    "OH⁻ donor"
+   ],
+   "answer": 0,
+   "hint": "H⁺ giver.",
+   "explain": "Proton donor.",
+   "topic": "Acids, bases and pH"
+  },
+  {
+   "id": "11-kech1-6.q5",
+   "q": "A solution that resists change in pH is a:",
+   "options": [
+    "salt",
+    "buffer",
+    "base",
+    "precipitate"
+   ],
+   "answer": 1,
+   "hint": "Like blood.",
+   "explain": "Buffer.",
+   "topic": "Buffers and Ksp"
+  }
+ ],
+ "11-kech2-7": [
+  {
+   "id": "11-kech2-7.q1",
+   "q": "Oxidation is:",
+   "options": [
+    "gain of electrons",
+    "loss of electrons",
+    "gain of protons",
+    "loss of neutrons"
+   ],
+   "answer": 1,
+   "hint": "OIL RIG.",
+   "explain": "Loss of electrons.",
+   "topic": "Oxidation and reduction"
+  },
+  {
+   "id": "11-kech2-7.q2",
+   "q": "Oxidation number of Mn in KMnO₄:",
+   "options": [
+    "+2",
+    "+4",
+    "+7",
+    "+6"
+   ],
+   "answer": 2,
+   "hint": "K +1, O −2 ×4.",
+   "explain": "+1 + x − 8 = 0, x = +7.",
+   "topic": "Oxidation number"
+  },
+  {
+   "id": "11-kech2-7.q3",
+   "q": "A reaction where one element is both oxidised and reduced is:",
+   "options": [
+    "combination",
+    "disproportionation",
+    "decomposition",
+    "neutralisation"
+   ],
+   "answer": 1,
+   "hint": "Like H₂O₂.",
+   "explain": "Disproportionation.",
+   "topic": "Types"
+  },
+  {
+   "id": "11-kech2-7.q4",
+   "q": "The substance that gets reduced is the:",
+   "options": [
+    "reducing agent",
+    "oxidising agent",
+    "catalyst",
+    "product"
+   ],
+   "answer": 1,
+   "hint": "It takes electrons.",
+   "explain": "Oxidising agent.",
+   "topic": "Oxidation and reduction"
+  },
+  {
+   "id": "11-kech2-7.q5",
+   "q": "In balancing redox, electrons lost must:",
+   "options": [
+    "exceed electrons gained",
+    "equal electrons gained",
+    "be zero",
+    "double"
+   ],
+   "answer": 1,
+   "hint": "Conservation.",
+   "explain": "They must be equal.",
+   "topic": "Balancing"
+  }
+ ],
+ "11-kech2-8": [
+  {
+   "id": "11-kech2-8.q1",
+   "q": "Carbon forms four bonds because it is:",
+   "options": [
+    "monovalent",
+    "tetravalent",
+    "divalent",
+    "inert"
+   ],
+   "answer": 1,
+   "hint": "Valency.",
+   "explain": "It is tetravalent.",
+   "topic": "Carbon and naming"
+  },
+  {
+   "id": "11-kech2-8.q2",
+   "q": "Most stable carbocation:",
+   "options": [
+    "methyl",
+    "primary",
+    "secondary",
+    "tertiary"
+   ],
+   "answer": 3,
+   "hint": "Hyperconjugation.",
+   "explain": "Tertiary.",
+   "topic": "Intermediates and purification"
+  },
+  {
+   "id": "11-kech2-8.q3",
+   "q": "Butane and isobutane are:",
+   "options": [
+    "position isomers",
+    "chain isomers",
+    "functional isomers",
+    "optical isomers"
+   ],
+   "answer": 1,
+   "hint": "Different skeleton.",
+   "explain": "Chain isomers.",
+   "topic": "Isomerism"
+  },
+  {
+   "id": "11-kech2-8.q4",
+   "q": "Lassaigne's test detects:",
+   "options": [
+    "C and H",
+    "N, S and halogens",
+    "only O",
+    "metals"
+   ],
+   "answer": 1,
+   "hint": "Sodium fusion.",
+   "explain": "N, S and halogens.",
+   "topic": "Intermediates and purification"
+  },
+  {
+   "id": "11-kech2-8.q5",
+   "q": "IUPAC name of CH₃CH₂OH:",
+   "options": [
+    "methanol",
+    "ethanol",
+    "propanol",
+    "ethanal"
+   ],
+   "answer": 1,
+   "hint": "Two carbons, -ol.",
+   "explain": "Ethanol.",
+   "topic": "Carbon and naming"
+  }
+ ],
+ "11-kech2-9": [
+  {
+   "id": "11-kech2-9.q1",
+   "q": "General formula of alkenes:",
+   "options": [
+    "CₙH₂ₙ₊₂",
+    "CₙH₂ₙ",
+    "CₙH₂ₙ₋₂",
+    "CₙHₙ"
+   ],
+   "answer": 1,
+   "hint": "One double bond.",
+   "explain": "CₙH₂ₙ.",
+   "topic": "Alkenes"
+  },
+  {
+   "id": "11-kech2-9.q2",
+   "q": "Propene + HBr mainly gives:",
+   "options": [
+    "1-bromopropane",
+    "2-bromopropane",
+    "propane",
+    "propyne"
+   ],
+   "answer": 1,
+   "hint": "Markovnikov.",
+   "explain": "2-bromopropane.",
+   "topic": "Alkenes"
+  },
+  {
+   "id": "11-kech2-9.q3",
+   "q": "Benzene mainly undergoes:",
+   "options": [
+    "addition",
+    "electrophilic substitution",
+    "elimination",
+    "free radical addition"
+   ],
+   "answer": 1,
+   "hint": "Keeps aromaticity.",
+   "explain": "Electrophilic substitution.",
+   "topic": "Aromatic hydrocarbons"
+  },
+  {
+   "id": "11-kech2-9.q4",
+   "q": "Hückel's rule needs π electrons equal to:",
+   "options": [
+    "4n",
+    "4n + 2",
+    "2n",
+    "n + 2"
+   ],
+   "answer": 1,
+   "hint": "Aromatic.",
+   "explain": "4n + 2.",
+   "topic": "Aromatic hydrocarbons"
+  },
+  {
+   "id": "11-kech2-9.q5",
+   "q": "The most stable conformation of ethane is:",
+   "options": [
+    "eclipsed",
+    "staggered",
+    "skew",
+    "planar"
+   ],
+   "answer": 1,
+   "hint": "Least repulsion.",
+   "explain": "Staggered.",
+   "topic": "Alkanes"
+  }
+ ],
+ "11-kemh1-1": [
+  {
+   "id": "11-kemh1-1.q1",
+   "q": "Number of subsets of a set with 3 elements:",
+   "options": [
+    "3",
+    "6",
+    "8",
+    "9"
+   ],
+   "answer": 2,
+   "hint": "2ⁿ.",
+   "explain": "2³ = 8.",
+   "topic": "Types and subsets"
+  },
+  {
+   "id": "11-kemh1-1.q2",
+   "q": "A ∩ B contains elements:",
+   "options": [
+    "in A or B",
+    "in both A and B",
+    "in A only",
+    "in neither"
+   ],
+   "answer": 1,
+   "hint": "Intersection.",
+   "explain": "In both.",
+   "topic": "Operations"
+  },
+  {
+   "id": "11-kemh1-1.q3",
+   "q": "(A ∪ B)′ equals:",
+   "options": [
+    "A′ ∪ B′",
+    "A′ ∩ B′",
+    "A ∩ B",
+    "A − B"
+   ],
+   "answer": 1,
+   "hint": "De Morgan.",
+   "explain": "A′ ∩ B′.",
+   "topic": "Laws and counting"
+  },
+  {
+   "id": "11-kemh1-1.q4",
+   "q": "If n(A) = 20, n(B) = 15, n(A ∩ B) = 5, then n(A ∪ B) is:",
+   "options": [
+    "40",
+    "30",
+    "35",
+    "25"
+   ],
+   "answer": 1,
+   "hint": "Add and subtract overlap.",
+   "explain": "20 + 15 − 5 = 30.",
+   "topic": "Laws and counting"
+  },
+  {
+   "id": "11-kemh1-1.q5",
+   "q": "{x : x is even, 1 < x < 9} in roster form is:",
+   "options": [
+    "{2,4,6,8}",
+    "{1,3,5,7}",
+    "{2,4,6}",
+    "{4,6,8}"
+   ],
+   "answer": 0,
+   "hint": "Even numbers between.",
+   "explain": "{2, 4, 6, 8}.",
+   "topic": "Representing sets"
+  }
+ ],
+ "11-kemh1-2": [
+  {
+   "id": "11-kemh1-2.q1",
+   "q": "If n(A) = 3 and n(B) = 4, n(A × B) is:",
+   "options": [
+    "7",
+    "12",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "hint": "Multiply.",
+   "explain": "3 × 4 = 12.",
+   "topic": "Cartesian product"
+  },
+  {
+   "id": "11-kemh1-2.q2",
+   "q": "A relation from A to B is a subset of:",
+   "options": [
+    "A",
+    "B",
+    "A × B",
+    "A ∪ B"
+   ],
+   "answer": 2,
+   "hint": "Ordered pairs.",
+   "explain": "A × B.",
+   "topic": "Relations"
+  },
+  {
+   "id": "11-kemh1-2.q3",
+   "q": "A function assigns each input:",
+   "options": [
+    "many outputs",
+    "exactly one output",
+    "no output",
+    "two outputs"
+   ],
+   "answer": 1,
+   "hint": "Definition.",
+   "explain": "Exactly one output.",
+   "topic": "Functions"
+  },
+  {
+   "id": "11-kemh1-2.q4",
+   "q": "The range of f(x) = x² for real x is:",
+   "options": [
+    "all reals",
+    "x ≥ 0",
+    "x < 0",
+    "{0}"
+   ],
+   "answer": 1,
+   "hint": "Squares are never negative.",
+   "explain": "[0, ∞).",
+   "topic": "Functions"
+  },
+  {
+   "id": "11-kemh1-2.q5",
+   "q": "If f(x) = x and g(x) = 2, then (f + g)(3) is:",
+   "options": [
+    "5",
+    "6",
+    "3",
+    "1"
+   ],
+   "answer": 0,
+   "hint": "3 + 2.",
+   "explain": "5.",
+   "topic": "Algebra of functions"
+  }
+ ],
+ "11-kemh1-3": [
+  {
+   "id": "11-kemh1-3.q1",
+   "q": "π/3 radians in degrees:",
+   "options": [
+    "30°",
+    "45°",
+    "60°",
+    "90°"
+   ],
+   "answer": 2,
+   "hint": "180/3.",
+   "explain": "60°.",
+   "topic": "Radian measure"
+  },
+  {
+   "id": "11-kemh1-3.q2",
+   "q": "In which quadrant is cosine negative and sine positive?",
+   "options": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "answer": 1,
+   "hint": "ASTC.",
+   "explain": "Second quadrant.",
+   "topic": "Signs in quadrants"
+  },
+  {
+   "id": "11-kemh1-3.q3",
+   "q": "sin 2A equals:",
+   "options": [
+    "2 sin A",
+    "2 sin A cos A",
+    "sin²A − cos²A",
+    "1 − sin²A"
+   ],
+   "answer": 1,
+   "hint": "Double angle.",
+   "explain": "2 sin A cos A.",
+   "topic": "Multiple angles"
+  },
+  {
+   "id": "11-kemh1-3.q4",
+   "q": "cos(A + B) equals:",
+   "options": [
+    "cosA cosB + sinA sinB",
+    "cosA cosB − sinA sinB",
+    "sinA cosB + cosA sinB",
+    "sinA sinB"
+   ],
+   "answer": 1,
+   "hint": "Sign flips.",
+   "explain": "cos A cos B − sin A sin B.",
+   "topic": "Sum and difference"
+  },
+  {
+   "id": "11-kemh1-3.q5",
+   "q": "Arc length for r = 10 cm, θ = 0.5 rad:",
+   "options": [
+    "5 cm",
+    "20 cm",
+    "0.05 cm",
+    "10 cm"
+   ],
+   "answer": 0,
+   "hint": "l = rθ.",
+   "explain": "10 × 0.5 = 5 cm.",
+   "topic": "Radian measure"
+  }
+ ],
+ "11-kemh1-4": [
+  {
+   "id": "11-kemh1-4.q1",
+   "q": "i² equals:",
+   "options": [
+    "1",
+    "−1",
+    "i",
+    "0"
+   ],
+   "answer": 1,
+   "hint": "Definition.",
+   "explain": "−1.",
+   "topic": "Complex numbers"
+  },
+  {
+   "id": "11-kemh1-4.q2",
+   "q": "Modulus of 3 + 4i:",
+   "options": [
+    "7",
+    "5",
+    "1",
+    "25"
+   ],
+   "answer": 1,
+   "hint": "√(9+16).",
+   "explain": "5.",
+   "topic": "Modulus and argument"
+  },
+  {
+   "id": "11-kemh1-4.q3",
+   "q": "Conjugate of 2 − 5i:",
+   "options": [
+    "2 + 5i",
+    "−2 + 5i",
+    "−2 − 5i",
+    "5 − 2i"
+   ],
+   "answer": 0,
+   "hint": "Flip the sign of i.",
+   "explain": "2 + 5i.",
+   "topic": "Algebra"
+  },
+  {
+   "id": "11-kemh1-4.q4",
+   "q": "Roots of x² + 1 = 0:",
+   "options": [
+    "±1",
+    "±i",
+    "0",
+    "none"
+   ],
+   "answer": 1,
+   "hint": "x² = −1.",
+   "explain": "±i.",
+   "topic": "Quadratics"
+  },
+  {
+   "id": "11-kemh1-4.q5",
+   "q": "i⁴ equals:",
+   "options": [
+    "i",
+    "−1",
+    "1",
+    "−i"
+   ],
+   "answer": 2,
+   "hint": "(i²)².",
+   "explain": "1.",
+   "topic": "Complex numbers"
+  }
+ ],
+ "11-kemh1-5": [
+  {
+   "id": "11-kemh1-5.q1",
+   "q": "Solve −2x > 6:",
+   "options": [
+    "x > −3",
+    "x < −3",
+    "x > 3",
+    "x < 3"
+   ],
+   "answer": 1,
+   "hint": "Divide by −2, flip.",
+   "explain": "x < −3.",
+   "topic": "Rules"
+  },
+  {
+   "id": "11-kemh1-5.q2",
+   "q": "Solve 3x − 5 ≤ 7:",
+   "options": [
+    "x ≤ 4",
+    "x ≥ 4",
+    "x ≤ 2",
+    "x < 4"
+   ],
+   "answer": 0,
+   "hint": "3x ≤ 12.",
+   "explain": "x ≤ 4.",
+   "topic": "One variable"
+  },
+  {
+   "id": "11-kemh1-5.q3",
+   "q": "x + y < 5 represents a:",
+   "options": [
+    "line",
+    "half-plane",
+    "circle",
+    "point"
+   ],
+   "answer": 1,
+   "hint": "One side of a line.",
+   "explain": "A half-plane.",
+   "topic": "Two variables"
+  },
+  {
+   "id": "11-kemh1-5.q4",
+   "q": "On a number line, x ≥ 2 uses at 2 a:",
+   "options": [
+    "open circle",
+    "closed circle",
+    "cross",
+    "nothing"
+   ],
+   "answer": 1,
+   "hint": "Includes 2.",
+   "explain": "Closed (filled) circle.",
+   "topic": "One variable"
+  },
+  {
+   "id": "11-kemh1-5.q5",
+   "q": "The solution of a system of inequalities is the:",
+   "options": [
+    "union",
+    "common region",
+    "empty set always",
+    "line"
+   ],
+   "answer": 1,
+   "hint": "All true together.",
+   "explain": "The common region.",
+   "topic": "Systems"
+  }
+ ],
+ "11-kemh1-6": [
+  {
+   "id": "11-kemh1-6.q1",
+   "q": "5! equals:",
+   "options": [
+    "25",
+    "120",
+    "60",
+    "24"
+   ],
+   "answer": 1,
+   "hint": "5×4×3×2×1.",
+   "explain": "120.",
+   "topic": "Factorial"
+  },
+  {
+   "id": "11-kemh1-6.q2",
+   "q": "⁵P₂ equals:",
+   "options": [
+    "10",
+    "20",
+    "25",
+    "60"
+   ],
+   "answer": 1,
+   "hint": "5 × 4.",
+   "explain": "20.",
+   "topic": "Permutations"
+  },
+  {
+   "id": "11-kemh1-6.q3",
+   "q": "¹⁰C₂ (handshakes among 10 people):",
+   "options": [
+    "20",
+    "45",
+    "90",
+    "100"
+   ],
+   "answer": 1,
+   "hint": "10×9/2.",
+   "explain": "45.",
+   "topic": "Combinations"
+  },
+  {
+   "id": "11-kemh1-6.q4",
+   "q": "Arrangements of the letters of BOOK:",
+   "options": [
+    "24",
+    "12",
+    "6",
+    "4"
+   ],
+   "answer": 1,
+   "hint": "Two O's repeat.",
+   "explain": "4!/2! = 12.",
+   "topic": "Permutations"
+  },
+  {
+   "id": "11-kemh1-6.q5",
+   "q": "ⁿCᵣ equals:",
+   "options": [
+    "ⁿCₙ₋ᵣ",
+    "ⁿPᵣ",
+    "n!",
+    "r!"
+   ],
+   "answer": 0,
+   "hint": "Choose r or leave n − r.",
+   "explain": "ⁿCₙ₋ᵣ.",
+   "topic": "Combinations"
+  }
+ ],
+ "11-kemh1-7": [
+  {
+   "id": "11-kemh1-7.q1",
+   "q": "Number of terms in (a + b)⁶:",
+   "options": [
+    "6",
+    "7",
+    "5",
+    "12"
+   ],
+   "answer": 1,
+   "hint": "n + 1.",
+   "explain": "7.",
+   "topic": "Binomial theorem"
+  },
+  {
+   "id": "11-kemh1-7.q2",
+   "q": "Coefficients of (a + b)³:",
+   "options": [
+    "1,2,1",
+    "1,3,3,1",
+    "1,4,6,4,1",
+    "1,1"
+   ],
+   "answer": 1,
+   "hint": "Pascal's row 3.",
+   "explain": "1, 3, 3, 1.",
+   "topic": "Pascal's triangle"
+  },
+  {
+   "id": "11-kemh1-7.q3",
+   "q": "The general term of (a + b)ⁿ is:",
+   "options": [
+    "ⁿCᵣ aʳ bʳ",
+    "ⁿCᵣ aⁿ⁻ʳ bʳ",
+    "aⁿbⁿ",
+    "ⁿPᵣ aⁿ"
+   ],
+   "answer": 1,
+   "hint": "Tᵣ₊₁.",
+   "explain": "ⁿCᵣ aⁿ⁻ʳ bʳ.",
+   "topic": "General term"
+  },
+  {
+   "id": "11-kemh1-7.q4",
+   "q": "Sum of binomial coefficients of (1 + x)⁵:",
+   "options": [
+    "5",
+    "10",
+    "32",
+    "25"
+   ],
+   "answer": 2,
+   "hint": "Put x = 1.",
+   "explain": "2⁵ = 32.",
+   "topic": "Uses"
+  },
+  {
+   "id": "11-kemh1-7.q5",
+   "q": "(x + 1)² expands to:",
+   "options": [
+    "x² + 1",
+    "x² + 2x + 1",
+    "x² + x + 1",
+    "2x + 1"
+   ],
+   "answer": 1,
+   "hint": "Square.",
+   "explain": "x² + 2x + 1.",
+   "topic": "Binomial theorem"
+  }
+ ],
+ "11-kemh1-8": [
+  {
+   "id": "11-kemh1-8.q1",
+   "q": "The 10th term of 2, 5, 8, …:",
+   "options": [
+    "29",
+    "30",
+    "32",
+    "27"
+   ],
+   "answer": 0,
+   "hint": "a + 9d.",
+   "explain": "2 + 27 = 29.",
+   "topic": "Arithmetic progression"
+  },
+  {
+   "id": "11-kemh1-8.q2",
+   "q": "Common ratio of 3, 6, 12, 24:",
+   "options": [
+    "3",
+    "2",
+    "6",
+    "1/2"
+   ],
+   "answer": 1,
+   "hint": "Divide terms.",
+   "explain": "2.",
+   "topic": "Geometric progression"
+  },
+  {
+   "id": "11-kemh1-8.q3",
+   "q": "Sum of 1 + 1/2 + 1/4 + … to infinity:",
+   "options": [
+    "1",
+    "2",
+    "∞",
+    "1.5"
+   ],
+   "answer": 1,
+   "hint": "a/(1 − r).",
+   "explain": "1/(1/2) = 2.",
+   "topic": "Infinite GP and AM-GM"
+  },
+  {
+   "id": "11-kemh1-8.q4",
+   "q": "GM of 4 and 9:",
+   "options": [
+    "6",
+    "6.5",
+    "13",
+    "36"
+   ],
+   "answer": 0,
+   "hint": "√(ab).",
+   "explain": "√36 = 6.",
+   "topic": "Geometric progression"
+  },
+  {
+   "id": "11-kemh1-8.q5",
+   "q": "Sum of the first 10 natural numbers:",
+   "options": [
+    "45",
+    "55",
+    "50",
+    "100"
+   ],
+   "answer": 1,
+   "hint": "n(n+1)/2.",
+   "explain": "55.",
+   "topic": "Arithmetic progression"
+  }
+ ],
+ "11-kemh1-9": [
+  {
+   "id": "11-kemh1-9.q1",
+   "q": "Slope of the line through (1, 2) and (3, 6):",
+   "options": [
+    "2",
+    "4",
+    "1/2",
+    "3"
+   ],
+   "answer": 0,
+   "hint": "Rise/run.",
+   "explain": "(6−2)/(3−1) = 2.",
+   "topic": "Slope"
+  },
+  {
+   "id": "11-kemh1-9.q2",
+   "q": "y = mx + c is the:",
+   "options": [
+    "intercept form",
+    "slope-intercept form",
+    "normal form",
+    "point form"
+   ],
+   "answer": 1,
+   "hint": "m and c.",
+   "explain": "Slope-intercept form.",
+   "topic": "Forms of a line"
+  },
+  {
+   "id": "11-kemh1-9.q3",
+   "q": "Distance of (0,0) from 3x + 4y − 10 = 0:",
+   "options": [
+    "2",
+    "10",
+    "5",
+    "1"
+   ],
+   "answer": 0,
+   "hint": "|−10|/5.",
+   "explain": "2.",
+   "topic": "Distance from a line"
+  },
+  {
+   "id": "11-kemh1-9.q4",
+   "q": "Two lines are perpendicular if:",
+   "options": [
+    "m₁ = m₂",
+    "m₁m₂ = −1",
+    "m₁ + m₂ = 0",
+    "m₁m₂ = 1"
+   ],
+   "answer": 1,
+   "hint": "Negative reciprocals.",
+   "explain": "m₁m₂ = −1.",
+   "topic": "Slope"
+  },
+  {
+   "id": "11-kemh1-9.q5",
+   "q": "The x-intercept of x/3 + y/5 = 1 is:",
+   "options": [
+    "3",
+    "5",
+    "15",
+    "1"
+   ],
+   "answer": 0,
+   "hint": "Intercept form.",
+   "explain": "3.",
+   "topic": "Forms of a line"
+  }
+ ],
+ "11-kemh1-10": [
+  {
+   "id": "11-kemh1-10.q1",
+   "q": "Eccentricity of a parabola:",
+   "options": [
+    "0",
+    "1",
+    "less than 1",
+    "more than 1"
+   ],
+   "answer": 1,
+   "hint": "Exactly 1.",
+   "explain": "e = 1.",
+   "topic": "Parabola"
+  },
+  {
+   "id": "11-kemh1-10.q2",
+   "q": "Centre of (x − 2)² + (y + 3)² = 16:",
+   "options": [
+    "(2, −3)",
+    "(−2, 3)",
+    "(2, 3)",
+    "(4, 4)"
+   ],
+   "answer": 0,
+   "hint": "Signs flip.",
+   "explain": "(2, −3).",
+   "topic": "Circle"
+  },
+  {
+   "id": "11-kemh1-10.q3",
+   "q": "For an ellipse, c² equals:",
+   "options": [
+    "a² + b²",
+    "a² − b²",
+    "b² − a²",
+    "ab"
+   ],
+   "answer": 1,
+   "hint": "a > b.",
+   "explain": "a² − b².",
+   "topic": "Ellipse"
+  },
+  {
+   "id": "11-kemh1-10.q4",
+   "q": "Focus of y² = 8x is:",
+   "options": [
+    "(2, 0)",
+    "(8, 0)",
+    "(0, 2)",
+    "(4, 0)"
+   ],
+   "answer": 0,
+   "hint": "4a = 8.",
+   "explain": "a = 2, focus (2, 0).",
+   "topic": "Parabola"
+  },
+  {
+   "id": "11-kemh1-10.q5",
+   "q": "A hyperbola has eccentricity:",
+   "options": [
+    "0",
+    "1",
+    "< 1",
+    "> 1"
+   ],
+   "answer": 3,
+   "hint": "Open curve.",
+   "explain": "e > 1.",
+   "topic": "Hyperbola"
+  }
+ ],
+ "11-kemh1-11": [
+  {
+   "id": "11-kemh1-11.q1",
+   "q": "Number of octants in space:",
+   "options": [
+    "4",
+    "6",
+    "8",
+    "12"
+   ],
+   "answer": 2,
+   "hint": "Three planes.",
+   "explain": "Eight.",
+   "topic": "Axes and planes"
+  },
+  {
+   "id": "11-kemh1-11.q2",
+   "q": "Distance of (1, 2, 2) from the origin:",
+   "options": [
+    "5",
+    "3",
+    "9",
+    "√5"
+   ],
+   "answer": 1,
+   "hint": "√(1+4+4).",
+   "explain": "3.",
+   "topic": "Distance formula"
+  },
+  {
+   "id": "11-kemh1-11.q3",
+   "q": "A point on the z-axis has the form:",
+   "options": [
+    "(x, 0, 0)",
+    "(0, y, 0)",
+    "(0, 0, z)",
+    "(x, y, 0)"
+   ],
+   "answer": 2,
+   "hint": "Only z non-zero.",
+   "explain": "(0, 0, z).",
+   "topic": "Coordinates"
+  },
+  {
+   "id": "11-kemh1-11.q4",
+   "q": "A point in the YZ-plane has:",
+   "options": [
+    "x = 0",
+    "y = 0",
+    "z = 0",
+    "all zero"
+   ],
+   "answer": 0,
+   "hint": "No x part.",
+   "explain": "x = 0.",
+   "topic": "Axes and planes"
+  },
+  {
+   "id": "11-kemh1-11.q5",
+   "q": "Distance between (1,0,0) and (4,4,0):",
+   "options": [
+    "5",
+    "7",
+    "25",
+    "3"
+   ],
+   "answer": 0,
+   "hint": "√(9+16).",
+   "explain": "5.",
+   "topic": "Distance formula"
+  }
+ ],
+ "11-kemh1-12": [
+  {
+   "id": "11-kemh1-12.q1",
+   "q": "lim(x→0) sin x / x equals:",
+   "options": [
+    "0",
+    "1",
+    "∞",
+    "undefined"
+   ],
+   "answer": 1,
+   "hint": "Standard limit.",
+   "explain": "1.",
+   "topic": "Standard limits"
+  },
+  {
+   "id": "11-kemh1-12.q2",
+   "q": "d/dx (x³) is:",
+   "options": [
+    "3x",
+    "3x²",
+    "x²",
+    "x³/3"
+   ],
+   "answer": 1,
+   "hint": "Power rule.",
+   "explain": "3x².",
+   "topic": "Rules"
+  },
+  {
+   "id": "11-kemh1-12.q3",
+   "q": "lim(x→2) (x² − 4)/(x − 2) equals:",
+   "options": [
+    "2",
+    "4",
+    "0",
+    "undefined"
+   ],
+   "answer": 1,
+   "hint": "Factor.",
+   "explain": "x + 2 → 4.",
+   "topic": "Standard limits"
+  },
+  {
+   "id": "11-kemh1-12.q4",
+   "q": "The derivative gives the slope of the:",
+   "options": [
+    "secant",
+    "tangent",
+    "axis",
+    "normal"
+   ],
+   "answer": 1,
+   "hint": "Instant rate.",
+   "explain": "Tangent.",
+   "topic": "Derivative"
+  },
+  {
+   "id": "11-kemh1-12.q5",
+   "q": "d/dx (sin x):",
+   "options": [
+    "−cos x",
+    "cos x",
+    "sin x",
+    "tan x"
+   ],
+   "answer": 1,
+   "hint": "Standard.",
+   "explain": "cos x.",
+   "topic": "Rules"
+  }
+ ],
+ "11-kemh1-13": [
+  {
+   "id": "11-kemh1-13.q1",
+   "q": "Range of 3, 7, 2, 9, 5:",
+   "options": [
+    "7",
+    "9",
+    "6",
+    "5"
+   ],
+   "answer": 0,
+   "hint": "Max − min.",
+   "explain": "9 − 2 = 7.",
+   "topic": "Range and mean deviation"
+  },
+  {
+   "id": "11-kemh1-13.q2",
+   "q": "Standard deviation is the square root of:",
+   "options": [
+    "mean",
+    "variance",
+    "range",
+    "median"
+   ],
+   "answer": 1,
+   "hint": "σ = √σ².",
+   "explain": "Variance.",
+   "topic": "Standard deviation"
+  },
+  {
+   "id": "11-kemh1-13.q3",
+   "q": "Lower coefficient of variation means:",
+   "options": [
+    "more variation",
+    "more consistency",
+    "larger mean",
+    "no data"
+   ],
+   "answer": 1,
+   "hint": "Less spread.",
+   "explain": "More consistent.",
+   "topic": "Coefficient of variation"
+  },
+  {
+   "id": "11-kemh1-13.q4",
+   "q": "Variance of 2, 4, 6 (mean 4):",
+   "options": [
+    "8/3",
+    "4",
+    "2",
+    "6"
+   ],
+   "answer": 0,
+   "hint": "(4+0+4)/3.",
+   "explain": "8/3.",
+   "topic": "Variance"
+  },
+  {
+   "id": "11-kemh1-13.q5",
+   "q": "Mean deviation uses:",
+   "options": [
+    "squared deviations",
+    "absolute deviations",
+    "ranks",
+    "frequencies only"
+   ],
+   "answer": 1,
+   "hint": "|x − x̄|.",
+   "explain": "Absolute deviations.",
+   "topic": "Range and mean deviation"
+  }
+ ],
+ "11-kemh1-14": [
+  {
+   "id": "11-kemh1-14.q1",
+   "q": "Sample space of tossing a coin twice has how many outcomes?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "8"
+   ],
+   "answer": 2,
+   "hint": "2 × 2.",
+   "explain": "Four.",
+   "topic": "Sample space and events"
+  },
+  {
+   "id": "11-kemh1-14.q2",
+   "q": "If P(E) = 0.3, then P(not E) is:",
+   "options": [
+    "0.3",
+    "0.7",
+    "1.3",
+    "0"
+   ],
+   "answer": 1,
+   "hint": "Complement.",
+   "explain": "0.7.",
+   "topic": "Axioms"
+  },
+  {
+   "id": "11-kemh1-14.q3",
+   "q": "Mutually exclusive events have:",
+   "options": [
+    "A ∩ B = S",
+    "A ∩ B = ∅",
+    "A = B",
+    "P(A) = 1"
+   ],
+   "answer": 1,
+   "hint": "Can't both happen.",
+   "explain": "A ∩ B is empty.",
+   "topic": "Types of events"
+  },
+  {
+   "id": "11-kemh1-14.q4",
+   "q": "P(A) = 0.5, P(B) = 0.4, P(A ∩ B) = 0.2. P(A ∪ B):",
+   "options": [
+    "0.9",
+    "0.7",
+    "0.1",
+    "1.1"
+   ],
+   "answer": 1,
+   "hint": "Addition rule.",
+   "explain": "0.5 + 0.4 − 0.2 = 0.7.",
+   "topic": "Addition rule"
+  },
+  {
+   "id": "11-kemh1-14.q5",
+   "q": "Probability of an impossible event:",
+   "options": [
+    "1",
+    "0",
+    "0.5",
+    "−1"
+   ],
+   "answer": 1,
+   "hint": "Never happens.",
+   "explain": "0.",
+   "topic": "Axioms"
+  }
+ ],
+ "11-keph1-1": [
+  {
+   "id": "11-keph1-1.q1",
+   "q": "The SI unit of mass is:",
+   "options": [
+    "gram",
+    "kilogram",
+    "pound",
+    "newton"
+   ],
+   "answer": 1,
+   "hint": "Base unit.",
+   "explain": "The kilogram.",
+   "topic": "SI units"
+  },
+  {
+   "id": "11-keph1-1.q2",
+   "q": "Dimensions of velocity:",
+   "options": [
+    "[L T]",
+    "[L T⁻¹]",
+    "[M L T⁻²]",
+    "[L² T⁻¹]"
+   ],
+   "answer": 1,
+   "hint": "Distance over time.",
+   "explain": "[L T⁻¹].",
+   "topic": "Dimensions"
+  },
+  {
+   "id": "11-keph1-1.q3",
+   "q": "Number of significant figures in 0.00250:",
+   "options": [
+    "2",
+    "3",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "hint": "Leading zeros don't count.",
+   "explain": "2, 5, 0: three.",
+   "topic": "Significant figures"
+  },
+  {
+   "id": "11-keph1-1.q4",
+   "q": "Dimensional analysis cannot find:",
+   "options": [
+    "units",
+    "dimensionless constants",
+    "correctness of form",
+    "conversions"
+   ],
+   "answer": 1,
+   "hint": "Like 2π.",
+   "explain": "It cannot find numeric constants.",
+   "topic": "Dimensional analysis"
+  },
+  {
+   "id": "11-keph1-1.q5",
+   "q": "Dimensions of force are:",
+   "options": [
+    "[M L T⁻²]",
+    "[M L² T⁻²]",
+    "[M T⁻¹]",
+    "[L T⁻²]"
+   ],
+   "answer": 0,
+   "hint": "F = ma.",
+   "explain": "[M L T⁻²].",
+   "topic": "Dimensions"
+  }
+ ],
+ "11-keph1-2": [
+  {
+   "id": "11-keph1-2.q1",
+   "q": "The slope of a velocity-time graph gives:",
+   "options": [
+    "displacement",
+    "acceleration",
+    "speed",
+    "distance"
+   ],
+   "answer": 1,
+   "hint": "Change in v per time.",
+   "explain": "Acceleration.",
+   "topic": "Acceleration"
+  },
+  {
+   "id": "11-keph1-2.q2",
+   "q": "A car from rest at 2 m/s² for 5 s reaches:",
+   "options": [
+    "5 m/s",
+    "10 m/s",
+    "25 m/s",
+    "2.5 m/s"
+   ],
+   "answer": 1,
+   "hint": "v = u + at.",
+   "explain": "0 + 2 × 5 = 10 m/s.",
+   "topic": "Kinematic equations"
+  },
+  {
+   "id": "11-keph1-2.q3",
+   "q": "At the top of a vertical throw, velocity is:",
+   "options": [
+    "maximum",
+    "zero",
+    "g",
+    "negative maximum"
+   ],
+   "answer": 1,
+   "hint": "Momentarily stops.",
+   "explain": "Velocity is zero, acceleration still g.",
+   "topic": "Acceleration"
+  },
+  {
+   "id": "11-keph1-2.q4",
+   "q": "Two cars at 60 and 40 km/h in the same direction: relative velocity is:",
+   "options": [
+    "100 km/h",
+    "20 km/h",
+    "60 km/h",
+    "40 km/h"
+   ],
+   "answer": 1,
+   "hint": "Subtract.",
+   "explain": "20 km/h.",
+   "topic": "Relative velocity"
+  },
+  {
+   "id": "11-keph1-2.q5",
+   "q": "Area under a v-t graph gives:",
+   "options": [
+    "acceleration",
+    "displacement",
+    "force",
+    "jerk"
+   ],
+   "answer": 1,
+   "hint": "v × t.",
+   "explain": "Displacement.",
+   "topic": "Acceleration"
+  }
+ ],
+ "11-keph1-3": [
+  {
+   "id": "11-keph1-3.q1",
+   "q": "Range of a projectile is maximum at:",
+   "options": [
+    "30°",
+    "45°",
+    "60°",
+    "90°"
+   ],
+   "answer": 1,
+   "hint": "sin 2θ = 1.",
+   "explain": "At 45°.",
+   "topic": "Projectile results"
+  },
+  {
+   "id": "11-keph1-3.q2",
+   "q": "In projectile motion, horizontal velocity:",
+   "options": [
+    "increases",
+    "decreases",
+    "stays constant",
+    "becomes zero"
+   ],
+   "answer": 2,
+   "hint": "No horizontal force.",
+   "explain": "It stays constant.",
+   "topic": "Projectile motion"
+  },
+  {
+   "id": "11-keph1-3.q3",
+   "q": "Centripetal acceleration equals:",
+   "options": [
+    "v/r",
+    "v²/r",
+    "vr",
+    "r/v²"
+   ],
+   "answer": 1,
+   "hint": "Towards centre.",
+   "explain": "v²/r.",
+   "topic": "Circular motion"
+  },
+  {
+   "id": "11-keph1-3.q4",
+   "q": "Horizontal component of a vector A at angle θ:",
+   "options": [
+    "A sin θ",
+    "A cos θ",
+    "A tan θ",
+    "A"
+   ],
+   "answer": 1,
+   "hint": "Adjacent side.",
+   "explain": "A cos θ.",
+   "topic": "Vectors"
+  },
+  {
+   "id": "11-keph1-3.q5",
+   "q": "The path of a projectile is a:",
+   "options": [
+    "straight line",
+    "circle",
+    "parabola",
+    "hyperbola"
+   ],
+   "answer": 2,
+   "hint": "Uniform + accelerated.",
+   "explain": "A parabola.",
+   "topic": "Projectile motion"
+  }
+ ],
+ "11-keph1-4": [
+  {
+   "id": "11-keph1-4.q1",
+   "q": "F = ma is Newton's:",
+   "options": [
+    "first law",
+    "second law",
+    "third law",
+    "law of gravitation"
+   ],
+   "answer": 1,
+   "hint": "Force and acceleration.",
+   "explain": "Second law.",
+   "topic": "Second law"
+  },
+  {
+   "id": "11-keph1-4.q2",
+   "q": "A gun recoils because of:",
+   "options": [
+    "first law",
+    "conservation of momentum",
+    "friction",
+    "gravity"
+   ],
+   "answer": 1,
+   "hint": "Total momentum zero.",
+   "explain": "Momentum is conserved.",
+   "topic": "Third law and momentum"
+  },
+  {
+   "id": "11-keph1-4.q3",
+   "q": "Impulse equals:",
+   "options": [
+    "force × distance",
+    "change in momentum",
+    "mass × velocity²",
+    "work"
+   ],
+   "answer": 1,
+   "hint": "F Δt.",
+   "explain": "Impulse = Δp.",
+   "topic": "Second law"
+  },
+  {
+   "id": "11-keph1-4.q4",
+   "q": "The tendency to resist change in motion is:",
+   "options": [
+    "friction",
+    "inertia",
+    "momentum",
+    "impulse"
+   ],
+   "answer": 1,
+   "hint": "First law.",
+   "explain": "Inertia.",
+   "topic": "First law"
+  },
+  {
+   "id": "11-keph1-4.q5",
+   "q": "Kinetic friction compared with maximum static friction is usually:",
+   "options": [
+    "greater",
+    "smaller",
+    "equal",
+    "zero"
+   ],
+   "answer": 1,
+   "hint": "Easier to keep sliding.",
+   "explain": "Kinetic friction is smaller.",
+   "topic": "Friction and circular motion"
+  }
+ ],
+ "11-keph1-5": [
+  {
+   "id": "11-keph1-5.q1",
+   "q": "Work done when force is perpendicular to displacement:",
+   "options": [
+    "maximum",
+    "zero",
+    "negative",
+    "infinite"
+   ],
+   "answer": 1,
+   "hint": "cos 90° = 0.",
+   "explain": "Zero.",
+   "topic": "Work"
+  },
+  {
+   "id": "11-keph1-5.q2",
+   "q": "Kinetic energy of 2 kg at 3 m/s:",
+   "options": [
+    "6 J",
+    "9 J",
+    "18 J",
+    "3 J"
+   ],
+   "answer": 1,
+   "hint": "½mv².",
+   "explain": "½ × 2 × 9 = 9 J.",
+   "topic": "Work-energy theorem"
+  },
+  {
+   "id": "11-keph1-5.q3",
+   "q": "PE stored in a spring:",
+   "options": [
+    "kx",
+    "½kx²",
+    "kx²",
+    "mgh"
+   ],
+   "answer": 1,
+   "hint": "Elastic.",
+   "explain": "½kx².",
+   "topic": "Potential energy and conservation"
+  },
+  {
+   "id": "11-keph1-5.q4",
+   "q": "In an elastic collision, which is conserved?",
+   "options": [
+    "only momentum",
+    "only KE",
+    "both momentum and KE",
+    "neither"
+   ],
+   "answer": 2,
+   "hint": "Perfectly bouncy.",
+   "explain": "Both are conserved.",
+   "topic": "Power and collisions"
+  },
+  {
+   "id": "11-keph1-5.q5",
+   "q": "The SI unit of power is:",
+   "options": [
+    "joule",
+    "watt",
+    "newton",
+    "pascal"
+   ],
+   "answer": 1,
+   "hint": "J/s.",
+   "explain": "Watt.",
+   "topic": "Power and collisions"
+  }
+ ],
+ "11-keph1-6": [
+  {
+   "id": "11-keph1-6.q1",
+   "q": "Torque is:",
+   "options": [
+    "r · F",
+    "r × F",
+    "F/r",
+    "mr²"
+   ],
+   "answer": 1,
+   "hint": "Turning effect.",
+   "explain": "τ = r × F.",
+   "topic": "Torque and angular momentum"
+  },
+  {
+   "id": "11-keph1-6.q2",
+   "q": "Rotational kinetic energy is:",
+   "options": [
+    "½mv²",
+    "½Iω²",
+    "Iω",
+    "mgh"
+   ],
+   "answer": 1,
+   "hint": "Rotational form.",
+   "explain": "½Iω².",
+   "topic": "Moment of inertia"
+  },
+  {
+   "id": "11-keph1-6.q3",
+   "q": "A skater pulls in her arms; her angular speed:",
+   "options": [
+    "decreases",
+    "increases",
+    "stays same",
+    "becomes zero"
+   ],
+   "answer": 1,
+   "hint": "I falls, L constant.",
+   "explain": "It increases.",
+   "topic": "Conservation"
+  },
+  {
+   "id": "11-keph1-6.q4",
+   "q": "Moment of inertia depends on:",
+   "options": [
+    "mass only",
+    "mass and its distribution about the axis",
+    "speed",
+    "torque"
+   ],
+   "answer": 1,
+   "hint": "Σmr².",
+   "explain": "Mass and how far it is from the axis.",
+   "topic": "Moment of inertia"
+  },
+  {
+   "id": "11-keph1-6.q5",
+   "q": "The centre of mass of a uniform rod is at its:",
+   "options": [
+    "one end",
+    "middle",
+    "one-third point",
+    "outside"
+   ],
+   "answer": 1,
+   "hint": "Symmetry.",
+   "explain": "At the middle.",
+   "topic": "Centre of mass"
+  }
+ ],
+ "11-keph1-7": [
+  {
+   "id": "11-keph1-7.q1",
+   "q": "Gravitational force varies with distance as:",
+   "options": [
+    "1/r",
+    "1/r²",
+    "r",
+    "r²"
+   ],
+   "answer": 1,
+   "hint": "Inverse square.",
+   "explain": "1/r².",
+   "topic": "Universal law"
+  },
+  {
+   "id": "11-keph1-7.q2",
+   "q": "Escape speed from Earth is about:",
+   "options": [
+    "7.9 km/s",
+    "11.2 km/s",
+    "3 km/s",
+    "30 km/s"
+   ],
+   "answer": 1,
+   "hint": "√(2gR).",
+   "explain": "About 11.2 km/s.",
+   "topic": "Escape speed and satellites"
+  },
+  {
+   "id": "11-keph1-7.q3",
+   "q": "Kepler's third law states:",
+   "options": [
+    "T ∝ r",
+    "T² ∝ r³",
+    "T³ ∝ r²",
+    "T ∝ r²"
+   ],
+   "answer": 1,
+   "hint": "Periods and orbits.",
+   "explain": "T² ∝ r³.",
+   "topic": "Kepler's laws"
+  },
+  {
+   "id": "11-keph1-7.q4",
+   "q": "Value of g as we go up from Earth's surface:",
+   "options": [
+    "increases",
+    "decreases",
+    "stays same",
+    "doubles"
+   ],
+   "answer": 1,
+   "hint": "Farther from centre.",
+   "explain": "It decreases.",
+   "topic": "Variation of g"
+  },
+  {
+   "id": "11-keph1-7.q5",
+   "q": "A geostationary satellite has a period of:",
+   "options": [
+    "12 h",
+    "24 h",
+    "1 h",
+    "365 days"
+   ],
+   "answer": 1,
+   "hint": "Matches Earth's spin.",
+   "explain": "24 hours.",
+   "topic": "Escape speed and satellites"
+  }
+ ],
+ "11-keph2-8": [
+  {
+   "id": "11-keph2-8.q1",
+   "q": "Strain has:",
+   "options": [
+    "units of N",
+    "units of m",
+    "no units",
+    "units of Pa"
+   ],
+   "answer": 2,
+   "hint": "A ratio.",
+   "explain": "It is dimensionless.",
+   "topic": "Stress and strain"
+  },
+  {
+   "id": "11-keph2-8.q2",
+   "q": "Hooke's law holds within the:",
+   "options": [
+    "plastic region",
+    "elastic limit",
+    "breaking point",
+    "yield point"
+   ],
+   "answer": 1,
+   "hint": "Before permanent change.",
+   "explain": "Within the elastic limit.",
+   "topic": "Hooke's law"
+  },
+  {
+   "id": "11-keph2-8.q3",
+   "q": "Young's modulus relates to change in:",
+   "options": [
+    "volume",
+    "length",
+    "shape",
+    "temperature"
+   ],
+   "answer": 1,
+   "hint": "Stretching.",
+   "explain": "Length.",
+   "topic": "Moduli"
+  },
+  {
+   "id": "11-keph2-8.q4",
+   "q": "The SI unit of stress is:",
+   "options": [
+    "N",
+    "Pa (N/m²)",
+    "J",
+    "no unit"
+   ],
+   "answer": 1,
+   "hint": "Force per area.",
+   "explain": "Pascal.",
+   "topic": "Stress and strain"
+  },
+  {
+   "id": "11-keph2-8.q5",
+   "q": "A material that breaks soon after the elastic limit is:",
+   "options": [
+    "ductile",
+    "brittle",
+    "plastic",
+    "elastomer"
+   ],
+   "answer": 1,
+   "hint": "Like glass.",
+   "explain": "Brittle.",
+   "topic": "Stress-strain curve"
+  }
+ ],
+ "11-keph2-9": [
+  {
+   "id": "11-keph2-9.q1",
+   "q": "Pressure at depth h in a liquid:",
+   "options": [
+    "ρgh",
+    "P₀ + ρgh",
+    "ρ/gh",
+    "P₀ − ρgh"
+   ],
+   "answer": 1,
+   "hint": "Add atmosphere.",
+   "explain": "P₀ + ρgh.",
+   "topic": "Pressure"
+  },
+  {
+   "id": "11-keph2-9.q2",
+   "q": "Faster fluid flow means:",
+   "options": [
+    "higher pressure",
+    "lower pressure",
+    "same pressure",
+    "no pressure"
+   ],
+   "answer": 1,
+   "hint": "Bernoulli.",
+   "explain": "Lower pressure.",
+   "topic": "Bernoulli's principle"
+  },
+  {
+   "id": "11-keph2-9.q3",
+   "q": "Stokes' law gives viscous force as:",
+   "options": [
+    "6πηrv",
+    "πr²v",
+    "ηv/r",
+    "mg"
+   ],
+   "answer": 0,
+   "hint": "Sphere in fluid.",
+   "explain": "F = 6πηrv.",
+   "topic": "Viscosity"
+  },
+  {
+   "id": "11-keph2-9.q4",
+   "q": "Hydraulic lifts work on:",
+   "options": [
+    "Bernoulli's principle",
+    "Pascal's law",
+    "Hooke's law",
+    "Archimedes only"
+   ],
+   "answer": 1,
+   "hint": "Pressure transmitted equally.",
+   "explain": "Pascal's law.",
+   "topic": "Pressure"
+  },
+  {
+   "id": "11-keph2-9.q5",
+   "q": "Water rises in a thin tube because of:",
+   "options": [
+    "viscosity",
+    "surface tension",
+    "gravity",
+    "Bernoulli"
+   ],
+   "answer": 1,
+   "hint": "Capillarity.",
+   "explain": "Surface tension.",
+   "topic": "Surface tension"
+  }
+ ],
+ "11-keph2-10": [
+  {
+   "id": "11-keph2-10.q1",
+   "q": "Q = mcΔT gives heat for:",
+   "options": [
+    "state change",
+    "temperature change",
+    "radiation",
+    "expansion"
+   ],
+   "answer": 1,
+   "hint": "No state change.",
+   "explain": "Temperature change.",
+   "topic": "Specific heat"
+  },
+  {
+   "id": "11-keph2-10.q2",
+   "q": "Heat absorbed at constant temperature during melting is:",
+   "options": [
+    "specific heat",
+    "latent heat",
+    "radiation",
+    "work"
+   ],
+   "answer": 1,
+   "hint": "Changes state.",
+   "explain": "Latent heat.",
+   "topic": "Latent heat"
+  },
+  {
+   "id": "11-keph2-10.q3",
+   "q": "Heat from the Sun reaches us by:",
+   "options": [
+    "conduction",
+    "convection",
+    "radiation",
+    "all equally"
+   ],
+   "answer": 2,
+   "hint": "Through vacuum.",
+   "explain": "Radiation.",
+   "topic": "Heat transfer"
+  },
+  {
+   "id": "11-keph2-10.q4",
+   "q": "0 °C on the Kelvin scale is:",
+   "options": [
+    "0 K",
+    "100 K",
+    "273.15 K",
+    "−273 K"
+   ],
+   "answer": 2,
+   "hint": "Add 273.15.",
+   "explain": "273.15 K.",
+   "topic": "Temperature and expansion"
+  },
+  {
+   "id": "11-keph2-10.q5",
+   "q": "Gaps in railway tracks allow for:",
+   "options": [
+    "rain",
+    "thermal expansion",
+    "sound",
+    "friction"
+   ],
+   "answer": 1,
+   "hint": "Rails grow in heat.",
+   "explain": "Thermal expansion.",
+   "topic": "Temperature and expansion"
+  }
+ ],
+ "11-keph2-11": [
+  {
+   "id": "11-keph2-11.q1",
+   "q": "The first law of thermodynamics is a statement of:",
+   "options": [
+    "momentum conservation",
+    "energy conservation",
+    "entropy decrease",
+    "charge conservation"
+   ],
+   "answer": 1,
+   "hint": "ΔQ = ΔU + ΔW.",
+   "explain": "Energy conservation.",
+   "topic": "First law"
+  },
+  {
+   "id": "11-keph2-11.q2",
+   "q": "In an adiabatic process:",
+   "options": [
+    "temperature is constant",
+    "no heat is exchanged",
+    "pressure is constant",
+    "volume is constant"
+   ],
+   "answer": 1,
+   "hint": "Insulated.",
+   "explain": "No heat exchange.",
+   "topic": "Processes"
+  },
+  {
+   "id": "11-keph2-11.q3",
+   "q": "Carnot efficiency between 500 K and 300 K is:",
+   "options": [
+    "40%",
+    "60%",
+    "20%",
+    "100%"
+   ],
+   "answer": 0,
+   "hint": "1 − T₂/T₁.",
+   "explain": "1 − 300/500 = 0.4.",
+   "topic": "Second law and engines"
+  },
+  {
+   "id": "11-keph2-11.q4",
+   "q": "The zeroth law helps define:",
+   "options": [
+    "heat",
+    "temperature",
+    "work",
+    "entropy"
+   ],
+   "answer": 1,
+   "hint": "Thermal equilibrium.",
+   "explain": "Temperature.",
+   "topic": "Zeroth law"
+  },
+  {
+   "id": "11-keph2-11.q5",
+   "q": "An isochoric process has constant:",
+   "options": [
+    "pressure",
+    "volume",
+    "temperature",
+    "heat"
+   ],
+   "answer": 1,
+   "hint": "Iso = same, choric = space.",
+   "explain": "Volume.",
+   "topic": "Processes"
+  }
+ ],
+ "11-keph2-12": [
+  {
+   "id": "11-keph2-12.q1",
+   "q": "Ideal gas equation:",
+   "options": [
+    "PV = nRT",
+    "P = nRT",
+    "PV = RT/n",
+    "P/V = nRT"
+   ],
+   "answer": 0,
+   "hint": "Combined gas law.",
+   "explain": "PV = nRT.",
+   "topic": "Ideal gas"
+  },
+  {
+   "id": "11-keph2-12.q2",
+   "q": "Average KE of a gas molecule is proportional to:",
+   "options": [
+    "pressure",
+    "absolute temperature",
+    "volume",
+    "mass only"
+   ],
+   "answer": 1,
+   "hint": "(3/2)kT.",
+   "explain": "Absolute temperature.",
+   "topic": "Temperature and speed"
+  },
+  {
+   "id": "11-keph2-12.q3",
+   "q": "v_rms of a gas is:",
+   "options": [
+    "√(3RT/M)",
+    "3RT/M",
+    "√(RT/3M)",
+    "RT"
+   ],
+   "answer": 0,
+   "hint": "Formula.",
+   "explain": "√(3RT/M).",
+   "topic": "Temperature and speed"
+  },
+  {
+   "id": "11-keph2-12.q4",
+   "q": "Gases behave most ideally at:",
+   "options": [
+    "high P, low T",
+    "low P, high T",
+    "high P, high T",
+    "low P, low T"
+   ],
+   "answer": 1,
+   "hint": "Molecules far apart.",
+   "explain": "Low pressure, high temperature.",
+   "topic": "Ideal gas"
+  },
+  {
+   "id": "11-keph2-12.q5",
+   "q": "Energy per degree of freedom per molecule:",
+   "options": [
+    "kT",
+    "½kT",
+    "(3/2)kT",
+    "2kT"
+   ],
+   "answer": 1,
+   "hint": "Equipartition.",
+   "explain": "½kT.",
+   "topic": "Equipartition and mean free path"
+  }
+ ],
+ "11-keph2-13": [
+  {
+   "id": "11-keph2-13.q1",
+   "q": "In SHM, acceleration is proportional to:",
+   "options": [
+    "velocity",
+    "displacement (opposite)",
+    "time",
+    "mass"
+   ],
+   "answer": 1,
+   "hint": "a = −ω²x.",
+   "explain": "Displacement, opposite direction.",
+   "topic": "SHM"
+  },
+  {
+   "id": "11-keph2-13.q2",
+   "q": "Period of a simple pendulum:",
+   "options": [
+    "2π√(g/l)",
+    "2π√(l/g)",
+    "2πlg",
+    "√(lg)"
+   ],
+   "answer": 1,
+   "hint": "Depends on length.",
+   "explain": "T = 2π√(l/g).",
+   "topic": "Spring and pendulum"
+  },
+  {
+   "id": "11-keph2-13.q3",
+   "q": "Total energy in SHM is:",
+   "options": [
+    "0",
+    "½kA²",
+    "kA",
+    "changes"
+   ],
+   "answer": 1,
+   "hint": "Constant.",
+   "explain": "½kA².",
+   "topic": "Velocity, acceleration, energy"
+  },
+  {
+   "id": "11-keph2-13.q4",
+   "q": "Frequency is:",
+   "options": [
+    "T",
+    "1/T",
+    "2πT",
+    "T²"
+   ],
+   "answer": 1,
+   "hint": "Cycles per second.",
+   "explain": "f = 1/T.",
+   "topic": "Periodic motion"
+  },
+  {
+   "id": "11-keph2-13.q5",
+   "q": "Pendulum speed is greatest at the:",
+   "options": [
+    "extreme position",
+    "mean position",
+    "half amplitude",
+    "never"
+   ],
+   "answer": 1,
+   "hint": "All PE turned to KE.",
+   "explain": "At the mean position.",
+   "topic": "Velocity, acceleration, energy"
+  }
+ ],
+ "11-keph2-14": [
+  {
+   "id": "11-keph2-14.q1",
+   "q": "Sound waves in air are:",
+   "options": [
+    "transverse",
+    "longitudinal",
+    "electromagnetic",
+    "standing only"
+   ],
+   "answer": 1,
+   "hint": "Compressions and rarefactions.",
+   "explain": "Longitudinal.",
+   "topic": "Types of waves"
+  },
+  {
+   "id": "11-keph2-14.q2",
+   "q": "Wave speed equals:",
+   "options": [
+    "f/λ",
+    "fλ",
+    "λ/f",
+    "f + λ"
+   ],
+   "answer": 1,
+   "hint": "Basic relation.",
+   "explain": "v = fλ.",
+   "topic": "Wave equation and speed"
+  },
+  {
+   "id": "11-keph2-14.q3",
+   "q": "Two tuning forks of 256 Hz and 260 Hz produce beats of:",
+   "options": [
+    "4 Hz",
+    "258 Hz",
+    "516 Hz",
+    "2 Hz"
+   ],
+   "answer": 0,
+   "hint": "Difference.",
+   "explain": "4 Hz.",
+   "topic": "Beats"
+  },
+  {
+   "id": "11-keph2-14.q4",
+   "q": "Points of zero displacement in a standing wave are:",
+   "options": [
+    "antinodes",
+    "nodes",
+    "crests",
+    "troughs"
+   ],
+   "answer": 1,
+   "hint": "Never move.",
+   "explain": "Nodes.",
+   "topic": "Superposition and standing waves"
+  },
+  {
+   "id": "11-keph2-14.q5",
+   "q": "Speed of a wave on a string depends on:",
+   "options": [
+    "tension and mass per length",
+    "colour",
+    "amplitude only",
+    "source loudness"
+   ],
+   "answer": 0,
+   "hint": "√(T/μ).",
+   "explain": "Tension and linear mass density.",
+   "topic": "Wave equation and speed"
+  }
+ ],
+ "12-lebo1-1": [
+  {
+   "id": "12-lebo1-1.q1",
+   "q": "The female gametophyte in angiosperms is the:",
+   "options": [
+    "ovule",
+    "embryo sac",
+    "ovary",
+    "pollen"
+   ],
+   "answer": 1,
+   "hint": "7 cells, 8 nuclei.",
+   "explain": "It is the embryo sac.",
+   "topic": "Pre-fertilisation"
+  },
+  {
+   "id": "12-lebo1-1.q2",
+   "q": "Triple fusion produces:",
+   "options": [
+    "zygote",
+    "primary endosperm nucleus",
+    "pollen",
+    "seed coat"
+   ],
+   "answer": 1,
+   "hint": "3n.",
+   "explain": "It forms the primary endosperm nucleus.",
+   "topic": "Double fertilisation"
+  },
+  {
+   "id": "12-lebo1-1.q3",
+   "q": "Transfer of pollen to a flower of another plant is:",
+   "options": [
+    "autogamy",
+    "geitonogamy",
+    "xenogamy",
+    "apomixis"
+   ],
+   "answer": 2,
+   "hint": "Cross-pollination.",
+   "explain": "It is xenogamy.",
+   "topic": "Pollination"
+  },
+  {
+   "id": "12-lebo1-1.q4",
+   "q": "After fertilisation, the ovary develops into the:",
+   "options": [
+    "seed",
+    "fruit",
+    "embryo",
+    "endosperm"
+   ],
+   "answer": 1,
+   "hint": "Ovule → seed.",
+   "explain": "The ovary becomes the fruit.",
+   "topic": "Post-fertilisation"
+  },
+  {
+   "id": "12-lebo1-1.q5",
+   "q": "Formation of seeds without fertilisation is:",
+   "options": [
+    "apomixis",
+    "pollination",
+    "syngamy",
+    "germination"
+   ],
+   "answer": 0,
+   "hint": "Asexual seed.",
+   "explain": "It is apomixis.",
+   "topic": "Post-fertilisation"
+  }
+ ],
+ "12-lebo1-2": [
+  {
+   "id": "12-lebo1-2.q1",
+   "q": "Fertilisation in humans normally takes place in the:",
+   "options": [
+    "uterus",
+    "fallopian tube",
+    "ovary",
+    "cervix"
+   ],
+   "answer": 1,
+   "hint": "Ampulla region.",
+   "explain": "It occurs in the fallopian tube.",
+   "topic": "Fertilisation to birth"
+  },
+  {
+   "id": "12-lebo1-2.q2",
+   "q": "Ovulation is triggered by a surge of:",
+   "options": [
+    "FSH",
+    "LH",
+    "insulin",
+    "oxytocin"
+   ],
+   "answer": 1,
+   "hint": "Mid-cycle.",
+   "explain": "An LH surge triggers ovulation.",
+   "topic": "Menstrual cycle"
+  },
+  {
+   "id": "12-lebo1-2.q3",
+   "q": "Spermatogenesis from one primary spermatocyte gives:",
+   "options": [
+    "1 sperm",
+    "2 sperm",
+    "4 sperm",
+    "8 sperm"
+   ],
+   "answer": 2,
+   "hint": "Meiosis.",
+   "explain": "Four sperm.",
+   "topic": "Gametogenesis"
+  },
+  {
+   "id": "12-lebo1-2.q4",
+   "q": "The structure that implants in the uterus is the:",
+   "options": [
+    "zygote",
+    "blastocyst",
+    "morula",
+    "ovum"
+   ],
+   "answer": 1,
+   "hint": "Hollow ball of cells.",
+   "explain": "The blastocyst implants.",
+   "topic": "Fertilisation to birth"
+  },
+  {
+   "id": "12-lebo1-2.q5",
+   "q": "Testosterone is produced by the:",
+   "options": [
+    "ovaries",
+    "testes",
+    "pituitary",
+    "placenta"
+   ],
+   "answer": 1,
+   "hint": "Male hormone.",
+   "explain": "The testes make it.",
+   "topic": "Reproductive systems"
+  }
+ ],
+ "12-lebo1-3": [
+  {
+   "id": "12-lebo1-3.q1",
+   "q": "Copper-T is an example of:",
+   "options": [
+    "barrier method",
+    "IUD",
+    "pill",
+    "surgery"
+   ],
+   "answer": 1,
+   "hint": "Placed in the uterus.",
+   "explain": "Copper-T is an IUD.",
+   "topic": "Population and contraception"
+  },
+  {
+   "id": "12-lebo1-3.q2",
+   "q": "Which is a sexually transmitted infection?",
+   "options": [
+    "malaria",
+    "syphilis",
+    "typhoid",
+    "cholera"
+   ],
+   "answer": 1,
+   "hint": "Spread by sexual contact.",
+   "explain": "Syphilis is an STI.",
+   "topic": "MTP and STIs"
+  },
+  {
+   "id": "12-lebo1-3.q3",
+   "q": "IVF means fertilisation:",
+   "options": [
+    "inside the body",
+    "outside the body",
+    "without sperm",
+    "in plants"
+   ],
+   "answer": 1,
+   "hint": "In vitro.",
+   "explain": "It is outside the body.",
+   "topic": "Infertility"
+  },
+  {
+   "id": "12-lebo1-3.q4",
+   "q": "RCH stands for:",
+   "options": [
+    "Reproductive and Child Health",
+    "Rural Care Hospital",
+    "Research Clinic Health",
+    "none"
+   ],
+   "answer": 0,
+   "hint": "A national programme.",
+   "explain": "Reproductive and Child Health.",
+   "topic": "Reproductive health"
+  },
+  {
+   "id": "12-lebo1-3.q5",
+   "q": "Vasectomy and tubectomy are:",
+   "options": [
+    "barrier methods",
+    "surgical methods",
+    "natural methods",
+    "pills"
+   ],
+   "answer": 1,
+   "hint": "Permanent.",
+   "explain": "They are surgical methods.",
+   "topic": "Population and contraception"
+  }
+ ],
+ "12-lebo1-4": [
+  {
+   "id": "12-lebo1-4.q1",
+   "q": "The F2 phenotypic ratio in a monohybrid cross is:",
+   "options": [
+    "1:1",
+    "3:1",
+    "9:3:3:1",
+    "1:2:1"
+   ],
+   "answer": 1,
+   "hint": "Dominance.",
+   "explain": "3:1.",
+   "topic": "Mendel's laws"
+  },
+  {
+   "id": "12-lebo1-4.q2",
+   "q": "Snapdragon flower colour shows:",
+   "options": [
+    "dominance",
+    "incomplete dominance",
+    "co-dominance",
+    "linkage"
+   ],
+   "answer": 1,
+   "hint": "Pink in between.",
+   "explain": "It is incomplete dominance.",
+   "topic": "Deviations"
+  },
+  {
+   "id": "12-lebo1-4.q3",
+   "q": "Down's syndrome is caused by:",
+   "options": [
+    "trisomy 21",
+    "monosomy X",
+    "XXY",
+    "a point mutation"
+   ],
+   "answer": 0,
+   "hint": "Extra chromosome.",
+   "explain": "Trisomy of chromosome 21.",
+   "topic": "Sex determination and disorders"
+  },
+  {
+   "id": "12-lebo1-4.q4",
+   "q": "Haemophilia is more common in males because it is:",
+   "options": [
+    "autosomal",
+    "X-linked recessive",
+    "Y-linked",
+    "dominant"
+   ],
+   "answer": 1,
+   "hint": "Males have one X.",
+   "explain": "It is X-linked recessive.",
+   "topic": "Sex determination and disorders"
+  },
+  {
+   "id": "12-lebo1-4.q5",
+   "q": "Linkage was studied by Morgan using:",
+   "options": [
+    "pea plants",
+    "fruit flies",
+    "maize",
+    "humans"
+   ],
+   "answer": 1,
+   "hint": "Drosophila.",
+   "explain": "He used fruit flies.",
+   "topic": "Chromosomal theory and linkage"
+  }
+ ],
+ "12-lebo1-5": [
+  {
+   "id": "12-lebo1-5.q1",
+   "q": "Adenine pairs with:",
+   "options": [
+    "guanine",
+    "cytosine",
+    "thymine",
+    "uracil in DNA"
+   ],
+   "answer": 2,
+   "hint": "Two hydrogen bonds.",
+   "explain": "A pairs with T in DNA.",
+   "topic": "DNA structure"
+  },
+  {
+   "id": "12-lebo1-5.q2",
+   "q": "DNA replication is:",
+   "options": [
+    "conservative",
+    "semi-conservative",
+    "dispersive",
+    "random"
+   ],
+   "answer": 1,
+   "hint": "Meselson and Stahl.",
+   "explain": "It is semi-conservative.",
+   "topic": "Replication"
+  },
+  {
+   "id": "12-lebo1-5.q3",
+   "q": "The start codon is:",
+   "options": [
+    "UAA",
+    "AUG",
+    "UGA",
+    "UAG"
+   ],
+   "answer": 1,
+   "hint": "Codes for methionine.",
+   "explain": "AUG.",
+   "topic": "Central dogma"
+  },
+  {
+   "id": "12-lebo1-5.q4",
+   "q": "Making RNA from DNA is called:",
+   "options": [
+    "replication",
+    "transcription",
+    "translation",
+    "mutation"
+   ],
+   "answer": 1,
+   "hint": "Copying into RNA.",
+   "explain": "Transcription.",
+   "topic": "Central dogma"
+  },
+  {
+   "id": "12-lebo1-5.q5",
+   "q": "DNA fingerprinting is based on:",
+   "options": [
+    "VNTRs",
+    "ribosomes",
+    "proteins only",
+    "lipids"
+   ],
+   "answer": 0,
+   "hint": "Repeat sequences vary.",
+   "explain": "It uses VNTRs.",
+   "topic": "Regulation and genomics"
+  }
+ ],
+ "12-lebo1-6": [
+  {
+   "id": "12-lebo1-6.q1",
+   "q": "Miller's experiment supported the idea that life began from:",
+   "options": [
+    "space",
+    "simple chemicals",
+    "rocks",
+    "viruses"
+   ],
+   "answer": 1,
+   "hint": "Chemical evolution.",
+   "explain": "Amino acids formed from simple gases.",
+   "topic": "Origin of life"
+  },
+  {
+   "id": "12-lebo1-6.q2",
+   "q": "Wings of a bird and an insect are:",
+   "options": [
+    "homologous",
+    "analogous",
+    "vestigial",
+    "identical"
+   ],
+   "answer": 1,
+   "hint": "Same function, different origin.",
+   "explain": "They are analogous.",
+   "topic": "Evidence"
+  },
+  {
+   "id": "12-lebo1-6.q3",
+   "q": "Darwin's finches show:",
+   "options": [
+    "adaptive radiation",
+    "mutation only",
+    "Hardy-Weinberg",
+    "convergence"
+   ],
+   "answer": 0,
+   "hint": "Many forms from one ancestor.",
+   "explain": "Adaptive radiation.",
+   "topic": "Natural selection"
+  },
+  {
+   "id": "12-lebo1-6.q4",
+   "q": "In Hardy-Weinberg, p² + 2pq + q² equals:",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "pq"
+   ],
+   "answer": 1,
+   "hint": "Total of genotypes.",
+   "explain": "It equals 1.",
+   "topic": "Hardy-Weinberg and humans"
+  },
+  {
+   "id": "12-lebo1-6.q5",
+   "q": "Modern humans belong to the species:",
+   "options": [
+    "Homo erectus",
+    "Homo habilis",
+    "Homo sapiens",
+    "Australopithecus"
+   ],
+   "answer": 2,
+   "hint": "Wise man.",
+   "explain": "Homo sapiens.",
+   "topic": "Hardy-Weinberg and humans"
+  }
+ ],
+ "12-lebo1-7": [
+  {
+   "id": "12-lebo1-7.q1",
+   "q": "Malaria is caused by:",
+   "options": [
+    "a bacterium",
+    "Plasmodium",
+    "a virus",
+    "a fungus"
+   ],
+   "answer": 1,
+   "hint": "Spread by mosquitoes.",
+   "explain": "It is caused by Plasmodium.",
+   "topic": "Common diseases"
+  },
+  {
+   "id": "12-lebo1-7.q2",
+   "q": "Antibodies are produced by:",
+   "options": [
+    "red blood cells",
+    "B lymphocytes",
+    "platelets",
+    "neurons"
+   ],
+   "answer": 1,
+   "hint": "Humoral immunity.",
+   "explain": "B cells make antibodies.",
+   "topic": "Immunity"
+  },
+  {
+   "id": "12-lebo1-7.q3",
+   "q": "HIV mainly attacks:",
+   "options": [
+    "red cells",
+    "helper T cells",
+    "nerve cells",
+    "liver cells"
+   ],
+   "answer": 1,
+   "hint": "Weakens immunity.",
+   "explain": "It attacks helper T cells.",
+   "topic": "AIDS and cancer"
+  },
+  {
+   "id": "12-lebo1-7.q4",
+   "q": "A vaccine gives:",
+   "options": [
+    "passive immunity",
+    "active immunity",
+    "no immunity",
+    "allergy"
+   ],
+   "answer": 1,
+   "hint": "Body makes antibodies.",
+   "explain": "Vaccines give active immunity.",
+   "topic": "Immunity"
+  },
+  {
+   "id": "12-lebo1-7.q5",
+   "q": "Typhoid is caused by:",
+   "options": [
+    "Salmonella typhi",
+    "Plasmodium",
+    "rhino virus",
+    "Ascaris"
+   ],
+   "answer": 0,
+   "hint": "A bacterium.",
+   "explain": "Salmonella typhi.",
+   "topic": "Common diseases"
+  }
+ ],
+ "12-lebo1-8": [
+  {
+   "id": "12-lebo1-8.q1",
+   "q": "Milk turns into curd due to:",
+   "options": [
+    "yeast",
+    "Lactobacillus",
+    "Penicillium",
+    "Rhizobium"
+   ],
+   "answer": 1,
+   "hint": "Lactic acid bacteria.",
+   "explain": "Lactobacillus.",
+   "topic": "Household and industry"
+  },
+  {
+   "id": "12-lebo1-8.q2",
+   "q": "Penicillin was discovered by:",
+   "options": [
+    "Pasteur",
+    "Fleming",
+    "Darwin",
+    "Mendel"
+   ],
+   "answer": 1,
+   "hint": "From a mould.",
+   "explain": "Alexander Fleming.",
+   "topic": "Antibiotics"
+  },
+  {
+   "id": "12-lebo1-8.q3",
+   "q": "Biogas mainly contains:",
+   "options": [
+    "oxygen",
+    "methane",
+    "nitrogen",
+    "hydrogen"
+   ],
+   "answer": 1,
+   "hint": "Made by methanogens.",
+   "explain": "Mostly methane.",
+   "topic": "Sewage and biogas"
+  },
+  {
+   "id": "12-lebo1-8.q4",
+   "q": "Rhizobium is a:",
+   "options": [
+    "pest",
+    "biofertiliser",
+    "antibiotic",
+    "virus"
+   ],
+   "answer": 1,
+   "hint": "Fixes nitrogen.",
+   "explain": "It is a biofertiliser.",
+   "topic": "Biocontrol and biofertilisers"
+  },
+  {
+   "id": "12-lebo1-8.q5",
+   "q": "Bacillus thuringiensis is used as a:",
+   "options": [
+    "fertiliser",
+    "biocontrol agent",
+    "food",
+    "fuel"
+   ],
+   "answer": 1,
+   "hint": "Kills insects.",
+   "explain": "It is a biocontrol agent.",
+   "topic": "Biocontrol and biofertilisers"
+  }
+ ],
+ "12-lebo1-9": [
+  {
+   "id": "12-lebo1-9.q1",
+   "q": "Restriction enzymes are used to:",
+   "options": [
+    "join DNA",
+    "cut DNA",
+    "copy RNA",
+    "make protein"
+   ],
+   "answer": 1,
+   "hint": "Molecular scissors.",
+   "explain": "They cut DNA at specific sites.",
+   "topic": "Tools"
+  },
+  {
+   "id": "12-lebo1-9.q2",
+   "q": "DNA ligase is used to:",
+   "options": [
+    "cut DNA",
+    "join DNA fragments",
+    "separate DNA",
+    "make RNA"
+   ],
+   "answer": 1,
+   "hint": "Molecular glue.",
+   "explain": "It joins DNA.",
+   "topic": "Tools"
+  },
+  {
+   "id": "12-lebo1-9.q3",
+   "q": "PCR is used to:",
+   "options": [
+    "cut DNA",
+    "amplify DNA",
+    "separate proteins",
+    "stain cells"
+   ],
+   "answer": 1,
+   "hint": "Many copies.",
+   "explain": "PCR amplifies DNA.",
+   "topic": "Process"
+  },
+  {
+   "id": "12-lebo1-9.q4",
+   "q": "In gel electrophoresis, smaller DNA fragments move:",
+   "options": [
+    "slower",
+    "faster",
+    "not at all",
+    "backwards"
+   ],
+   "answer": 1,
+   "hint": "Less resistance.",
+   "explain": "They move faster.",
+   "topic": "Separation"
+  },
+  {
+   "id": "12-lebo1-9.q5",
+   "q": "A common vector in genetic engineering is a:",
+   "options": [
+    "plasmid",
+    "ribosome",
+    "mitochondrion",
+    "lysosome"
+   ],
+   "answer": 0,
+   "hint": "Small circular DNA.",
+   "explain": "Plasmids are vectors.",
+   "topic": "Tools"
+  }
+ ],
+ "12-lebo1-10": [
+  {
+   "id": "12-lebo1-10.q1",
+   "q": "Bt cotton resists:",
+   "options": [
+    "drought",
+    "insect pests",
+    "fungi",
+    "salt"
+   ],
+   "answer": 1,
+   "hint": "Cry protein.",
+   "explain": "It resists insect pests.",
+   "topic": "Agriculture"
+  },
+  {
+   "id": "12-lebo1-10.q2",
+   "q": "Genetically engineered insulin is produced using:",
+   "options": [
+    "cows",
+    "bacteria",
+    "plants only",
+    "viruses"
+   ],
+   "answer": 1,
+   "hint": "rDNA in E. coli.",
+   "explain": "It is made in bacteria.",
+   "topic": "Medicine"
+  },
+  {
+   "id": "12-lebo1-10.q3",
+   "q": "Gene therapy was first used to treat:",
+   "options": [
+    "diabetes",
+    "ADA deficiency",
+    "malaria",
+    "cancer"
+   ],
+   "answer": 1,
+   "hint": "An immune disorder.",
+   "explain": "ADA deficiency.",
+   "topic": "Medicine"
+  },
+  {
+   "id": "12-lebo1-10.q4",
+   "q": "In India, GM research is approved by:",
+   "options": [
+    "WHO",
+    "GEAC",
+    "UNESCO",
+    "ISRO"
+   ],
+   "answer": 1,
+   "hint": "Genetic Engineering Appraisal Committee.",
+   "explain": "GEAC.",
+   "topic": "Ethics"
+  },
+  {
+   "id": "12-lebo1-10.q5",
+   "q": "ELISA is used for:",
+   "options": [
+    "cutting DNA",
+    "detecting diseases",
+    "making insulin",
+    "growing crops"
+   ],
+   "answer": 1,
+   "hint": "Antigen-antibody test.",
+   "explain": "It is a diagnostic test.",
+   "topic": "Medicine"
+  }
+ ],
+ "12-lebo1-11": [
+  {
+   "id": "12-lebo1-11.q1",
+   "q": "Logistic growth gives a curve that is:",
+   "options": [
+    "J-shaped",
+    "S-shaped",
+    "straight",
+    "circular"
+   ],
+   "answer": 1,
+   "hint": "Levels off.",
+   "explain": "S-shaped (sigmoid).",
+   "topic": "Population growth"
+  },
+  {
+   "id": "12-lebo1-11.q2",
+   "q": "An interaction where both species benefit is:",
+   "options": [
+    "parasitism",
+    "mutualism",
+    "predation",
+    "competition"
+   ],
+   "answer": 1,
+   "hint": "+/+.",
+   "explain": "Mutualism.",
+   "topic": "Interactions"
+  },
+  {
+   "id": "12-lebo1-11.q3",
+   "q": "K in the logistic model is:",
+   "options": [
+    "birth rate",
+    "carrying capacity",
+    "death rate",
+    "growth rate"
+   ],
+   "answer": 1,
+   "hint": "Maximum the environment supports.",
+   "explain": "Carrying capacity.",
+   "topic": "Population growth"
+  },
+  {
+   "id": "12-lebo1-11.q4",
+   "q": "A tiger eating a deer is:",
+   "options": [
+    "mutualism",
+    "predation",
+    "commensalism",
+    "parasitism"
+   ],
+   "answer": 1,
+   "hint": "+/−.",
+   "explain": "Predation.",
+   "topic": "Interactions"
+  },
+  {
+   "id": "12-lebo1-11.q5",
+   "q": "An age pyramid with a broad base shows a population that is:",
+   "options": [
+    "declining",
+    "stable",
+    "expanding",
+    "extinct"
+   ],
+   "answer": 2,
+   "hint": "Many young.",
+   "explain": "It is expanding.",
+   "topic": "Population attributes"
+  }
+ ],
+ "12-lebo1-12": [
+  {
+   "id": "12-lebo1-12.q1",
+   "q": "NPP equals:",
+   "options": [
+    "GPP + R",
+    "GPP − R",
+    "R − GPP",
+    "GPP × R"
+   ],
+   "answer": 1,
+   "hint": "Subtract respiration.",
+   "explain": "NPP = GPP − R.",
+   "topic": "Productivity and decomposition"
+  },
+  {
+   "id": "12-lebo1-12.q2",
+   "q": "About how much energy passes to the next trophic level?",
+   "options": [
+    "1%",
+    "10%",
+    "50%",
+    "90%"
+   ],
+   "answer": 1,
+   "hint": "Lindeman.",
+   "explain": "About 10%.",
+   "topic": "Energy flow"
+  },
+  {
+   "id": "12-lebo1-12.q3",
+   "q": "Which pyramid is always upright?",
+   "options": [
+    "number",
+    "biomass",
+    "energy",
+    "none"
+   ],
+   "answer": 2,
+   "hint": "Energy is lost.",
+   "explain": "The pyramid of energy.",
+   "topic": "Pyramids and cycles"
+  },
+  {
+   "id": "12-lebo1-12.q4",
+   "q": "Decomposers mainly include:",
+   "options": [
+    "plants",
+    "bacteria and fungi",
+    "herbivores",
+    "carnivores"
+   ],
+   "answer": 1,
+   "hint": "Break down dead matter.",
+   "explain": "Bacteria and fungi.",
+   "topic": "Structure"
+  },
+  {
+   "id": "12-lebo1-12.q5",
+   "q": "Energy flow in an ecosystem is:",
+   "options": [
+    "cyclic",
+    "one-way",
+    "two-way",
+    "absent"
+   ],
+   "answer": 1,
+   "hint": "Sun to producers to consumers.",
+   "explain": "It is unidirectional.",
+   "topic": "Energy flow"
+  }
+ ],
+ "12-lebo1-13": [
+  {
+   "id": "12-lebo1-13.q1",
+   "q": "The biggest cause of biodiversity loss is:",
+   "options": [
+    "alien species",
+    "habitat loss",
+    "co-extinction",
+    "pollution only"
+   ],
+   "answer": 1,
+   "hint": "Forests cleared.",
+   "explain": "Habitat loss and fragmentation.",
+   "topic": "Threats"
+  },
+  {
+   "id": "12-lebo1-13.q2",
+   "q": "National parks are an example of:",
+   "options": [
+    "ex situ conservation",
+    "in situ conservation",
+    "seed banks",
+    "zoos"
+   ],
+   "answer": 1,
+   "hint": "In the natural habitat.",
+   "explain": "In situ conservation.",
+   "topic": "Conservation"
+  },
+  {
+   "id": "12-lebo1-13.q3",
+   "q": "The 'Evil Quartet' refers to:",
+   "options": [
+    "four endangered species",
+    "four causes of biodiversity loss",
+    "four hotspots",
+    "four parks"
+   ],
+   "answer": 1,
+   "hint": "Threats.",
+   "explain": "Four causes of loss.",
+   "topic": "Threats"
+  },
+  {
+   "id": "12-lebo1-13.q4",
+   "q": "Species diversity is generally highest:",
+   "options": [
+    "near the poles",
+    "near the tropics",
+    "in deserts",
+    "on mountains only"
+   ],
+   "answer": 1,
+   "hint": "Warm, stable climate.",
+   "explain": "Near the tropics.",
+   "topic": "Levels and patterns"
+  },
+  {
+   "id": "12-lebo1-13.q5",
+   "q": "Seed banks are part of:",
+   "options": [
+    "in situ conservation",
+    "ex situ conservation",
+    "hotspots",
+    "sacred groves"
+   ],
+   "answer": 1,
+   "hint": "Off-site.",
+   "explain": "Ex situ conservation.",
+   "topic": "Conservation"
+  }
+ ],
+ "12-lech1-1": [
+  {
+   "id": "12-lech1-1.q1",
+   "q": "Which concentration term does not change with temperature?",
+   "options": [
+    "molarity",
+    "molality",
+    "normality",
+    "volume %"
+   ],
+   "answer": 1,
+   "hint": "It uses mass, not volume.",
+   "explain": "Molality uses kg of solvent, so it is temperature independent.",
+   "topic": "Concentration"
+  },
+  {
+   "id": "12-lech1-1.q2",
+   "q": "Solubility of a gas in a liquid increases with:",
+   "options": [
+    "higher temperature",
+    "higher pressure",
+    "lower pressure",
+    "stirring only"
+   ],
+   "answer": 1,
+   "hint": "Henry's law.",
+   "explain": "Solubility is proportional to partial pressure.",
+   "topic": "Henry's law"
+  },
+  {
+   "id": "12-lech1-1.q3",
+   "q": "Osmotic pressure is given by:",
+   "options": [
+    "π = CRT",
+    "π = RT/C",
+    "π = C/RT",
+    "π = nR"
+   ],
+   "answer": 0,
+   "hint": "Like the gas law.",
+   "explain": "π = CRT.",
+   "topic": "Colligative properties"
+  },
+  {
+   "id": "12-lech1-1.q4",
+   "q": "van't Hoff factor for NaCl (complete dissociation):",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "0.5"
+   ],
+   "answer": 1,
+   "hint": "Na⁺ and Cl⁻.",
+   "explain": "NaCl gives 2 ions, so i = 2.",
+   "topic": "Colligative properties"
+  },
+  {
+   "id": "12-lech1-1.q5",
+   "q": "A solution obeying Raoult's law at all concentrations is:",
+   "options": [
+    "ideal",
+    "non-ideal",
+    "azeotropic",
+    "saturated"
+   ],
+   "answer": 0,
+   "hint": "No deviation.",
+   "explain": "It is an ideal solution.",
+   "topic": "Raoult's law"
+  }
+ ],
+ "12-lech1-2": [
+  {
+   "id": "12-lech1-2.q1",
+   "q": "The standard hydrogen electrode has a potential of:",
+   "options": [
+    "1 V",
+    "0 V",
+    "−1 V",
+    "0.059 V"
+   ],
+   "answer": 1,
+   "hint": "It is the reference.",
+   "explain": "SHE is set at 0 V.",
+   "topic": "Electrode potential"
+  },
+  {
+   "id": "12-lech1-2.q2",
+   "q": "In a galvanic cell, oxidation happens at the:",
+   "options": [
+    "cathode",
+    "anode",
+    "salt bridge",
+    "voltmeter"
+   ],
+   "answer": 1,
+   "hint": "An Ox, Red Cat.",
+   "explain": "Oxidation occurs at the anode.",
+   "topic": "Galvanic cell"
+  },
+  {
+   "id": "12-lech1-2.q3",
+   "q": "1 Faraday equals:",
+   "options": [
+    "9650 C",
+    "96500 C",
+    "1.6 × 10⁻¹⁹ C",
+    "6.02 × 10²³ C"
+   ],
+   "answer": 1,
+   "hint": "Charge of one mole of electrons.",
+   "explain": "1 F ≈ 96500 C.",
+   "topic": "Conductance and electrolysis"
+  },
+  {
+   "id": "12-lech1-2.q4",
+   "q": "ΔG° and E° are related by:",
+   "options": [
+    "ΔG° = nFE°",
+    "ΔG° = −nFE°",
+    "ΔG° = −E°/nF",
+    "ΔG° = RT"
+   ],
+   "answer": 1,
+   "hint": "A positive emf means spontaneous.",
+   "explain": "ΔG° = −nFE°.",
+   "topic": "Electrode potential"
+  },
+  {
+   "id": "12-lech1-2.q5",
+   "q": "On dilution, molar conductivity:",
+   "options": [
+    "decreases",
+    "increases",
+    "stays the same",
+    "becomes zero"
+   ],
+   "answer": 1,
+   "hint": "Ions move more freely.",
+   "explain": "Molar conductivity increases on dilution.",
+   "topic": "Conductance and electrolysis"
+  }
+ ],
+ "12-lech1-3": [
+  {
+   "id": "12-lech1-3.q1",
+   "q": "Half-life of a first order reaction:",
+   "options": [
+    "depends on concentration",
+    "0.693/k",
+    "[R]₀/2k",
+    "1/k[R]₀"
+   ],
+   "answer": 1,
+   "hint": "It is constant.",
+   "explain": "t½ = 0.693/k.",
+   "topic": "Integrated rate laws"
+  },
+  {
+   "id": "12-lech1-3.q2",
+   "q": "Units of k for a first order reaction:",
+   "options": [
+    "mol L⁻¹ s⁻¹",
+    "s⁻¹",
+    "L mol⁻¹ s⁻¹",
+    "no units"
+   ],
+   "answer": 1,
+   "hint": "Rate / concentration.",
+   "explain": "First order k has units s⁻¹.",
+   "topic": "Order and molecularity"
+  },
+  {
+   "id": "12-lech1-3.q3",
+   "q": "A catalyst speeds a reaction by:",
+   "options": [
+    "raising activation energy",
+    "lowering activation energy",
+    "raising temperature",
+    "shifting equilibrium"
+   ],
+   "answer": 1,
+   "hint": "A new pathway.",
+   "explain": "It provides a path with lower Ea.",
+   "topic": "Arrhenius equation"
+  },
+  {
+   "id": "12-lech1-3.q4",
+   "q": "Order of a reaction is found:",
+   "options": [
+    "from the balanced equation",
+    "by experiment",
+    "from molecularity",
+    "from the catalyst"
+   ],
+   "answer": 1,
+   "hint": "It can even be a fraction.",
+   "explain": "Order is found experimentally.",
+   "topic": "Order and molecularity"
+  },
+  {
+   "id": "12-lech1-3.q5",
+   "q": "A first order reaction has k = 0.0693 min⁻¹. Its half-life is:",
+   "options": [
+    "1 min",
+    "10 min",
+    "100 min",
+    "0.1 min"
+   ],
+   "answer": 1,
+   "hint": "t½ = 0.693/k.",
+   "explain": "0.693/0.0693 = 10 min.",
+   "topic": "Integrated rate laws"
+  }
+ ],
+ "12-lech1-4": [
+  {
+   "id": "12-lech1-4.q1",
+   "q": "The colour of transition metal ions is due to:",
+   "options": [
+    "s-s transitions",
+    "d-d transitions",
+    "nuclear changes",
+    "full d shells"
+   ],
+   "answer": 1,
+   "hint": "Partly filled d orbitals.",
+   "explain": "d-d transitions absorb visible light.",
+   "topic": "Properties"
+  },
+  {
+   "id": "12-lech1-4.q2",
+   "q": "Magnetic moment of an ion with 3 unpaired electrons:",
+   "options": [
+    "√3 BM",
+    "√15 BM",
+    "3 BM",
+    "√8 BM"
+   ],
+   "answer": 1,
+   "hint": "μ = √(n(n+2)).",
+   "explain": "√(3×5) = √15 ≈ 3.87 BM.",
+   "topic": "Properties"
+  },
+  {
+   "id": "12-lech1-4.q3",
+   "q": "The steady fall in size across lanthanoids is called:",
+   "options": [
+    "inert pair effect",
+    "lanthanoid contraction",
+    "shielding",
+    "catalysis"
+   ],
+   "answer": 1,
+   "hint": "Poor shielding by 4f.",
+   "explain": "It is lanthanoid contraction.",
+   "topic": "f-block"
+  },
+  {
+   "id": "12-lech1-4.q4",
+   "q": "Electronic configuration of Cr:",
+   "options": [
+    "3d⁴4s²",
+    "3d⁵4s¹",
+    "3d⁶",
+    "3d³4s²"
+   ],
+   "answer": 1,
+   "hint": "Half-filled is stable.",
+   "explain": "Cr is 3d⁵4s¹.",
+   "topic": "Electronic configuration"
+  },
+  {
+   "id": "12-lech1-4.q5",
+   "q": "KMnO₄ in acid acts as:",
+   "options": [
+    "a reducing agent",
+    "an oxidising agent",
+    "a base",
+    "a catalyst only"
+   ],
+   "answer": 1,
+   "hint": "Mn goes from +7 to +2.",
+   "explain": "Permanganate is a strong oxidising agent.",
+   "topic": "Important compounds"
+  }
+ ],
+ "12-lech1-5": [
+  {
+   "id": "12-lech1-5.q1",
+   "q": "The coordination number of Co in [Co(NH₃)₆]³⁺:",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "9"
+   ],
+   "answer": 2,
+   "hint": "Count the ligands.",
+   "explain": "Six NH₃ ligands give CN = 6.",
+   "topic": "Werner's theory"
+  },
+  {
+   "id": "12-lech1-5.q2",
+   "q": "EDTA is a:",
+   "options": [
+    "monodentate ligand",
+    "bidentate ligand",
+    "hexadentate ligand",
+    "not a ligand"
+   ],
+   "answer": 2,
+   "hint": "It binds through six atoms.",
+   "explain": "EDTA is hexadentate.",
+   "topic": "Ligands and naming"
+  },
+  {
+   "id": "12-lech1-5.q3",
+   "q": "Chlorophyll contains:",
+   "options": [
+    "iron",
+    "magnesium",
+    "cobalt",
+    "copper"
+   ],
+   "answer": 1,
+   "hint": "Haemoglobin has iron.",
+   "explain": "Chlorophyll has Mg.",
+   "topic": "Bonding theories"
+  },
+  {
+   "id": "12-lech1-5.q4",
+   "q": "NO₂⁻ binding through N or O gives:",
+   "options": [
+    "optical isomers",
+    "linkage isomers",
+    "geometrical isomers",
+    "no isomers"
+   ],
+   "answer": 1,
+   "hint": "Ambidentate ligand.",
+   "explain": "Linkage isomerism.",
+   "topic": "Isomerism"
+  },
+  {
+   "id": "12-lech1-5.q5",
+   "q": "In an octahedral field, the d orbitals split into:",
+   "options": [
+    "t₂g and e_g",
+    "s and p",
+    "σ and π",
+    "three equal sets"
+   ],
+   "answer": 0,
+   "hint": "Lower three, upper two.",
+   "explain": "They split into t₂g and e_g.",
+   "topic": "Bonding theories"
+  }
+ ],
+ "12-lech2-6": [
+  {
+   "id": "12-lech2-6.q1",
+   "q": "SN2 reactions proceed with:",
+   "options": [
+    "retention",
+    "inversion of configuration",
+    "racemisation",
+    "no change"
+   ],
+   "answer": 1,
+   "hint": "Backside attack.",
+   "explain": "SN2 inverts configuration.",
+   "topic": "SN2 and SN1"
+  },
+  {
+   "id": "12-lech2-6.q2",
+   "q": "Tertiary haloalkanes react fastest by:",
+   "options": [
+    "SN1",
+    "SN2",
+    "E2 only",
+    "Wurtz"
+   ],
+   "answer": 0,
+   "hint": "Stable carbocation.",
+   "explain": "3° halides favour SN1.",
+   "topic": "SN2 and SN1"
+  },
+  {
+   "id": "12-lech2-6.q3",
+   "q": "Alcoholic KOH with a haloalkane mainly gives:",
+   "options": [
+    "alcohol",
+    "alkene",
+    "ether",
+    "alkane"
+   ],
+   "answer": 1,
+   "hint": "Elimination.",
+   "explain": "Dehydrohalogenation forms an alkene.",
+   "topic": "Elimination and others"
+  },
+  {
+   "id": "12-lech2-6.q4",
+   "q": "Chlorobenzene is less reactive towards nucleophiles because of:",
+   "options": [
+    "resonance",
+    "hydrogen bonding",
+    "ionic bonds",
+    "low mass"
+   ],
+   "answer": 0,
+   "hint": "C–Cl gets partial double bond character.",
+   "explain": "Resonance strengthens the C–Cl bond.",
+   "topic": "Haloarenes and uses"
+  },
+  {
+   "id": "12-lech2-6.q5",
+   "q": "CHI₃ is called:",
+   "options": [
+    "chloroform",
+    "iodoform",
+    "freon",
+    "DDT"
+   ],
+   "answer": 1,
+   "hint": "Yellow, antiseptic.",
+   "explain": "CHI₃ is iodoform.",
+   "topic": "Haloarenes and uses"
+  }
+ ],
+ "12-lech2-7": [
+  {
+   "id": "12-lech2-7.q1",
+   "q": "Phenol is more acidic than ethanol because:",
+   "options": [
+    "it is heavier",
+    "phenoxide is resonance stabilised",
+    "it has more hydrogen",
+    "it is a gas"
+   ],
+   "answer": 1,
+   "hint": "Look at the anion.",
+   "explain": "Resonance stabilises phenoxide.",
+   "topic": "Acidity"
+  },
+  {
+   "id": "12-lech2-7.q2",
+   "q": "Williamson synthesis prepares:",
+   "options": [
+    "alcohols",
+    "ethers",
+    "phenols",
+    "aldehydes"
+   ],
+   "answer": 1,
+   "hint": "Alkoxide + alkyl halide.",
+   "explain": "It makes ethers.",
+   "topic": "Ethers"
+  },
+  {
+   "id": "12-lech2-7.q3",
+   "q": "Lucas reagent is:",
+   "options": [
+    "conc. HCl + ZnCl₂",
+    "KMnO₄",
+    "NaOH",
+    "Br₂ water"
+   ],
+   "answer": 0,
+   "hint": "Turbidity test.",
+   "explain": "Lucas reagent is ZnCl₂ in conc. HCl.",
+   "topic": "Reactions"
+  },
+  {
+   "id": "12-lech2-7.q4",
+   "q": "Phenol with Br₂ water gives:",
+   "options": [
+    "no reaction",
+    "2,4,6-tribromophenol",
+    "bromobenzene",
+    "benzoic acid"
+   ],
+   "answer": 1,
+   "hint": "White precipitate.",
+   "explain": "2,4,6-tribromophenol forms.",
+   "topic": "Reactions"
+  },
+  {
+   "id": "12-lech2-7.q5",
+   "q": "Kolbe's reaction of sodium phenoxide with CO₂ gives:",
+   "options": [
+    "aspirin directly",
+    "salicylic acid",
+    "benzene",
+    "phenol"
+   ],
+   "answer": 1,
+   "hint": "Used to make aspirin later.",
+   "explain": "It gives salicylic acid.",
+   "topic": "Reactions"
+  }
+ ],
+ "12-lech2-8": [
+  {
+   "id": "12-lech2-8.q1",
+   "q": "Tollens' reagent is used to detect:",
+   "options": [
+    "ketones",
+    "aldehydes",
+    "alcohols",
+    "ethers"
+   ],
+   "answer": 1,
+   "hint": "Silver mirror.",
+   "explain": "Aldehydes reduce Tollens' reagent.",
+   "topic": "Tests and named reactions"
+  },
+  {
+   "id": "12-lech2-8.q2",
+   "q": "Aldehydes without α-hydrogen undergo:",
+   "options": [
+    "aldol condensation",
+    "Cannizzaro reaction",
+    "HVZ reaction",
+    "esterification"
+   ],
+   "answer": 1,
+   "hint": "Like HCHO.",
+   "explain": "Cannizzaro reaction.",
+   "topic": "Tests and named reactions"
+  },
+  {
+   "id": "12-lech2-8.q3",
+   "q": "Clemmensen reduction converts C=O to:",
+   "options": [
+    "CH–OH",
+    "CH₂",
+    "COOH",
+    "C=C"
+   ],
+   "answer": 1,
+   "hint": "Zn–Hg / HCl.",
+   "explain": "Carbonyl becomes CH₂.",
+   "topic": "Tests and named reactions"
+  },
+  {
+   "id": "12-lech2-8.q4",
+   "q": "Which is the strongest acid?",
+   "options": [
+    "CH₃COOH",
+    "ClCH₂COOH",
+    "Cl₂CHCOOH",
+    "Cl₃CCOOH"
+   ],
+   "answer": 3,
+   "hint": "More Cl pulls more electrons.",
+   "explain": "Trichloroacetic acid is strongest.",
+   "topic": "Carboxylic acids"
+  },
+  {
+   "id": "12-lech2-8.q5",
+   "q": "Carbonyl compounds mainly undergo:",
+   "options": [
+    "electrophilic substitution",
+    "nucleophilic addition",
+    "free radical substitution",
+    "elimination"
+   ],
+   "answer": 1,
+   "hint": "C is partly positive.",
+   "explain": "Nucleophiles add to C=O.",
+   "topic": "Nucleophilic addition"
+  }
+ ],
+ "12-lech2-9": [
+  {
+   "id": "12-lech2-9.q1",
+   "q": "Hoffmann bromamide reaction gives an amine with:",
+   "options": [
+    "one more carbon",
+    "one less carbon",
+    "same carbons",
+    "two less carbons"
+   ],
+   "answer": 1,
+   "hint": "The C=O carbon is lost.",
+   "explain": "The amine has one carbon less.",
+   "topic": "Preparation"
+  },
+  {
+   "id": "12-lech2-9.q2",
+   "q": "Aniline is less basic than ammonia because:",
+   "options": [
+    "it is heavier",
+    "its lone pair is delocalised",
+    "it has no N",
+    "it is ionic"
+   ],
+   "answer": 1,
+   "hint": "Resonance with the ring.",
+   "explain": "The lone pair spreads into the ring.",
+   "topic": "Basicity"
+  },
+  {
+   "id": "12-lech2-9.q3",
+   "q": "Carbylamine test is given by:",
+   "options": [
+    "all amines",
+    "primary amines only",
+    "tertiary amines",
+    "amides"
+   ],
+   "answer": 1,
+   "hint": "Foul-smelling isocyanide.",
+   "explain": "Only 1° amines give it.",
+   "topic": "Tests and diazonium salts"
+  },
+  {
+   "id": "12-lech2-9.q4",
+   "q": "Diazonium salts are prepared at:",
+   "options": [
+    "100 °C",
+    "0–5 °C",
+    "room temperature always",
+    "500 °C"
+   ],
+   "answer": 1,
+   "hint": "They are unstable.",
+   "explain": "They are made at 0–5 °C.",
+   "topic": "Tests and diazonium salts"
+  },
+  {
+   "id": "12-lech2-9.q5",
+   "q": "Gabriel phthalimide synthesis gives:",
+   "options": [
+    "1° amines",
+    "2° amines",
+    "3° amines",
+    "aromatic amines"
+   ],
+   "answer": 0,
+   "hint": "Pure primary.",
+   "explain": "It makes primary aliphatic amines.",
+   "topic": "Preparation"
+  }
+ ],
+ "12-lech2-10": [
+  {
+   "id": "12-lech2-10.q1",
+   "q": "Sucrose on hydrolysis gives:",
+   "options": [
+    "glucose only",
+    "glucose and fructose",
+    "glucose and galactose",
+    "fructose only"
+   ],
+   "answer": 1,
+   "hint": "Invert sugar.",
+   "explain": "Sucrose gives glucose and fructose.",
+   "topic": "Carbohydrates"
+  },
+  {
+   "id": "12-lech2-10.q2",
+   "q": "The bond joining amino acids is:",
+   "options": [
+    "glycosidic",
+    "peptide",
+    "phosphodiester",
+    "hydrogen"
+   ],
+   "answer": 1,
+   "hint": "–CO–NH–.",
+   "explain": "Amino acids join by peptide bonds.",
+   "topic": "Proteins"
+  },
+  {
+   "id": "12-lech2-10.q3",
+   "q": "Which is a fat-soluble vitamin?",
+   "options": [
+    "B₁",
+    "C",
+    "D",
+    "B₁₂"
+   ],
+   "answer": 2,
+   "hint": "A, D, E, K.",
+   "explain": "Vitamin D is fat soluble.",
+   "topic": "Enzymes and vitamins"
+  },
+  {
+   "id": "12-lech2-10.q4",
+   "q": "RNA contains the base:",
+   "options": [
+    "thymine",
+    "uracil",
+    "both",
+    "neither"
+   ],
+   "answer": 1,
+   "hint": "It replaces T.",
+   "explain": "RNA has uracil instead of thymine.",
+   "topic": "Nucleic acids"
+  },
+  {
+   "id": "12-lech2-10.q5",
+   "q": "Enzymes are mostly:",
+   "options": [
+    "carbohydrates",
+    "proteins",
+    "lipids",
+    "vitamins"
+   ],
+   "answer": 1,
+   "hint": "Biological catalysts.",
+   "explain": "Most enzymes are proteins.",
+   "topic": "Enzymes and vitamins"
+  }
+ ],
+ "12-lemh1-1": [
+  {
+   "id": "12-lemh1-1.q1",
+   "q": "A relation that is reflexive, symmetric and transitive is:",
+   "options": [
+    "empty",
+    "universal only",
+    "an equivalence relation",
+    "a function"
+   ],
+   "answer": 2,
+   "hint": "All three properties.",
+   "explain": "It is an equivalence relation.",
+   "topic": "Equivalence relation"
+  },
+  {
+   "id": "12-lemh1-1.q2",
+   "q": "f: R → R, f(x) = x² is:",
+   "options": [
+    "one-one",
+    "onto",
+    "neither one-one nor onto",
+    "bijective"
+   ],
+   "answer": 2,
+   "hint": "f(2) = f(−2) and negatives have no pre-image.",
+   "explain": "x² is neither one-one nor onto on R.",
+   "topic": "One-one and onto"
+  },
+  {
+   "id": "12-lemh1-1.q3",
+   "q": "If f(x) = 2x + 3, then f⁻¹(x) is:",
+   "options": [
+    "(x − 3)/2",
+    "2x − 3",
+    "(x + 3)/2",
+    "x/2 + 3"
+   ],
+   "answer": 0,
+   "hint": "Solve y = 2x + 3 for x.",
+   "explain": "x = (y − 3)/2.",
+   "topic": "Composition and inverse"
+  },
+  {
+   "id": "12-lemh1-1.q4",
+   "q": "If f(x) = x + 1 and g(x) = 2x, then (gof)(x) is:",
+   "options": [
+    "2x + 1",
+    "2x + 2",
+    "x + 2",
+    "4x"
+   ],
+   "answer": 1,
+   "hint": "Apply f first.",
+   "explain": "g(x + 1) = 2x + 2.",
+   "topic": "Composition and inverse"
+  },
+  {
+   "id": "12-lemh1-1.q5",
+   "q": "A relation R on A is symmetric if:",
+   "options": [
+    "aRa for all a",
+    "aRb ⇒ bRa",
+    "aRb, bRc ⇒ aRc",
+    "R is empty"
+   ],
+   "answer": 1,
+   "hint": "Order can swap.",
+   "explain": "aRb implies bRa.",
+   "topic": "Types of relations"
+  }
+ ],
+ "12-lemh1-2": [
+  {
+   "id": "12-lemh1-2.q1",
+   "q": "The principal value of sin⁻¹(1/2) is:",
+   "options": [
+    "π/3",
+    "π/6",
+    "5π/6",
+    "π/4"
+   ],
+   "answer": 1,
+   "hint": "sin π/6 = 1/2.",
+   "explain": "It is π/6.",
+   "topic": "Principal value branches"
+  },
+  {
+   "id": "12-lemh1-2.q2",
+   "q": "The range of cos⁻¹ x is:",
+   "options": [
+    "[−π/2, π/2]",
+    "[0, π]",
+    "(0, π)",
+    "(−π/2, π/2)"
+   ],
+   "answer": 1,
+   "hint": "Principal branch.",
+   "explain": "cos⁻¹ has range [0, π].",
+   "topic": "Principal value branches"
+  },
+  {
+   "id": "12-lemh1-2.q3",
+   "q": "sin⁻¹x + cos⁻¹x equals:",
+   "options": [
+    "0",
+    "π",
+    "π/2",
+    "1"
+   ],
+   "answer": 2,
+   "hint": "Complementary angles.",
+   "explain": "The sum is π/2.",
+   "topic": "Simple properties"
+  },
+  {
+   "id": "12-lemh1-2.q4",
+   "q": "cos⁻¹(−1/2) is:",
+   "options": [
+    "π/3",
+    "2π/3",
+    "−π/3",
+    "4π/3"
+   ],
+   "answer": 1,
+   "hint": "π − cos⁻¹(1/2).",
+   "explain": "π − π/3 = 2π/3.",
+   "topic": "Simple properties"
+  },
+  {
+   "id": "12-lemh1-2.q5",
+   "q": "Trig functions need restricted domains for inverses because they are not:",
+   "options": [
+    "continuous",
+    "one-one",
+    "defined",
+    "periodic"
+   ],
+   "answer": 1,
+   "hint": "Many x give the same value.",
+   "explain": "They are not one-one.",
+   "topic": "Why restrict the domain"
+  }
+ ],
+ "12-lemh1-3": [
+  {
+   "id": "12-lemh1-3.q1",
+   "q": "If A is 2 × 3 and B is 3 × 4, AB has order:",
+   "options": [
+    "3 × 3",
+    "2 × 4",
+    "4 × 2",
+    "not defined"
+   ],
+   "answer": 1,
+   "hint": "Outer numbers.",
+   "explain": "2 × 4.",
+   "topic": "Operations"
+  },
+  {
+   "id": "12-lemh1-3.q2",
+   "q": "(AB)ᵀ equals:",
+   "options": [
+    "AᵀBᵀ",
+    "BᵀAᵀ",
+    "AB",
+    "BA"
+   ],
+   "answer": 1,
+   "hint": "Order reverses.",
+   "explain": "(AB)ᵀ = BᵀAᵀ.",
+   "topic": "Transpose"
+  },
+  {
+   "id": "12-lemh1-3.q3",
+   "q": "A matrix with Aᵀ = −A is:",
+   "options": [
+    "symmetric",
+    "skew-symmetric",
+    "identity",
+    "diagonal"
+   ],
+   "answer": 1,
+   "hint": "Its diagonal is zero.",
+   "explain": "It is skew-symmetric.",
+   "topic": "Transpose"
+  },
+  {
+   "id": "12-lemh1-3.q4",
+   "q": "The identity matrix has:",
+   "options": [
+    "all entries 1",
+    "1s on the diagonal, 0 elsewhere",
+    "0 on the diagonal",
+    "only one row"
+   ],
+   "answer": 1,
+   "hint": "Like the number 1.",
+   "explain": "Diagonal 1s, zeros elsewhere.",
+   "topic": "Order and types"
+  },
+  {
+   "id": "12-lemh1-3.q5",
+   "q": "In general, matrix multiplication is:",
+   "options": [
+    "commutative",
+    "not commutative",
+    "undefined",
+    "always zero"
+   ],
+   "answer": 1,
+   "hint": "AB vs BA.",
+   "explain": "AB ≠ BA in general.",
+   "topic": "Operations"
+  }
+ ],
+ "12-lemh1-4": [
+  {
+   "id": "12-lemh1-4.q1",
+   "q": "|2 3; 1 4| equals:",
+   "options": [
+    "5",
+    "8",
+    "11",
+    "−5"
+   ],
+   "answer": 0,
+   "hint": "ad − bc.",
+   "explain": "2×4 − 3×1 = 5.",
+   "topic": "Determinant"
+  },
+  {
+   "id": "12-lemh1-4.q2",
+   "q": "A matrix is invertible if:",
+   "options": [
+    "|A| = 0",
+    "|A| ≠ 0",
+    "A is symmetric",
+    "A is 2×2"
+   ],
+   "answer": 1,
+   "hint": "Division by |A|.",
+   "explain": "A⁻¹ exists only when |A| ≠ 0.",
+   "topic": "Adjoint and inverse"
+  },
+  {
+   "id": "12-lemh1-4.q3",
+   "q": "A⁻¹ equals:",
+   "options": [
+    "|A| adj A",
+    "adj A / |A|",
+    "Aᵀ",
+    "adj A"
+   ],
+   "answer": 1,
+   "hint": "Formula.",
+   "explain": "A⁻¹ = adj A / |A|.",
+   "topic": "Adjoint and inverse"
+  },
+  {
+   "id": "12-lemh1-4.q4",
+   "q": "Three points are collinear if the area determinant is:",
+   "options": [
+    "1",
+    "0",
+    "negative",
+    "maximum"
+   ],
+   "answer": 1,
+   "hint": "No triangle.",
+   "explain": "Zero area means collinear.",
+   "topic": "Area of a triangle"
+  },
+  {
+   "id": "12-lemh1-4.q5",
+   "q": "If |A| ≠ 0, AX = B has:",
+   "options": [
+    "no solution",
+    "a unique solution",
+    "infinitely many solutions",
+    "only zero"
+   ],
+   "answer": 1,
+   "hint": "Inverse exists.",
+   "explain": "X = A⁻¹B is unique.",
+   "topic": "Solving equations"
+  }
+ ],
+ "12-lemh1-5": [
+  {
+   "id": "12-lemh1-5.q1",
+   "q": "d/dx (eˣ) is:",
+   "options": [
+    "xeˣ⁻¹",
+    "eˣ",
+    "log x",
+    "1/x"
+   ],
+   "answer": 1,
+   "hint": "Its own derivative.",
+   "explain": "d/dx eˣ = eˣ.",
+   "topic": "Rules of differentiation"
+  },
+  {
+   "id": "12-lemh1-5.q2",
+   "q": "f(x) = |x| at x = 0 is:",
+   "options": [
+    "not continuous",
+    "continuous but not differentiable",
+    "differentiable",
+    "undefined"
+   ],
+   "answer": 1,
+   "hint": "Sharp corner.",
+   "explain": "Continuous but not differentiable.",
+   "topic": "Differentiability"
+  },
+  {
+   "id": "12-lemh1-5.q3",
+   "q": "d/dx (sin x²) is:",
+   "options": [
+    "cos x²",
+    "2x cos x²",
+    "2 sin x",
+    "cos 2x"
+   ],
+   "answer": 1,
+   "hint": "Chain rule.",
+   "explain": "cos x² × 2x.",
+   "topic": "Rules of differentiation"
+  },
+  {
+   "id": "12-lemh1-5.q4",
+   "q": "d/dx (log x) is:",
+   "options": [
+    "x",
+    "1/x",
+    "eˣ",
+    "log x"
+   ],
+   "answer": 1,
+   "hint": "Natural log.",
+   "explain": "It is 1/x.",
+   "topic": "Rules of differentiation"
+  },
+  {
+   "id": "12-lemh1-5.q5",
+   "q": "The Mean Value Theorem says there is c with f'(c) equal to:",
+   "options": [
+    "0",
+    "f(b) − f(a)",
+    "(f(b) − f(a))/(b − a)",
+    "f(a)f(b)"
+   ],
+   "answer": 2,
+   "hint": "Average rate.",
+   "explain": "f'(c) = (f(b) − f(a))/(b − a).",
+   "topic": "Second derivative and theorems"
+  }
+ ],
+ "12-lemh1-6": [
+  {
+   "id": "12-lemh1-6.q1",
+   "q": "f is increasing on an interval if:",
+   "options": [
+    "f'(x) < 0",
+    "f'(x) > 0",
+    "f(x) = 0",
+    "f''(x) = 0"
+   ],
+   "answer": 1,
+   "hint": "Positive slope.",
+   "explain": "f'(x) > 0 means increasing.",
+   "topic": "Increasing and decreasing"
+  },
+  {
+   "id": "12-lemh1-6.q2",
+   "q": "If f'(c) = 0 and f''(c) < 0, then c is a point of:",
+   "options": [
+    "local minimum",
+    "local maximum",
+    "inflection always",
+    "discontinuity"
+   ],
+   "answer": 1,
+   "hint": "Concave down.",
+   "explain": "It is a local maximum.",
+   "topic": "Maxima and minima"
+  },
+  {
+   "id": "12-lemh1-6.q3",
+   "q": "Area of a circle grows at what rate if dr/dt = 1 cm/s when r = 5 cm?",
+   "options": [
+    "5π cm²/s",
+    "10π cm²/s",
+    "25π cm²/s",
+    "π cm²/s"
+   ],
+   "answer": 1,
+   "hint": "dA/dt = 2πr dr/dt.",
+   "explain": "2π × 5 × 1 = 10π.",
+   "topic": "Rate of change"
+  },
+  {
+   "id": "12-lemh1-6.q4",
+   "q": "A rectangle with fixed perimeter has maximum area when it is a:",
+   "options": [
+    "long thin rectangle",
+    "square",
+    "triangle",
+    "circle"
+   ],
+   "answer": 1,
+   "hint": "Equal sides.",
+   "explain": "The square gives maximum area.",
+   "topic": "Optimisation"
+  },
+  {
+   "id": "12-lemh1-6.q5",
+   "q": "A point where f'(x) = 0 is called:",
+   "options": [
+    "critical point",
+    "asymptote",
+    "intercept",
+    "root"
+   ],
+   "answer": 0,
+   "hint": "Possible max or min.",
+   "explain": "It is a critical point.",
+   "topic": "Maxima and minima"
+  }
+ ],
+ "12-lemh2-7": [
+  {
+   "id": "12-lemh2-7.q1",
+   "q": "∫x² dx equals:",
+   "options": [
+    "2x + C",
+    "x³/3 + C",
+    "x³ + C",
+    "3x² + C"
+   ],
+   "answer": 1,
+   "hint": "Power rule.",
+   "explain": "x³/3 + C.",
+   "topic": "Antiderivatives"
+  },
+  {
+   "id": "12-lemh2-7.q2",
+   "q": "∫(1/x) dx equals:",
+   "options": [
+    "log|x| + C",
+    "1/x² + C",
+    "x + C",
+    "eˣ + C"
+   ],
+   "answer": 0,
+   "hint": "n = −1 case.",
+   "explain": "log|x| + C.",
+   "topic": "Antiderivatives"
+  },
+  {
+   "id": "12-lemh2-7.q3",
+   "q": "∫₀¹ 2x dx equals:",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "1/2"
+   ],
+   "answer": 1,
+   "hint": "x² from 0 to 1.",
+   "explain": "1 − 0 = 1.",
+   "topic": "Definite integrals"
+  },
+  {
+   "id": "12-lemh2-7.q4",
+   "q": "For an odd function f, ∫₋ₐᵃ f(x)dx equals:",
+   "options": [
+    "2∫₀ᵃ f",
+    "0",
+    "a",
+    "f(a)"
+   ],
+   "answer": 1,
+   "hint": "Areas cancel.",
+   "explain": "It is 0.",
+   "topic": "Properties"
+  },
+  {
+   "id": "12-lemh2-7.q5",
+   "q": "Integration by parts is based on the derivative of a:",
+   "options": [
+    "sum",
+    "product",
+    "quotient",
+    "constant"
+   ],
+   "answer": 1,
+   "hint": "d(uv).",
+   "explain": "It comes from the product rule.",
+   "topic": "Methods"
+  }
+ ],
+ "12-lemh2-8": [
+  {
+   "id": "12-lemh2-8.q1",
+   "q": "Area under y = x from 0 to 2 is:",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "8"
+   ],
+   "answer": 1,
+   "hint": "Triangle.",
+   "explain": "∫₀² x dx = 2.",
+   "topic": "Area under a curve"
+  },
+  {
+   "id": "12-lemh2-8.q2",
+   "q": "Area of the ellipse x²/a² + y²/b² = 1 is:",
+   "options": [
+    "πa²",
+    "πab",
+    "2πab",
+    "ab"
+   ],
+   "answer": 1,
+   "hint": "Stretched circle.",
+   "explain": "It is πab.",
+   "topic": "Circle and ellipse"
+  },
+  {
+   "id": "12-lemh2-8.q3",
+   "q": "Area bounded by x = g(y) and the y-axis uses:",
+   "options": [
+    "∫ y dx",
+    "∫ x dy",
+    "∫ xy dx",
+    "dy/dx"
+   ],
+   "answer": 1,
+   "hint": "Horizontal strips.",
+   "explain": "Use ∫ x dy.",
+   "topic": "Area with the y-axis"
+  },
+  {
+   "id": "12-lemh2-8.q4",
+   "q": "Area under y = x² from 0 to 3 is:",
+   "options": [
+    "3",
+    "9",
+    "27",
+    "6"
+   ],
+   "answer": 1,
+   "hint": "x³/3.",
+   "explain": "27/3 = 9.",
+   "topic": "Area under a curve"
+  },
+  {
+   "id": "12-lemh2-8.q5",
+   "q": "If a curve is below the x-axis, the integral is:",
+   "options": [
+    "positive",
+    "negative",
+    "zero",
+    "undefined"
+   ],
+   "answer": 1,
+   "hint": "y is negative.",
+   "explain": "It comes out negative; take its absolute value.",
+   "topic": "Curves below the axis"
+  }
+ ],
+ "12-lemh2-9": [
+  {
+   "id": "12-lemh2-9.q1",
+   "q": "The order of d²y/dx² + 3(dy/dx)³ = 0 is:",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "6"
+   ],
+   "answer": 1,
+   "hint": "Highest derivative.",
+   "explain": "Order 2.",
+   "topic": "Order and degree"
+  },
+  {
+   "id": "12-lemh2-9.q2",
+   "q": "For dy/dx + Py = Q, the integrating factor is:",
+   "options": [
+    "e^∫Q dx",
+    "e^∫P dx",
+    "∫P dx",
+    "P/Q"
+   ],
+   "answer": 1,
+   "hint": "Linear first order.",
+   "explain": "IF = e^∫P dx.",
+   "topic": "Homogeneous and linear"
+  },
+  {
+   "id": "12-lemh2-9.q3",
+   "q": "dy/dx = y gives:",
+   "options": [
+    "y = x + C",
+    "y = Ce^x",
+    "y = x²",
+    "y = log x"
+   ],
+   "answer": 1,
+   "hint": "Separate variables.",
+   "explain": "y = Ceˣ.",
+   "topic": "Variables separable"
+  },
+  {
+   "id": "12-lemh2-9.q4",
+   "q": "A homogeneous equation is solved using:",
+   "options": [
+    "y = vx",
+    "integration by parts",
+    "matrices",
+    "limits"
+   ],
+   "answer": 0,
+   "hint": "Substitute.",
+   "explain": "Put y = vx.",
+   "topic": "Homogeneous and linear"
+  },
+  {
+   "id": "12-lemh2-9.q5",
+   "q": "A particular solution is found using:",
+   "options": [
+    "more derivatives",
+    "given initial conditions",
+    "the degree",
+    "guessing"
+   ],
+   "answer": 1,
+   "hint": "Fix the constant.",
+   "explain": "Initial conditions fix the constants.",
+   "topic": "Solutions"
+  }
+ ],
+ "12-lemh2-10": [
+  {
+   "id": "12-lemh2-10.q1",
+   "q": "Magnitude of 3i + 4j is:",
+   "options": [
+    "7",
+    "5",
+    "12",
+    "25"
+   ],
+   "answer": 1,
+   "hint": "√(9 + 16).",
+   "explain": "It is 5.",
+   "topic": "Vectors and components"
+  },
+  {
+   "id": "12-lemh2-10.q2",
+   "q": "If a·b = 0, the vectors are:",
+   "options": [
+    "parallel",
+    "perpendicular",
+    "equal",
+    "unit"
+   ],
+   "answer": 1,
+   "hint": "cos 90° = 0.",
+   "explain": "They are perpendicular.",
+   "topic": "Dot product"
+  },
+  {
+   "id": "12-lemh2-10.q3",
+   "q": "|a × b| gives the area of:",
+   "options": [
+    "a triangle",
+    "a parallelogram",
+    "a circle",
+    "a square only"
+   ],
+   "answer": 1,
+   "hint": "Sides a and b.",
+   "explain": "It is the parallelogram's area.",
+   "topic": "Cross product"
+  },
+  {
+   "id": "12-lemh2-10.q4",
+   "q": "i × j equals:",
+   "options": [
+    "k",
+    "−k",
+    "0",
+    "1"
+   ],
+   "answer": 0,
+   "hint": "Right-hand rule.",
+   "explain": "i × j = k.",
+   "topic": "Cross product"
+  },
+  {
+   "id": "12-lemh2-10.q5",
+   "q": "A unit vector has magnitude:",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "any"
+   ],
+   "answer": 1,
+   "hint": "Unit.",
+   "explain": "Magnitude 1.",
+   "topic": "Vectors and components"
+  }
+ ],
+ "12-lemh2-11": [
+  {
+   "id": "12-lemh2-11.q1",
+   "q": "l² + m² + n² equals:",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "hint": "Unit direction.",
+   "explain": "It equals 1.",
+   "topic": "Direction cosines"
+  },
+  {
+   "id": "12-lemh2-11.q2",
+   "q": "The vector equation of a line is:",
+   "options": [
+    "r = a + λb",
+    "r = a·b",
+    "r = a × b",
+    "r = λ"
+   ],
+   "answer": 0,
+   "hint": "Point plus direction.",
+   "explain": "r = a + λb.",
+   "topic": "Equation of a line"
+  },
+  {
+   "id": "12-lemh2-11.q3",
+   "q": "Lines that neither meet nor are parallel are:",
+   "options": [
+    "coplanar",
+    "skew",
+    "perpendicular",
+    "identical"
+   ],
+   "answer": 1,
+   "hint": "In 3D only.",
+   "explain": "They are skew lines.",
+   "topic": "Shortest distance"
+  },
+  {
+   "id": "12-lemh2-11.q4",
+   "q": "Direction cosines of the x-axis are:",
+   "options": [
+    "0, 0, 1",
+    "1, 0, 0",
+    "0, 1, 0",
+    "1, 1, 1"
+   ],
+   "answer": 1,
+   "hint": "Angle 0 with x-axis.",
+   "explain": "1, 0, 0.",
+   "topic": "Direction cosines"
+  },
+  {
+   "id": "12-lemh2-11.q5",
+   "q": "The angle between lines is found using:",
+   "options": [
+    "cross product",
+    "dot product of directions",
+    "determinant",
+    "integration"
+   ],
+   "answer": 1,
+   "hint": "cos θ.",
+   "explain": "Use the dot product of direction vectors.",
+   "topic": "Angle between lines"
+  }
+ ],
+ "12-lemh2-12": [
+  {
+   "id": "12-lemh2-12.q1",
+   "q": "In linear programming the objective function is:",
+   "options": [
+    "quadratic",
+    "linear",
+    "exponential",
+    "constant"
+   ],
+   "answer": 1,
+   "hint": "Name of the topic.",
+   "explain": "It is linear.",
+   "topic": "Problem setup"
+  },
+  {
+   "id": "12-lemh2-12.q2",
+   "q": "The optimal value of Z occurs at:",
+   "options": [
+    "the centre",
+    "a corner point",
+    "outside the region",
+    "the origin always"
+   ],
+   "answer": 1,
+   "hint": "Corner point theorem.",
+   "explain": "It occurs at a corner point.",
+   "topic": "Corner point method"
+  },
+  {
+   "id": "12-lemh2-12.q3",
+   "q": "The common region of all constraints is the:",
+   "options": [
+    "feasible region",
+    "infeasible region",
+    "objective",
+    "axis"
+   ],
+   "answer": 0,
+   "hint": "Allowed points.",
+   "explain": "It is the feasible region.",
+   "topic": "Feasible region"
+  },
+  {
+   "id": "12-lemh2-12.q4",
+   "q": "Constraints x ≥ 0, y ≥ 0 are called:",
+   "options": [
+    "objective",
+    "non-negative constraints",
+    "optimal",
+    "bounded"
+   ],
+   "answer": 1,
+   "hint": "No negative quantities.",
+   "explain": "They are non-negativity constraints.",
+   "topic": "Problem setup"
+  },
+  {
+   "id": "12-lemh2-12.q5",
+   "q": "Max Z = 3x + 2y at corners (0,0), (4,0), (0,5), (2,3). The maximum is:",
+   "options": [
+    "12",
+    "10",
+    "13",
+    "15"
+   ],
+   "answer": 0,
+   "hint": "Check each corner.",
+   "explain": "At (4,0): 12; (0,5): 10; (2,3): 12. Max 12.",
+   "topic": "Corner point method"
+  }
+ ],
+ "12-lemh2-13": [
+  {
+   "id": "12-lemh2-13.q1",
+   "q": "P(E|F) equals:",
+   "options": [
+    "P(E)P(F)",
+    "P(E ∩ F)/P(F)",
+    "P(F)/P(E)",
+    "P(E) + P(F)"
+   ],
+   "answer": 1,
+   "hint": "Definition.",
+   "explain": "P(E ∩ F)/P(F).",
+   "topic": "Conditional probability"
+  },
+  {
+   "id": "12-lemh2-13.q2",
+   "q": "E and F are independent if:",
+   "options": [
+    "P(E ∩ F) = 0",
+    "P(E ∩ F) = P(E)P(F)",
+    "P(E) = P(F)",
+    "P(E ∪ F) = 1"
+   ],
+   "answer": 1,
+   "hint": "Multiply.",
+   "explain": "P(E ∩ F) = P(E)P(F).",
+   "topic": "Independent events"
+  },
+  {
+   "id": "12-lemh2-13.q3",
+   "q": "Probability of exactly 2 heads in 4 fair tosses:",
+   "options": [
+    "1/4",
+    "3/8",
+    "1/2",
+    "1/16"
+   ],
+   "answer": 1,
+   "hint": "⁴C₂ (1/2)⁴.",
+   "explain": "6/16 = 3/8.",
+   "topic": "Random variables"
+  },
+  {
+   "id": "12-lemh2-13.q4",
+   "q": "Bayes' theorem finds the probability of:",
+   "options": [
+    "an effect given a cause",
+    "a cause given an effect",
+    "two independent events",
+    "a sure event"
+   ],
+   "answer": 1,
+   "hint": "Reverse reasoning.",
+   "explain": "It finds a cause given what happened.",
+   "topic": "Bayes' theorem"
+  },
+  {
+   "id": "12-lemh2-13.q5",
+   "q": "The mean of a random variable is:",
+   "options": [
+    "Σx",
+    "Σxp",
+    "Σp",
+    "max x"
+   ],
+   "answer": 1,
+   "hint": "Weighted average.",
+   "explain": "E(X) = Σ x p.",
+   "topic": "Random variables"
+  }
+ ],
+ "12-leph1-1": [
+  {
+   "id": "12-leph1-1.q1",
+   "q": "The charge on a body is always an integral multiple of e. This is called:",
+   "options": [
+    "conservation",
+    "quantisation",
+    "induction",
+    "polarisation"
+   ],
+   "answer": 1,
+   "hint": "Charge comes in packets.",
+   "explain": "q = ne is quantisation of charge.",
+   "topic": "Charge basics"
+  },
+  {
+   "id": "12-leph1-1.q2",
+   "q": "If the distance between two charges is doubled, the force becomes:",
+   "options": [
+    "double",
+    "half",
+    "one-fourth",
+    "four times"
+   ],
+   "answer": 2,
+   "hint": "F ∝ 1/r².",
+   "explain": "Doubling r makes F one-fourth.",
+   "topic": "Coulomb's law"
+  },
+  {
+   "id": "12-leph1-1.q3",
+   "q": "SI unit of electric field:",
+   "options": [
+    "N/C",
+    "C/N",
+    "N m",
+    "J/C²"
+   ],
+   "answer": 0,
+   "hint": "E = F/q.",
+   "explain": "Field is force per unit charge, N/C.",
+   "topic": "Electric field"
+  },
+  {
+   "id": "12-leph1-1.q4",
+   "q": "Flux through a closed surface with no charge inside is:",
+   "options": [
+    "q/ε₀",
+    "zero",
+    "infinite",
+    "ε₀"
+   ],
+   "answer": 1,
+   "hint": "Use Gauss's law.",
+   "explain": "No enclosed charge means zero net flux.",
+   "topic": "Gauss's law"
+  },
+  {
+   "id": "12-leph1-1.q5",
+   "q": "Field of an infinite plane sheet with charge density σ:",
+   "options": [
+    "σ/ε₀",
+    "σ/2ε₀",
+    "2σ/ε₀",
+    "zero"
+   ],
+   "answer": 1,
+   "hint": "It does not depend on distance.",
+   "explain": "E = σ/2ε₀ on either side.",
+   "topic": "Gauss's law"
+  }
+ ],
+ "12-leph1-2": [
+  {
+   "id": "12-leph1-2.q1",
+   "q": "Work done in moving a charge along an equipotential surface is:",
+   "options": [
+    "maximum",
+    "zero",
+    "negative",
+    "infinite"
+   ],
+   "answer": 1,
+   "hint": "Potential does not change.",
+   "explain": "W = qΔV = 0.",
+   "topic": "Equipotentials"
+  },
+  {
+   "id": "12-leph1-2.q2",
+   "q": "Two 6 μF capacitors in series give:",
+   "options": [
+    "12 μF",
+    "3 μF",
+    "6 μF",
+    "36 μF"
+   ],
+   "answer": 1,
+   "hint": "1/C = 1/6 + 1/6.",
+   "explain": "1/C = 1/3, so C = 3 μF.",
+   "topic": "Combining and energy"
+  },
+  {
+   "id": "12-leph1-2.q3",
+   "q": "Capacitance of a parallel-plate capacitor:",
+   "options": [
+    "ε₀d/A",
+    "ε₀A/d",
+    "A/ε₀d",
+    "ε₀Ad"
+   ],
+   "answer": 1,
+   "hint": "Bigger plates, more capacitance.",
+   "explain": "C = ε₀A/d.",
+   "topic": "Capacitance"
+  },
+  {
+   "id": "12-leph1-2.q4",
+   "q": "Energy stored in a capacitor:",
+   "options": [
+    "CV",
+    "½CV²",
+    "CV²",
+    "½QV²"
+   ],
+   "answer": 1,
+   "hint": "Half of something squared.",
+   "explain": "U = ½CV².",
+   "topic": "Combining and energy"
+  },
+  {
+   "id": "12-leph1-2.q5",
+   "q": "SI unit of potential:",
+   "options": [
+    "volt",
+    "farad",
+    "coulomb",
+    "tesla"
+   ],
+   "answer": 0,
+   "hint": "Joule per coulomb.",
+   "explain": "Potential is measured in volts.",
+   "topic": "Potential"
+  }
+ ],
+ "12-leph1-3": [
+  {
+   "id": "12-leph1-3.q1",
+   "q": "Resistance of a wire is doubled when its length is:",
+   "options": [
+    "halved",
+    "doubled",
+    "squared",
+    "unchanged"
+   ],
+   "answer": 1,
+   "hint": "R ∝ l.",
+   "explain": "R = ρl/A, so double length doubles R.",
+   "topic": "Ohm's law and resistivity"
+  },
+  {
+   "id": "12-leph1-3.q2",
+   "q": "Kirchhoff's junction rule is based on conservation of:",
+   "options": [
+    "energy",
+    "charge",
+    "momentum",
+    "mass"
+   ],
+   "answer": 1,
+   "hint": "What goes in comes out.",
+   "explain": "It follows from conservation of charge.",
+   "topic": "Kirchhoff's rules"
+  },
+  {
+   "id": "12-leph1-3.q3",
+   "q": "A cell of emf 2 V and internal resistance 0.5 Ω gives 1 A. Terminal voltage:",
+   "options": [
+    "2 V",
+    "1.5 V",
+    "2.5 V",
+    "1 V"
+   ],
+   "answer": 1,
+   "hint": "V = ε − Ir.",
+   "explain": "2 − 1 × 0.5 = 1.5 V.",
+   "topic": "Cells"
+  },
+  {
+   "id": "12-leph1-3.q4",
+   "q": "Resistivity of a metal with rising temperature:",
+   "options": [
+    "decreases",
+    "increases",
+    "stays the same",
+    "becomes zero"
+   ],
+   "answer": 1,
+   "hint": "More collisions.",
+   "explain": "Ions vibrate more, so resistivity increases.",
+   "topic": "Ohm's law and resistivity"
+  },
+  {
+   "id": "12-leph1-3.q5",
+   "q": "A Wheatstone bridge is balanced when:",
+   "options": [
+    "P/Q = R/S",
+    "P + Q = R + S",
+    "PQ = RS always",
+    "no current flows in any arm"
+   ],
+   "answer": 0,
+   "hint": "The galvanometer shows zero.",
+   "explain": "Balance needs P/Q = R/S.",
+   "topic": "Kirchhoff's rules"
+  }
+ ],
+ "12-leph1-4": [
+  {
+   "id": "12-leph1-4.q1",
+   "q": "Magnetic field at the centre of a circular loop:",
+   "options": [
+    "μ₀I/2πR",
+    "μ₀I/2R",
+    "μ₀nI",
+    "zero"
+   ],
+   "answer": 1,
+   "hint": "Use the Biot-Savart law.",
+   "explain": "B = μ₀I/2R.",
+   "topic": "Biot-Savart law"
+  },
+  {
+   "id": "12-leph1-4.q2",
+   "q": "Two parallel wires with currents in the same direction:",
+   "options": [
+    "attract",
+    "repel",
+    "do nothing",
+    "rotate"
+   ],
+   "answer": 0,
+   "hint": "Like currents...",
+   "explain": "Parallel currents in the same direction attract.",
+   "topic": "Force, torque, galvanometer"
+  },
+  {
+   "id": "12-leph1-4.q3",
+   "q": "Radius of a charged particle's circular path in a field:",
+   "options": [
+    "qB/mv",
+    "mv/qB",
+    "mvqB",
+    "m/qvB"
+   ],
+   "answer": 1,
+   "hint": "Magnetic force gives centripetal force.",
+   "explain": "qvB = mv²/r gives r = mv/qB.",
+   "topic": "Lorentz force"
+  },
+  {
+   "id": "12-leph1-4.q4",
+   "q": "A galvanometer is made into an ammeter by adding:",
+   "options": [
+    "a high resistance in series",
+    "a low resistance in parallel",
+    "a capacitor",
+    "a battery"
+   ],
+   "answer": 1,
+   "hint": "Most current must bypass it.",
+   "explain": "A low shunt in parallel makes an ammeter.",
+   "topic": "Force, torque, galvanometer"
+  },
+  {
+   "id": "12-leph1-4.q5",
+   "q": "Field inside a long solenoid:",
+   "options": [
+    "μ₀nI",
+    "μ₀I/2R",
+    "zero",
+    "μ₀I/2πr"
+   ],
+   "answer": 0,
+   "hint": "n turns per metre.",
+   "explain": "B = μ₀nI, uniform inside.",
+   "topic": "Ampere's law"
+  }
+ ],
+ "12-leph1-5": [
+  {
+   "id": "12-leph1-5.q1",
+   "q": "Net magnetic flux through a closed surface is:",
+   "options": [
+    "μ₀I",
+    "zero",
+    "infinite",
+    "depends on the magnet"
+   ],
+   "answer": 1,
+   "hint": "No monopoles.",
+   "explain": "Gauss's law for magnetism gives zero.",
+   "topic": "Gauss's law for magnetism"
+  },
+  {
+   "id": "12-leph1-5.q2",
+   "q": "A substance weakly repelled by a magnet is:",
+   "options": [
+    "ferromagnetic",
+    "paramagnetic",
+    "diamagnetic",
+    "magnetised"
+   ],
+   "answer": 2,
+   "hint": "Its susceptibility is negative.",
+   "explain": "Diamagnetic substances are weakly repelled.",
+   "topic": "Magnetic materials"
+  },
+  {
+   "id": "12-leph1-5.q3",
+   "q": "Torque on a magnetic dipole in a field B:",
+   "options": [
+    "m × B",
+    "m · B",
+    "mB²",
+    "zero always"
+   ],
+   "answer": 0,
+   "hint": "Like an electric dipole.",
+   "explain": "τ = m × B.",
+   "topic": "Dipole in a field"
+  },
+  {
+   "id": "12-leph1-5.q4",
+   "q": "Iron is:",
+   "options": [
+    "diamagnetic",
+    "paramagnetic",
+    "ferromagnetic",
+    "non-magnetic"
+   ],
+   "answer": 2,
+   "hint": "Used to make magnets.",
+   "explain": "Iron is ferromagnetic.",
+   "topic": "Magnetic materials"
+  },
+  {
+   "id": "12-leph1-5.q5",
+   "q": "Inside a bar magnet, field lines go from:",
+   "options": [
+    "N to S",
+    "S to N",
+    "nowhere",
+    "the middle outwards"
+   ],
+   "answer": 1,
+   "hint": "They form closed loops.",
+   "explain": "Inside the magnet lines run from S to N.",
+   "topic": "Bar magnet"
+  }
+ ],
+ "12-leph1-6": [
+  {
+   "id": "12-leph1-6.q1",
+   "q": "Induced emf depends on the rate of change of:",
+   "options": [
+    "charge",
+    "magnetic flux",
+    "resistance",
+    "current only"
+   ],
+   "answer": 1,
+   "hint": "Faraday's law.",
+   "explain": "ε = −dΦ/dt.",
+   "topic": "Faraday's law"
+  },
+  {
+   "id": "12-leph1-6.q2",
+   "q": "A 0.5 m rod moves at 4 m/s across a 0.2 T field. The emf is:",
+   "options": [
+    "0.4 V",
+    "4 V",
+    "0.1 V",
+    "10 V"
+   ],
+   "answer": 0,
+   "hint": "ε = Blv.",
+   "explain": "0.2 × 0.5 × 4 = 0.4 V.",
+   "topic": "Motional emf and eddy currents"
+  },
+  {
+   "id": "12-leph1-6.q3",
+   "q": "The direction of induced current is given by:",
+   "options": [
+    "Ohm's law",
+    "Lenz's law",
+    "Coulomb's law",
+    "Gauss's law"
+   ],
+   "answer": 1,
+   "hint": "It opposes the change.",
+   "explain": "Lenz's law gives the direction.",
+   "topic": "Lenz's law"
+  },
+  {
+   "id": "12-leph1-6.q4",
+   "q": "Energy stored in an inductor:",
+   "options": [
+    "LI",
+    "½LI²",
+    "L²I",
+    "½L²I"
+   ],
+   "answer": 1,
+   "hint": "Like ½CV².",
+   "explain": "U = ½LI².",
+   "topic": "Inductance and generator"
+  },
+  {
+   "id": "12-leph1-6.q5",
+   "q": "Laminated cores in transformers reduce:",
+   "options": [
+    "flux",
+    "eddy currents",
+    "voltage",
+    "frequency"
+   ],
+   "answer": 1,
+   "hint": "Thin sheets break current loops.",
+   "explain": "Lamination reduces eddy current losses.",
+   "topic": "Motional emf and eddy currents"
+  }
+ ],
+ "12-leph1-7": [
+  {
+   "id": "12-leph1-7.q1",
+   "q": "rms value of AC with peak 10 A:",
+   "options": [
+    "10 A",
+    "7.07 A",
+    "14.1 A",
+    "5 A"
+   ],
+   "answer": 1,
+   "hint": "Divide by √2.",
+   "explain": "10/√2 ≈ 7.07 A.",
+   "topic": "AC values"
+  },
+  {
+   "id": "12-leph1-7.q2",
+   "q": "In a pure inductor the current:",
+   "options": [
+    "leads voltage by 90°",
+    "lags voltage by 90°",
+    "is in phase",
+    "is zero"
+   ],
+   "answer": 1,
+   "hint": "Inductors resist change.",
+   "explain": "Current lags by π/2.",
+   "topic": "Reactance"
+  },
+  {
+   "id": "12-leph1-7.q3",
+   "q": "Resonant frequency of an LCR circuit:",
+   "options": [
+    "1/√(LC)",
+    "√(LC)",
+    "LC",
+    "1/(LC)"
+   ],
+   "answer": 0,
+   "hint": "X_L = X_C.",
+   "explain": "ω₀ = 1/√(LC).",
+   "topic": "LCR and resonance"
+  },
+  {
+   "id": "12-leph1-7.q4",
+   "q": "A step-up transformer has:",
+   "options": [
+    "N_s < N_p",
+    "N_s > N_p",
+    "N_s = N_p",
+    "no secondary"
+   ],
+   "answer": 1,
+   "hint": "More turns, more voltage.",
+   "explain": "Secondary has more turns.",
+   "topic": "Power and transformer"
+  },
+  {
+   "id": "12-leph1-7.q5",
+   "q": "Power factor in a purely resistive circuit:",
+   "options": [
+    "0",
+    "1",
+    "0.5",
+    "−1"
+   ],
+   "answer": 1,
+   "hint": "Voltage and current in phase.",
+   "explain": "cos 0 = 1.",
+   "topic": "Power and transformer"
+  }
+ ],
+ "12-leph1-8": [
+  {
+   "id": "12-leph1-8.q1",
+   "q": "EM waves in vacuum travel at:",
+   "options": [
+    "3 × 10⁶ m/s",
+    "3 × 10⁸ m/s",
+    "340 m/s",
+    "depends on frequency"
+   ],
+   "answer": 1,
+   "hint": "Speed of light.",
+   "explain": "All EM waves travel at c = 3 × 10⁸ m/s.",
+   "topic": "EM waves"
+  },
+  {
+   "id": "12-leph1-8.q2",
+   "q": "Which has the shortest wavelength?",
+   "options": [
+    "radio waves",
+    "visible light",
+    "X-rays",
+    "gamma rays"
+   ],
+   "answer": 3,
+   "hint": "Highest energy.",
+   "explain": "Gamma rays have the shortest wavelength.",
+   "topic": "Spectrum"
+  },
+  {
+   "id": "12-leph1-8.q3",
+   "q": "Displacement current was introduced by:",
+   "options": [
+    "Faraday",
+    "Maxwell",
+    "Ampere",
+    "Hertz"
+   ],
+   "answer": 1,
+   "hint": "He unified electricity and magnetism.",
+   "explain": "Maxwell added displacement current.",
+   "topic": "Displacement current"
+  },
+  {
+   "id": "12-leph1-8.q4",
+   "q": "TV remote controls use:",
+   "options": [
+    "UV",
+    "infrared",
+    "microwaves",
+    "gamma rays"
+   ],
+   "answer": 1,
+   "hint": "Invisible, just beyond red.",
+   "explain": "Remotes use infrared.",
+   "topic": "Uses"
+  },
+  {
+   "id": "12-leph1-8.q5",
+   "q": "In an EM wave, E and B are:",
+   "options": [
+    "parallel",
+    "perpendicular to each other and to travel",
+    "along the direction of travel",
+    "zero"
+   ],
+   "answer": 1,
+   "hint": "Transverse waves.",
+   "explain": "E ⟂ B ⟂ direction of travel.",
+   "topic": "EM waves"
+  }
+ ],
+ "12-leph2-9": [
+  {
+   "id": "12-leph2-9.q1",
+   "q": "Focal length of a mirror with radius 30 cm:",
+   "options": [
+    "60 cm",
+    "15 cm",
+    "30 cm",
+    "10 cm"
+   ],
+   "answer": 1,
+   "hint": "f = R/2.",
+   "explain": "f = 30/2 = 15 cm.",
+   "topic": "Mirrors"
+  },
+  {
+   "id": "12-leph2-9.q2",
+   "q": "Critical angle for glass of n = 1.5 (sin c):",
+   "options": [
+    "1.5",
+    "2/3",
+    "1/3",
+    "0.5"
+   ],
+   "answer": 1,
+   "hint": "sin c = 1/n.",
+   "explain": "sin c = 1/1.5 = 2/3.",
+   "topic": "Refraction and TIR"
+  },
+  {
+   "id": "12-leph2-9.q3",
+   "q": "Two lenses of +2 D and +3 D in contact have power:",
+   "options": [
+    "+5 D",
+    "+1 D",
+    "+6 D",
+    "−1 D"
+   ],
+   "answer": 0,
+   "hint": "Powers add.",
+   "explain": "P = 2 + 3 = +5 D.",
+   "topic": "Lenses"
+  },
+  {
+   "id": "12-leph2-9.q4",
+   "q": "Magnifying power of an astronomical telescope (normal adjustment):",
+   "options": [
+    "f_e/f₀",
+    "f₀/f_e",
+    "f₀ f_e",
+    "f₀ + f_e"
+   ],
+   "answer": 1,
+   "hint": "Long objective, short eyepiece.",
+   "explain": "m = f₀/f_e.",
+   "topic": "Instruments"
+  },
+  {
+   "id": "12-leph2-9.q5",
+   "q": "Optical fibres work on:",
+   "options": [
+    "dispersion",
+    "total internal reflection",
+    "diffraction",
+    "polarisation"
+   ],
+   "answer": 1,
+   "hint": "Light stays trapped inside.",
+   "explain": "Light is guided by total internal reflection.",
+   "topic": "Refraction and TIR"
+  }
+ ],
+ "12-leph2-10": [
+  {
+   "id": "12-leph2-10.q1",
+   "q": "Fringe width in Young's experiment:",
+   "options": [
+    "λd/D",
+    "λD/d",
+    "Dd/λ",
+    "λ/Dd"
+   ],
+   "answer": 1,
+   "hint": "Wider with bigger D.",
+   "explain": "β = λD/d.",
+   "topic": "Interference"
+  },
+  {
+   "id": "12-leph2-10.q2",
+   "q": "Polarisation shows light waves are:",
+   "options": [
+    "longitudinal",
+    "transverse",
+    "sound waves",
+    "particles only"
+   ],
+   "answer": 1,
+   "hint": "Only transverse waves can be polarised.",
+   "explain": "Light is transverse.",
+   "topic": "Polarisation"
+  },
+  {
+   "id": "12-leph2-10.q3",
+   "q": "For interference we need sources that are:",
+   "options": [
+    "bright",
+    "coherent",
+    "white",
+    "moving"
+   ],
+   "answer": 1,
+   "hint": "Constant phase difference.",
+   "explain": "Coherent sources keep a fixed phase difference.",
+   "topic": "Interference"
+  },
+  {
+   "id": "12-leph2-10.q4",
+   "q": "Brewster's law:",
+   "options": [
+    "tan i_p = n",
+    "sin i_p = n",
+    "cos i_p = n",
+    "i_p = 90°"
+   ],
+   "answer": 0,
+   "hint": "Reflected light is fully polarised.",
+   "explain": "tan i_p = n.",
+   "topic": "Polarisation"
+  },
+  {
+   "id": "12-leph2-10.q5",
+   "q": "If the slit separation d is doubled, fringe width:",
+   "options": [
+    "doubles",
+    "halves",
+    "stays the same",
+    "becomes zero"
+   ],
+   "answer": 1,
+   "hint": "β ∝ 1/d.",
+   "explain": "β halves.",
+   "topic": "Interference"
+  }
+ ],
+ "12-leph2-11": [
+  {
+   "id": "12-leph2-11.q1",
+   "q": "Maximum kinetic energy of photoelectrons depends on:",
+   "options": [
+    "intensity",
+    "frequency",
+    "exposure time",
+    "area"
+   ],
+   "answer": 1,
+   "hint": "Energy per photon.",
+   "explain": "K_max = hν − φ₀ depends on frequency.",
+   "topic": "Einstein's equation"
+  },
+  {
+   "id": "12-leph2-11.q2",
+   "q": "Energy of a photon:",
+   "options": [
+    "h/ν",
+    "hν",
+    "hλ",
+    "h/c"
+   ],
+   "answer": 1,
+   "hint": "Planck.",
+   "explain": "E = hν.",
+   "topic": "Photons"
+  },
+  {
+   "id": "12-leph2-11.q3",
+   "q": "de Broglie wavelength:",
+   "options": [
+    "h/p",
+    "p/h",
+    "hp",
+    "h²/p"
+   ],
+   "answer": 0,
+   "hint": "Momentum.",
+   "explain": "λ = h/p.",
+   "topic": "Matter waves"
+  },
+  {
+   "id": "12-leph2-11.q4",
+   "q": "Increasing light intensity (above threshold) increases:",
+   "options": [
+    "kinetic energy of electrons",
+    "number of electrons emitted",
+    "work function",
+    "threshold frequency"
+   ],
+   "answer": 1,
+   "hint": "More photons.",
+   "explain": "More photons eject more electrons.",
+   "topic": "Photoelectric effect"
+  },
+  {
+   "id": "12-leph2-11.q5",
+   "q": "Wave nature of electrons was confirmed by:",
+   "options": [
+    "Rutherford",
+    "Davisson and Germer",
+    "Millikan",
+    "Hertz"
+   ],
+   "answer": 1,
+   "hint": "Electron diffraction from nickel.",
+   "explain": "Davisson and Germer showed electron diffraction.",
+   "topic": "Matter waves"
+  }
+ ],
+ "12-leph2-12": [
+  {
+   "id": "12-leph2-12.q1",
+   "q": "Energy of hydrogen in its ground state:",
+   "options": [
+    "−13.6 eV",
+    "13.6 eV",
+    "−3.4 eV",
+    "0 eV"
+   ],
+   "answer": 0,
+   "hint": "n = 1.",
+   "explain": "E₁ = −13.6 eV.",
+   "topic": "Energy levels"
+  },
+  {
+   "id": "12-leph2-12.q2",
+   "q": "The visible lines of hydrogen form the:",
+   "options": [
+    "Lyman series",
+    "Balmer series",
+    "Paschen series",
+    "Pfund series"
+   ],
+   "answer": 1,
+   "hint": "They end on n = 2.",
+   "explain": "Balmer lines are visible.",
+   "topic": "Spectral series"
+  },
+  {
+   "id": "12-leph2-12.q3",
+   "q": "In Bohr's model, angular momentum is:",
+   "options": [
+    "nh/2π",
+    "nh",
+    "h/2πn",
+    "2πnh"
+   ],
+   "answer": 0,
+   "hint": "Quantised.",
+   "explain": "L = nh/2π.",
+   "topic": "Bohr's postulates"
+  },
+  {
+   "id": "12-leph2-12.q4",
+   "q": "Rutherford's experiment showed the atom has:",
+   "options": [
+    "no nucleus",
+    "a tiny dense nucleus",
+    "electrons in the nucleus",
+    "uniform charge"
+   ],
+   "answer": 1,
+   "hint": "A few alphas bounced back.",
+   "explain": "A small heavy nucleus was found.",
+   "topic": "Rutherford's model"
+  },
+  {
+   "id": "12-leph2-12.q5",
+   "q": "Energy of the n = 2 level of hydrogen:",
+   "options": [
+    "−6.8 eV",
+    "−3.4 eV",
+    "−1.51 eV",
+    "−13.6 eV"
+   ],
+   "answer": 1,
+   "hint": "−13.6/4.",
+   "explain": "−13.6/4 = −3.4 eV.",
+   "topic": "Energy levels"
+  }
+ ],
+ "12-leph2-13": [
+  {
+   "id": "12-leph2-13.q1",
+   "q": "1 atomic mass unit is equivalent to:",
+   "options": [
+    "931.5 MeV",
+    "1 MeV",
+    "13.6 eV",
+    "1.6 × 10⁻¹⁹ J"
+   ],
+   "answer": 0,
+   "hint": "E = mc².",
+   "explain": "1 u ≈ 931.5 MeV.",
+   "topic": "Mass defect and binding energy"
+  },
+  {
+   "id": "12-leph2-13.q2",
+   "q": "Nuclear radius depends on mass number as:",
+   "options": [
+    "A",
+    "A²",
+    "A^(1/3)",
+    "1/A"
+   ],
+   "answer": 2,
+   "hint": "Constant density.",
+   "explain": "R = R₀A^(1/3).",
+   "topic": "Nuclear size"
+  },
+  {
+   "id": "12-leph2-13.q3",
+   "q": "The energy of the Sun comes from:",
+   "options": [
+    "fission",
+    "fusion",
+    "chemical burning",
+    "radioactivity"
+   ],
+   "answer": 1,
+   "hint": "Hydrogen joins into helium.",
+   "explain": "The Sun runs on nuclear fusion.",
+   "topic": "Fission and fusion"
+  },
+  {
+   "id": "12-leph2-13.q4",
+   "q": "Nuclear force is:",
+   "options": [
+    "long range",
+    "short range and strong",
+    "weaker than gravity",
+    "only between protons"
+   ],
+   "answer": 1,
+   "hint": "Works over a few femtometres.",
+   "explain": "It is strong and short range.",
+   "topic": "Nuclear force"
+  },
+  {
+   "id": "12-leph2-13.q5",
+   "q": "Mass defect is converted into:",
+   "options": [
+    "charge",
+    "binding energy",
+    "momentum",
+    "light only"
+   ],
+   "answer": 1,
+   "hint": "E = Δmc².",
+   "explain": "The missing mass is the binding energy.",
+   "topic": "Mass defect and binding energy"
+  }
+ ],
+ "12-leph2-14": [
+  {
+   "id": "12-leph2-14.q1",
+   "q": "Doping silicon with phosphorus makes it:",
+   "options": [
+    "p-type",
+    "n-type",
+    "an insulator",
+    "a conductor"
+   ],
+   "answer": 1,
+   "hint": "Phosphorus has 5 valence electrons.",
+   "explain": "Extra electrons make n-type.",
+   "topic": "Doping"
+  },
+  {
+   "id": "12-leph2-14.q2",
+   "q": "Majority carriers in p-type are:",
+   "options": [
+    "electrons",
+    "holes",
+    "protons",
+    "ions"
+   ],
+   "answer": 1,
+   "hint": "Trivalent impurity.",
+   "explain": "Holes are majority carriers.",
+   "topic": "Doping"
+  },
+  {
+   "id": "12-leph2-14.q3",
+   "q": "A forward biased diode:",
+   "options": [
+    "blocks current",
+    "conducts",
+    "has infinite resistance",
+    "breaks down"
+   ],
+   "answer": 1,
+   "hint": "Barrier is reduced.",
+   "explain": "Forward bias lets current flow.",
+   "topic": "p-n junction"
+  },
+  {
+   "id": "12-leph2-14.q4",
+   "q": "A diode is used as a:",
+   "options": [
+    "amplifier",
+    "rectifier",
+    "transformer",
+    "capacitor"
+   ],
+   "answer": 1,
+   "hint": "AC to DC.",
+   "explain": "Diodes rectify AC.",
+   "topic": "Rectifier"
+  },
+  {
+   "id": "12-leph2-14.q5",
+   "q": "Band gap of insulators is:",
+   "options": [
+    "zero",
+    "small",
+    "large",
+    "negative"
+   ],
+   "answer": 2,
+   "hint": "Electrons cannot jump.",
+   "explain": "Insulators have a large gap.",
+   "topic": "Energy bands"
+  }
  ]
 }

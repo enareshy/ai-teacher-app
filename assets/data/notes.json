@@ -1440,5 +1440,2655 @@
    "COPRA 1986\n24 Dec: Consumer Day",
    "ISI | Agmark | Hallmark\ndistrict → state → national"
   ]
+ },
+ "11-kebo1-1": {
+  "summary": "The living world is hugely diverse. This chapter explains what makes something alive, how organisms are named by binomial nomenclature, and the taxonomic hierarchy and tools like herbaria and museums.",
+  "ideas": [
+   "Growth, reproduction, metabolism, cellular organisation and consciousness; metabolism and response are defining features.",
+   "Linnaeus gave each organism two Latin names, genus and species, e.g. Mangifera indica.",
+   "Kingdom, phylum/division, class, order, family, genus, species.",
+   "Herbaria, botanical gardens, museums, zoos and keys help identify and study organisms."
+  ],
+  "quiz": [
+   "Why is growth alone not enough to call something alive?",
+   "Why are scientific names better than common names?"
+  ],
+  "labels": [
+   "What is living",
+   "Binomial nomenclature",
+   "Taxonomic hierarchy",
+   "Taxonomic aids"
+  ],
+  "visuals": [
+   "metabolism + response",
+   "Genus species",
+   "K P C O F G S",
+   "herbarium | key"
+  ]
+ },
+ "11-kebo1-2": {
+  "summary": "Organisms are grouped into five kingdoms by Whittaker: Monera, Protista, Fungi, Plantae and Animalia. This chapter also covers viruses, viroids and lichens.",
+  "ideas": [
+   "Based on cell type, organisation, nutrition and reproduction.",
+   "Monera are prokaryotes like bacteria; Protista are single-celled eukaryotes like Amoeba and Paramecium.",
+   "Heterotrophs with chitin cell walls; include moulds, yeasts and mushrooms.",
+   "Viruses are non-cellular and live only inside hosts; lichens are partnerships of algae and fungi."
+  ],
+  "quiz": [
+   "Why are viruses not placed in any kingdom?",
+   "Why are lichens good pollution indicators?"
+  ],
+  "labels": [
+   "Five kingdoms",
+   "Monera and Protista",
+   "Fungi",
+   "Viruses and lichens"
+  ],
+  "visuals": [
+   "Monera | Protista | Fungi | Plantae | Animalia",
+   "prokaryote | unicellular eukaryote",
+   "chitin cell wall",
+   "virus: DNA/RNA + protein coat"
+  ]
+ },
+ "11-kebo1-3": {
+  "summary": "The plant kingdom includes algae, bryophytes, pteridophytes, gymnosperms and angiosperms. This chapter compares their structure, reproduction and life cycles with alternation of generations.",
+  "ideas": [
+   "Algae are simple aquatic plants (green, brown, red); bryophytes like mosses are the 'amphibians of the plant kingdom'.",
+   "Ferns: first land plants with vascular tissue (xylem and phloem).",
+   "Gymnosperms have naked seeds (pine); angiosperms have seeds in fruits and flowers.",
+   "Alternation between haploid gametophyte and diploid sporophyte: haplontic, diplontic, haplo-diplontic."
+  ],
+  "quiz": [
+   "Why are bryophytes called amphibians of the plant kingdom?",
+   "How do gymnosperms differ from angiosperms?"
+  ],
+  "labels": [
+   "Algae and bryophytes",
+   "Pteridophytes",
+   "Gymnosperms and angiosperms",
+   "Life cycles"
+  ],
+  "visuals": [
+   "algae | moss",
+   "fern: vascular",
+   "naked seed | enclosed seed",
+   "n ⇄ 2n"
+  ]
+ },
+ "11-kebo1-4": {
+  "summary": "Animals are classified by levels of organisation, symmetry, germ layers, body cavity and segmentation. This chapter describes the phyla from Porifera to Chordata with examples.",
+  "ideas": [
+   "Cellular, tissue or organ level; radial or bilateral symmetry; diploblastic or triploblastic; coelom; segmentation; notochord.",
+   "Porifera (sponges), Cnidaria (Hydra), Platyhelminthes (tapeworm), Aschelminthes, Annelida (earthworm), Arthropoda (insects), Mollusca, Echinodermata.",
+   "Have a notochord, dorsal hollow nerve cord and gill slits at some stage.",
+   "Fish, amphibians, reptiles, birds and mammals."
+  ],
+  "quiz": [
+   "Which is the largest animal phylum and why?",
+   "How is a starfish's symmetry different from ours?"
+  ],
+  "labels": [
+   "Basis of classification",
+   "Non-chordates",
+   "Chordates",
+   "Vertebrate classes"
+  ],
+  "visuals": [
+   "symmetry | coelom",
+   "Arthropoda: largest phylum",
+   "notochord",
+   "Pisces | Amphibia | Reptilia | Aves | Mammalia"
+  ]
+ },
+ "11-kebo1-5": {
+  "summary": "Morphology studies the outer form of flowering plants: roots, stems, leaves, flowers, fruits and seeds, their modifications, and how to describe a flower with floral formulae.",
+  "ideas": [
+   "Tap and fibrous roots; modified roots store food (carrot) or support (prop roots); stems modify into tendrils, thorns, tubers.",
+   "Has lamina, petiole and base; venation is reticulate (dicots) or parallel (monocots); phyllotaxy is the arrangement.",
+   "Calyx, corolla, androecium and gynoecium; ovary position: superior, half-inferior or inferior.",
+   "Fruit is a ripened ovary; seeds have seed coat, embryo and sometimes endosperm; dicot and monocot seeds differ."
+  ],
+  "quiz": [
+   "Is a potato a root or a stem?",
+   "How can you tell a monocot leaf from a dicot leaf?"
+  ],
+  "labels": [
+   "Root and stem",
+   "Leaf",
+   "Flower",
+   "Fruit and seed"
+  ],
+  "visuals": [
+   "carrot: root | potato: stem",
+   "reticulate | parallel",
+   "K C A G",
+   "dicot | monocot seed"
+  ]
+ },
+ "11-kebo1-6": {
+  "summary": "Anatomy studies the internal structure of flowering plants. It covers tissues (meristematic and permanent), tissue systems, and the internal structure of dicot and monocot roots, stems and leaves, and secondary growth.",
+  "ideas": [
+   "Apical, intercalary and lateral meristems keep dividing to add cells.",
+   "Simple (parenchyma, collenchyma, sclerenchyma) and complex (xylem carries water, phloem carries food).",
+   "Epidermal, ground and vascular tissue systems; vascular bundles are open in dicots and closed in monocots.",
+   "Vascular and cork cambium increase thickness in dicots, forming annual rings."
+  ],
+  "quiz": [
+   "How can annual rings tell a tree's age?",
+   "Why do monocot stems not grow thicker?"
+  ],
+  "labels": [
+   "Meristematic tissues",
+   "Permanent tissues",
+   "Tissue systems",
+   "Secondary growth"
+  ],
+  "visuals": [
+   "apical | lateral",
+   "xylem: water | phloem: food",
+   "open | closed bundles",
+   "annual rings"
+  ]
+ },
+ "11-kebo1-7": {
+  "summary": "Animals have tissues organised into organs and organ systems. This chapter describes epithelial, connective, muscular and neural tissues, and the morphology and anatomy of the frog.",
+  "ideas": [
+   "Covers surfaces and lines organs; squamous, cuboidal and columnar types.",
+   "Binds and supports: bone, cartilage, blood, adipose tissue.",
+   "Skeletal, smooth and cardiac muscles; neurons carry impulses.",
+   "A model amphibian; shows digestive, respiratory, circulatory and excretory systems; breathes through skin and lungs."
+  ],
+  "quiz": [
+   "Why is blood called a connective tissue?",
+   "How does a frog breathe underwater?"
+  ],
+  "labels": [
+   "Epithelial tissue",
+   "Connective tissue",
+   "Muscle and nerve",
+   "Frog"
+  ],
+  "visuals": [
+   "squamous | cuboidal | columnar",
+   "blood is a connective tissue",
+   "skeletal | smooth | cardiac",
+   "frog: skin + lungs"
+  ]
+ },
+ "11-kebo1-8": {
+  "summary": "The cell is the basic unit of life. This chapter covers cell theory, prokaryotic and eukaryotic cells, the cell membrane and wall, and organelles such as mitochondria, plastids, ER, Golgi, ribosomes and the nucleus.",
+  "ideas": [
+   "Schleiden and Schwann: all organisms are made of cells; Virchow: cells arise from pre-existing cells.",
+   "Prokaryotes lack a membrane-bound nucleus; eukaryotes have one and many organelles.",
+   "Fluid mosaic model: a lipid bilayer with proteins; plants also have a cellulose cell wall.",
+   "Mitochondria (respiration), chloroplasts (photosynthesis), ER, Golgi (packaging), lysosomes, ribosomes (protein synthesis), nucleus."
+  ],
+  "quiz": [
+   "Why are mitochondria called the powerhouse of the cell?",
+   "Why do plant cells have a cell wall?"
+  ],
+  "labels": [
+   "Cell theory",
+   "Prokaryotes vs eukaryotes",
+   "Membrane",
+   "Organelles"
+  ],
+  "visuals": [
+   "omnis cellula e cellula",
+   "no nucleus | nucleus",
+   "fluid mosaic model",
+   "mitochondria: powerhouse"
+  ]
+ },
+ "11-kebo1-9": {
+  "summary": "Living cells are made of biomolecules: carbohydrates, proteins, lipids and nucleic acids. This chapter covers their structure, metabolism, and enzymes, how they work and what affects them.",
+  "ideas": [
+   "Cells contain micromolecules (sugars, amino acids) and macromolecules (polysaccharides, proteins, nucleic acids).",
+   "Chains of amino acids with primary, secondary, tertiary and quaternary structure.",
+   "Starch, cellulose and glycogen are chains of glucose; DNA and RNA are chains of nucleotides.",
+   "Protein catalysts that lower activation energy; work best at an optimum temperature and pH; inhibited by competitive inhibitors."
+  ],
+  "quiz": [
+   "Why does high fever affect body enzymes?",
+   "How do starch and cellulose differ though both are glucose?"
+  ],
+  "labels": [
+   "Chemical analysis",
+   "Proteins",
+   "Polysaccharides and nucleic acids",
+   "Enzymes"
+  ],
+  "visuals": [
+   "micro | macro",
+   "amino acids → protein",
+   "glucose chains",
+   "lock and key"
+  ]
+ },
+ "11-kebo1-10": {
+  "summary": "Cells grow and divide in a cycle. This chapter covers the cell cycle phases, mitosis for growth and repair, and meiosis which halves chromosome number to make gametes and creates variation.",
+  "ideas": [
+   "Interphase (G1, S, G2) and M phase; DNA copies in the S phase.",
+   "Prophase, metaphase, anaphase, telophase, then cytokinesis; gives two identical diploid cells.",
+   "Two divisions give four haploid cells; crossing over in prophase I creates variation.",
+   "Mitosis for growth and repair; meiosis keeps chromosome number constant across generations."
+  ],
+  "quiz": [
+   "Why is meiosis called reduction division?",
+   "Why does a wound heal by mitosis?"
+  ],
+  "labels": [
+   "Cell cycle",
+   "Mitosis",
+   "Meiosis",
+   "Significance"
+  ],
+  "visuals": [
+   "G1 → S → G2 → M",
+   "2n → 2n + 2n",
+   "2n → 4 × n",
+   "growth | gametes"
+  ]
+ },
+ "11-kebo1-11": {
+  "summary": "Plants make food by photosynthesis. This chapter covers the chloroplast, pigments, the light reaction (photolysis, ATP and NADPH), the Calvin cycle, C4 plants, photorespiration and factors affecting the process.",
+  "ideas": [
+   "Chloroplasts with chlorophyll a, b and carotenoids; light reactions in thylakoids, dark reactions in stroma.",
+   "Water splits releasing O₂; photosystems I and II make ATP and NADPH.",
+   "CO₂ is fixed by RuBisCO into 3-PGA and reduced to sugar using ATP and NADPH (C3 pathway).",
+   "C4 plants like maize use PEP carboxylase and Kranz anatomy to avoid photorespiration; light, CO₂ and temperature limit the rate."
+  ],
+  "quiz": [
+   "Where does the oxygen we breathe come from in photosynthesis?",
+   "Why are C4 plants better in hot climates?"
+  ],
+  "labels": [
+   "Site and pigments",
+   "Light reaction",
+   "Calvin cycle",
+   "C4 and photorespiration"
+  ],
+  "visuals": [
+   "thylakoid | stroma",
+   "2H₂O → 4H⁺ + O₂ + 4e⁻",
+   "CO₂ + RuBP → 2 × 3-PGA",
+   "C4: Kranz anatomy"
+  ]
+ },
+ "11-kebo1-12": {
+  "summary": "Plants release energy from food by respiration. This chapter covers glycolysis, fermentation, aerobic respiration through the Krebs cycle and electron transport system, the respiratory quotient, and the amphibolic pathway.",
+  "ideas": [
+   "Glucose breaks into two pyruvate in the cytoplasm, giving a small amount of ATP.",
+   "Without oxygen, pyruvate forms ethanol (yeast) or lactic acid (muscles).",
+   "Krebs cycle in the mitochondrial matrix; electron transport chain and oxidative phosphorylation make most ATP.",
+   "RQ = CO₂ released / O₂ used; 1 for carbohydrates, less than 1 for fats and proteins."
+  ],
+  "quiz": [
+   "Why do muscles ache after hard exercise?",
+   "Why is respiration called an amphibolic pathway?"
+  ],
+  "labels": [
+   "Glycolysis",
+   "Fermentation",
+   "Aerobic respiration",
+   "Respiratory quotient"
+  ],
+  "visuals": [
+   "glucose → 2 pyruvate",
+   "anaerobic",
+   "Krebs → ETS → ATP",
+   "RQ = CO₂/O₂"
+  ]
+ },
+ "11-kebo1-13": {
+  "summary": "Plants grow throughout life. This chapter covers growth phases and rates, differentiation, and plant growth regulators like auxins, gibberellins, cytokinins, ethylene and abscisic acid, plus photoperiodism and vernalisation.",
+  "ideas": [
+   "Plant growth is indeterminate; phases are meristematic, elongation and maturation; growth curves are sigmoid.",
+   "Auxins (cell elongation, apical dominance), gibberellins (stem elongation), cytokinins (cell division).",
+   "Ethylene ripens fruits; abscisic acid closes stomata and causes dormancy (stress hormone).",
+   "Flowering depends on day length (short day, long day plants); cold treatment helps some plants flower."
+  ],
+  "quiz": [
+   "Why do farmers keep unripe bananas with a ripe one?",
+   "Why does cutting a plant's tip make it bushy?"
+  ],
+  "labels": [
+   "Growth",
+   "Promoters",
+   "Inhibitors",
+   "Photoperiodism and vernalisation"
+  ],
+  "visuals": [
+   "sigmoid growth curve",
+   "auxin | GA | cytokinin",
+   "ethylene: ripening",
+   "day length → flowering"
+  ]
+ },
+ "11-kebo1-14": {
+  "summary": "This chapter covers how humans breathe and exchange gases: the respiratory organs, breathing mechanism, lung volumes, exchange in the alveoli, transport of O₂ and CO₂, regulation and disorders like asthma.",
+  "ideas": [
+   "Nose, pharynx, larynx, trachea, bronchi, bronchioles and alveoli.",
+   "Inspiration by contracting diaphragm and intercostal muscles lowers lung pressure; expiration is mostly passive.",
+   "O₂ diffuses into blood and binds haemoglobin as oxyhaemoglobin; CO₂ travels mostly as bicarbonate.",
+   "The medulla's respiratory centre controls rhythm; asthma, emphysema and occupational disorders harm breathing."
+  ],
+  "quiz": [
+   "Why do we breathe faster during exercise?",
+   "How does smoking cause emphysema?"
+  ],
+  "labels": [
+   "Respiratory system",
+   "Breathing",
+   "Exchange and transport",
+   "Regulation and disorders"
+  ],
+  "visuals": [
+   "alveoli: exchange site",
+   "diaphragm down → air in",
+   "Hb + O₂ ⇌ HbO₂",
+   "asthma | emphysema"
+  ]
+ },
+ "11-kebo1-15": {
+  "summary": "Body fluids carry materials around the body. This chapter covers blood and its components, blood groups, clotting, lymph, the human heart, cardiac cycle, ECG, double circulation and circulatory disorders.",
+  "ideas": [
+   "Plasma with RBCs (carry O₂), WBCs (fight infection) and platelets (clotting).",
+   "ABO and Rh systems; O is universal donor, AB universal recipient.",
+   "Four chambers; the SA node is the pacemaker; one cardiac cycle has systole and diastole; ECG records electrical activity.",
+   "Blood passes through the heart twice: pulmonary and systemic circuits; disorders include hypertension and heart attack."
+  ],
+  "quiz": [
+   "Why is O negative blood so valuable in emergencies?",
+   "What does an ECG show?"
+  ],
+  "labels": [
+   "Blood",
+   "Blood groups",
+   "Heart",
+   "Double circulation"
+  ],
+  "visuals": [
+   "RBC | WBC | platelets",
+   "O: universal donor",
+   "SA node: pacemaker",
+   "pulmonary | systemic"
+  ]
+ },
+ "11-kebo1-16": {
+  "summary": "Animals remove nitrogenous wastes. This chapter covers ammonotelic, ureotelic and uricotelic animals, the human kidney and nephron, urine formation, concentration by counter-current, regulation by hormones, and disorders.",
+  "ideas": [
+   "Ammonia (fish), urea (humans), uric acid (birds and reptiles).",
+   "The functional unit of the kidney: glomerulus, Bowman's capsule, PCT, loop of Henle, DCT, collecting duct.",
+   "Glomerular filtration, selective reabsorption and tubular secretion; counter-current mechanism concentrates urine.",
+   "ADH and the RAAS control water and salt; kidney stones and failure may need dialysis or transplant."
+  ],
+  "quiz": [
+   "Why do birds excrete uric acid instead of urea?",
+   "How does dialysis help a patient with kidney failure?"
+  ],
+  "labels": [
+   "Types of waste",
+   "Nephron",
+   "Urine formation",
+   "Regulation and disorders"
+  ],
+  "visuals": [
+   "NH₃ | urea | uric acid",
+   "~1 million per kidney",
+   "filter → reabsorb → secrete",
+   "ADH → less urine"
+  ]
+ },
+ "11-kebo1-17": {
+  "summary": "Movement and locomotion depend on muscles and bones. This chapter covers types of movement, muscle structure and the sliding filament theory, the human skeleton, joints and disorders like arthritis and osteoporosis.",
+  "ideas": [
+   "Amoeboid, ciliary and muscular movement; locomotion moves the whole body.",
+   "Actin and myosin filaments slide past each other using ATP and calcium (sliding filament theory).",
+   "206 bones in adults: axial (skull, spine, ribs) and appendicular (limbs, girdles).",
+   "Fibrous, cartilaginous and synovial joints (ball and socket, hinge); disorders include arthritis, osteoporosis, gout."
+  ],
+  "quiz": [
+   "Why do muscles get tired?",
+   "What kind of joint is the shoulder?"
+  ],
+  "labels": [
+   "Types of movement",
+   "Muscle contraction",
+   "Skeleton",
+   "Joints and disorders"
+  ],
+  "visuals": [
+   "amoeboid | ciliary | muscular",
+   "actin + myosin + ATP",
+   "206 bones",
+   "hinge | ball and socket"
+  ]
+ },
+ "11-kebo1-18": {
+  "summary": "The nervous system coordinates body activities. This chapter covers neurons, generation and conduction of nerve impulses, synapses, the central nervous system, reflex actions and sense organs like the eye and ear.",
+  "ideas": [
+   "Cell body, dendrites and axon; myelinated fibres conduct faster.",
+   "Resting potential, depolarisation by Na⁺ entry, repolarisation; impulses cross synapses using neurotransmitters.",
+   "Brain (forebrain, midbrain, hindbrain) and spinal cord; the cerebrum controls thinking, the cerebellum balance, the medulla vital functions.",
+   "Reflex arcs give quick involuntary responses; the eye focuses light on the retina, the ear handles hearing and balance."
+  ],
+  "quiz": [
+   "Why do we pull our hand from a hot plate before feeling pain?",
+   "Which part of the brain keeps your balance?"
+  ],
+  "labels": [
+   "Neuron",
+   "Nerve impulse",
+   "CNS",
+   "Reflexes and senses"
+  ],
+  "visuals": [
+   "dendrite → cell body → axon",
+   "Na⁺ in → action potential",
+   "cerebellum: balance",
+   "receptor → spinal cord → effector"
+  ]
+ },
+ "11-kebo1-19": {
+  "summary": "Hormones from endocrine glands coordinate body functions chemically. This chapter covers the hypothalamus, pituitary, pineal, thyroid, parathyroid, thymus, adrenal, pancreas and gonads, and how hormones act.",
+  "ideas": [
+   "Ductless glands release hormones into blood to act on distant targets.",
+   "The hypothalamus controls the pituitary, which controls many other glands.",
+   "Thyroxine (metabolism), insulin and glucagon (blood sugar), adrenaline (fight or flight), growth hormone.",
+   "Protein hormones bind membrane receptors and use second messengers; steroid hormones enter the cell and act on genes."
+  ],
+  "quiz": [
+   "Why is adrenaline called the fight or flight hormone?",
+   "What happens when the body makes too little insulin?"
+  ],
+  "labels": [
+   "Endocrine glands",
+   "Master glands",
+   "Key hormones",
+   "Mechanism"
+  ],
+  "visuals": [
+   "glands → blood → target",
+   "hypothalamus → pituitary",
+   "insulin ↓ sugar | glucagon ↑ sugar",
+   "cAMP second messenger"
+  ]
+ },
+ "11-kech1-1": {
+  "summary": "Chemistry studies matter and its changes. This chapter covers the nature of matter, SI units, laws of chemical combination, Dalton's atomic theory, atomic and molecular masses, the mole concept and stoichiometry.",
+  "ideas": [
+   "Law of conservation of mass, definite proportions, multiple proportions, Gay Lussac's law and Avogadro's law.",
+   "One mole contains 6.022 × 10²³ particles (Avogadro's number); molar mass in grams equals atomic or molecular mass.",
+   "Percentage composition leads to empirical formula; molecular formula is a whole multiple of it.",
+   "Balanced equations relate moles of reactants and products; the limiting reagent decides how much product forms."
+  ],
+  "quiz": [
+   "How many molecules are in 18 g of water?",
+   "Why does the limiting reagent control the yield?"
+  ],
+  "labels": [
+   "Matter and laws",
+   "Mole concept",
+   "Formulae",
+   "Stoichiometry"
+  ],
+  "visuals": [
+   "mass in = mass out",
+   "1 mol = 6.022 × 10²³",
+   "molecular = n × empirical",
+   "limiting reagent"
+  ]
+ },
+ "11-kech1-2": {
+  "summary": "This chapter explores the structure of the atom: discovery of electrons, protons and neutrons, Rutherford's and Bohr's models, dual nature of matter, Heisenberg's uncertainty principle, quantum numbers and electronic configuration.",
+  "ideas": [
+   "Thomson found electrons; Rutherford's gold foil experiment showed a small dense nucleus; Chadwick found neutrons.",
+   "Electrons move in fixed orbits with energy Eₙ = −13.6/n² eV for hydrogen; jumps emit or absorb light.",
+   "de Broglie λ = h/mv; Heisenberg: Δx·Δp ≥ h/4π; orbitals are regions of probability.",
+   "n, l, m, s describe each electron; filling follows Aufbau, Pauli exclusion and Hund's rule."
+  ],
+  "quiz": [
+   "Why did Rutherford's model fail?",
+   "Why does 4s fill before 3d?"
+  ],
+  "labels": [
+   "Subatomic particles",
+   "Bohr model",
+   "Quantum mechanics",
+   "Quantum numbers and filling"
+  ],
+  "visuals": [
+   "nucleus tiny, mostly empty space",
+   "Eₙ = −13.6/n² eV",
+   "λ = h/mv",
+   "1s 2s 2p 3s 3p 4s 3d"
+  ]
+ },
+ "11-kech1-3": {
+  "summary": "The periodic table arranges elements by atomic number. This chapter covers its history, the modern periodic law, s, p, d and f blocks, and periodic trends in atomic radius, ionisation enthalpy, electron gain enthalpy and electronegativity.",
+  "ideas": [
+   "Mendeleev arranged by atomic mass; the modern periodic law uses atomic number.",
+   "s-block (groups 1–2), p-block (13–18), d-block (3–12), f-block (lanthanoids and actinoids).",
+   "Decreases across a period (more nuclear charge) and increases down a group (more shells).",
+   "Ionisation enthalpy and electronegativity increase across a period and decrease down a group; fluorine is most electronegative."
+  ],
+  "quiz": [
+   "Why is the atomic radius of Na bigger than that of Cl?",
+   "Why do noble gases have very high ionisation enthalpy?"
+  ],
+  "labels": [
+   "Periodic law",
+   "Blocks",
+   "Atomic radius",
+   "Ionisation and electronegativity"
+  ],
+  "visuals": [
+   "properties = f(atomic number)",
+   "s | p | d | f",
+   "← bigger | smaller →",
+   "F: most electronegative"
+  ]
+ },
+ "11-kech1-4": {
+  "summary": "Atoms join through chemical bonds. This chapter covers the octet rule, ionic and covalent bonds, Lewis structures, VSEPR theory for shapes, valence bond theory and hybridisation, molecular orbital theory and hydrogen bonding.",
+  "ideas": [
+   "Ionic bonds form by transfer of electrons, covalent bonds by sharing; the octet rule guides bonding but has exceptions.",
+   "Electron pairs repel and spread apart, giving shapes: linear, trigonal planar, tetrahedral, trigonal bipyramidal, octahedral.",
+   "Mixing orbitals: sp (linear), sp² (trigonal), sp³ (tetrahedral), sp³d, sp³d².",
+   "Bond order = ½(bonding − antibonding); O₂ is paramagnetic; hydrogen bonds raise boiling points of water and HF."
+  ],
+  "quiz": [
+   "Why is water's angle 104.5° and not 109.5°?",
+   "Why is O₂ paramagnetic?"
+  ],
+  "labels": [
+   "Bond types",
+   "VSEPR",
+   "Hybridisation",
+   "MO theory and H-bonds"
+  ],
+  "visuals": [
+   "Na⁺Cl⁻ | H–H",
+   "CH₄ tetrahedral 109.5°",
+   "sp³ → 109.5°",
+   "bond order = ½(Nb − Na)"
+  ]
+ },
+ "11-kech1-5": {
+  "summary": "Chemical thermodynamics studies energy changes in reactions. It covers system and surroundings, internal energy, the first law, enthalpy, Hess's law, entropy, and Gibbs energy to predict spontaneity.",
+  "ideas": [
+   "Open, closed and isolated systems; state functions like U, H, S and G depend only on the state.",
+   "ΔU = q + w; ΔH = ΔU + Δn_g RT; exothermic ΔH < 0, endothermic ΔH > 0.",
+   "Total enthalpy change is the same whatever path is taken, so equations can be added.",
+   "Entropy measures disorder; ΔG = ΔH − TΔS; a reaction is spontaneous if ΔG < 0."
+  ],
+  "quiz": [
+   "Why does ice melt above 0 °C on its own?",
+   "How does Hess's law find enthalpies we can't measure directly?"
+  ],
+  "labels": [
+   "System and state",
+   "First law and enthalpy",
+   "Hess's law",
+   "Spontaneity"
+  ],
+  "visuals": [
+   "open | closed | isolated",
+   "ΔH = ΔU + Δn_g RT",
+   "ΔH₁ + ΔH₂ = ΔH_total",
+   "ΔG = ΔH − TΔS"
+  ]
+ },
+ "11-kech1-6": {
+  "summary": "Many reactions reach a balance where forward and backward rates are equal. This chapter covers chemical equilibrium, Kc and Kp, Le Chatelier's principle, ionic equilibrium, acids and bases, pH, buffers and solubility product.",
+  "ideas": [
+   "For aA + bB ⇌ cC + dD, Kc = [C]ᶜ[D]ᵈ / [A]ᵃ[B]ᵇ; Kp = Kc(RT)^Δn.",
+   "A system at equilibrium shifts to undo any change in concentration, pressure or temperature.",
+   "Arrhenius, Brønsted-Lowry and Lewis concepts; pH = −log[H⁺]; Kw = 10⁻¹⁴ at 298 K.",
+   "Buffers resist pH change; solubility product Ksp predicts precipitation; common ion effect lowers solubility."
+  ],
+  "quiz": [
+   "Why does high pressure favour ammonia formation?",
+   "Why is blood a buffer?"
+  ],
+  "labels": [
+   "Equilibrium constant",
+   "Le Chatelier's principle",
+   "Acids, bases and pH",
+   "Buffers and Ksp"
+  ],
+  "visuals": [
+   "Kc = [products]/[reactants]",
+   "stress → shift to oppose",
+   "pH = −log[H⁺]",
+   "Ksp = [A⁺][B⁻]"
+  ]
+ },
+ "11-kech2-7": {
+  "summary": "Redox reactions involve oxidation and reduction together. This chapter covers the electron transfer view, oxidation numbers, types of redox reactions, balancing them, and redox in electrode processes.",
+  "ideas": [
+   "Oxidation is loss of electrons (or increase in oxidation number); reduction is gain of electrons.",
+   "Rules assign charges to atoms; for example O is usually −2, H is +1, and the total equals the charge of the species.",
+   "Combination, decomposition, displacement and disproportionation reactions.",
+   "Balance by the oxidation number method or the half-reaction method, matching electrons lost and gained."
+  ],
+  "quiz": [
+   "Why is rusting a redox reaction?",
+   "How do you find the oxidation number of Mn in KMnO₄?"
+  ],
+  "labels": [
+   "Oxidation and reduction",
+   "Oxidation number",
+   "Types",
+   "Balancing"
+  ],
+  "visuals": [
+   "OIL RIG",
+   "sum = overall charge",
+   "2H₂O₂ → 2H₂O + O₂ (disproportionation)",
+   "electrons lost = electrons gained"
+  ]
+ },
+ "11-kech2-8": {
+  "summary": "Organic chemistry studies carbon compounds. This chapter covers tetravalency, structural representations, classification, IUPAC naming, isomerism, electronic effects, reaction intermediates, and methods of purification and analysis.",
+  "ideas": [
+   "Carbon is tetravalent and catenates; IUPAC names use a root word, suffix for the functional group and prefixes for substituents.",
+   "Structural isomers (chain, position, functional) and stereoisomers (geometrical, optical).",
+   "Inductive effect, resonance, electromeric effect and hyperconjugation change reactivity.",
+   "Carbocations, carbanions and free radicals form during reactions; purify by crystallisation, distillation, chromatography; detect N, S, halogens by Lassaigne's test."
+  ],
+  "quiz": [
+   "Why is a tertiary carbocation more stable than a primary one?",
+   "How does chromatography separate a mixture?"
+  ],
+  "labels": [
+   "Carbon and naming",
+   "Isomerism",
+   "Electronic effects",
+   "Intermediates and purification"
+  ],
+  "visuals": [
+   "CH₃CH₂OH: ethanol",
+   "C₄H₁₀: butane | isobutane",
+   "+I | −I | resonance",
+   "3° carbocation most stable"
+  ]
+ },
+ "11-kech2-9": {
+  "summary": "Hydrocarbons contain only carbon and hydrogen. This chapter covers alkanes, alkenes, alkynes and aromatic hydrocarbons, their preparation, properties, conformations, Markovnikov's rule and the aromaticity of benzene.",
+  "ideas": [
+   "Saturated, CₙH₂ₙ₊₂; undergo substitution and combustion; ethane has staggered and eclipsed conformations.",
+   "CₙH₂ₙ with a double bond; addition reactions follow Markovnikov's rule; peroxide effect reverses it for HBr.",
+   "CₙH₂ₙ₋₂ with a triple bond; terminal alkynes are acidic.",
+   "Benzene is aromatic (Hückel's (4n + 2) π electrons) and prefers electrophilic substitution: nitration, halogenation, Friedel-Crafts."
+  ],
+  "quiz": [
+   "Why does benzene prefer substitution over addition?",
+   "What does Markovnikov's rule predict for propene + HBr?"
+  ],
+  "labels": [
+   "Alkanes",
+   "Alkenes",
+   "Alkynes",
+   "Aromatic hydrocarbons"
+  ],
+  "visuals": [
+   "CₙH₂ₙ₊₂",
+   "H adds to carbon with more H",
+   "CₙH₂ₙ₋₂",
+   "Hückel: 4n + 2 π electrons"
+  ]
+ },
+ "11-kemh1-1": {
+  "summary": "A set is a well-defined collection of objects. This chapter covers ways to write sets, types of sets, subsets, power sets, Venn diagrams, and operations such as union, intersection, difference and complement.",
+  "ideas": [
+   "Roster form lists elements {1, 2, 3}; set-builder form gives a rule {x : x is a natural number < 4}.",
+   "Empty, finite, infinite and equal sets; A ⊆ B if every element of A is in B; a set with n elements has 2ⁿ subsets.",
+   "A ∪ B (in either), A ∩ B (in both), A − B (in A not B), A′ (not in A).",
+   "De Morgan's laws: (A ∪ B)′ = A′ ∩ B′; n(A ∪ B) = n(A) + n(B) − n(A ∩ B)."
+  ],
+  "quiz": [
+   "In a class of 40, 25 like cricket and 20 like football, 10 like both. How many like neither?",
+   "How many subsets does {a, b, c} have?"
+  ],
+  "labels": [
+   "Representing sets",
+   "Types and subsets",
+   "Operations",
+   "Laws and counting"
+  ],
+  "visuals": [
+   "{1,2,3} = {x : x ∈ N, x < 4}",
+   "|P(A)| = 2ⁿ",
+   "A ∪ B | A ∩ B",
+   "n(A∪B) = n(A) + n(B) − n(A∩B)"
+  ]
+ },
+ "11-kemh1-2": {
+  "summary": "This chapter introduces ordered pairs, the Cartesian product of sets, relations as subsets of A × B, and functions with their domain, range and graphs, plus algebra of real functions.",
+  "ideas": [
+   "A × B = {(a, b) : a ∈ A, b ∈ B}; if n(A) = p and n(B) = q, then n(A × B) = pq.",
+   "A relation from A to B is any subset of A × B; it has a domain and range.",
+   "A relation where each element of A has exactly one image; examples are identity, constant, polynomial, modulus, signum and greatest integer.",
+   "(f + g)(x), (f − g)(x), (fg)(x) and (f/g)(x) where defined."
+  ],
+  "quiz": [
+   "Is every relation a function?",
+   "Draw the graph of y = |x|."
+  ],
+  "labels": [
+   "Cartesian product",
+   "Relations",
+   "Functions",
+   "Algebra of functions"
+  ],
+  "visuals": [
+   "n(A × B) = pq",
+   "R ⊆ A × B",
+   "each input → one output",
+   "(f + g)(x) = f(x) + g(x)"
+  ]
+ },
+ "11-kemh1-3": {
+  "summary": "This chapter extends trigonometry to any angle. It covers radian measure, trigonometric functions of real numbers, their signs and graphs, sum and difference formulas, and multiple angle formulas.",
+  "ideas": [
+   "π radians = 180°; arc length l = rθ.",
+   "All positive in I, sin in II, tan in III, cos in IV (ASTC).",
+   "sin(A ± B) = sin A cos B ± cos A sin B; cos(A ± B) = cos A cos B ∓ sin A sin B.",
+   "sin 2A = 2 sin A cos A; cos 2A = cos²A − sin²A = 1 − 2 sin²A."
+  ],
+  "quiz": [
+   "Find sin 75° using the sum formula.",
+   "Why does sine repeat every 2π?"
+  ],
+  "labels": [
+   "Radian measure",
+   "Signs in quadrants",
+   "Sum and difference",
+   "Multiple angles"
+  ],
+  "visuals": [
+   "π rad = 180°",
+   "All Students Take Coffee",
+   "sin(A+B) = sinA cosB + cosA sinB",
+   "sin 2A = 2 sinA cosA"
+  ]
+ },
+ "11-kemh1-4": {
+  "summary": "Complex numbers extend real numbers using i = √−1. This chapter covers their algebra, modulus and conjugate, the Argand plane and polar form, and solving quadratic equations with complex roots.",
+  "ideas": [
+   "z = a + ib with i² = −1; a is the real part and b the imaginary part.",
+   "Add, subtract, multiply as usual using i² = −1; divide by multiplying by the conjugate.",
+   "|z| = √(a² + b²); on the Argand plane z = r(cos θ + i sin θ).",
+   "If the discriminant is negative, roots are (−b ± i√(4ac − b²))/2a, a complex conjugate pair."
+  ],
+  "quiz": [
+   "What is i¹⁰⁰?",
+   "Why do complex roots come in conjugate pairs?"
+  ],
+  "labels": [
+   "Complex numbers",
+   "Algebra",
+   "Modulus and argument",
+   "Quadratics"
+  ],
+  "visuals": [
+   "i² = −1",
+   "(a+ib)(a−ib) = a² + b²",
+   "z = r(cos θ + i sin θ)",
+   "D < 0 ⇒ complex roots"
+  ]
+ },
+ "11-kemh1-5": {
+  "summary": "Linear inequalities compare expressions using <, >, ≤ and ≥. This chapter covers solving them in one variable, showing solutions on the number line, and graphing inequalities in two variables.",
+  "ideas": [
+   "Adding or subtracting the same number keeps the sign; multiplying or dividing by a negative number reverses it.",
+   "Solve like equations and show the solution set on a number line, using open or closed circles.",
+   "ax + by < c is a half-plane; test a point like (0, 0) to choose the side.",
+   "The solution of several inequalities is the common shaded region."
+  ],
+  "quiz": [
+   "Why does the sign flip when multiplying by −1?",
+   "Shade x + y ≤ 4 with x, y ≥ 0."
+  ],
+  "labels": [
+   "Rules",
+   "One variable",
+   "Two variables",
+   "Systems"
+  ],
+  "visuals": [
+   "× negative ⇒ flip sign",
+   "x > 2: open circle at 2",
+   "test (0,0)",
+   "overlap = solution"
+  ]
+ },
+ "11-kemh1-6": {
+  "summary": "Counting principles help count arrangements and selections. This chapter covers the fundamental principle of counting, factorial, permutations (order matters) and combinations (order doesn't).",
+  "ideas": [
+   "If one event can happen in m ways and another in n ways, both together happen in mn ways.",
+   "n! = n × (n − 1) × … × 1, and 0! = 1.",
+   "Arrangements: ⁿPᵣ = n!/(n − r)!; with repeated items divide by the factorials of repeats.",
+   "Selections: ⁿCᵣ = n!/(r!(n − r)!); ⁿCᵣ = ⁿCₙ₋ᵣ."
+  ],
+  "quiz": [
+   "How many ways can 5 books be arranged on a shelf?",
+   "How many handshakes happen among 10 people?"
+  ],
+  "labels": [
+   "Fundamental principle",
+   "Factorial",
+   "Permutations",
+   "Combinations"
+  ],
+  "visuals": [
+   "m × n ways",
+   "5! = 120",
+   "ⁿPᵣ = n!/(n−r)!",
+   "ⁿCᵣ = n!/r!(n−r)!"
+  ]
+ },
+ "11-kemh1-7": {
+  "summary": "The binomial theorem expands powers of a sum like (a + b)ⁿ quickly using combinations. It also gives the general term and connects with Pascal's triangle.",
+  "ideas": [
+   "Each number is the sum of the two above it; rows give the coefficients of (a + b)ⁿ.",
+   "(a + b)ⁿ = Σ ⁿCᵣ aⁿ⁻ʳ bʳ, for r = 0 to n; there are n + 1 terms.",
+   "Tᵣ₊₁ = ⁿCᵣ aⁿ⁻ʳ bʳ.",
+   "Quick calculations like (1.01)⁵ or 99⁴; sum of coefficients = 2ⁿ."
+  ],
+  "quiz": [
+   "Compute 101² mentally with the binomial theorem.",
+   "How many terms are in (x + y)⁸?"
+  ],
+  "labels": [
+   "Pascal's triangle",
+   "Binomial theorem",
+   "General term",
+   "Uses"
+  ],
+  "visuals": [
+   "1 | 1 1 | 1 2 1 | 1 3 3 1",
+   "(a+b)ⁿ = Σ ⁿCᵣ aⁿ⁻ʳ bʳ",
+   "Tᵣ₊₁ = ⁿCᵣ aⁿ⁻ʳ bʳ",
+   "sum of coefficients = 2ⁿ"
+  ]
+ },
+ "11-kemh1-8": {
+  "summary": "A sequence is an ordered list of numbers and a series is their sum. This chapter covers arithmetic and geometric progressions, the arithmetic and geometric means, and sums of infinite GPs.",
+  "ideas": [
+   "Terms follow a rule; a series adds the terms.",
+   "aₙ = a + (n − 1)d; Sₙ = n/2[2a + (n − 1)d]; AM of a and b is (a + b)/2.",
+   "aₙ = arⁿ⁻¹; Sₙ = a(rⁿ − 1)/(r − 1); GM of a and b is √(ab).",
+   "If |r| < 1, S∞ = a/(1 − r); AM ≥ GM for positive numbers."
+  ],
+  "quiz": [
+   "What is 1 + 1/2 + 1/4 + … forever?",
+   "Why is the AM always at least the GM?"
+  ],
+  "labels": [
+   "Sequences and series",
+   "Arithmetic progression",
+   "Geometric progression",
+   "Infinite GP and AM-GM"
+  ],
+  "visuals": [
+   "a₁, a₂, a₃, …",
+   "Sₙ = n/2 (a + l)",
+   "aₙ = arⁿ⁻¹",
+   "S∞ = a/(1 − r)"
+  ]
+ },
+ "11-kemh1-9": {
+  "summary": "Coordinate geometry studies straight lines. This chapter covers slope, angle between lines, various forms of the equation of a line, and the distance of a point from a line.",
+  "ideas": [
+   "m = tan θ = (y₂ − y₁)/(x₂ − x₁); parallel lines have equal slopes, perpendicular slopes multiply to −1.",
+   "Point-slope y − y₁ = m(x − x₁); slope-intercept y = mx + c; intercept form x/a + y/b = 1; general Ax + By + C = 0.",
+   "tan θ = |(m₂ − m₁)/(1 + m₁m₂)|.",
+   "d = |Ax₁ + By₁ + C| / √(A² + B²)."
+  ],
+  "quiz": [
+   "Are the lines y = 2x + 1 and x + 2y = 4 perpendicular?",
+   "How far is the origin from 3x + 4y = 10?"
+  ],
+  "labels": [
+   "Slope",
+   "Forms of a line",
+   "Angle between lines",
+   "Distance from a line"
+  ],
+  "visuals": [
+   "m₁m₂ = −1 ⇒ perpendicular",
+   "y = mx + c",
+   "tan θ = |(m₂−m₁)/(1+m₁m₂)|",
+   "d = |Ax₁+By₁+C|/√(A²+B²)"
+  ]
+ },
+ "11-kemh1-10": {
+  "summary": "Conic sections are curves made by cutting a double cone with a plane: circles, parabolas, ellipses and hyperbolas. This chapter covers their standard equations, foci, eccentricity and latus rectum.",
+  "ideas": [
+   "(x − h)² + (y − k)² = r², centre (h, k), radius r.",
+   "y² = 4ax: focus (a, 0), directrix x = −a, latus rectum 4a; eccentricity 1.",
+   "x²/a² + y²/b² = 1 (a > b), c² = a² − b², e = c/a < 1; sum of focal distances is 2a.",
+   "x²/a² − y²/b² = 1, c² = a² + b², e > 1; difference of focal distances is 2a."
+  ],
+  "quiz": [
+   "Why are satellite dishes shaped like parabolas?",
+   "What happens to an ellipse as e approaches 0?"
+  ],
+  "labels": [
+   "Circle",
+   "Parabola",
+   "Ellipse",
+   "Hyperbola"
+  ],
+  "visuals": [
+   "(x−h)² + (y−k)² = r²",
+   "y² = 4ax",
+   "e < 1",
+   "e > 1"
+  ]
+ },
+ "11-kemh1-11": {
+  "summary": "Three dimensional geometry locates points in space using x, y and z coordinates. This chapter covers coordinate axes and planes, octants, and the distance formula in 3D.",
+  "ideas": [
+   "Three mutually perpendicular axes; XY, YZ and ZX planes divide space into eight octants.",
+   "A point is (x, y, z); a point on the x-axis is (x, 0, 0) and on the XY-plane is (x, y, 0).",
+   "PQ = √((x₂ − x₁)² + (y₂ − y₁)² + (z₂ − z₁)²).",
+   "Check collinearity and find lengths of sides of triangles in space."
+  ],
+  "quiz": [
+   "In which octant is (−1, 2, −3)?",
+   "Find the distance of (1, 2, 2) from the origin."
+  ],
+  "labels": [
+   "Axes and planes",
+   "Coordinates",
+   "Distance formula",
+   "Uses"
+  ],
+  "visuals": [
+   "8 octants",
+   "(x, y, z)",
+   "√(Δx² + Δy² + Δz²)",
+   "sum of two distances = third ⇒ collinear"
+  ]
+ },
+ "11-kemh1-12": {
+  "summary": "Limits describe the value a function approaches. This chapter introduces limits, their algebra, standard limits, and the derivative as a limit with rules for differentiating polynomials and trig functions.",
+  "ideas": [
+   "lim(x→a) f(x) = L if f(x) gets close to L as x gets close to a; left and right limits must agree.",
+   "lim(x→a)(xⁿ − aⁿ)/(x − a) = naⁿ⁻¹; lim(x→0) sin x / x = 1.",
+   "f'(x) = lim(h→0) [f(x + h) − f(x)]/h, the slope of the tangent.",
+   "d/dx(xⁿ) = nxⁿ⁻¹; product and quotient rules; d/dx(sin x) = cos x."
+  ],
+  "quiz": [
+   "Why is lim sin x/x equal to 1?",
+   "What does the derivative tell us about a graph?"
+  ],
+  "labels": [
+   "Limits",
+   "Standard limits",
+   "Derivative",
+   "Rules"
+  ],
+  "visuals": [
+   "LHL = RHL",
+   "lim sin x/x = 1",
+   "f'(x) = lim (f(x+h)−f(x))/h",
+   "(uv)' = u'v + uv'"
+  ]
+ },
+ "11-kemh1-13": {
+  "summary": "Statistics studies data spread. This chapter covers measures of dispersion: range, mean deviation, variance and standard deviation, and comparing distributions using the coefficient of variation.",
+  "ideas": [
+   "Range = max − min; mean deviation = Σ|x − x̄|/n.",
+   "σ² = Σ(x − x̄)²/n, the average squared deviation.",
+   "σ = √variance; for grouped data use frequencies.",
+   "CV = (σ/x̄) × 100; lower CV means more consistent data."
+  ],
+  "quiz": [
+   "Two batsmen have the same average. How can CV tell who is more consistent?",
+   "Why do we square deviations?"
+  ],
+  "labels": [
+   "Range and mean deviation",
+   "Variance",
+   "Standard deviation",
+   "Coefficient of variation"
+  ],
+  "visuals": [
+   "MD = Σ|x − x̄|/n",
+   "σ² = Σ(x−x̄)²/n",
+   "σ = √σ²",
+   "CV = σ/x̄ × 100"
+  ]
+ },
+ "11-kemh1-14": {
+  "summary": "Probability measures chance. This chapter defines random experiments, sample spaces and events, types of events, and the axiomatic approach to probability with addition rules.",
+  "ideas": [
+   "All possible outcomes form the sample space S; an event is a subset of S.",
+   "Sure, impossible, simple, compound, mutually exclusive and exhaustive events.",
+   "0 ≤ P(E) ≤ 1, P(S) = 1; P(not E) = 1 − P(E).",
+   "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)."
+  ],
+  "quiz": [
+   "What is the chance of at least one head in two tosses?",
+   "Can two events be both mutually exclusive and exhaustive?"
+  ],
+  "labels": [
+   "Sample space and events",
+   "Types of events",
+   "Axioms",
+   "Addition rule"
+  ],
+  "visuals": [
+   "coin twice: {HH, HT, TH, TT}",
+   "mutually exclusive: A ∩ B = ∅",
+   "P(E′) = 1 − P(E)",
+   "P(A∪B) = P(A) + P(B) − P(A∩B)"
+  ]
+ },
+ "11-keph1-1": {
+  "summary": "Physics measures quantities using standard units. This chapter covers the SI system, significant figures, dimensions of physical quantities and dimensional analysis to check equations.",
+  "ideas": [
+   "Seven base units: metre, kilogram, second, ampere, kelvin, mole and candela; others are derived.",
+   "They show the precision of a measurement; rules decide how many to keep after calculations.",
+   "Each quantity can be written in powers of [M], [L], [T]; for example force is [M L T⁻²].",
+   "Used to check equations, convert units and derive relations, but cannot find numeric constants."
+  ],
+  "quiz": [
+   "Why can dimensional analysis not find the 2π in a pendulum formula?",
+   "How many significant figures are in 6.020?"
+  ],
+  "labels": [
+   "SI units",
+   "Significant figures",
+   "Dimensions",
+   "Dimensional analysis"
+  ],
+  "visuals": [
+   "m, kg, s, A, K, mol, cd",
+   "0.00250 → 3 sig figs",
+   "F = [M L T⁻²]",
+   "both sides same dimensions"
+  ]
+ },
+ "11-keph1-2": {
+  "summary": "This chapter describes motion along a straight line using position, displacement, speed, velocity and acceleration, with graphs and the equations of uniformly accelerated motion, plus relative velocity.",
+  "ideas": [
+   "Displacement is change in position with direction; average velocity = Δx/Δt; instantaneous velocity = dx/dt.",
+   "Rate of change of velocity, a = dv/dt; the slope of a v-t graph is acceleration, the area under it is displacement.",
+   "v = u + at, s = ut + ½at², v² = u² + 2as for constant acceleration.",
+   "Velocity of A relative to B is v_A − v_B."
+  ],
+  "quiz": [
+   "Can an object have zero velocity but non-zero acceleration?",
+   "What does the area under a v-t graph show?"
+  ],
+  "labels": [
+   "Displacement and velocity",
+   "Acceleration",
+   "Kinematic equations",
+   "Relative velocity"
+  ],
+  "visuals": [
+   "v = dx/dt",
+   "a = dv/dt",
+   "v² = u² + 2as",
+   "v_AB = v_A − v_B"
+  ]
+ },
+ "11-keph1-3": {
+  "summary": "Motion in a plane uses vectors. This chapter covers vector addition and resolution, motion with constant acceleration in two dimensions, projectile motion and uniform circular motion.",
+  "ideas": [
+   "Vectors add by the triangle or parallelogram law and can be resolved into components: Ax = A cos θ, Ay = A sin θ.",
+   "Horizontal velocity is constant, vertical motion has acceleration g; the path is a parabola.",
+   "Time of flight T = 2u sin θ / g, maximum height H = u² sin²θ / 2g; range is maximum at 45°.",
+   "Uniform circular motion has centripetal acceleration v²/r towards the centre."
+  ],
+  "quiz": [
+   "Why does a ball thrown at 45° go the farthest?",
+   "Is uniform circular motion accelerated?"
+  ],
+  "labels": [
+   "Vectors",
+   "Projectile motion",
+   "Projectile results",
+   "Circular motion"
+  ],
+  "visuals": [
+   "A = Ax i + Ay j",
+   "range R = u² sin 2θ / g",
+   "max range at 45°",
+   "a = v²/r = ω²r"
+  ]
+ },
+ "11-keph1-4": {
+  "summary": "Newton's laws explain how forces change motion. This chapter covers inertia, F = ma, action and reaction, conservation of momentum, equilibrium, friction and circular motion dynamics.",
+  "ideas": [
+   "A body stays at rest or uniform motion unless an external force acts (inertia).",
+   "F = dp/dt = ma; impulse = F Δt = change in momentum.",
+   "Every action has an equal and opposite reaction; total momentum is conserved when no external force acts (gun recoil).",
+   "Static friction ≤ μs N, kinetic friction = μk N; banking of roads gives the needed centripetal force."
+  ],
+  "quiz": [
+   "Why do cricketers pull their hands back while catching?",
+   "Why are roads banked on curves?"
+  ],
+  "labels": [
+   "First law",
+   "Second law",
+   "Third law and momentum",
+   "Friction and circular motion"
+  ],
+  "visuals": [
+   "no net force → no change",
+   "F = ma",
+   "m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂",
+   "f ≤ μN"
+  ]
+ },
+ "11-keph1-5": {
+  "summary": "Work is done when a force moves an object. This chapter covers work by constant and variable forces, kinetic and potential energy, the work-energy theorem, conservation of energy, power and collisions.",
+  "ideas": [
+   "W = F·d = Fd cos θ; work can be positive, negative or zero.",
+   "Work done by the net force equals the change in kinetic energy, K = ½mv².",
+   "Gravitational PE = mgh, spring PE = ½kx²; mechanical energy is conserved for conservative forces.",
+   "Power = work/time (watt); elastic collisions conserve kinetic energy, inelastic ones do not, but both conserve momentum."
+  ],
+  "quiz": [
+   "Does a satellite in circular orbit do work against gravity?",
+   "Why do cars lose kinetic energy in a crash?"
+  ],
+  "labels": [
+   "Work",
+   "Work-energy theorem",
+   "Potential energy and conservation",
+   "Power and collisions"
+  ],
+  "visuals": [
+   "W = Fd cos θ",
+   "W = ΔK",
+   "K + U = constant",
+   "P = W/t = Fv"
+  ]
+ },
+ "11-keph1-6": {
+  "summary": "This chapter studies systems of particles and rigid bodies: centre of mass, rotational motion, torque, angular momentum, moment of inertia, and equilibrium of rigid bodies.",
+  "ideas": [
+   "The point where the whole mass can be taken to act; it moves as if all external forces act there.",
+   "Torque τ = r × F; angular momentum L = r × p; τ = dL/dt.",
+   "I = Σmr²; rotational KE = ½Iω²; parallel and perpendicular axis theorems help find I.",
+   "If external torque is zero, L = Iω is constant: a skater spins faster when pulling arms in."
+  ],
+  "quiz": [
+   "Why does a skater spin faster with arms folded?",
+   "Why is a door handle placed far from the hinge?"
+  ],
+  "labels": [
+   "Centre of mass",
+   "Torque and angular momentum",
+   "Moment of inertia",
+   "Conservation"
+  ],
+  "visuals": [
+   "R = Σmr / Σm",
+   "τ = r × F",
+   "I = Σmr²",
+   "Iω = constant"
+  ]
+ },
+ "11-keph1-7": {
+  "summary": "Gravitation is the attraction between all masses. This chapter covers Kepler's laws, Newton's universal law of gravitation, g and its variation, gravitational potential energy, escape speed and satellites.",
+  "ideas": [
+   "Orbits are ellipses with the Sun at a focus; equal areas in equal times; T² ∝ r³.",
+   "F = G m₁m₂ / r², with G = 6.67 × 10⁻¹¹ N m² kg⁻².",
+   "g = GM/R²; it decreases with height and with depth.",
+   "Escape speed √(2gR) ≈ 11.2 km/s on Earth; orbital speed √(GM/r); geostationary satellites have a 24 h period."
+  ],
+  "quiz": [
+   "Why do astronauts feel weightless in orbit?",
+   "Why does the Moon have no atmosphere?"
+  ],
+  "labels": [
+   "Kepler's laws",
+   "Universal law",
+   "Variation of g",
+   "Escape speed and satellites"
+  ],
+  "visuals": [
+   "T² ∝ r³",
+   "F = Gm₁m₂/r²",
+   "g = GM/R²",
+   "v_e ≈ 11.2 km/s"
+  ]
+ },
+ "11-keph2-8": {
+  "summary": "Solids deform under force. This chapter covers stress and strain, Hooke's law, the stress-strain curve, Young's, bulk and shear moduli, and uses of elastic behaviour in engineering.",
+  "ideas": [
+   "Stress = force/area; strain = change in size/original size (no units).",
+   "Within the elastic limit, stress ∝ strain; the constant is the modulus of elasticity.",
+   "Young's modulus Y (length), bulk modulus B (volume), shear modulus G (shape).",
+   "Shows the elastic limit, yield point and breaking point; ductile and brittle materials differ."
+  ],
+  "quiz": [
+   "Why is steel more elastic than rubber in physics?",
+   "Why are bridge beams shaped like an I?"
+  ],
+  "labels": [
+   "Stress and strain",
+   "Hooke's law",
+   "Moduli",
+   "Stress-strain curve"
+  ],
+  "visuals": [
+   "stress = F/A",
+   "stress = modulus × strain",
+   "Y = (F/A)/(ΔL/L)",
+   "elastic → plastic → fracture"
+  ]
+ },
+ "11-keph2-9": {
+  "summary": "Fluids flow and exert pressure. This chapter covers pressure and Pascal's law, buoyancy, streamline flow and Bernoulli's principle, viscosity and Stokes' law, and surface tension.",
+  "ideas": [
+   "P = F/A; pressure in a liquid rises with depth, P = P₀ + ρgh; Pascal's law powers hydraulic lifts.",
+   "For streamline flow, P + ½ρv² + ρgh is constant; faster flow means lower pressure (aeroplane lift).",
+   "Internal friction of a fluid; Stokes' law F = 6πηrv gives terminal velocity of falling drops.",
+   "Liquid surfaces behave like a stretched membrane; it explains drops, bubbles and capillary rise."
+  ],
+  "quiz": [
+   "Why does a fast-moving train pull nearby objects towards it?",
+   "Why are raindrops round?"
+  ],
+  "labels": [
+   "Pressure",
+   "Bernoulli's principle",
+   "Viscosity",
+   "Surface tension"
+  ],
+  "visuals": [
+   "P = P₀ + ρgh",
+   "P + ½ρv² + ρgh = const",
+   "F = 6πηrv",
+   "h = 2T cos θ / rρg"
+  ]
+ },
+ "11-keph2-10": {
+  "summary": "Heat changes temperature and state. This chapter covers temperature scales, thermal expansion, specific heat, calorimetry, changes of state and latent heat, and heat transfer by conduction, convection and radiation, with Newton's law of cooling.",
+  "ideas": [
+   "Celsius, Fahrenheit and Kelvin scales; solids expand linearly with α, and in volume with γ ≈ 3α.",
+   "Q = mcΔT; water has a high specific heat, which moderates climate.",
+   "Heat to change state without changing temperature, Q = mL.",
+   "Conduction, convection and radiation; Stefan's law E = σT⁴; Newton's law of cooling: rate ∝ temperature difference."
+  ],
+  "quiz": [
+   "Why do railway tracks have gaps?",
+   "Why does a steam burn hurt more than boiling water?"
+  ],
+  "labels": [
+   "Temperature and expansion",
+   "Specific heat",
+   "Latent heat",
+   "Heat transfer"
+  ],
+  "visuals": [
+   "ΔL = αLΔT",
+   "Q = mcΔT",
+   "Q = mL",
+   "E = σT⁴"
+  ]
+ },
+ "11-keph2-11": {
+  "summary": "Thermodynamics studies heat, work and energy. It covers thermal equilibrium (zeroth law), internal energy and the first law, thermodynamic processes, the second law, heat engines, refrigerators and the Carnot engine.",
+  "ideas": [
+   "If A and B are each in equilibrium with C, they are in equilibrium with each other; this defines temperature.",
+   "ΔQ = ΔU + ΔW: heat supplied increases internal energy and does work.",
+   "Isothermal (constant T), adiabatic (no heat exchange), isobaric (constant P), isochoric (constant V).",
+   "Heat cannot fully convert to work; Carnot efficiency η = 1 − T₂/T₁ is the maximum possible."
+  ],
+  "quiz": [
+   "Why can no engine be 100% efficient?",
+   "How does a refrigerator move heat from cold to hot?"
+  ],
+  "labels": [
+   "Zeroth law",
+   "First law",
+   "Processes",
+   "Second law and engines"
+  ],
+  "visuals": [
+   "A = C, B = C ⇒ A = B",
+   "ΔQ = ΔU + ΔW",
+   "PV^γ = constant (adiabatic)",
+   "η = 1 − T₂/T₁"
+  ]
+ },
+ "11-keph2-12": {
+  "summary": "Kinetic theory explains gas behaviour using moving molecules. It covers the ideal gas equation, pressure from molecular collisions, rms speed, equipartition of energy, specific heats and mean free path.",
+  "ideas": [
+   "PV = nRT; real gases behave ideally at low pressure and high temperature.",
+   "P = ⅓ρv²_rms, from molecules colliding with the walls.",
+   "Average KE per molecule = (3/2)kT; v_rms = √(3RT/M).",
+   "Each degree of freedom gets ½kT; mean free path is the average distance between collisions."
+  ],
+  "quiz": [
+   "Why does a tyre get hot when pumped?",
+   "Why do lighter gases diffuse faster?"
+  ],
+  "labels": [
+   "Ideal gas",
+   "Pressure of a gas",
+   "Temperature and speed",
+   "Equipartition and mean free path"
+  ],
+  "visuals": [
+   "PV = nRT",
+   "P = ⅓ρv²",
+   "KE = (3/2) kT",
+   "½kT per degree of freedom"
+  ]
+ },
+ "11-keph2-13": {
+  "summary": "Oscillations are repeated back-and-forth motions. This chapter covers periodic motion, simple harmonic motion and its equations, energy in SHM, the spring and simple pendulum.",
+  "ideas": [
+   "Motion repeating after a fixed time T; frequency f = 1/T.",
+   "Restoring force F = −kx; displacement x = A cos(ωt + φ).",
+   "a = −ω²x; KE and PE swap but total energy ½kA² stays constant.",
+   "Spring: T = 2π√(m/k); simple pendulum: T = 2π√(l/g)."
+  ],
+  "quiz": [
+   "Why does a longer pendulum swing more slowly?",
+   "Where is a pendulum's speed greatest?"
+  ],
+  "labels": [
+   "Periodic motion",
+   "SHM",
+   "Velocity, acceleration, energy",
+   "Spring and pendulum"
+  ],
+  "visuals": [
+   "f = 1/T",
+   "x = A cos(ωt + φ)",
+   "E = ½kA²",
+   "T = 2π√(l/g)"
+  ]
+ },
+ "11-keph2-14": {
+  "summary": "Waves carry energy without carrying matter. This chapter covers transverse and longitudinal waves, wave equations, speed of waves, superposition, reflection, standing waves, beats and the Doppler effect.",
+  "ideas": [
+   "Transverse (vibration ⊥ travel, as on a string) and longitudinal (along travel, as sound).",
+   "y = a sin(kx − ωt); v = fλ; speed on a string √(T/μ), sound in air √(γP/ρ).",
+   "Waves add; standing waves have nodes and antinodes; strings and pipes give harmonics.",
+   "Two close frequencies produce beats at frequency f₁ − f₂."
+  ],
+  "quiz": [
+   "How do musicians tune instruments using beats?",
+   "Why does sound travel faster in solids?"
+  ],
+  "labels": [
+   "Types of waves",
+   "Wave equation and speed",
+   "Superposition and standing waves",
+   "Beats"
+  ],
+  "visuals": [
+   "transverse | longitudinal",
+   "v = fλ",
+   "node | antinode",
+   "beats = f₁ − f₂"
+  ]
+ },
+ "12-lebo1-1": {
+  "summary": "Flowering plants reproduce sexually through flowers. Stamens make pollen, the pistil holds ovules, pollination brings pollen to the stigma, and double fertilisation forms the seed and fruit.",
+  "ideas": [
+   "Anthers make pollen grains (male gametophyte) by microsporogenesis; ovules hold the embryo sac (female gametophyte) with 7 cells, 8 nuclei.",
+   "Self (autogamy, geitonogamy) or cross (xenogamy); agents include wind, water and insects; plants avoid inbreeding by various devices.",
+   "One male gamete fuses with the egg (zygote) and the other with two polar nuclei (triple fusion → primary endosperm nucleus, 3n).",
+   "Endosperm feeds the embryo, the ovule becomes the seed and the ovary the fruit; apomixis and polyembryony are special cases."
+  ],
+  "quiz": [
+   "Why is double fertilisation unique to flowering plants?",
+   "How do flowers avoid self-pollination?"
+  ],
+  "labels": [
+   "Pre-fertilisation",
+   "Pollination",
+   "Double fertilisation",
+   "Post-fertilisation"
+  ],
+  "visuals": [
+   "embryo sac: 7 cells, 8 nuclei",
+   "wind | water | insects",
+   "syngamy + triple fusion",
+   "ovule → seed\novary → fruit"
+  ]
+ },
+ "12-lebo1-2": {
+  "summary": "Human reproduction involves the male and female reproductive systems, making gametes, fertilisation, implantation, pregnancy and birth. Hormones control the menstrual cycle and the growth of the baby.",
+  "ideas": [
+   "Testes make sperm and testosterone; ovaries make eggs, oestrogen and progesterone.",
+   "Spermatogenesis forms four sperm per cell; oogenesis forms one ovum and polar bodies.",
+   "About 28 days: menstrual, follicular, ovulation (around day 14, LH surge) and luteal phases.",
+   "Fertilisation in the fallopian tube, implantation of the blastocyst in the uterus, the placenta supports the foetus, birth after about nine months."
+  ],
+  "quiz": [
+   "Why does one ovum form from oogenesis but four sperm from spermatogenesis?",
+   "What does the placenta do?"
+  ],
+  "labels": [
+   "Reproductive systems",
+   "Gametogenesis",
+   "Menstrual cycle",
+   "Fertilisation to birth"
+  ],
+  "visuals": [
+   "testes | ovaries",
+   "sperm ×4 | ovum ×1",
+   "~28 days, ovulation ~day 14",
+   "zygote → blastocyst → foetus"
+  ]
+ },
+ "12-lebo1-3": {
+  "summary": "Reproductive health means a healthy reproductive system in body, mind and society. It covers population control, birth control methods, safe medical termination, sexually transmitted infections and help for infertility.",
+  "ideas": [
+   "Programmes like RCH promote awareness, safe motherhood and child care.",
+   "Methods include natural, barrier, IUDs, pills, injectables and surgical methods.",
+   "Medical termination of pregnancy is legal under conditions; STIs like HIV, gonorrhoea and syphilis spread through unsafe contact; prevention is key.",
+   "Assisted reproductive technologies such as IVF, ZIFT, GIFT, ICSI and artificial insemination help couples."
+  ],
+  "quiz": [
+   "Why is awareness important for reproductive health?",
+   "How does IVF work?"
+  ],
+  "labels": [
+   "Reproductive health",
+   "Population and contraception",
+   "MTP and STIs",
+   "Infertility"
+  ],
+  "visuals": [
+   "RCH programme",
+   "barrier | IUD | pills | surgery",
+   "prevent, test, treat early",
+   "IVF: test tube baby"
+  ]
+ },
+ "12-lebo1-4": {
+  "summary": "Genetics explains how traits pass from parents to children. Mendel's laws, deviations like incomplete dominance and co-dominance, the chromosomal theory, linkage, sex determination, mutations and genetic disorders are covered.",
+  "ideas": [
+   "Law of dominance, law of segregation and law of independent assortment; monohybrid ratio 3:1 and dihybrid ratio 9:3:3:1.",
+   "Incomplete dominance (snapdragon, 1:2:1), co-dominance (ABO blood groups), multiple alleles and polygenic inheritance.",
+   "Genes lie on chromosomes; linked genes are inherited together, crossing over recombines them (Morgan's fruit flies).",
+   "XX-XY in humans; disorders include haemophilia, colour blindness, sickle cell anaemia, Down's syndrome (trisomy 21)."
+  ],
+  "quiz": [
+   "Why is ABO blood group an example of co-dominance?",
+   "Why are sex-linked disorders more common in males?"
+  ],
+  "labels": [
+   "Mendel's laws",
+   "Deviations",
+   "Chromosomal theory and linkage",
+   "Sex determination and disorders"
+  ],
+  "visuals": [
+   "3:1 | 9:3:3:1",
+   "snapdragon 1:2:1",
+   "linkage → recombination",
+   "XX female | XY male"
+  ]
+ },
+ "12-lebo1-5": {
+  "summary": "DNA is the genetic material. This chapter covers DNA structure and packaging, its replication, transcription into RNA, the genetic code, translation into proteins, gene regulation (lac operon) and the Human Genome Project and DNA fingerprinting.",
+  "ideas": [
+   "A double helix of two antiparallel strands, bases paired A–T and G–C (Watson and Crick); wrapped around histones as nucleosomes.",
+   "Semi-conservative: each new DNA has one old and one new strand (Meselson and Stahl); DNA polymerase builds 5'→3'.",
+   "DNA → RNA (transcription) → protein (translation); the genetic code is triplet, universal and degenerate; AUG starts, UAA/UAG/UGA stop.",
+   "The lac operon switches genes on and off; the Human Genome Project mapped about 3 billion base pairs; DNA fingerprinting uses VNTRs."
+  ],
+  "quiz": [
+   "Why is replication called semi-conservative?",
+   "How does DNA fingerprinting help solve crimes?"
+  ],
+  "labels": [
+   "DNA structure",
+   "Replication",
+   "Central dogma",
+   "Regulation and genomics"
+  ],
+  "visuals": [
+   "A–T, G–C",
+   "semi-conservative",
+   "DNA → RNA → protein",
+   "lac operon: inducible"
+  ]
+ },
+ "12-lebo1-6": {
+  "summary": "Evolution explains how life changed over time. It covers the origin of life, evidence from fossils, anatomy and molecules, Darwin's natural selection, adaptive radiation, the Hardy-Weinberg principle and human evolution.",
+  "ideas": [
+   "Oparin-Haldane theory; Miller's experiment made amino acids from simple gases and sparks.",
+   "Fossils, homologous organs (divergent evolution), analogous organs (convergent), and industrial melanism in peppered moths.",
+   "Darwin: variation, struggle for existence and survival of the fittest lead to new species; adaptive radiation like Darwin's finches.",
+   "Allele frequencies stay constant without evolution (p² + 2pq + q² = 1); human evolution from Dryopithecus to Homo sapiens."
+  ],
+  "quiz": [
+   "How did peppered moths show natural selection?",
+   "Why are a bat's wing and a whale's flipper homologous?"
+  ],
+  "labels": [
+   "Origin of life",
+   "Evidence",
+   "Natural selection",
+   "Hardy-Weinberg and humans"
+  ],
+  "visuals": [
+   "CH₄ + NH₃ + H₂ + spark → amino acids",
+   "homologous | analogous",
+   "variation + selection",
+   "p² + 2pq + q² = 1"
+  ]
+ },
+ "12-lebo1-7": {
+  "summary": "Health is complete physical, mental and social well-being. This chapter covers common human diseases and their causes, the immune system and vaccines, AIDS, cancer, and the dangers of drug and alcohol abuse.",
+  "ideas": [
+   "Typhoid (Salmonella), pneumonia, common cold (rhino virus), malaria (Plasmodium, by Anopheles), amoebiasis, ascariasis and ringworm.",
+   "Innate and acquired immunity; antibodies (IgG, IgA, IgM, IgE, IgD) made by B cells; vaccines give active immunity.",
+   "HIV attacks helper T cells; cancer is uncontrolled cell division, detected by biopsy and scans and treated by surgery, radiation and chemotherapy.",
+   "Opioids, cannabinoids and cocaine harm the body and mind; adolescence needs guidance, support and awareness."
+  ],
+  "quiz": [
+   "How do vaccines protect us?",
+   "Why does HIV weaken the whole immune system?"
+  ],
+  "labels": [
+   "Common diseases",
+   "Immunity",
+   "AIDS and cancer",
+   "Drugs and alcohol"
+  ],
+  "visuals": [
+   "malaria: Plasmodium",
+   "antigen → antibody",
+   "HIV → helper T cells",
+   "say no, seek help"
+  ]
+ },
+ "12-lebo1-8": {
+  "summary": "Microbes are tiny organisms that help humans in many ways: making curd, bread and cheese, producing antibiotics and enzymes, treating sewage, making biogas, and acting as biocontrol agents and biofertilisers.",
+  "ideas": [
+   "Lactobacillus turns milk into curd; yeast raises dough and makes alcohol; microbes make citric acid, enzymes and statins.",
+   "Penicillin was discovered by Alexander Fleming from Penicillium; antibiotics kill disease bacteria.",
+   "Microbes digest organic matter in sewage treatment; methanogens make biogas (mostly methane) from cow dung.",
+   "Bacillus thuringiensis kills pests; Rhizobium, Azotobacter and cyanobacteria enrich soil with nitrogen."
+  ],
+  "quiz": [
+   "Why is curd healthier than milk?",
+   "How do microbes clean sewage water?"
+  ],
+  "labels": [
+   "Household and industry",
+   "Antibiotics",
+   "Sewage and biogas",
+   "Biocontrol and biofertilisers"
+  ],
+  "visuals": [
+   "milk + LAB → curd",
+   "Penicillium → penicillin",
+   "biogas: CH₄",
+   "Rhizobium → nitrogen"
+  ]
+ },
+ "12-lebo1-9": {
+  "summary": "Biotechnology uses living organisms to make useful products. Genetic engineering uses restriction enzymes, vectors and host cells to make recombinant DNA, with tools like PCR, gel electrophoresis and bioreactors.",
+  "ideas": [
+   "Genetic engineering and keeping sterile conditions are the two core ideas; the first recombinant DNA was made by Cohen and Boyer.",
+   "Restriction enzymes cut DNA at specific sites, ligase joins it, plasmids act as vectors, and selectable markers identify transformed cells.",
+   "Isolate DNA, cut it, amplify by PCR, insert into a vector, transform a host and grow it in a bioreactor.",
+   "Gel electrophoresis separates DNA fragments by size; smaller ones move faster."
+  ],
+  "quiz": [
+   "Why are restriction enzymes called molecular scissors?",
+   "How does PCR make millions of copies?"
+  ],
+  "labels": [
+   "Principles",
+   "Tools",
+   "Process",
+   "Separation"
+  ],
+  "visuals": [
+   "cut + paste DNA",
+   "EcoRI cuts at GAATTC",
+   "PCR doubles DNA each cycle",
+   "small fragments travel farther"
+  ]
+ },
+ "12-lebo1-10": {
+  "summary": "Biotechnology is used in agriculture, medicine and industry: Bt crops resist pests, RNA interference protects plants, genetically engineered insulin and gene therapy treat diseases, and transgenic animals help research, with ethical rules on its use.",
+  "ideas": [
+   "Bt cotton has a gene from Bacillus thuringiensis that kills insect pests; RNAi protects tobacco from nematodes.",
+   "Human insulin is made by genetically engineered bacteria; gene therapy treated ADA deficiency; molecular diagnosis uses PCR and ELISA.",
+   "Animals with foreign genes help study disease, test vaccines and make useful proteins.",
+   "GEAC in India decides on GM research and release; biopiracy and patents raise fairness concerns."
+  ],
+  "quiz": [
+   "Why is Bt cotton safe for the plant but deadly for insects?",
+   "What is biopiracy?"
+  ],
+  "labels": [
+   "Agriculture",
+   "Medicine",
+   "Transgenic animals",
+   "Ethics"
+  ],
+  "visuals": [
+   "Bt toxin → kills pests",
+   "rDNA insulin",
+   "transgenic: foreign gene",
+   "GEAC approval"
+  ]
+ },
+ "12-lebo1-11": {
+  "summary": "Ecology studies how organisms interact with each other and their surroundings. This chapter covers population attributes, growth models, and interactions such as predation, competition, parasitism, mutualism and commensalism.",
+  "ideas": [
+   "Birth rate, death rate, sex ratio and age pyramids describe a population.",
+   "Exponential growth (J-shaped) when resources are unlimited; logistic growth (S-shaped) levels off at carrying capacity K.",
+   "Predation (+/−), competition (−/−), parasitism (+/−), commensalism (+/0), amensalism (−/0) and mutualism (+/+).",
+   "Organisms adapt to temperature, water and light; examples are camels in deserts and fish in cold seas."
+  ],
+  "quiz": [
+   "Why does a population stop growing at carrying capacity?",
+   "Give an example of mutualism."
+  ],
+  "labels": [
+   "Population attributes",
+   "Population growth",
+   "Interactions",
+   "Adaptations"
+  ],
+  "visuals": [
+   "age pyramid: expanding | stable | declining",
+   "dN/dt = rN(1 − N/K)",
+   "mutualism +/+",
+   "adapt or migrate"
+  ]
+ },
+ "12-lebo1-12": {
+  "summary": "An ecosystem is a functional unit where living things and their surroundings interact. It covers productivity, decomposition, energy flow through food chains, ecological pyramids and nutrient cycling.",
+  "ideas": [
+   "Producers, consumers and decomposers with abiotic factors; ponds and forests are examples.",
+   "Gross primary productivity minus respiration gives net primary productivity; decomposers break down detritus.",
+   "Energy flows one way; only about 10% passes to the next trophic level.",
+   "Pyramids of number, biomass and energy (energy is always upright); carbon and phosphorus cycle through the ecosystem."
+  ],
+  "quiz": [
+   "Why are food chains usually short?",
+   "Why is the pyramid of energy never inverted?"
+  ],
+  "labels": [
+   "Structure",
+   "Productivity and decomposition",
+   "Energy flow",
+   "Pyramids and cycles"
+  ],
+  "visuals": [
+   "producers → consumers → decomposers",
+   "NPP = GPP − R",
+   "10% law",
+   "energy pyramid always upright"
+  ]
+ },
+ "12-lebo1-13": {
+  "summary": "Biodiversity is the variety of life at gene, species and ecosystem levels. India is a megadiverse country, but habitat loss, over-exploitation, alien species and co-extinction threaten it; conservation happens in situ and ex situ.",
+  "ideas": [
+   "Genetic, species and ecological diversity; diversity is highest near the tropics; species-area relationship.",
+   "Biodiversity gives food, medicine and ecosystem services; the rivet popper hypothesis explains why losing species matters.",
+   "The 'Evil Quartet': habitat loss, over-exploitation, alien species invasion and co-extinction.",
+   "In situ: biodiversity hotspots, national parks, sanctuaries, sacred groves; ex situ: zoos, botanical gardens, seed banks."
+  ],
+  "quiz": [
+   "Why are tropical regions richer in species?",
+   "What are sacred groves?"
+  ],
+  "labels": [
+   "Levels and patterns",
+   "Importance",
+   "Threats",
+   "Conservation"
+  ],
+  "visuals": [
+   "log S = log C + Z log A",
+   "rivet popper hypothesis",
+   "Evil Quartet",
+   "in situ | ex situ"
+  ]
+ },
+ "12-lech1-1": {
+  "summary": "A solution is a uniform mixture of two or more substances. Its concentration can be given in several ways, gases dissolve by Henry's law, vapour pressure follows Raoult's law, and colligative properties depend only on the number of solute particles.",
+  "ideas": [
+   "Mass %, mole fraction, molarity (mol/L) and molality (mol/kg of solvent); molality does not change with temperature.",
+   "The solubility of a gas is proportional to its partial pressure: p = K_H x.",
+   "In an ideal solution each component's vapour pressure is p = p° x; non-ideal solutions show positive or negative deviation.",
+   "Relative lowering of vapour pressure, boiling point elevation ΔT_b = K_b m, freezing point depression ΔT_f = K_f m and osmotic pressure π = CRT; van't Hoff factor i corrects for ions."
+  ],
+  "quiz": [
+   "Why do divers get the bends?",
+   "Why is salt spread on icy roads?"
+  ],
+  "labels": [
+   "Concentration",
+   "Henry's law",
+   "Raoult's law",
+   "Colligative properties"
+  ],
+  "visuals": [
+   "M = moles / litres\nm = moles / kg solvent",
+   "p = K_H × x",
+   "p_A = p°_A x_A",
+   "ΔT_f = i K_f m\nπ = iCRT"
+  ]
+ },
+ "12-lech1-2": {
+  "summary": "Electrochemistry links chemical reactions and electricity. Galvanic cells make electricity from reactions, electrode potentials and the Nernst equation give cell emf, conductance of solutions varies with concentration, and electrolysis uses electricity to drive reactions.",
+  "ideas": [
+   "In the Daniell cell, zinc is oxidised at the anode and copper ions are reduced at the cathode; a salt bridge completes the circuit.",
+   "E°cell = E°cathode − E°anode, measured against the standard hydrogen electrode (0 V); ΔG° = −nFE°.",
+   "E = E° − (0.059/n) log Q at 298 K.",
+   "Molar conductivity rises on dilution (Kohlrausch's law); Faraday's laws: mass deposited ∝ charge passed, 1 F = 96500 C."
+  ],
+  "quiz": [
+   "Why does a salt bridge keep the cell working?",
+   "Why does molar conductivity of a weak electrolyte rise sharply on dilution?"
+  ],
+  "labels": [
+   "Galvanic cell",
+   "Electrode potential",
+   "Nernst equation",
+   "Conductance and electrolysis"
+  ],
+  "visuals": [
+   "Zn | Zn²⁺ || Cu²⁺ | Cu",
+   "ΔG° = −nFE°",
+   "E = E° − (0.059/n) log Q",
+   "1 F = 96500 C mol⁻¹"
+  ]
+ },
+ "12-lech1-3": {
+  "summary": "Chemical kinetics studies how fast reactions go. The rate depends on concentration, temperature and catalysts; rate laws and integrated rate equations describe zero and first order reactions, and the Arrhenius equation explains the effect of temperature.",
+  "ideas": [
+   "Rate = −d[R]/dt = d[P]/dt; it depends on concentration, temperature, surface area and catalysts.",
+   "Rate = k[A]^x[B]^y; order x + y is found by experiment, molecularity is the number of species in an elementary step.",
+   "Zero order: [R] = [R]₀ − kt, t½ = [R]₀/2k. First order: k = (2.303/t) log([R]₀/[R]), t½ = 0.693/k.",
+   "k = A e^(−Ea/RT); a catalyst lowers activation energy; rate roughly doubles for a 10 °C rise."
+  ],
+  "quiz": [
+   "Why does a catalyst not change the equilibrium?",
+   "Why is radioactive decay first order?"
+  ],
+  "labels": [
+   "Rate",
+   "Order and molecularity",
+   "Integrated rate laws",
+   "Arrhenius equation"
+  ],
+  "visuals": [
+   "rate = −Δ[R]/Δt",
+   "rate = k[A]^x[B]^y",
+   "t½ = 0.693 / k",
+   "k = A e^(−Ea/RT)"
+  ]
+ },
+ "12-lech1-4": {
+  "summary": "d-block elements (transition metals) have partly filled d orbitals, giving variable oxidation states, coloured compounds, magnetism and catalytic activity. f-block elements, the lanthanoids and actinoids, show the lanthanoid contraction.",
+  "ideas": [
+   "Transition elements have (n−1)d¹⁻¹⁰ ns¹⁻²; Cr and Cu have half-filled and full d orbitals.",
+   "Variable oxidation states, coloured ions (d-d transitions), paramagnetism from unpaired electrons, alloys and catalysts.",
+   "Potassium dichromate (K₂Cr₂O₇) and potassium permanganate (KMnO₄) are strong oxidising agents.",
+   "Lanthanoid contraction: atomic size falls steadily across the lanthanoids; actinoids are radioactive."
+  ],
+  "quiz": [
+   "Why are Zn, Cd and Hg not true transition metals?",
+   "Why is Cu²⁺ coloured but Zn²⁺ colourless?"
+  ],
+  "labels": [
+   "Electronic configuration",
+   "Properties",
+   "Important compounds",
+   "f-block"
+  ],
+  "visuals": [
+   "Cr: 3d⁵4s¹\nCu: 3d¹⁰4s¹",
+   "μ = √(n(n+2)) BM",
+   "Cr₂O₇²⁻ orange\nMnO₄⁻ purple",
+   "La → Lu: size shrinks"
+  ]
+ },
+ "12-lech1-5": {
+  "summary": "Coordination compounds have a central metal atom bonded to ligands. Werner's theory, IUPAC naming, isomerism, valence bond and crystal field theories explain their structures, colours and magnetism, and they matter in biology and industry.",
+  "ideas": [
+   "Metals have primary valence (oxidation state) and secondary valence (coordination number).",
+   "Ligands donate electron pairs; they can be monodentate, bidentate (en) or polydentate (EDTA); names list ligands alphabetically, then the metal.",
+   "Structural (ionisation, linkage, coordination) and stereoisomerism (geometrical cis-trans and optical).",
+   "Crystal field theory splits d orbitals (Δo in octahedral); strong-field ligands make low-spin complexes; uses in chlorophyll, haemoglobin, cisplatin."
+  ],
+  "quiz": [
+   "Why is [Ni(CN)₄]²⁻ diamagnetic?",
+   "Name a coordination compound used in medicine."
+  ],
+  "labels": [
+   "Werner's theory",
+   "Ligands and naming",
+   "Isomerism",
+   "Bonding theories"
+  ],
+  "visuals": [
+   "[Co(NH₃)₆]Cl₃\nCN = 6",
+   "en: bidentate\nEDTA: hexadentate",
+   "cis | trans",
+   "t₂g ↓ | e_g ↑\nsplitting Δo"
+  ]
+ },
+ "12-lech2-6": {
+  "summary": "Haloalkanes and haloarenes contain halogen atoms bonded to carbon. Their C–X bond is polar, so haloalkanes undergo nucleophilic substitution (SN1 and SN2) and elimination, while haloarenes are less reactive; some, like DDT and CFCs, harm the environment.",
+  "ideas": [
+   "Based on the carbon bearing the halogen: primary, secondary, tertiary; also allylic, benzylic and aryl halides.",
+   "SN2 is one-step with inversion, fastest for 1°; SN1 goes through a carbocation, fastest for 3°, giving racemisation.",
+   "With alcoholic KOH they lose HX to form alkenes (Saytzeff rule); with Na in ether they give Wurtz coupling.",
+   "Haloarenes resist substitution due to resonance; chloroform, iodoform, freons and DDT have uses but some are harmful."
+  ],
+  "quiz": [
+   "Why are haloarenes less reactive than haloalkanes?",
+   "Why is chloroform stored in dark bottles?"
+  ],
+  "labels": [
+   "Classification and naming",
+   "SN2 and SN1",
+   "Elimination and others",
+   "Haloarenes and uses"
+  ],
+  "visuals": [
+   "CH₃CH₂Cl: 1° haloalkane",
+   "SN2: inversion\nSN1: carbocation",
+   "R–X + alc. KOH → alkene",
+   "CFCs → ozone damage"
+  ]
+ },
+ "12-lech2-7": {
+  "summary": "Alcohols, phenols and ethers contain oxygen bonded to carbon. Alcohols are made by hydration and reduction, phenols are acidic because of resonance, and ethers are fairly unreactive; methanol and ethanol are important in industry.",
+  "ideas": [
+   "Alcohols from alkenes (hydration), from aldehydes and ketones (reduction) and Grignard reagents; phenol from cumene.",
+   "Phenol is more acidic than alcohol because the phenoxide ion is stabilised by resonance.",
+   "Alcohols dehydrate to alkenes, oxidise to aldehydes/acids; Lucas test tells 1°, 2°, 3°; phenol gives electrophilic substitution and Kolbe's and Reimer-Tiemann reactions.",
+   "Made by Williamson synthesis (RONa + R'X); cleaved by HI."
+  ],
+  "quiz": [
+   "Why does ethanol have a higher boiling point than methoxymethane?",
+   "How does the Lucas test work?"
+  ],
+  "labels": [
+   "Preparation",
+   "Acidity",
+   "Reactions",
+   "Ethers"
+  ],
+  "visuals": [
+   "RCHO + H₂ → RCH₂OH",
+   "phenol > water > alcohol",
+   "Lucas: 3° turbid at once",
+   "RONa + R'X → ROR'"
+  ]
+ },
+ "12-lech2-8": {
+  "summary": "Aldehydes, ketones and carboxylic acids contain the carbonyl group. The carbonyl carbon is attacked by nucleophiles, aldehydes are easily oxidised, and carboxylic acids are acidic, with strength changed by groups attached to them.",
+  "ideas": [
+   "C=O is polar; aldehydes have at least one H on it, ketones have two carbon groups.",
+   "They add HCN, NaHSO₃ and Grignard reagents; aldehydes react more readily than ketones.",
+   "Tollens' (silver mirror) and Fehling's tests for aldehydes; aldol condensation, Cannizzaro reaction, Clemmensen and Wolff-Kishner reductions.",
+   "Acidic due to resonance in carboxylate; electron-withdrawing groups raise acidity; HVZ reaction gives α-halo acids."
+  ],
+  "quiz": [
+   "Why are aldehydes more reactive than ketones?",
+   "Why is formic acid stronger than acetic acid?"
+  ],
+  "labels": [
+   "Carbonyl group",
+   "Nucleophilic addition",
+   "Tests and named reactions",
+   "Carboxylic acids"
+  ],
+  "visuals": [
+   "RCHO | RCOR'",
+   "C=O + HCN → cyanohydrin",
+   "Tollens': silver mirror",
+   "ClCH₂COOH > CH₃COOH"
+  ]
+ },
+ "12-lech2-9": {
+  "summary": "Amines are organic derivatives of ammonia. They are basic because of the lone pair on nitrogen, are classified as primary, secondary and tertiary, and aromatic amines form diazonium salts used to make dyes.",
+  "ideas": [
+   "Primary RNH₂, secondary R₂NH, tertiary R₃N.",
+   "Reduction of nitro compounds, Gabriel phthalimide synthesis (1° amines), Hoffmann bromamide degradation (one carbon less).",
+   "Alkyl amines are more basic than ammonia; aniline is less basic because its lone pair is delocalised into the ring.",
+   "Hinsberg's test separates 1°, 2°, 3°; carbylamine test detects 1° amines; benzenediazonium chloride forms at 0–5 °C and gives azo dyes."
+  ],
+  "quiz": [
+   "Why is aniline less basic than methylamine?",
+   "Why are diazonium salts made at low temperature?"
+  ],
+  "labels": [
+   "Classification",
+   "Preparation",
+   "Basicity",
+   "Tests and diazonium salts"
+  ],
+  "visuals": [
+   "RNH₂ | R₂NH | R₃N",
+   "RCONH₂ + Br₂/NaOH → RNH₂",
+   "(CH₃)₂NH > CH₃NH₂ > NH₃ > C₆H₅NH₂ (in water)",
+   "C₆H₅N₂⁺Cl⁻ → azo dye"
+  ]
+ },
+ "12-lech2-10": {
+  "summary": "Biomolecules are the molecules of life: carbohydrates, proteins, nucleic acids, vitamins and enzymes. Their structures explain how they store energy, build the body, speed up reactions and carry hereditary information.",
+  "ideas": [
+   "Monosaccharides (glucose, fructose), disaccharides (sucrose, maltose, lactose) and polysaccharides (starch, cellulose, glycogen).",
+   "Made of α-amino acids joined by peptide bonds; structure has primary to quaternary levels; denaturation destroys shape.",
+   "Enzymes are protein catalysts; vitamins are fat-soluble (A, D, E, K) or water-soluble (B, C).",
+   "DNA (deoxyribose, A G C T, double helix) and RNA (ribose, A G C U); nucleotides join by phosphodiester bonds."
+  ],
+  "quiz": [
+   "Why is sucrose a non-reducing sugar?",
+   "What happens to egg white when boiled?"
+  ],
+  "labels": [
+   "Carbohydrates",
+   "Proteins",
+   "Enzymes and vitamins",
+   "Nucleic acids"
+  ],
+  "visuals": [
+   "glucose + fructose → sucrose",
+   "–CO–NH– peptide bond",
+   "fat soluble: A, D, E, K",
+   "DNA: A–T, G–C\nRNA: U instead of T"
+  ]
+ },
+ "12-lemh1-1": {
+  "summary": "This chapter studies relations and functions in depth: types of relations (reflexive, symmetric, transitive, equivalence) and types of functions (one-one, onto, bijective), with composition and invertible functions.",
+  "ideas": [
+   "A relation R on A is reflexive (aRa), symmetric (aRb ⇒ bRa) and transitive (aRb, bRc ⇒ aRc).",
+   "A relation that is reflexive, symmetric and transitive; it splits the set into disjoint equivalence classes.",
+   "One-one: f(x₁) = f(x₂) ⇒ x₁ = x₂. Onto: every element of the codomain has a pre-image. Both together: bijective.",
+   "(gof)(x) = g(f(x)); f is invertible if and only if it is bijective, and then fof⁻¹ = identity."
+  ],
+  "quiz": [
+   "Is 'is a friend of' an equivalence relation?",
+   "Why must a function be bijective to have an inverse?"
+  ],
+  "labels": [
+   "Types of relations",
+   "Equivalence relation",
+   "One-one and onto",
+   "Composition and inverse"
+  ],
+  "visuals": [
+   "reflexive + symmetric + transitive",
+   "[a] = {x : xRa}",
+   "one-one + onto = bijective",
+   "gof(x) = g(f(x))"
+  ]
+ },
+ "12-lemh1-2": {
+  "summary": "Inverse trigonometric functions undo sine, cosine, tangent and others when their domains are restricted to make them one-one. Each has a principal value branch, and their graphs are reflections of the trig graphs in y = x.",
+  "ideas": [
+   "Trig functions are not one-one, so each is restricted to an interval where it is bijective before taking an inverse.",
+   "sin⁻¹: [−π/2, π/2]; cos⁻¹: [0, π]; tan⁻¹: (−π/2, π/2).",
+   "The graph of sin⁻¹ x is the mirror image of sin x (restricted) in the line y = x.",
+   "sin⁻¹(−x) = −sin⁻¹x, cos⁻¹(−x) = π − cos⁻¹x, sin⁻¹x + cos⁻¹x = π/2."
+  ],
+  "quiz": [
+   "Why is sin⁻¹(sin 2π/3) not 2π/3?",
+   "Find the principal value of cos⁻¹(−1/2)."
+  ],
+  "labels": [
+   "Why restrict the domain",
+   "Principal value branches",
+   "Graphs",
+   "Simple properties"
+  ],
+  "visuals": [
+   "sin: [−π/2, π/2] → [−1, 1]",
+   "cos⁻¹ x ∈ [0, π]",
+   "mirror in y = x",
+   "sin⁻¹x + cos⁻¹x = π/2"
+  ]
+ },
+ "12-lemh1-3": {
+  "summary": "A matrix is a rectangular array of numbers. This chapter covers types of matrices, addition, scalar and matrix multiplication, transpose, symmetric and skew-symmetric matrices, and elementary operations for finding inverses.",
+  "ideas": [
+   "A matrix with m rows and n columns has order m × n; types include row, column, square, diagonal, scalar, identity and zero.",
+   "Matrices of the same order add entry by entry; AB exists only if columns of A = rows of B; AB ≠ BA in general.",
+   "Aᵀ swaps rows and columns; (AB)ᵀ = BᵀAᵀ; A is symmetric if Aᵀ = A and skew-symmetric if Aᵀ = −A.",
+   "If AB = BA = I, B is the inverse of A; the inverse is unique and can be found by elementary row operations."
+  ],
+  "quiz": [
+   "Why is matrix multiplication not commutative?",
+   "Can every square matrix be written as a sum of symmetric and skew-symmetric parts?"
+  ],
+  "labels": [
+   "Order and types",
+   "Operations",
+   "Transpose",
+   "Invertible matrices"
+  ],
+  "visuals": [
+   "order m × n",
+   "(m×n)(n×p) = m×p",
+   "(AB)ᵀ = BᵀAᵀ",
+   "AA⁻¹ = I"
+  ]
+ },
+ "12-lemh1-4": {
+  "summary": "Every square matrix has a number called its determinant. Determinants give areas of triangles, help find the adjoint and inverse of a matrix, and solve systems of linear equations by the matrix method.",
+  "ideas": [
+   "For a 2×2 matrix, |A| = ad − bc; a 3×3 determinant is expanded along any row or column using minors and cofactors.",
+   "Area = ½ |x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)|; zero area means the points are collinear.",
+   "adj A is the transpose of the cofactor matrix; A⁻¹ = adj A / |A|, which exists only if |A| ≠ 0.",
+   "AX = B gives X = A⁻¹B when |A| ≠ 0 (unique solution); if |A| = 0, the system may be inconsistent or have many solutions."
+  ],
+  "quiz": [
+   "What does |A| = 0 tell you about a matrix?",
+   "How can a determinant check whether three points lie on a line?"
+  ],
+  "labels": [
+   "Determinant",
+   "Area of a triangle",
+   "Adjoint and inverse",
+   "Solving equations"
+  ],
+  "visuals": [
+   "|a b; c d| = ad − bc",
+   "area 0 ⇒ collinear",
+   "A⁻¹ = adj A / |A|",
+   "X = A⁻¹B"
+  ]
+ },
+ "12-lemh1-5": {
+  "summary": "This chapter studies continuity and differentiability. A function is continuous if its graph has no breaks, and differentiable if it has a derivative; it develops the chain rule, implicit differentiation, derivatives of inverse trig, exponential and log functions, and the mean value theorems.",
+  "ideas": [
+   "f is continuous at c if lim(x→c) f(x) = f(c); sums, products and compositions of continuous functions are continuous.",
+   "Every differentiable function is continuous, but not every continuous function is differentiable (|x| at 0).",
+   "Chain rule, implicit and logarithmic differentiation, parametric forms; d/dx(eˣ) = eˣ, d/dx(log x) = 1/x.",
+   "d²y/dx² is the derivative of dy/dx; Rolle's theorem and the Mean Value Theorem link average and instant rates."
+  ],
+  "quiz": [
+   "Why is |x| not differentiable at 0?",
+   "When is logarithmic differentiation useful?"
+  ],
+  "labels": [
+   "Continuity",
+   "Differentiability",
+   "Rules of differentiation",
+   "Second derivative and theorems"
+  ],
+  "visuals": [
+   "lim f(x) = f(c)",
+   "|x|: continuous, not differentiable at 0",
+   "dy/dx = dy/du × du/dx",
+   "f'(c) = (f(b) − f(a))/(b − a)"
+  ]
+ },
+ "12-lemh1-6": {
+  "summary": "Derivatives are used to find rates of change, decide where a function increases or decreases, and locate maxima and minima, which helps solve real optimisation problems.",
+  "ideas": [
+   "dy/dx is the rate at which y changes with x; for example dA/dt for an expanding circle.",
+   "f is increasing where f'(x) > 0 and decreasing where f'(x) < 0.",
+   "At a critical point f'(c) = 0; first derivative test (sign change) or second derivative test (f'' < 0 max, f'' > 0 min).",
+   "Write the quantity as a function of one variable, differentiate, set to zero and check the nature to solve real problems."
+  ],
+  "quiz": [
+   "Of all rectangles with a fixed perimeter, which has the largest area?",
+   "How fast does a balloon's surface grow as it inflates?"
+  ],
+  "labels": [
+   "Rate of change",
+   "Increasing and decreasing",
+   "Maxima and minima",
+   "Optimisation"
+  ],
+  "visuals": [
+   "dA/dt = 2πr dr/dt",
+   "f' > 0 ↑ | f' < 0 ↓",
+   "f'' < 0 ⇒ local max",
+   "maximise area, minimise cost"
+  ]
+ },
+ "12-lemh2-7": {
+  "summary": "Integration is the reverse of differentiation. This chapter covers indefinite integrals, methods of substitution, partial fractions and integration by parts, definite integrals and the fundamental theorem of calculus.",
+  "ideas": [
+   "∫f(x)dx = F(x) + C where F'(x) = f(x); ∫xⁿ dx = xⁿ⁺¹/(n+1) + C, n ≠ −1.",
+   "Substitution, partial fractions and integration by parts: ∫u v dx = u∫v dx − ∫(u' ∫v dx) dx (ILATE order).",
+   "∫ₐᵇ f(x)dx = F(b) − F(a) by the fundamental theorem; it is the limit of a sum.",
+   "∫ₐᵇ f(x)dx = ∫ₐᵇ f(a + b − x)dx; for odd f, ∫₋ₐᵃ f = 0."
+  ],
+  "quiz": [
+   "Why do indefinite integrals have a + C?",
+   "How does ∫₀^{π/2} sin x dx relate to area?"
+  ],
+  "labels": [
+   "Antiderivatives",
+   "Methods",
+   "Definite integrals",
+   "Properties"
+  ],
+  "visuals": [
+   "∫xⁿ dx = xⁿ⁺¹/(n+1) + C",
+   "∫uv = u∫v − ∫(u'∫v)",
+   "∫ₐᵇ f = F(b) − F(a)",
+   "odd f: ∫₋ₐᵃ f = 0"
+  ]
+ },
+ "12-lemh2-8": {
+  "summary": "Definite integrals measure areas under curves. This chapter finds the area between a curve and an axis, using simple curves such as lines, circles, parabolas and ellipses.",
+  "ideas": [
+   "Area between y = f(x), the x-axis, x = a and x = b is ∫ₐᵇ y dx (take absolute value if below the axis).",
+   "Area between x = g(y), the y-axis, y = c and y = d is ∫ᶜᵈ x dy.",
+   "Area of the circle x² + y² = a² is πa²; of the ellipse x²/a² + y²/b² = 1 is πab.",
+   "When the curve dips below the x-axis, split the interval and add the absolute values."
+  ],
+  "quiz": [
+   "How does integration prove that a circle's area is πr²?",
+   "Why take the absolute value when a curve is below the axis?"
+  ],
+  "labels": [
+   "Area under a curve",
+   "Area with the y-axis",
+   "Circle and ellipse",
+   "Curves below the axis"
+  ],
+  "visuals": [
+   "A = ∫ₐᵇ y dx",
+   "A = ∫ᶜᵈ x dy",
+   "circle πa², ellipse πab",
+   "split at roots"
+  ]
+ },
+ "12-lemh2-9": {
+  "summary": "A differential equation links a function with its derivatives. This chapter covers order and degree, general and particular solutions, and solving equations by separating variables, homogeneous forms and linear first order equations.",
+  "ideas": [
+   "Order is the highest derivative; degree is the power of that highest derivative when the equation is a polynomial in derivatives.",
+   "The general solution has arbitrary constants; a particular solution uses given conditions to fix them.",
+   "Write as g(y)dy = f(x)dx and integrate both sides.",
+   "Homogeneous equations use y = vx; linear dy/dx + Py = Q uses integrating factor e^∫P dx."
+  ],
+  "quiz": [
+   "How do differential equations describe population growth?",
+   "Why does a general solution have arbitrary constants?"
+  ],
+  "labels": [
+   "Order and degree",
+   "Solutions",
+   "Variables separable",
+   "Homogeneous and linear"
+  ],
+  "visuals": [
+   "order: highest d^n y/dx^n",
+   "general → particular",
+   "∫g(y)dy = ∫f(x)dx",
+   "IF = e^∫P dx"
+  ]
+ },
+ "12-lemh2-10": {
+  "summary": "Vectors have magnitude and direction. This chapter covers types of vectors, addition, multiplication by a scalar, components, the section formula, and the scalar (dot) and vector (cross) products.",
+  "ideas": [
+   "A vector a = a₁i + a₂j + a₃k has magnitude √(a₁² + a₂² + a₃²); a unit vector has magnitude 1.",
+   "Vectors add by the triangle law; the point dividing AB in m:n has position vector (mb + na)/(m + n).",
+   "a·b = |a||b| cos θ = a₁b₁ + a₂b₂ + a₃b₃; it is 0 when vectors are perpendicular.",
+   "a × b = |a||b| sin θ n̂, perpendicular to both; its magnitude is the area of the parallelogram."
+  ],
+  "quiz": [
+   "How does a dot product find the angle between two vectors?",
+   "Why is a × b = −b × a?"
+  ],
+  "labels": [
+   "Vectors and components",
+   "Addition and section formula",
+   "Dot product",
+   "Cross product"
+  ],
+  "visuals": [
+   "|a| = √(a₁² + a₂² + a₃²)",
+   "(mb + na)/(m + n)",
+   "a·b = 0 ⇒ perpendicular",
+   "|a × b| = parallelogram area"
+  ]
+ },
+ "12-lemh2-11": {
+  "summary": "Three dimensional geometry uses vectors to describe lines in space: direction cosines and ratios, equations of a line, the angle between lines, and the shortest distance between skew lines.",
+  "ideas": [
+   "l, m, n are cosines of the angles a line makes with the axes; l² + m² + n² = 1.",
+   "Through point a with direction b: r = a + λb; Cartesian: (x − x₁)/a = (y − y₁)/b = (z − z₁)/c.",
+   "cos θ = |b₁·b₂| / (|b₁||b₂|).",
+   "Skew lines neither meet nor are parallel; distance = |(b₁ × b₂)·(a₂ − a₁)| / |b₁ × b₂|."
+  ],
+  "quiz": [
+   "Can two lines in space neither meet nor be parallel?",
+   "Why do direction cosines satisfy l² + m² + n² = 1?"
+  ],
+  "labels": [
+   "Direction cosines",
+   "Equation of a line",
+   "Angle between lines",
+   "Shortest distance"
+  ],
+  "visuals": [
+   "l² + m² + n² = 1",
+   "r = a + λb",
+   "cos θ = |b₁·b₂|/|b₁||b₂|",
+   "d = |(b₁×b₂)·(a₂−a₁)| / |b₁×b₂|"
+  ]
+ },
+ "12-lemh2-12": {
+  "summary": "Linear programming finds the best (maximum or minimum) value of a linear objective function subject to linear constraints. The feasible region is graphed, and the optimal value occurs at a corner point.",
+  "ideas": [
+   "Decision variables, a linear objective function Z = ax + by, and linear inequality constraints including x, y ≥ 0.",
+   "The region satisfying all constraints; each point in it is a feasible solution.",
+   "If an optimum exists, it is at a corner (vertex) of the feasible region; evaluate Z at each corner.",
+   "If the region is unbounded, check whether a maximum or minimum exists using an extra inequality."
+  ],
+  "quiz": [
+   "How would a factory use linear programming to plan products?",
+   "Why does the best value occur at a corner?"
+  ],
+  "labels": [
+   "Problem setup",
+   "Feasible region",
+   "Corner point method",
+   "Unbounded regions"
+  ],
+  "visuals": [
+   "max Z = ax + by",
+   "shaded common region",
+   "check Z at vertices",
+   "unbounded: test half-plane"
+  ]
+ },
+ "12-lemh2-13": {
+  "summary": "This chapter extends probability: conditional probability, the multiplication rule, independent events, Bayes' theorem, random variables with their probability distributions, mean and variance, and the binomial distribution.",
+  "ideas": [
+   "P(E|F) = P(E ∩ F)/P(F), the chance of E given F has happened.",
+   "E and F are independent if P(E ∩ F) = P(E)P(F).",
+   "Updates the probability of a cause given an observed effect, using total probability.",
+   "A random variable's distribution gives its mean E(X) = Σxp; the binomial distribution: P(X = r) = ⁿCᵣ pʳ qⁿ⁻ʳ."
+  ],
+  "quiz": [
+   "How do doctors use Bayes' theorem with test results?",
+   "What is the chance of exactly 2 heads in 4 tosses?"
+  ],
+  "labels": [
+   "Conditional probability",
+   "Independent events",
+   "Bayes' theorem",
+   "Random variables"
+  ],
+  "visuals": [
+   "P(E|F) = P(E∩F)/P(F)",
+   "P(E∩F) = P(E)P(F)",
+   "P(Eᵢ|A) = P(Eᵢ)P(A|Eᵢ)/ΣP(Eⱼ)P(A|Eⱼ)",
+   "P(X=r) = ⁿCᵣ pʳ qⁿ⁻ʳ"
+  ]
+ },
+ "12-leph1-1": {
+  "summary": "Electric charges come in two kinds, attract or repel, are conserved and quantised. Coulomb's law gives the force between point charges, an electric field describes this force at every point, and Gauss's law links the flux through a closed surface to the charge inside.",
+  "ideas": [
+   "Like charges repel and unlike attract; charge is conserved and comes in whole multiples of e = 1.6 × 10⁻¹⁹ C.",
+   "F = kq₁q₂/r², with k = 1/(4πε₀) ≈ 9 × 10⁹ N m² C⁻²; forces from many charges add as vectors.",
+   "E = F/q₀; field lines start on positive and end on negative charges and never cross. A dipole has moment p = q × 2a.",
+   "Flux through a closed surface = q_enclosed/ε₀; it gives fields of a long wire (λ/2πε₀r), a plane sheet (σ/2ε₀) and a shell."
+  ],
+  "quiz": [
+   "Why can field lines never cross?",
+   "What is the field inside a charged conducting shell?"
+  ],
+  "labels": [
+   "Charge basics",
+   "Coulomb's law",
+   "Electric field",
+   "Gauss's law"
+  ],
+  "visuals": [
+   "q = ne",
+   "F = kq₁q₂ / r²",
+   "E = kq / r²\np = q(2a)",
+   "Φ = q/ε₀"
+  ]
+ },
+ "12-leph1-2": {
+  "summary": "Electric potential is the work done per unit charge to bring a charge from infinity to a point. Equipotential surfaces are at right angles to field lines, and capacitors store charge and energy, with capacitance set by their shape and the dielectric between the plates.",
+  "ideas": [
+   "V = W/q; for a point charge V = kq/r. Field is the negative gradient of potential.",
+   "No work is done moving a charge along an equipotential surface; it is perpendicular to field lines.",
+   "C = Q/V; a parallel-plate capacitor has C = ε₀A/d, and a dielectric raises it to Kε₀A/d.",
+   "Series: 1/C = 1/C₁ + 1/C₂; parallel: C = C₁ + C₂. Stored energy U = ½CV²."
+  ],
+  "quiz": [
+   "Why is the field inside a conductor zero?",
+   "How does a dielectric increase capacitance?"
+  ],
+  "labels": [
+   "Potential",
+   "Equipotentials",
+   "Capacitance",
+   "Combining and energy"
+  ],
+  "visuals": [
+   "V = kq / r\nE = −dV/dr",
+   "field ⟂ equipotential",
+   "C = ε₀A / d",
+   "U = ½ CV²"
+  ]
+ },
+ "12-leph1-3": {
+  "summary": "Current is the rate of flow of charge. Ohm's law links voltage, current and resistance, resistivity depends on the material and temperature, and Kirchhoff's rules and the Wheatstone bridge solve circuits with cells and resistors.",
+  "ideas": [
+   "Electrons drift slowly opposite to the field; I = neAv_d, and current density j = I/A.",
+   "V = IR with R = ρl/A; resistivity of metals rises with temperature.",
+   "A cell has emf ε and internal resistance r: V = ε − Ir when it supplies current.",
+   "Junction rule: currents in = currents out. Loop rule: sum of emfs = sum of IR drops. A balanced Wheatstone bridge has P/Q = R/S."
+  ],
+  "quiz": [
+   "Why do series cells add their emfs?",
+   "How does a metre bridge find an unknown resistance?"
+  ],
+  "labels": [
+   "Drift and current",
+   "Ohm's law and resistivity",
+   "Cells",
+   "Kirchhoff's rules"
+  ],
+  "visuals": [
+   "I = n e A v_d",
+   "R = ρ l / A",
+   "V = ε − I r",
+   "P/Q = R/S"
+  ]
+ },
+ "12-leph1-4": {
+  "summary": "Moving charges and currents make magnetic fields and feel magnetic forces. The Biot-Savart and Ampere's laws give the field of wires, loops and solenoids, the Lorentz force bends moving charges, and a current loop in a field feels a torque, used in the moving coil galvanometer.",
+  "ideas": [
+   "F = q(v × B); a charge moving perpendicular to B goes in a circle of radius r = mv/qB.",
+   "dB = (μ₀/4π) I dl sin θ / r²; at the centre of a loop B = μ₀I/2R.",
+   "∮B·dl = μ₀I; a long wire gives B = μ₀I/2πr, a solenoid B = μ₀nI inside.",
+   "Parallel currents attract; a loop has torque τ = NIAB sin θ; a galvanometer becomes an ammeter with a shunt, a voltmeter with a series resistance."
+  ],
+  "quiz": [
+   "Why does a magnetic force do no work?",
+   "How is a galvanometer made into a voltmeter?"
+  ],
+  "labels": [
+   "Lorentz force",
+   "Biot-Savart law",
+   "Ampere's law",
+   "Force, torque, galvanometer"
+  ],
+  "visuals": [
+   "F = qvB sin θ\nr = mv / qB",
+   "B = μ₀ I / 2R",
+   "B = μ₀ n I",
+   "τ = N I A B sin θ"
+  ]
+ },
+ "12-leph1-5": {
+  "summary": "A bar magnet behaves like a magnetic dipole with field lines forming closed loops. The Earth acts like a giant magnet, and materials respond to fields as diamagnetic, paramagnetic or ferromagnetic.",
+  "ideas": [
+   "Field lines are closed loops, from N to S outside and S to N inside; isolated poles do not exist.",
+   "A dipole of moment m in a field B feels torque τ = m × B and has energy U = −mB cos θ.",
+   "Net magnetic flux through any closed surface is zero.",
+   "Diamagnetic (χ < 0, like bismuth), paramagnetic (small χ > 0, like aluminium), ferromagnetic (large χ, like iron)."
+  ],
+  "quiz": [
+   "Why can't we isolate a magnetic pole?",
+   "What is magnetic declination?"
+  ],
+  "labels": [
+   "Bar magnet",
+   "Dipole in a field",
+   "Gauss's law for magnetism",
+   "Magnetic materials"
+  ],
+  "visuals": [
+   "N → S outside\nno monopoles",
+   "τ = m B sin θ",
+   "∮B·dA = 0",
+   "dia χ<0 | para χ>0 small\n| ferro χ ≫ 1"
+  ]
+ },
+ "12-leph1-6": {
+  "summary": "A changing magnetic flux through a circuit induces an emf. Faraday's law gives its size, Lenz's law its direction, and these ideas explain motional emf, eddy currents, self and mutual inductance, and the AC generator.",
+  "ideas": [
+   "Induced emf ε = −dΦ/dt; flux Φ = BA cos θ.",
+   "The induced current opposes the change that causes it; this follows from conservation of energy.",
+   "A rod of length l moving at v in field B has emf Blv; eddy currents are used in brakes and induction furnaces.",
+   "Self inductance: ε = −L dI/dt; energy ½LI². A coil rotating in a field gives ε = NBAω sin ωt."
+  ],
+  "quiz": [
+   "Why is Lenz's law a form of energy conservation?",
+   "How are eddy currents reduced in transformers?"
+  ],
+  "labels": [
+   "Faraday's law",
+   "Lenz's law",
+   "Motional emf and eddy currents",
+   "Inductance and generator"
+  ],
+  "visuals": [
+   "ε = −N dΦ/dt",
+   "opposes the change",
+   "ε = B l v",
+   "ε = NBAω sin ωt"
+  ]
+ },
+ "12-leph1-7": {
+  "summary": "Alternating current changes direction many times a second. Resistors, inductors and capacitors respond differently to AC, an LCR circuit can resonate, and transformers step voltages up or down.",
+  "ideas": [
+   "v = v_m sin ωt; rms values: I = I_m/√2, V = V_m/√2.",
+   "Inductor: X_L = ωL, current lags by 90°. Capacitor: X_C = 1/ωC, current leads by 90°.",
+   "Impedance Z = √(R² + (X_L − X_C)²); resonance when X_L = X_C, at ω₀ = 1/√(LC).",
+   "Average power P = V I cos φ; a transformer gives V_s/V_p = N_s/N_p."
+  ],
+  "quiz": [
+   "Why is AC used for long-distance transmission?",
+   "What is wattless current?"
+  ],
+  "labels": [
+   "AC values",
+   "Reactance",
+   "LCR and resonance",
+   "Power and transformer"
+  ],
+  "visuals": [
+   "I_rms = I_m / √2",
+   "X_L = ωL\nX_C = 1/ωC",
+   "ω₀ = 1/√(LC)",
+   "V_s/V_p = N_s/N_p"
+  ]
+ },
+ "12-leph1-8": {
+  "summary": "Maxwell showed that a changing electric field produces a magnetic field (displacement current). Accelerating charges give out electromagnetic waves that travel at the speed of light, and the electromagnetic spectrum runs from radio waves to gamma rays.",
+  "ideas": [
+   "I_d = ε₀ dΦ_E/dt completes Ampere's law, for example between capacitor plates.",
+   "E and B oscillate at right angles to each other and to the direction of travel; c = 1/√(μ₀ε₀) = 3 × 10⁸ m/s.",
+   "Radio, microwave, infrared, visible, ultraviolet, X-rays, gamma rays, in order of falling wavelength.",
+   "Microwaves for radar and ovens, IR for remote controls, UV for sterilising, X-rays for medical imaging."
+  ],
+  "quiz": [
+   "Why are EM waves transverse?",
+   "Why does the ozone layer matter for UV?"
+  ],
+  "labels": [
+   "Displacement current",
+   "EM waves",
+   "Spectrum",
+   "Uses"
+  ],
+  "visuals": [
+   "I_d = ε₀ dΦ_E/dt",
+   "c = 1/√(μ₀ε₀)\nE₀/B₀ = c",
+   "radio → micro → IR →\nvisible → UV → X → γ",
+   "IR: remote | UV: sterilise\nX-ray: bones"
+  ]
+ },
+ "12-leph2-9": {
+  "summary": "Light reflects from mirrors and bends at boundaries. Mirror and lens formulas, total internal reflection, prisms and lens combinations explain optical fibres, microscopes and telescopes.",
+  "ideas": [
+   "1/v + 1/u = 1/f with f = R/2; magnification m = −v/u.",
+   "Snell's law n₁ sin i = n₂ sin r; total internal reflection when i > critical angle, sin c = 1/n, used in optical fibres.",
+   "Lens maker's formula 1/f = (n − 1)(1/R₁ − 1/R₂); lens formula 1/v − 1/u = 1/f; power P = 1/f.",
+   "A simple microscope gives m = 1 + D/f; a compound microscope and an astronomical telescope (m = f₀/f_e) use two lenses."
+  ],
+  "quiz": [
+   "Why do diamonds sparkle?",
+   "Why does a telescope objective have a large focal length?"
+  ],
+  "labels": [
+   "Mirrors",
+   "Refraction and TIR",
+   "Lenses",
+   "Instruments"
+  ],
+  "visuals": [
+   "1/v + 1/u = 1/f",
+   "sin c = 1/n",
+   "1/v − 1/u = 1/f\nP = 1/f",
+   "telescope: m = f₀ / f_e"
+  ]
+ },
+ "12-leph2-10": {
+  "summary": "Light behaves as a wave. Huygens' principle explains reflection and refraction, Young's double slit shows interference fringes, a single slit gives diffraction, and polarisation shows light waves are transverse.",
+  "ideas": [
+   "Every point on a wavefront is a source of secondary wavelets; the new wavefront is their envelope.",
+   "In Young's experiment, bright fringes form where path difference = nλ; fringe width β = λD/d.",
+   "Light bends around a single slit; the central maximum is twice as wide as others, with minima at a sin θ = nλ.",
+   "Light vibrating in one plane is polarised; Malus' law I = I₀ cos² θ; Brewster's law tan i_p = n."
+  ],
+  "quiz": [
+   "Why do we not see interference from two bulbs?",
+   "What does polarisation tell us about light?"
+  ],
+  "labels": [
+   "Huygens' principle",
+   "Interference",
+   "Diffraction",
+   "Polarisation"
+  ],
+  "visuals": [
+   "wavefront → wavelets\n→ new wavefront",
+   "β = λD / d",
+   "a sin θ = nλ",
+   "I = I₀ cos² θ\ntan i_p = n"
+  ]
+ },
+ "12-leph2-11": {
+  "summary": "Light and matter both show a dual nature. The photoelectric effect shows light comes in photons of energy hν, Einstein's equation explains it, and de Broglie proposed that moving particles have waves, confirmed by the Davisson-Germer experiment.",
+  "ideas": [
+   "Light above a threshold frequency ejects electrons from metal at once; intensity changes the number, not the energy, of electrons.",
+   "K_max = hν − φ₀, where φ₀ = hν₀ is the work function; stopping potential eV₀ = K_max.",
+   "Each photon has energy E = hν and momentum p = h/λ.",
+   "de Broglie wavelength λ = h/p = h/mv; for an electron through V volts, λ ≈ 1.227/√V nm."
+  ],
+  "quiz": [
+   "Why can't the wave theory explain the photoelectric effect?",
+   "Why don't we notice the wavelength of a cricket ball?"
+  ],
+  "labels": [
+   "Photoelectric effect",
+   "Einstein's equation",
+   "Photons",
+   "Matter waves"
+  ],
+  "visuals": [
+   "no emission below ν₀",
+   "K_max = hν − φ₀",
+   "E = hν",
+   "λ = h / mv"
+  ]
+ },
+ "12-leph2-12": {
+  "summary": "Rutherford's alpha scattering showed that an atom has a tiny, heavy nucleus. Bohr's model explains the hydrogen atom with fixed orbits and energy levels, and the jumps between levels give the line spectrum.",
+  "ideas": [
+   "Most alpha particles passed through gold foil; a few bounced back, so the positive charge is in a tiny nucleus.",
+   "Electrons move in stable orbits where angular momentum is nh/2π, and give out light only when jumping between orbits.",
+   "E_n = −13.6/n² eV; radius r_n ∝ n², with Bohr radius 0.53 Å.",
+   "Lyman (to n = 1, UV), Balmer (to n = 2, visible), Paschen (to n = 3, IR); hν = E_i − E_f."
+  ],
+  "quiz": [
+   "Why did Rutherford's model need Bohr's postulates?",
+   "Why is the ground state energy negative?"
+  ],
+  "labels": [
+   "Rutherford's model",
+   "Bohr's postulates",
+   "Energy levels",
+   "Spectral series"
+  ],
+  "visuals": [
+   "most pass,\nfew bounce back",
+   "mvr = nh/2π",
+   "E_n = −13.6 / n² eV",
+   "Balmer → n = 2 (visible)"
+  ]
+ },
+ "12-leph2-13": {
+  "summary": "The nucleus is made of protons and neutrons held by the strong nuclear force. Its mass is a little less than the sum of its parts, and this mass defect is the binding energy, which is released in nuclear fission and fusion.",
+  "ideas": [
+   "Nuclei have radius R = R₀A^(1/3), so all nuclei have about the same density.",
+   "Δm = (Zm_p + Nm_n) − M; binding energy E_b = Δmc². 1 u = 931.5 MeV.",
+   "It is very strong, short range (a few fm) and the same for protons and neutrons.",
+   "Heavy nuclei like U-235 split (fission) and light nuclei join (fusion) because both move toward higher binding energy per nucleon."
+  ],
+  "quiz": [
+   "Why is binding energy per nucleon highest near iron?",
+   "Why does fusion need very high temperature?"
+  ],
+  "labels": [
+   "Nuclear size",
+   "Mass defect and binding energy",
+   "Nuclear force",
+   "Fission and fusion"
+  ],
+  "visuals": [
+   "R = R₀ A^(1/3)",
+   "E_b = Δm c²",
+   "strong, short range",
+   "U-235 + n → fission\nH + H → He (fusion)"
+  ]
+ },
+ "12-leph2-14": {
+  "summary": "Semiconductors like silicon have conductivity between conductors and insulators. Adding impurities makes n-type and p-type materials, and joining them makes a p-n junction diode, which is used as a rectifier.",
+  "ideas": [
+   "Conductors have overlapping bands, insulators a large gap, and semiconductors a small gap (about 1 eV for Si).",
+   "Adding pentavalent atoms (P, As) gives n-type with extra electrons; trivalent atoms (B, Al) give p-type with holes.",
+   "A depletion layer and barrier potential form at the junction; forward bias lets current flow, reverse bias blocks it.",
+   "A half-wave rectifier uses one diode; a full-wave rectifier uses two (or four) diodes to change AC into DC."
+  ],
+  "quiz": [
+   "Why does a diode conduct only one way?",
+   "How does a capacitor smooth a rectifier's output?"
+  ],
+  "labels": [
+   "Energy bands",
+   "Doping",
+   "p-n junction",
+   "Rectifier"
+  ],
+  "visuals": [
+   "band gap: Si ≈ 1.1 eV",
+   "n-type: electrons\np-type: holes",
+   "forward: conducts\nreverse: blocks",
+   "AC → diode → DC"
+  ]
  }
 }
