@@ -9340,5 +9340,930 @@
    "Debates",
    "Language"
   ]
+ },
+ "11-kegy2-1": {
+  "summary": "Geography studies the earth as the home of people: how physical and human features vary across space and interact. It has systematic and regional approaches and many branches.",
+  "ideas": [
+   "Geography studies spatial variation and the link between people and environment.",
+   "Systematic (by topic) and regional (by area).",
+   "Physical geography (landforms, climate) and human geography (population, economy).",
+   "It connects with natural and social sciences."
+  ],
+  "quiz": [
+   "Distinguish the systematic and regional approaches.",
+   "Why is geography called an integrating discipline?"
+  ],
+  "labels": [
+   "Nature",
+   "Approaches",
+   "Branches",
+   "Integrating discipline"
+  ],
+  "visuals": [
+   "Space",
+   "Systematic vs regional",
+   "Physical and human",
+   "Synthesis"
+  ]
+ },
+ "11-kegy2-2": {
+  "summary": "The earth formed about 4.6 billion years ago. The chapter covers theories of the origin of the universe (Big Bang), formation of stars and planets, and the evolution of the earth's lithosphere, atmosphere and hydrosphere.",
+  "ideas": [
+   "Universe began about 13.7 billion years ago from a tiny hot point and is expanding.",
+   "Gas clouds formed galaxies, stars and planets; nebular hypothesis.",
+   "Differentiation formed crust, mantle and core.",
+   "Degassing and photosynthesis created today's atmosphere; life began in oceans."
+  ],
+  "quiz": [
+   "Explain the Big Bang theory.",
+   "How did the earth's atmosphere evolve?"
+  ],
+  "labels": [
+   "Big Bang",
+   "Stars and planets",
+   "Earth's layers",
+   "Atmosphere and life"
+  ],
+  "visuals": [
+   "Big Bang",
+   "Nebula",
+   "Layers",
+   "Atmosphere"
+  ]
+ },
+ "11-kegy2-3": {
+  "summary": "We learn about the earth's interior from direct sources like mines and indirect ones like earthquake waves. The chapter covers earthquakes, volcanoes and the crust, mantle and core.",
+  "ideas": [
+   "Direct: mining, drilling, volcanic material; indirect: seismic waves, gravity, magnetism.",
+   "P-waves pass through solids and liquids; S-waves only through solids; shadow zones.",
+   "Crust, mantle (asthenosphere) and core (outer liquid, inner solid).",
+   "Shield, composite, caldera; intrusive forms like batholiths and dykes."
+  ],
+  "quiz": [
+   "How do seismic waves reveal the interior?",
+   "Describe the earth's layers."
+  ],
+  "labels": [
+   "Sources",
+   "Earthquake waves",
+   "Layers",
+   "Volcanoes"
+  ],
+  "visuals": [
+   "Sources",
+   "P and S waves",
+   "Crust, mantle, core",
+   "Volcanoes"
+  ]
+ },
+ "11-kegy2-4": {
+  "summary": "Continents and oceans move. Wegener's continental drift, sea floor spreading and plate tectonics explain their distribution, along with earthquakes and mountain building.",
+  "ideas": [
+   "Wegener (1912): all continents were one landmass, Pangaea.",
+   "Matching coastlines, rocks, fossils, tillite deposits.",
+   "New crust forms at mid-ocean ridges.",
+   "Plates move: divergent, convergent, transform boundaries; Indian plate collided with Eurasia."
+  ],
+  "quiz": [
+   "What evidence supports continental drift?",
+   "Explain the movement of the Indian plate."
+  ],
+  "labels": [
+   "Continental drift",
+   "Evidence",
+   "Sea floor spreading",
+   "Plate tectonics"
+  ],
+  "visuals": [
+   "Pangaea",
+   "Evidence",
+   "Ridges",
+   "Plates"
+  ]
+ },
+ "11-kegy2-5": {
+  "summary": "Geomorphic processes shape the earth's surface. Endogenic forces (from inside) build relief, while exogenic forces like weathering, mass movement and erosion wear it down.",
+  "ideas": [
+   "Diastrophism and volcanism from inside the earth.",
+   "Weathering, mass wasting, erosion and deposition driven by the sun's energy.",
+   "Physical, chemical and biological breakdown of rocks in place.",
+   "Landslides, soil creep; soils form from weathering."
+  ],
+  "quiz": [
+   "Distinguish weathering and erosion.",
+   "What are the types of weathering?"
+  ],
+  "labels": [
+   "Endogenic",
+   "Exogenic",
+   "Weathering",
+   "Mass movement and soil"
+  ],
+  "visuals": [
+   "Inside forces",
+   "Outside forces",
+   "Weathering",
+   "Landslides"
+  ]
+ },
+ "11-kegy2-6": {
+  "summary": "Running water, groundwater, glaciers, waves and wind create erosional and depositional landforms such as valleys, deltas, caves, moraines, beaches and dunes.",
+  "ideas": [
+   "V-shaped valleys, waterfalls, meanders, ox-bow lakes, floodplains, deltas.",
+   "Karst topography: caves, stalactites and stalagmites.",
+   "U-shaped valleys, cirques, moraines.",
+   "Cliffs, sea arches, beaches; sand dunes and mushroom rocks."
+  ],
+  "quiz": [
+   "How is an ox-bow lake formed?",
+   "Name two landforms formed by wind."
+  ],
+  "labels": [
+   "Running water",
+   "Groundwater",
+   "Glaciers",
+   "Waves and wind"
+  ],
+  "visuals": [
+   "River landforms",
+   "Karst",
+   "Glacial",
+   "Coast and desert"
+  ]
+ },
+ "11-kegy2-7": {
+  "summary": "The atmosphere is a blanket of gases around the earth. It contains nitrogen, oxygen and other gases, water vapour and dust, and has layers: troposphere, stratosphere, mesosphere, thermosphere and exosphere.",
+  "ideas": [
+   "Nitrogen 78%, oxygen 21%, argon, carbon dioxide and others.",
+   "Help form clouds and rain; absorb heat.",
+   "Lowest layer where weather occurs; temperature falls with height.",
+   "Contains the ozone layer, which absorbs UV rays."
+  ],
+  "quiz": [
+   "Why is the troposphere important?",
+   "What is the role of the ozone layer?"
+  ],
+  "labels": [
+   "Composition",
+   "Water vapour and dust",
+   "Troposphere",
+   "Stratosphere"
+  ],
+  "visuals": [
+   "Gases",
+   "Vapour",
+   "Weather layer",
+   "Ozone"
+  ]
+ },
+ "11-kegy2-8": {
+  "summary": "The sun's energy (insolation) heats the earth. The chapter explains how insolation varies, the heat budget, ways the atmosphere is heated, and the distribution of temperature.",
+  "ideas": [
+   "Incoming solar radiation varies with latitude, season and day length.",
+   "Conduction, convection, advection and terrestrial radiation.",
+   "Earth keeps a balance between incoming and outgoing energy; albedo reflects some.",
+   "Varies with latitude, altitude, distance from sea; inversion can occur."
+  ],
+  "quiz": [
+   "Explain the earth's heat budget.",
+   "What is temperature inversion?"
+  ],
+  "labels": [
+   "Insolation",
+   "Heating",
+   "Heat budget",
+   "Temperature"
+  ],
+  "visuals": [
+   "Insolation",
+   "Heat transfer",
+   "Heat budget",
+   "Isotherms"
+  ]
+ },
+ "11-kegy2-9": {
+  "summary": "Differences in air pressure cause winds. The chapter covers pressure belts, forces affecting wind, general circulation, air masses, fronts and cyclones.",
+  "ideas": [
+   "Wind blows from high to low pressure; Coriolis force deflects it.",
+   "Equatorial low, subtropical highs, subpolar lows, polar highs.",
+   "Hadley, Ferrel and polar cells; trade winds, westerlies.",
+   "Fronts form where air masses meet; tropical cyclones form over warm seas."
+  ],
+  "quiz": [
+   "How does the Coriolis force affect winds?",
+   "How are tropical cyclones formed?"
+  ],
+  "labels": [
+   "Pressure and wind",
+   "Pressure belts",
+   "General circulation",
+   "Air masses and cyclones"
+  ],
+  "visuals": [
+   "High to low",
+   "Belts",
+   "Cells",
+   "Cyclones"
+  ]
+ },
+ "11-kegy2-10": {
+  "summary": "Water vapour in the air leads to humidity, condensation, clouds and precipitation. The chapter covers forms of condensation, types of clouds and types of rainfall.",
+  "ideas": [
+   "Absolute and relative humidity; saturation at dew point.",
+   "Dew, frost, fog and mist form when air cools.",
+   "Cirrus, cumulus, stratus, nimbus.",
+   "Convectional, orographic and cyclonic."
+  ],
+  "quiz": [
+   "What is relative humidity?",
+   "Explain orographic rainfall."
+  ],
+  "labels": [
+   "Humidity",
+   "Condensation",
+   "Clouds",
+   "Rainfall types"
+  ],
+  "visuals": [
+   "Humidity",
+   "Dew, fog",
+   "Clouds",
+   "Rainfall"
+  ]
+ },
+ "11-kegy2-11": {
+  "summary": "World climates are classified by Köppen using temperature and rainfall. The chapter also explains climate change, its causes, global warming and greenhouse gases.",
+  "ideas": [
+   "Groups A (tropical), B (dry), C (warm temperate), D (cold), E (polar), H (highland).",
+   "Ice ages and warm periods occurred naturally.",
+   "Gases like CO₂ and methane trap heat.",
+   "Rising temperatures cause sea-level rise and extreme weather; agreements like Kyoto."
+  ],
+  "quiz": [
+   "Explain the greenhouse effect.",
+   "What are the effects of global warming?"
+  ],
+  "labels": [
+   "Köppen classification",
+   "Past climate change",
+   "Greenhouse effect",
+   "Global warming"
+  ],
+  "visuals": [
+   "Köppen",
+   "Ice ages",
+   "Greenhouse gases",
+   "Warming"
+  ]
+ },
+ "11-kegy2-12": {
+  "summary": "Oceans cover most of the earth. The chapter covers the hydrological cycle, relief of the ocean floor, and the distribution of temperature and salinity in ocean water.",
+  "ideas": [
+   "Water moves through evaporation, condensation, precipitation and runoff.",
+   "Continental shelf, slope, deep sea plain and trenches; ridges and seamounts.",
+   "Decreases with depth; thermocline separates warm surface and cold deep water.",
+   "Average 35 parts per thousand; varies with evaporation and fresh water."
+  ],
+  "quiz": [
+   "Describe the relief features of the ocean floor.",
+   "Why does salinity vary?"
+  ],
+  "labels": [
+   "Hydrological cycle",
+   "Ocean floor",
+   "Temperature",
+   "Salinity"
+  ],
+  "visuals": [
+   "Water cycle",
+   "Ocean relief",
+   "Thermocline",
+   "Salinity"
+  ]
+ },
+ "11-kegy2-13": {
+  "summary": "Ocean water moves as waves, tides and currents. These movements affect climate, navigation and fishing.",
+  "ideas": [
+   "Caused mainly by wind; energy moves, not water.",
+   "Rise and fall due to gravitational pull of the moon and sun; spring and neap tides.",
+   "Warm and cold currents driven by winds, temperature and salinity.",
+   "Warm currents warm coasts; meeting of warm and cold currents creates fishing grounds."
+  ],
+  "quiz": [
+   "What causes spring and neap tides?",
+   "How do ocean currents affect climate?"
+  ],
+  "labels": [
+   "Waves",
+   "Tides",
+   "Currents",
+   "Effects"
+  ],
+  "visuals": [
+   "Waves",
+   "Tides",
+   "Currents",
+   "Fishing grounds"
+  ]
+ },
+ "11-kegy2-14": {
+  "summary": "Biodiversity is the variety of life. The chapter explains genetic, species and ecosystem diversity, its importance, causes of loss, and conservation through protected areas and laws.",
+  "ideas": [
+   "Genetic, species and ecosystem diversity.",
+   "Ecological balance, economic resources, scientific value.",
+   "Habitat loss, poaching, pollution, invasive species; IUCN Red List.",
+   "National parks, sanctuaries, biosphere reserves; megadiversity countries."
+  ],
+  "quiz": [
+   "Why is biodiversity important?",
+   "How can biodiversity be conserved?"
+  ],
+  "labels": [
+   "Levels",
+   "Importance",
+   "Loss",
+   "Conservation"
+  ],
+  "visuals": [
+   "3 levels",
+   "Value",
+   "Threats",
+   "Protected areas"
+  ]
+ },
+ "11-kegy1-1": {
+  "summary": "India lies entirely in the northern hemisphere, with a large area and long coastline. Its location between East and West Asia and on the Indian Ocean gives it great importance.",
+  "ideas": [
+   "Latitudes 8°4'N–37°6'N, longitudes 68°7'E–97°25'E; area 3.28 million km².",
+   "82°30'E through Mirzapur sets IST, 5½ hours ahead of GMT.",
+   "Seventh largest country; coastline about 7,516 km.",
+   "Pakistan, China, Nepal, Bhutan, Bangladesh, Myanmar; Sri Lanka and Maldives across the sea."
+  ],
+  "quiz": [
+   "Why was 82°30'E chosen as India's standard meridian?",
+   "How does India's location help it?"
+  ],
+  "labels": [
+   "Extent",
+   "Standard time",
+   "Size",
+   "Neighbours"
+  ],
+  "visuals": [
+   "Lat-long",
+   "IST",
+   "7th largest",
+   "Neighbours"
+  ]
+ },
+ "11-kegy1-2": {
+  "summary": "India has three major geological divisions and six physiographic divisions: the Himalayas, Northern Plains, Peninsular Plateau, Indian Desert, Coastal Plains and Islands.",
+  "ideas": [
+   "Peninsular block (old, stable), Himalayas (young fold mountains), Indo-Ganga-Brahmaputra plain.",
+   "Himadri, Himachal, Shiwaliks; formed by plate collision.",
+   "Fertile alluvial plains; Deccan plateau with Western and Eastern Ghats.",
+   "Thar desert; western and eastern coastal plains; Andaman-Nicobar and Lakshadweep."
+  ],
+  "quiz": [
+   "Compare the Himalayas and the Peninsular Plateau.",
+   "Describe India's coastal plains."
+  ],
+  "labels": [
+   "Structure",
+   "Himalayas",
+   "Plains and plateau",
+   "Desert, coasts, islands"
+  ],
+  "visuals": [
+   "Structure",
+   "Himalaya ranges",
+   "Plains, plateau",
+   "Coasts, islands"
+  ]
+ },
+ "11-kegy1-3": {
+  "summary": "India's rivers form Himalayan and Peninsular drainage systems. Himalayan rivers are perennial; peninsular rivers are mostly seasonal and older.",
+  "ideas": [
+   "Dendritic, radial, trellis, centripetal.",
+   "Indus, Ganga and Brahmaputra: perennial, deep valleys, meanders.",
+   "Godavari, Krishna, Kaveri flow east; Narmada and Tapi flow west through rift valleys.",
+   "Irrigation, navigation, hydropower; inter-linking debates."
+  ],
+  "quiz": [
+   "Compare Himalayan and peninsular rivers.",
+   "Why do the Narmada and Tapi flow west?"
+  ],
+  "labels": [
+   "Drainage patterns",
+   "Himalayan rivers",
+   "Peninsular rivers",
+   "Usability"
+  ],
+  "visuals": [
+   "Patterns",
+   "Ganga",
+   "Narmada",
+   "Uses"
+  ]
+ },
+ "11-kegy1-4": {
+  "summary": "India has a monsoon climate. The chapter explains factors controlling climate, the mechanism of the monsoon, the four seasons, rainfall distribution and climatic regions.",
+  "ideas": [
+   "Latitude, Himalayas, land-sea distribution, altitude, relief, jet streams.",
+   "Differential heating, ITCZ shift, jet streams and El Niño affect the monsoon.",
+   "Cold weather, hot weather, south-west monsoon, retreating monsoon.",
+   "Heavy on western coast and north-east; low in Rajasthan."
+  ],
+  "quiz": [
+   "Explain the onset of the monsoon.",
+   "What is the effect of El Niño on Indian monsoon?"
+  ],
+  "labels": [
+   "Factors",
+   "Monsoon mechanism",
+   "Seasons",
+   "Rainfall"
+  ],
+  "visuals": [
+   "Controls",
+   "ITCZ",
+   "4 seasons",
+   "Rainfall"
+  ]
+ },
+ "11-kegy1-5": {
+  "summary": "India's natural vegetation varies with climate and relief. Types include tropical evergreen, deciduous, thorny, montane, littoral and swamp forests. The chapter also covers forest conservation and wildlife.",
+  "ideas": [
+   "Heavy rain areas like Western Ghats and north-east; dense multi-layered.",
+   "Most widespread; shed leaves in dry season; teak and sal.",
+   "Thorny in dry areas; montane in Himalayas changes with altitude.",
+   "Sundarbans mangroves; national parks, social forestry."
+  ],
+  "quiz": [
+   "Why are deciduous forests most widespread?",
+   "How are forests conserved in India?"
+  ],
+  "labels": [
+   "Tropical evergreen",
+   "Deciduous",
+   "Thorny and montane",
+   "Mangroves and conservation"
+  ],
+  "visuals": [
+   "Evergreen",
+   "Teak, sal",
+   "Thorny, montane",
+   "Mangroves"
+  ]
+ },
+ "11-kegy1-6": {
+  "summary": "India faces hazards like earthquakes, tsunamis, cyclones, floods, droughts and landslides. The chapter explains their causes, vulnerable areas and disaster management.",
+  "ideas": [
+   "A hazard becomes a disaster when it causes heavy loss to people.",
+   "Himalayan zone is highly seismic; 2004 Indian Ocean tsunami.",
+   "Eastern coast faces cyclones; Assam and Bihar floods; Rajasthan droughts.",
+   "Disaster Management Act 2005, NDMA, early warning and preparedness."
+  ],
+  "quiz": [
+   "Distinguish hazard and disaster.",
+   "Explain disaster management steps."
+  ],
+  "labels": [
+   "Hazard vs disaster",
+   "Earthquakes and tsunamis",
+   "Cyclones, floods, droughts",
+   "Management"
+  ],
+  "visuals": [
+   "Hazard vs disaster",
+   "Seismic zones",
+   "Cyclones, floods",
+   "NDMA"
+  ]
+ },
+ "12-legy1-1": {
+  "summary": "Human geography studies the relationship between people and their environment. Approaches include environmental determinism, possibilism and neo-determinism.",
+  "ideas": [
+   "Study of how humans use and change the earth.",
+   "Nature controls human activities.",
+   "Humans can choose and change nature using technology.",
+   "'Stop and go': humans act within limits set by nature (Griffith Taylor)."
+  ],
+  "quiz": [
+   "Compare determinism and possibilism.",
+   "What is neo-determinism?"
+  ],
+  "labels": [
+   "Definition",
+   "Determinism",
+   "Possibilism",
+   "Neo-determinism"
+  ],
+  "visuals": [
+   "People and earth",
+   "Determinism",
+   "Possibilism",
+   "Stop and go"
+  ]
+ },
+ "12-legy1-2": {
+  "summary": "World population is unevenly distributed. The chapter covers density, factors affecting distribution, population growth, the demographic transition theory and population control.",
+  "ideas": [
+   "Most people live in a few areas: East Asia, South Asia, Europe.",
+   "Geographical (water, relief, climate), economic and social.",
+   "Natural growth = births − deaths; migration adds or removes.",
+   "High birth and death rates → falling death rate → low both."
+  ],
+  "quiz": [
+   "What factors affect population distribution?",
+   "Explain the demographic transition theory."
+  ],
+  "labels": [
+   "Distribution",
+   "Factors",
+   "Growth",
+   "Demographic transition"
+  ],
+  "visuals": [
+   "Crowded regions",
+   "Factors",
+   "Growth",
+   "Transition"
+  ]
+ },
+ "12-legy1-3": {
+  "summary": "Human development is about enlarging people's choices to live long, healthy and knowledgeable lives. The Human Development Index measures health, education and income.",
+  "ideas": [
+   "Development as freedom and choices, not just income growth.",
+   "Equity, sustainability, productivity, empowerment.",
+   "Combines life expectancy, education and per capita income; UNDP publishes it.",
+   "Income, welfare, basic needs and capability approaches; Mahbub-ul-Haq and Amartya Sen."
+  ],
+  "quiz": [
+   "What does the HDI measure?",
+   "Explain the four pillars of human development."
+  ],
+  "labels": [
+   "Concept",
+   "Pillars",
+   "HDI",
+   "Approaches"
+  ],
+  "visuals": [
+   "Choices",
+   "4 pillars",
+   "HDI",
+   "Sen, Haq"
+  ]
+ },
+ "12-legy1-4": {
+  "summary": "Primary activities take resources directly from nature: hunting, gathering, pastoralism, agriculture, mining, fishing and forestry. The chapter describes their types and regions.",
+  "ideas": [
+   "Oldest activities; still in some forests and cold regions.",
+   "Nomadic herding and commercial livestock ranching.",
+   "Subsistence, plantation, extensive grain, mixed farming, dairy, Mediterranean, market gardening.",
+   "Surface and underground mining."
+  ],
+  "quiz": [
+   "Compare subsistence and commercial agriculture.",
+   "What is plantation agriculture?"
+  ],
+  "labels": [
+   "Gathering and hunting",
+   "Pastoralism",
+   "Agriculture types",
+   "Mining"
+  ],
+  "visuals": [
+   "Gathering",
+   "Herding",
+   "Farming types",
+   "Mining"
+  ]
+ },
+ "12-legy1-5": {
+  "summary": "Secondary activities turn raw materials into finished goods. The chapter covers manufacturing, types of industries by size, raw material and ownership, and factors of industrial location.",
+  "ideas": [
+   "Adding value by processing raw materials into products.",
+   "By size (cottage, small, large), raw material (agro, mineral), ownership.",
+   "Market, raw material, labour, power, transport, government policy.",
+   "Research-based industries in techno-poles like Silicon Valley."
+  ],
+  "quiz": [
+   "What factors decide where industries locate?",
+   "Distinguish cottage and large-scale industries."
+  ],
+  "labels": [
+   "Manufacturing",
+   "Classification",
+   "Location factors",
+   "High-tech industries"
+  ],
+  "visuals": [
+   "Value addition",
+   "Types",
+   "Location",
+   "Silicon Valley"
+  ]
+ },
+ "12-legy1-6": {
+  "summary": "Tertiary activities provide services like trade, transport, communication and health. Quaternary and quinary activities involve knowledge, research and top decision making.",
+  "ideas": [
+   "Services: trade, transport, banking, tourism, health.",
+   "Retail and wholesale; periodic markets in rural areas.",
+   "Knowledge-based work: research, IT, education.",
+   "Top executives and policy makers; outsourcing and KPO."
+  ],
+  "quiz": [
+   "Give examples of quaternary activities.",
+   "How has outsourcing changed services?"
+  ],
+  "labels": [
+   "Tertiary",
+   "Trade",
+   "Quaternary",
+   "Quinary and outsourcing"
+  ],
+  "visuals": [
+   "Services",
+   "Trade",
+   "Knowledge",
+   "Gold collar"
+  ]
+ },
+ "12-legy1-7": {
+  "summary": "Transport and communication link places. The chapter covers road, rail, water, air and pipeline transport, major routes and modern communication networks.",
+  "ideas": [
+   "Land (road, rail), water (ocean, inland), air, pipeline.",
+   "Trans-Siberian, Trans-Canadian, Australian trans-continental railways.",
+   "Ocean routes, Suez and Panama canals; inland waterways like the Rhine.",
+   "Satellites, internet and mobile networks shrink distances."
+  ],
+  "quiz": [
+   "Why are the Suez and Panama canals important?",
+   "Name important trans-continental railways."
+  ],
+  "labels": [
+   "Modes",
+   "Railways",
+   "Waterways",
+   "Communication"
+  ],
+  "visuals": [
+   "Modes",
+   "Trans-Siberian",
+   "Canals",
+   "Internet"
+  ]
+ },
+ "12-legy1-8": {
+  "summary": "International trade is the exchange of goods and services between countries. The chapter covers its basis, balance of trade, free trade, the WTO, regional blocs and ports.",
+  "ideas": [
+   "Differences in resources, population, development, technology.",
+   "Exports minus imports: favourable or unfavourable.",
+   "WTO sets trade rules; blocs like ASEAN, EU, SAFTA.",
+   "Gateways of trade: entrepot, port of call, oil ports."
+  ],
+  "quiz": [
+   "What is a favourable balance of trade?",
+   "What are the concerns about the WTO?"
+  ],
+  "labels": [
+   "Basis",
+   "Balance of trade",
+   "WTO and blocs",
+   "Ports"
+  ],
+  "visuals": [
+   "Comparative advantage",
+   "Balance",
+   "WTO",
+   "Ports"
+  ]
+ },
+ "12-legy2-1": {
+  "summary": "India has the world's largest population with uneven distribution. The chapter covers density, growth phases, rural-urban composition, linguistic and religious composition, and occupational structure.",
+  "ideas": [
+   "Dense in Ganga plains, sparse in Himalayas and deserts.",
+   "Stagnant (1901–21), steady (1921–51), rapid (1951–81), slowing (after 1981).",
+   "Rural-urban, linguistic, religious; sex ratio and age structure.",
+   "Main and marginal workers; primary sector dominates."
+  ],
+  "quiz": [
+   "Describe the phases of population growth in India.",
+   "Why is population unevenly distributed in India?"
+  ],
+  "labels": [
+   "Distribution",
+   "Growth phases",
+   "Composition",
+   "Occupational structure"
+  ],
+  "visuals": [
+   "Uneven",
+   "4 phases",
+   "Composition",
+   "Workers"
+  ]
+ },
+ "12-legy2-2": {
+  "summary": "Human settlements in India are rural and urban. The chapter covers types of rural settlements, urbanisation, the functional classification of towns and urban problems.",
+  "ideas": [
+   "Clustered, semi-clustered, hamleted, dispersed.",
+   "Growing share of people in towns; urban agglomerations.",
+   "Towns by size and function: administrative, industrial, transport, commercial.",
+   "Mission to improve urban services and infrastructure."
+  ],
+  "quiz": [
+   "Describe types of rural settlements.",
+   "Classify towns by function with examples."
+  ],
+  "labels": [
+   "Rural settlements",
+   "Urbanisation",
+   "Classification",
+   "Smart cities"
+  ],
+  "visuals": [
+   "Village types",
+   "Urbanisation",
+   "Functions",
+   "Smart cities"
+  ]
+ },
+ "12-legy2-3": {
+  "summary": "Land resources in India are used for agriculture, forests, settlements and more. The chapter covers land use categories, cropping seasons, major crops, agricultural development and problems.",
+  "ideas": [
+   "Net sown area, forests, fallow, barren, pasture, etc.",
+   "Kharif (monsoon), rabi (winter), zaid (summer).",
+   "Rice, wheat, pulses, oilseeds, cotton, jute, sugarcane, tea, coffee.",
+   "Small holdings, dependence on monsoon, low productivity, debt."
+  ],
+  "quiz": [
+   "Distinguish kharif and rabi crops.",
+   "What problems does Indian agriculture face?"
+  ],
+  "labels": [
+   "Land use",
+   "Seasons",
+   "Major crops",
+   "Problems"
+  ],
+  "visuals": [
+   "Land use",
+   "Kharif, rabi",
+   "Crops",
+   "Problems"
+  ]
+ },
+ "12-legy2-4": {
+  "summary": "India's water resources come from rivers, lakes and groundwater. The chapter covers water demand, irrigation, water quality, conservation, rainwater harvesting and watershed management.",
+  "ideas": [
+   "Surface water and groundwater; uneven distribution.",
+   "Mostly for irrigation, also domestic and industrial use.",
+   "Over-use of groundwater and pollution of rivers.",
+   "Rainwater harvesting, watershed management, recycling."
+  ],
+  "quiz": [
+   "Why is water conservation needed in India?",
+   "Explain rainwater harvesting."
+  ],
+  "labels": [
+   "Resources",
+   "Demand",
+   "Problems",
+   "Conservation"
+  ],
+  "visuals": [
+   "Sources",
+   "Irrigation",
+   "Pollution",
+   "Harvesting"
+  ]
+ },
+ "12-legy2-5": {
+  "summary": "India has many minerals and energy resources. The chapter covers metallic and non-metallic minerals, mineral belts, coal, petroleum, natural gas and non-conventional energy sources.",
+  "ideas": [
+   "North-eastern plateau, south-western plateau and north-western region.",
+   "Iron ore (Odisha, Jharkhand), manganese, bauxite, copper.",
+   "Coal (Jharkhand), petroleum (Mumbai High, Assam), natural gas.",
+   "Solar, wind, tidal, geothermal, biomass."
+  ],
+  "quiz": [
+   "Name India's main mineral belts.",
+   "Why are non-conventional energy sources important?"
+  ],
+  "labels": [
+   "Mineral belts",
+   "Metallic minerals",
+   "Energy",
+   "Non-conventional"
+  ],
+  "visuals": [
+   "Belts",
+   "Iron ore",
+   "Coal, oil",
+   "Renewables"
+  ]
+ },
+ "12-legy2-6": {
+  "summary": "Planning in India includes sectoral and regional planning. The chapter covers target area programmes, hill and drought-prone area programmes, the Bharmaur tribal area case study and sustainable development.",
+  "ideas": [
+   "Sectoral and regional planning; target area and target group approach.",
+   "Hill area and drought-prone area programmes.",
+   "Tribal area in Himachal Pradesh developed under Integrated Tribal Development Project.",
+   "Brought irrigation to Rajasthan but caused waterlogging and salinity."
+  ],
+  "quiz": [
+   "What were the effects of the Indira Gandhi Canal?",
+   "Explain the development of Bharmaur region."
+  ],
+  "labels": [
+   "Planning",
+   "Special programmes",
+   "Bharmaur",
+   "Indira Gandhi Canal"
+  ],
+  "visuals": [
+   "Planning",
+   "DPAP",
+   "Bharmaur",
+   "IGNP"
+  ]
+ },
+ "12-legy2-7": {
+  "summary": "India's transport network includes roads, railways, waterways, airways and pipelines, plus modern communication. The chapter describes major highways, rail zones, ports and networks.",
+  "ideas": [
+   "National highways, Golden Quadrilateral, expressways, rural roads.",
+   "One of the world's largest networks; broad, metre and narrow gauge.",
+   "Inland waterways (NW-1 on Ganga); major ports and airports.",
+   "Oil and gas pipelines like HVJ; satellites and internet."
+  ],
+  "quiz": [
+   "What is the Golden Quadrilateral?",
+   "Why are pipelines useful for transport?"
+  ],
+  "labels": [
+   "Roads",
+   "Railways",
+   "Water and air",
+   "Pipelines and communication"
+  ],
+  "visuals": [
+   "Golden Quadrilateral",
+   "Railways",
+   "NW-1",
+   "Pipelines"
+  ]
+ },
+ "12-legy2-8": {
+  "summary": "India's international trade has grown and changed in composition. The chapter covers exports and imports, trade partners, and major seaports and airports as gateways.",
+  "ideas": [
+   "Value of trade has grown rapidly since liberalisation.",
+   "Engineering goods, petroleum products, gems, chemicals, software.",
+   "Crude oil, gold, electronics, machinery.",
+   "Major ports like Mumbai, JNPT, Kandla (Deendayal), Chennai, Kolkata-Haldia."
+  ],
+  "quiz": [
+   "How has India's export basket changed?",
+   "Why are seaports called gateways?"
+  ],
+  "labels": [
+   "Changing trade",
+   "Exports",
+   "Imports",
+   "Ports"
+  ],
+  "visuals": [
+   "Growth",
+   "Exports",
+   "Imports",
+   "Ports"
+  ]
+ },
+ "12-legy2-9": {
+  "summary": "India faces geographical problems like environmental pollution, urban waste, slums and land degradation. The chapter discusses their causes and solutions.",
+  "ideas": [
+   "Water, air, noise and land pollution from industry and cities.",
+   "Solid waste disposal problems in cities.",
+   "Rural-urban migration leads to slums like Dharavi.",
+   "Erosion, salinity, waterlogging; Jhabua watershed case."
+  ],
+  "quiz": [
+   "What are the causes of water pollution in India?",
+   "How can land degradation be controlled?"
+  ],
+  "labels": [
+   "Pollution",
+   "Urban waste",
+   "Slums",
+   "Land degradation"
+  ],
+  "visuals": [
+   "Pollution",
+   "Waste",
+   "Dharavi",
+   "Land degradation"
+  ]
  }
 }

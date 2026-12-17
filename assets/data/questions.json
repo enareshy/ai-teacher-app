@@ -26782,5 +26782,2669 @@
    "explain": "Adoption day.",
    "topic": "Constituent Assembly"
   }
+ ],
+ "11-kegy2-1": [
+  {
+   "id": "11-kegy2-1.q1",
+   "q": "Geography mainly studies:",
+   "options": [
+    "Spatial variation",
+    "Only maps",
+    "Only rocks",
+    "Only history"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Where.",
+   "topic": "Nature"
+  },
+  {
+   "id": "11-kegy2-1.q2",
+   "q": "Studying climate worldwide is:",
+   "options": [
+    "Systematic approach",
+    "Regional approach",
+    "Historical approach",
+    "Random"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Topic.",
+   "topic": "Approaches"
+  },
+  {
+   "id": "11-kegy2-1.q3",
+   "q": "Landforms belong to:",
+   "options": [
+    "Physical geography",
+    "Human geography",
+    "Economics",
+    "Politics"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nature.",
+   "topic": "Branches"
+  },
+  {
+   "id": "11-kegy2-1.q4",
+   "q": "Geography links natural and:",
+   "options": [
+    "Social sciences",
+    "Fine arts only",
+    "Music",
+    "Sports"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bridge.",
+   "topic": "Integrating discipline"
+  },
+  {
+   "id": "11-kegy2-1.q5",
+   "q": "The father of geography is often said to be:",
+   "options": [
+    "Eratosthenes",
+    "Newton",
+    "Darwin",
+    "Plato"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Coined term.",
+   "topic": "Nature"
+  }
+ ],
+ "11-kegy2-2": [
+  {
+   "id": "11-kegy2-2.q1",
+   "q": "The Big Bang happened about:",
+   "options": [
+    "13.7 billion years ago",
+    "4.6 billion years ago",
+    "1 million years ago",
+    "10,000 years ago"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Universe.",
+   "topic": "Big Bang"
+  },
+  {
+   "id": "11-kegy2-2.q2",
+   "q": "The earth is about:",
+   "options": [
+    "4.6 billion years old",
+    "13.7 billion",
+    "1 billion",
+    "500 million"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Age.",
+   "topic": "Stars and planets"
+  },
+  {
+   "id": "11-kegy2-2.q3",
+   "q": "Inner planets are:",
+   "options": [
+    "Terrestrial",
+    "Jovian",
+    "Gaseous",
+    "Icy"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rocky.",
+   "topic": "Stars and planets"
+  },
+  {
+   "id": "11-kegy2-2.q4",
+   "q": "Oxygen in the atmosphere came largely from:",
+   "options": [
+    "Photosynthesis",
+    "Volcanoes only",
+    "Meteors",
+    "Oceans boiling"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Life.",
+   "topic": "Atmosphere and life"
+  },
+  {
+   "id": "11-kegy2-2.q5",
+   "q": "The expanding universe was supported by:",
+   "options": [
+    "Edwin Hubble",
+    "Newton",
+    "Galileo",
+    "Kepler"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Redshift.",
+   "topic": "Big Bang"
+  }
+ ],
+ "11-kegy2-3": [
+  {
+   "id": "11-kegy2-3.q1",
+   "q": "Waves that cannot pass through liquids:",
+   "options": [
+    "S-waves",
+    "P-waves",
+    "Surface waves",
+    "Sound"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shear.",
+   "topic": "Earthquake waves"
+  },
+  {
+   "id": "11-kegy2-3.q2",
+   "q": "The outer core is:",
+   "options": [
+    "Liquid",
+    "Solid",
+    "Gas",
+    "Plasma"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "S-wave shadow.",
+   "topic": "Layers"
+  },
+  {
+   "id": "11-kegy2-3.q3",
+   "q": "Weak zone of the upper mantle:",
+   "options": [
+    "Asthenosphere",
+    "Lithosphere",
+    "Crust",
+    "Core"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Magma source.",
+   "topic": "Layers"
+  },
+  {
+   "id": "11-kegy2-3.q4",
+   "q": "Earthquake strength is measured on the:",
+   "options": [
+    "Richter scale",
+    "Beaufort scale",
+    "Mercalli only",
+    "Celsius"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Magnitude.",
+   "topic": "Earthquake waves"
+  },
+  {
+   "id": "11-kegy2-3.q5",
+   "q": "Hawaiian volcanoes are mostly:",
+   "options": [
+    "Shield volcanoes",
+    "Composite",
+    "Calderas",
+    "Flood basalts"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Gentle slopes.",
+   "topic": "Volcanoes"
+  }
+ ],
+ "11-kegy2-4": [
+  {
+   "id": "11-kegy2-4.q1",
+   "q": "Continental drift theory was given by:",
+   "options": [
+    "Alfred Wegener",
+    "Hess",
+    "Holmes",
+    "Darwin"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1912.",
+   "topic": "Continental drift"
+  },
+  {
+   "id": "11-kegy2-4.q2",
+   "q": "The supercontinent was:",
+   "options": [
+    "Pangaea",
+    "Gondwana only",
+    "Laurasia only",
+    "Panthalassa"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "All lands.",
+   "topic": "Continental drift"
+  },
+  {
+   "id": "11-kegy2-4.q3",
+   "q": "New crust forms at:",
+   "options": [
+    "Mid-oceanic ridges",
+    "Trenches",
+    "Mountains",
+    "Deserts"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Divergent.",
+   "topic": "Sea floor spreading"
+  },
+  {
+   "id": "11-kegy2-4.q4",
+   "q": "Plates moving apart form:",
+   "options": [
+    "Divergent boundary",
+    "Convergent",
+    "Transform",
+    "Fold"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Apart.",
+   "topic": "Plate tectonics"
+  },
+  {
+   "id": "11-kegy2-4.q5",
+   "q": "The Himalayas formed by collision of the Indian and:",
+   "options": [
+    "Eurasian plate",
+    "Pacific plate",
+    "African plate",
+    "Antarctic"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Convergence.",
+   "topic": "Plate tectonics"
+  }
+ ],
+ "11-kegy2-5": [
+  {
+   "id": "11-kegy2-5.q1",
+   "q": "Forces from inside the earth are:",
+   "options": [
+    "Endogenic",
+    "Exogenic",
+    "Solar",
+    "Atmospheric"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Internal.",
+   "topic": "Endogenic"
+  },
+  {
+   "id": "11-kegy2-5.q2",
+   "q": "Breaking of rocks in place is:",
+   "options": [
+    "Weathering",
+    "Erosion",
+    "Deposition",
+    "Transport"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "In situ.",
+   "topic": "Weathering"
+  },
+  {
+   "id": "11-kegy2-5.q3",
+   "q": "Rusting of iron in rocks is:",
+   "options": [
+    "Chemical weathering",
+    "Physical weathering",
+    "Erosion",
+    "Deposition"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Oxidation.",
+   "topic": "Weathering"
+  },
+  {
+   "id": "11-kegy2-5.q4",
+   "q": "Sudden downhill movement of debris:",
+   "options": [
+    "Landslide",
+    "Soil creep",
+    "Weathering",
+    "Leaching"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mass movement.",
+   "topic": "Mass movement and soil"
+  },
+  {
+   "id": "11-kegy2-5.q5",
+   "q": "Exogenic forces get energy from:",
+   "options": [
+    "The sun",
+    "The core",
+    "Magma",
+    "Plates"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Climate.",
+   "topic": "Exogenic"
+  }
+ ],
+ "11-kegy2-6": [
+  {
+   "id": "11-kegy2-6.q1",
+   "q": "An ox-bow lake is formed by:",
+   "options": [
+    "Rivers",
+    "Glaciers",
+    "Wind",
+    "Waves"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Meander cut-off.",
+   "topic": "Running water"
+  },
+  {
+   "id": "11-kegy2-6.q2",
+   "q": "Stalactites form in:",
+   "options": [
+    "Limestone caves",
+    "Deserts",
+    "Glaciers",
+    "Beaches"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Karst.",
+   "topic": "Groundwater"
+  },
+  {
+   "id": "11-kegy2-6.q3",
+   "q": "U-shaped valleys are made by:",
+   "options": [
+    "Glaciers",
+    "Rivers",
+    "Wind",
+    "Waves"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ice.",
+   "topic": "Glaciers"
+  },
+  {
+   "id": "11-kegy2-6.q4",
+   "q": "Barchans are:",
+   "options": [
+    "Crescent-shaped sand dunes",
+    "Sea caves",
+    "Glacial lakes",
+    "River islands"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Desert.",
+   "topic": "Waves and wind"
+  },
+  {
+   "id": "11-kegy2-6.q5",
+   "q": "Debris deposited by glaciers:",
+   "options": [
+    "Moraines",
+    "Deltas",
+    "Levees",
+    "Dunes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Till.",
+   "topic": "Glaciers"
+  }
+ ],
+ "11-kegy2-7": [
+  {
+   "id": "11-kegy2-7.q1",
+   "q": "Most abundant gas in air:",
+   "options": [
+    "Nitrogen",
+    "Oxygen",
+    "Carbon dioxide",
+    "Argon"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "78%.",
+   "topic": "Composition"
+  },
+  {
+   "id": "11-kegy2-7.q2",
+   "q": "Weather occurs in the:",
+   "options": [
+    "Troposphere",
+    "Stratosphere",
+    "Mesosphere",
+    "Exosphere"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Lowest.",
+   "topic": "Troposphere"
+  },
+  {
+   "id": "11-kegy2-7.q3",
+   "q": "The ozone layer is in the:",
+   "options": [
+    "Stratosphere",
+    "Troposphere",
+    "Thermosphere",
+    "Ionosphere only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "UV shield.",
+   "topic": "Stratosphere"
+  },
+  {
+   "id": "11-kegy2-7.q4",
+   "q": "Radio waves reflect from the:",
+   "options": [
+    "Ionosphere",
+    "Troposphere",
+    "Stratosphere",
+    "Mesosphere"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Thermosphere part.",
+   "topic": "Troposphere"
+  },
+  {
+   "id": "11-kegy2-7.q5",
+   "q": "Dust particles help in:",
+   "options": [
+    "Cloud formation",
+    "Ozone depletion",
+    "Gravity",
+    "Magnetism"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nuclei.",
+   "topic": "Water vapour and dust"
+  }
+ ],
+ "11-kegy2-8": [
+  {
+   "id": "11-kegy2-8.q1",
+   "q": "Incoming solar radiation is called:",
+   "options": [
+    "Insolation",
+    "Insulation",
+    "Conduction",
+    "Albedo"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Short-wave.",
+   "topic": "Insolation"
+  },
+  {
+   "id": "11-kegy2-8.q2",
+   "q": "The share of radiation reflected is:",
+   "options": [
+    "Albedo",
+    "Insolation",
+    "Advection",
+    "Lapse rate"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Reflectivity.",
+   "topic": "Heat budget"
+  },
+  {
+   "id": "11-kegy2-8.q3",
+   "q": "Horizontal transfer of heat by wind:",
+   "options": [
+    "Advection",
+    "Convection",
+    "Conduction",
+    "Radiation"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sideways.",
+   "topic": "Heating"
+  },
+  {
+   "id": "11-kegy2-8.q4",
+   "q": "Temperature rising with height is:",
+   "options": [
+    "Inversion",
+    "Normal lapse",
+    "Advection",
+    "Albedo"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Unusual.",
+   "topic": "Temperature"
+  },
+  {
+   "id": "11-kegy2-8.q5",
+   "q": "Lines joining places of equal temperature:",
+   "options": [
+    "Isotherms",
+    "Isobars",
+    "Contours",
+    "Isohyets"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Maps.",
+   "topic": "Temperature"
+  }
+ ],
+ "11-kegy2-9": [
+  {
+   "id": "11-kegy2-9.q1",
+   "q": "Wind blows from:",
+   "options": [
+    "High to low pressure",
+    "Low to high pressure",
+    "East only",
+    "Sea only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Gradient.",
+   "topic": "Pressure and wind"
+  },
+  {
+   "id": "11-kegy2-9.q2",
+   "q": "Deflection of winds due to earth's rotation:",
+   "options": [
+    "Coriolis force",
+    "Gravity",
+    "Friction",
+    "Pressure"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rotation.",
+   "topic": "Pressure and wind"
+  },
+  {
+   "id": "11-kegy2-9.q3",
+   "q": "Winds blowing towards the equator:",
+   "options": [
+    "Trade winds",
+    "Westerlies",
+    "Polar easterlies",
+    "Jet streams"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tropics.",
+   "topic": "General circulation"
+  },
+  {
+   "id": "11-kegy2-9.q4",
+   "q": "Lines of equal pressure:",
+   "options": [
+    "Isobars",
+    "Isotherms",
+    "Isohyets",
+    "Contours"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pressure maps.",
+   "topic": "Pressure belts"
+  },
+  {
+   "id": "11-kegy2-9.q5",
+   "q": "Tropical cyclones form over:",
+   "options": [
+    "Warm oceans",
+    "Deserts",
+    "Ice caps",
+    "Mountains"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Energy.",
+   "topic": "Air masses and cyclones"
+  }
+ ],
+ "11-kegy2-10": [
+  {
+   "id": "11-kegy2-10.q1",
+   "q": "The temperature at which air saturates:",
+   "options": [
+    "Dew point",
+    "Boiling point",
+    "Freezing point",
+    "Melting point"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Condensation.",
+   "topic": "Humidity"
+  },
+  {
+   "id": "11-kegy2-10.q2",
+   "q": "Rainfall caused by mountains:",
+   "options": [
+    "Orographic",
+    "Convectional",
+    "Cyclonic",
+    "Frontal only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Relief.",
+   "topic": "Rainfall types"
+  },
+  {
+   "id": "11-kegy2-10.q3",
+   "q": "Feathery high clouds:",
+   "options": [
+    "Cirrus",
+    "Nimbus",
+    "Stratus",
+    "Cumulus"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "High.",
+   "topic": "Clouds"
+  },
+  {
+   "id": "11-kegy2-10.q4",
+   "q": "Rain-bearing dark clouds:",
+   "options": [
+    "Nimbus",
+    "Cirrus",
+    "Stratus",
+    "Alto"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rain.",
+   "topic": "Clouds"
+  },
+  {
+   "id": "11-kegy2-10.q5",
+   "q": "Fog is a form of:",
+   "options": [
+    "Condensation",
+    "Evaporation",
+    "Sublimation",
+    "Melting"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Cooling.",
+   "topic": "Condensation"
+  }
+ ],
+ "11-kegy2-11": [
+  {
+   "id": "11-kegy2-11.q1",
+   "q": "Köppen used temperature and:",
+   "options": [
+    "Precipitation",
+    "Population",
+    "Altitude only",
+    "Soil"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Two factors.",
+   "topic": "Köppen classification"
+  },
+  {
+   "id": "11-kegy2-11.q2",
+   "q": "Group B in Köppen is:",
+   "options": [
+    "Dry climates",
+    "Polar",
+    "Tropical humid",
+    "Cold"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Deserts.",
+   "topic": "Köppen classification"
+  },
+  {
+   "id": "11-kegy2-11.q3",
+   "q": "Main greenhouse gas from fossil fuels:",
+   "options": [
+    "Carbon dioxide",
+    "Oxygen",
+    "Nitrogen",
+    "Argon"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "CO₂.",
+   "topic": "Greenhouse effect"
+  },
+  {
+   "id": "11-kegy2-11.q4",
+   "q": "A result of global warming:",
+   "options": [
+    "Sea-level rise",
+    "Colder poles",
+    "More ice",
+    "Lower temperatures"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Melting.",
+   "topic": "Global warming"
+  },
+  {
+   "id": "11-kegy2-11.q5",
+   "q": "Methane comes partly from:",
+   "options": [
+    "Paddy fields and cattle",
+    "Solar panels",
+    "Wind",
+    "Rocks"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Agriculture.",
+   "topic": "Greenhouse effect"
+  }
+ ],
+ "11-kegy2-12": [
+  {
+   "id": "11-kegy2-12.q1",
+   "q": "Average ocean salinity:",
+   "options": [
+    "35 ‰",
+    "10 ‰",
+    "50 ‰",
+    "5 ‰"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Parts per thousand.",
+   "topic": "Salinity"
+  },
+  {
+   "id": "11-kegy2-12.q2",
+   "q": "The deepest part of the ocean is the:",
+   "options": [
+    "Mariana Trench",
+    "Continental shelf",
+    "Mid-ocean ridge",
+    "Abyssal plain"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pacific.",
+   "topic": "Ocean floor"
+  },
+  {
+   "id": "11-kegy2-12.q3",
+   "q": "Shallow part bordering continents:",
+   "options": [
+    "Continental shelf",
+    "Trench",
+    "Abyssal plain",
+    "Seamount"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fishing.",
+   "topic": "Ocean floor"
+  },
+  {
+   "id": "11-kegy2-12.q4",
+   "q": "The layer of rapid temperature drop:",
+   "options": [
+    "Thermocline",
+    "Halocline",
+    "Ozone layer",
+    "Lithosphere"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Depth.",
+   "topic": "Temperature"
+  },
+  {
+   "id": "11-kegy2-12.q5",
+   "q": "Highest salinity is in the:",
+   "options": [
+    "Dead Sea/Red Sea region",
+    "Baltic Sea",
+    "Arctic",
+    "Amazon mouth"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Evaporation.",
+   "topic": "Salinity"
+  }
+ ],
+ "11-kegy2-13": [
+  {
+   "id": "11-kegy2-13.q1",
+   "q": "Tides are caused mainly by the:",
+   "options": [
+    "Moon's gravity",
+    "Wind",
+    "Earthquakes",
+    "Rivers"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Gravitation.",
+   "topic": "Tides"
+  },
+  {
+   "id": "11-kegy2-13.q2",
+   "q": "Highest tides occur at:",
+   "options": [
+    "Spring tide",
+    "Neap tide",
+    "Low tide",
+    "Ebb"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Full and new moon.",
+   "topic": "Tides"
+  },
+  {
+   "id": "11-kegy2-13.q3",
+   "q": "Gulf Stream is a:",
+   "options": [
+    "Warm current",
+    "Cold current",
+    "Tide",
+    "Wave"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Atlantic.",
+   "topic": "Currents"
+  },
+  {
+   "id": "11-kegy2-13.q4",
+   "q": "Labrador Current is a:",
+   "options": [
+    "Cold current",
+    "Warm current",
+    "Tide",
+    "River"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "North Atlantic.",
+   "topic": "Currents"
+  },
+  {
+   "id": "11-kegy2-13.q5",
+   "q": "Grand Banks are rich fishing grounds because:",
+   "options": [
+    "Warm and cold currents meet",
+    "Tides are low",
+    "No currents",
+    "Sea is fresh"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Plankton.",
+   "topic": "Effects"
+  }
+ ],
+ "11-kegy2-14": [
+  {
+   "id": "11-kegy2-14.q1",
+   "q": "Variety of species is:",
+   "options": [
+    "Species diversity",
+    "Genetic diversity",
+    "Ecosystem diversity",
+    "Climate"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Species.",
+   "topic": "Levels"
+  },
+  {
+   "id": "11-kegy2-14.q2",
+   "q": "The IUCN maintains the:",
+   "options": [
+    "Red List",
+    "Green Book",
+    "Blue Book",
+    "Black List"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Threat status.",
+   "topic": "Loss"
+  },
+  {
+   "id": "11-kegy2-14.q3",
+   "q": "A cause of biodiversity loss:",
+   "options": [
+    "Habitat destruction",
+    "Afforestation",
+    "Protected areas",
+    "Conservation"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Threat.",
+   "topic": "Loss"
+  },
+  {
+   "id": "11-kegy2-14.q4",
+   "q": "India is one of the world's:",
+   "options": [
+    "Megadiversity countries",
+    "Desert countries only",
+    "Ice countries",
+    "Island nations only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rich.",
+   "topic": "Conservation"
+  },
+  {
+   "id": "11-kegy2-14.q5",
+   "q": "Areas protecting ecosystems and people together:",
+   "options": [
+    "Biosphere reserves",
+    "Zoos",
+    "Farms",
+    "Mines"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Zones.",
+   "topic": "Conservation"
+  }
+ ],
+ "11-kegy1-1": [
+  {
+   "id": "11-kegy1-1.q1",
+   "q": "The Tropic of Cancer passes through India's:",
+   "options": [
+    "Middle",
+    "South tip",
+    "North border",
+    "Coast only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "23.5°N.",
+   "topic": "Extent"
+  },
+  {
+   "id": "11-kegy1-1.q2",
+   "q": "India's standard meridian:",
+   "options": [
+    "82°30'E",
+    "90°E",
+    "75°E",
+    "68°E"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mirzapur.",
+   "topic": "Standard time"
+  },
+  {
+   "id": "11-kegy1-1.q3",
+   "q": "IST is ahead of GMT by:",
+   "options": [
+    "5 hours 30 minutes",
+    "3 hours",
+    "6 hours",
+    "4 hours"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Time zone.",
+   "topic": "Standard time"
+  },
+  {
+   "id": "11-kegy1-1.q4",
+   "q": "India's rank by area:",
+   "options": [
+    "Seventh",
+    "Second",
+    "Fifth",
+    "Tenth"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "3.28 million km².",
+   "topic": "Size"
+  },
+  {
+   "id": "11-kegy1-1.q5",
+   "q": "Country separated from India by the Palk Strait:",
+   "options": [
+    "Sri Lanka",
+    "Maldives",
+    "Myanmar",
+    "Bangladesh"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "South.",
+   "topic": "Neighbours"
+  }
+ ],
+ "11-kegy1-2": [
+  {
+   "id": "11-kegy1-2.q1",
+   "q": "The outermost Himalayan range:",
+   "options": [
+    "Shiwaliks",
+    "Himadri",
+    "Himachal",
+    "Karakoram"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Foothills.",
+   "topic": "Himalayas"
+  },
+  {
+   "id": "11-kegy1-2.q2",
+   "q": "The oldest landmass of India:",
+   "options": [
+    "Peninsular Plateau",
+    "Himalayas",
+    "Northern Plains",
+    "Islands"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Gondwana.",
+   "topic": "Structure"
+  },
+  {
+   "id": "11-kegy1-2.q3",
+   "q": "Highest peak in India:",
+   "options": [
+    "Kanchenjunga",
+    "Everest",
+    "Nanda Devi",
+    "K2"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sikkim.",
+   "topic": "Himalayas"
+  },
+  {
+   "id": "11-kegy1-2.q4",
+   "q": "Lakshadweep islands are made of:",
+   "options": [
+    "Coral",
+    "Volcanoes",
+    "Granite",
+    "Sand dunes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Arabian Sea.",
+   "topic": "Desert, coasts, islands"
+  },
+  {
+   "id": "11-kegy1-2.q5",
+   "q": "Western coastal plain in Kerala is called:",
+   "options": [
+    "Malabar coast",
+    "Coromandel coast",
+    "Konkan",
+    "Northern Circars"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "South-west.",
+   "topic": "Desert, coasts, islands"
+  }
+ ],
+ "11-kegy1-3": [
+  {
+   "id": "11-kegy1-3.q1",
+   "q": "The longest river of India:",
+   "options": [
+    "Ganga",
+    "Godavari",
+    "Brahmaputra",
+    "Narmada"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "2,500 km.",
+   "topic": "Himalayan rivers"
+  },
+  {
+   "id": "11-kegy1-3.q2",
+   "q": "The largest peninsular river:",
+   "options": [
+    "Godavari",
+    "Kaveri",
+    "Krishna",
+    "Mahanadi"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dakshin Ganga.",
+   "topic": "Peninsular rivers"
+  },
+  {
+   "id": "11-kegy1-3.q3",
+   "q": "A west-flowing peninsular river:",
+   "options": [
+    "Narmada",
+    "Krishna",
+    "Kaveri",
+    "Mahanadi"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rift.",
+   "topic": "Peninsular rivers"
+  },
+  {
+   "id": "11-kegy1-3.q4",
+   "q": "Himalayan rivers are:",
+   "options": [
+    "Perennial",
+    "Seasonal",
+    "Dry",
+    "Underground"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Snowmelt.",
+   "topic": "Himalayan rivers"
+  },
+  {
+   "id": "11-kegy1-3.q5",
+   "q": "Rivers flowing out from a central peak form:",
+   "options": [
+    "Radial pattern",
+    "Trellis",
+    "Dendritic",
+    "Rectangular"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Amarkantak.",
+   "topic": "Drainage patterns"
+  }
+ ],
+ "11-kegy1-4": [
+  {
+   "id": "11-kegy1-4.q1",
+   "q": "India's climate is:",
+   "options": [
+    "Tropical monsoon",
+    "Mediterranean",
+    "Polar",
+    "Equatorial"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Seasonal winds.",
+   "topic": "Factors"
+  },
+  {
+   "id": "11-kegy1-4.q2",
+   "q": "The monsoon first reaches:",
+   "options": [
+    "Kerala",
+    "Punjab",
+    "Assam",
+    "Gujarat"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "June 1.",
+   "topic": "Monsoon mechanism"
+  },
+  {
+   "id": "11-kegy1-4.q3",
+   "q": "Mawsynram receives:",
+   "options": [
+    "Very high rainfall",
+    "Very low rainfall",
+    "No rain",
+    "Snow only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Meghalaya.",
+   "topic": "Rainfall"
+  },
+  {
+   "id": "11-kegy1-4.q4",
+   "q": "El Niño often causes:",
+   "options": [
+    "Weaker Indian monsoon",
+    "Stronger monsoon",
+    "Snow in Delhi",
+    "Cyclones only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pacific warming.",
+   "topic": "Monsoon mechanism"
+  },
+  {
+   "id": "11-kegy1-4.q5",
+   "q": "'Mango showers' occur in:",
+   "options": [
+    "Kerala and Karnataka",
+    "Punjab",
+    "Rajasthan",
+    "Bihar only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pre-monsoon.",
+   "topic": "Seasons"
+  }
+ ],
+ "11-kegy1-5": [
+  {
+   "id": "11-kegy1-5.q1",
+   "q": "Most widespread forests in India:",
+   "options": [
+    "Tropical deciduous",
+    "Evergreen",
+    "Thorny",
+    "Montane"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Monsoon.",
+   "topic": "Deciduous"
+  },
+  {
+   "id": "11-kegy1-5.q2",
+   "q": "Sundarbans are famous for:",
+   "options": [
+    "Mangroves",
+    "Desert plants",
+    "Pines",
+    "Coconut groves"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Delta.",
+   "topic": "Mangroves and conservation"
+  },
+  {
+   "id": "11-kegy1-5.q3",
+   "q": "Sal is a tree of:",
+   "options": [
+    "Deciduous forests",
+    "Desert",
+    "Alpine meadows",
+    "Mangroves"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Valuable.",
+   "topic": "Deciduous"
+  },
+  {
+   "id": "11-kegy1-5.q4",
+   "q": "Western Ghats have:",
+   "options": [
+    "Evergreen forests",
+    "Desert",
+    "Tundra",
+    "Grassland only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Heavy rain.",
+   "topic": "Tropical evergreen"
+  },
+  {
+   "id": "11-kegy1-5.q5",
+   "q": "Project Tiger began in:",
+   "options": [
+    "1973",
+    "1990",
+    "1947",
+    "2005"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Conservation.",
+   "topic": "Mangroves and conservation"
+  }
+ ],
+ "11-kegy1-6": [
+  {
+   "id": "11-kegy1-6.q1",
+   "q": "The Disaster Management Act was passed in:",
+   "options": [
+    "2005",
+    "1995",
+    "2015",
+    "1985"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "NDMA.",
+   "topic": "Management"
+  },
+  {
+   "id": "11-kegy1-6.q2",
+   "q": "India's coast more prone to cyclones:",
+   "options": [
+    "Eastern",
+    "Western",
+    "Northern",
+    "None"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bay of Bengal.",
+   "topic": "Cyclones, floods, droughts"
+  },
+  {
+   "id": "11-kegy1-6.q3",
+   "q": "The 2004 tsunami was caused by an:",
+   "options": [
+    "Undersea earthquake",
+    "Cyclone",
+    "Flood",
+    "Drought"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sumatra.",
+   "topic": "Earthquakes and tsunamis"
+  },
+  {
+   "id": "11-kegy1-6.q4",
+   "q": "A drought-prone state:",
+   "options": [
+    "Rajasthan",
+    "Kerala",
+    "Meghalaya",
+    "Assam"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dry.",
+   "topic": "Cyclones, floods, droughts"
+  },
+  {
+   "id": "11-kegy1-6.q5",
+   "q": "A disaster is a hazard that:",
+   "options": [
+    "Causes serious loss",
+    "Is small",
+    "Is predicted",
+    "Never occurs"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Impact.",
+   "topic": "Hazard vs disaster"
+  }
+ ],
+ "12-legy1-1": [
+  {
+   "id": "12-legy1-1.q1",
+   "q": "Nature controlling humans is:",
+   "options": [
+    "Environmental determinism",
+    "Possibilism",
+    "Neo-determinism",
+    "Humanism"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nature first.",
+   "topic": "Determinism"
+  },
+  {
+   "id": "12-legy1-1.q2",
+   "q": "Neo-determinism was proposed by:",
+   "options": [
+    "Griffith Taylor",
+    "Ratzel",
+    "Vidal de la Blache",
+    "Semple"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Stop and go.",
+   "topic": "Neo-determinism"
+  },
+  {
+   "id": "12-legy1-1.q3",
+   "q": "Possibilism stresses:",
+   "options": [
+    "Human choice",
+    "Total nature control",
+    "Fate",
+    "Climate only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Technology.",
+   "topic": "Possibilism"
+  },
+  {
+   "id": "12-legy1-1.q4",
+   "q": "Human geography is a branch of:",
+   "options": [
+    "Geography",
+    "Physics",
+    "Chemistry",
+    "Biology"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Discipline.",
+   "topic": "Definition"
+  },
+  {
+   "id": "12-legy1-1.q5",
+   "q": "'Naturalisation of humans' refers to:",
+   "options": [
+    "Determinism",
+    "Possibilism",
+    "Globalisation",
+    "Urbanisation"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Early times.",
+   "topic": "Determinism"
+  }
+ ],
+ "12-legy1-2": [
+  {
+   "id": "12-legy1-2.q1",
+   "q": "Population density means people per:",
+   "options": [
+    "Unit area",
+    "House",
+    "Country",
+    "Year"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "km².",
+   "topic": "Distribution"
+  },
+  {
+   "id": "12-legy1-2.q2",
+   "q": "Natural growth equals births minus:",
+   "options": [
+    "Deaths",
+    "Migrants",
+    "Area",
+    "Income"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Formula.",
+   "topic": "Growth"
+  },
+  {
+   "id": "12-legy1-2.q3",
+   "q": "The most populous continent:",
+   "options": [
+    "Asia",
+    "Africa",
+    "Europe",
+    "Oceania"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "China, India.",
+   "topic": "Distribution"
+  },
+  {
+   "id": "12-legy1-2.q4",
+   "q": "Stage with low birth and death rates:",
+   "options": [
+    "Final stage",
+    "First stage",
+    "Middle stage",
+    "None"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Developed.",
+   "topic": "Demographic transition"
+  },
+  {
+   "id": "12-legy1-2.q5",
+   "q": "A push factor for migration:",
+   "options": [
+    "Unemployment",
+    "Better jobs",
+    "Good schools",
+    "Peace"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pushes out.",
+   "topic": "Growth"
+  }
+ ],
+ "12-legy1-3": [
+  {
+   "id": "12-legy1-3.q1",
+   "q": "HDI is published by:",
+   "options": [
+    "UNDP",
+    "IMF",
+    "WTO",
+    "World Bank"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Report.",
+   "topic": "HDI"
+  },
+  {
+   "id": "12-legy1-3.q2",
+   "q": "The concept of human development was introduced by:",
+   "options": [
+    "Mahbub-ul-Haq",
+    "Keynes",
+    "Marx",
+    "Adam Smith"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1990.",
+   "topic": "Concept"
+  },
+  {
+   "id": "12-legy1-3.q3",
+   "q": "HDI includes health, education and:",
+   "options": [
+    "Income",
+    "Religion",
+    "Area",
+    "Military"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Living standard.",
+   "topic": "HDI"
+  },
+  {
+   "id": "12-legy1-3.q4",
+   "q": "Capability approach is linked with:",
+   "options": [
+    "Amartya Sen",
+    "Malthus",
+    "Ratzel",
+    "Ricardo"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Freedom.",
+   "topic": "Approaches"
+  },
+  {
+   "id": "12-legy1-3.q5",
+   "q": "Equal access to opportunities is:",
+   "options": [
+    "Equity",
+    "Productivity",
+    "Empowerment",
+    "Sustainability"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pillar.",
+   "topic": "Pillars"
+  }
+ ],
+ "12-legy1-4": [
+  {
+   "id": "12-legy1-4.q1",
+   "q": "Moving with herds in search of pasture:",
+   "options": [
+    "Nomadic herding",
+    "Ranching",
+    "Dairy",
+    "Plantation"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nomads.",
+   "topic": "Pastoralism"
+  },
+  {
+   "id": "12-legy1-4.q2",
+   "q": "Tea and rubber estates are:",
+   "options": [
+    "Plantation agriculture",
+    "Shifting cultivation",
+    "Mixed farming",
+    "Dairy"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Commercial.",
+   "topic": "Agriculture types"
+  },
+  {
+   "id": "12-legy1-4.q3",
+   "q": "Slash-and-burn farming is:",
+   "options": [
+    "Shifting cultivation",
+    "Market gardening",
+    "Ranching",
+    "Plantation"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Forests.",
+   "topic": "Agriculture types"
+  },
+  {
+   "id": "12-legy1-4.q4",
+   "q": "Mining near the surface:",
+   "options": [
+    "Open-cast mining",
+    "Shaft mining",
+    "Deep drilling",
+    "Panning"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Surface.",
+   "topic": "Mining"
+  },
+  {
+   "id": "12-legy1-4.q5",
+   "q": "Mediterranean agriculture is famous for:",
+   "options": [
+    "Citrus and grapes",
+    "Rubber",
+    "Jute",
+    "Tea"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fruits.",
+   "topic": "Agriculture types"
+  }
+ ],
+ "12-legy1-5": [
+  {
+   "id": "12-legy1-5.q1",
+   "q": "Cotton textile is an:",
+   "options": [
+    "Agro-based industry",
+    "Mineral industry",
+    "Forest industry",
+    "Marine industry"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Raw cotton.",
+   "topic": "Classification"
+  },
+  {
+   "id": "12-legy1-5.q2",
+   "q": "Iron and steel is a:",
+   "options": [
+    "Heavy industry",
+    "Cottage industry",
+    "Light industry",
+    "Service"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bulk.",
+   "topic": "Classification"
+  },
+  {
+   "id": "12-legy1-5.q3",
+   "q": "A key factor for iron and steel location:",
+   "options": [
+    "Raw materials",
+    "Fashion",
+    "Tourism",
+    "Software"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Heavy inputs.",
+   "topic": "Location factors"
+  },
+  {
+   "id": "12-legy1-5.q4",
+   "q": "Silicon Valley is famous for:",
+   "options": [
+    "High-tech industries",
+    "Steel",
+    "Textiles",
+    "Fishing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Techno-pole.",
+   "topic": "High-tech industries"
+  },
+  {
+   "id": "12-legy1-5.q5",
+   "q": "Manufacturing adds:",
+   "options": [
+    "Value",
+    "Weight only",
+    "Nothing",
+    "Taxes only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Processing.",
+   "topic": "Manufacturing"
+  }
+ ],
+ "12-legy1-6": [
+  {
+   "id": "12-legy1-6.q1",
+   "q": "Tourism is a:",
+   "options": [
+    "Tertiary activity",
+    "Primary activity",
+    "Secondary activity",
+    "Quinary activity"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Service.",
+   "topic": "Tertiary"
+  },
+  {
+   "id": "12-legy1-6.q2",
+   "q": "Research and IT are:",
+   "options": [
+    "Quaternary activities",
+    "Primary",
+    "Secondary",
+    "None"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Knowledge.",
+   "topic": "Quaternary"
+  },
+  {
+   "id": "12-legy1-6.q3",
+   "q": "Top decision makers are in:",
+   "options": [
+    "Quinary activities",
+    "Primary",
+    "Secondary",
+    "Tertiary only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Gold collar.",
+   "topic": "Quinary and outsourcing"
+  },
+  {
+   "id": "12-legy1-6.q4",
+   "q": "Rural markets held on certain days:",
+   "options": [
+    "Periodic markets",
+    "Malls",
+    "Supermarkets",
+    "Chains"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Weekly.",
+   "topic": "Trade"
+  },
+  {
+   "id": "12-legy1-6.q5",
+   "q": "KPO stands for:",
+   "options": [
+    "Knowledge Process Outsourcing",
+    "Key Product Order",
+    "Kilo Power Output",
+    "Known Price Offer"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Outsourcing.",
+   "topic": "Quinary and outsourcing"
+  }
+ ],
+ "12-legy1-7": [
+  {
+   "id": "12-legy1-7.q1",
+   "q": "The longest railway line in the world:",
+   "options": [
+    "Trans-Siberian",
+    "Trans-Canadian",
+    "Orient Express",
+    "Union Pacific"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Russia.",
+   "topic": "Railways"
+  },
+  {
+   "id": "12-legy1-7.q2",
+   "q": "Suez Canal links the Mediterranean with the:",
+   "options": [
+    "Red Sea",
+    "Pacific",
+    "Arabian Sea",
+    "Black Sea"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Egypt.",
+   "topic": "Waterways"
+  },
+  {
+   "id": "12-legy1-7.q3",
+   "q": "Panama Canal links Atlantic and:",
+   "options": [
+    "Pacific",
+    "Indian Ocean",
+    "Arctic",
+    "Mediterranean"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Central America.",
+   "topic": "Waterways"
+  },
+  {
+   "id": "12-legy1-7.q4",
+   "q": "Cheapest for bulky goods over long distances:",
+   "options": [
+    "Water transport",
+    "Air",
+    "Road",
+    "Pipeline only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ships.",
+   "topic": "Modes"
+  },
+  {
+   "id": "12-legy1-7.q5",
+   "q": "The busiest ocean route:",
+   "options": [
+    "North Atlantic route",
+    "Cape of Good Hope",
+    "South Pacific",
+    "Arctic"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Europe–America.",
+   "topic": "Waterways"
+  }
+ ],
+ "12-legy1-8": [
+  {
+   "id": "12-legy1-8.q1",
+   "q": "Exports greater than imports means:",
+   "options": [
+    "Favourable balance",
+    "Unfavourable balance",
+    "No trade",
+    "Deficit"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Surplus.",
+   "topic": "Balance of trade"
+  },
+  {
+   "id": "12-legy1-8.q2",
+   "q": "WTO was formed in:",
+   "options": [
+    "1995",
+    "1947",
+    "1991",
+    "2005"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Replaced GATT.",
+   "topic": "WTO and blocs"
+  },
+  {
+   "id": "12-legy1-8.q3",
+   "q": "A port that collects goods for re-export:",
+   "options": [
+    "Entrepot port",
+    "Oil port",
+    "Port of call",
+    "Naval port"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Singapore.",
+   "topic": "Ports"
+  },
+  {
+   "id": "12-legy1-8.q4",
+   "q": "EU is a:",
+   "options": [
+    "Regional trade bloc",
+    "Single country",
+    "Bank",
+    "Port"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Europe.",
+   "topic": "WTO and blocs"
+  },
+  {
+   "id": "12-legy1-8.q5",
+   "q": "Trade between countries is due to differences in:",
+   "options": [
+    "Resources",
+    "Flags",
+    "Anthems",
+    "Names"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Basis.",
+   "topic": "Basis"
+  }
+ ],
+ "12-legy2-1": [
+  {
+   "id": "12-legy2-1.q1",
+   "q": "Year called the 'great divide' in population growth:",
+   "options": [
+    "1921",
+    "1947",
+    "1951",
+    "1981"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Death rate fell.",
+   "topic": "Growth phases"
+  },
+  {
+   "id": "12-legy2-1.q2",
+   "q": "The most populous Indian state:",
+   "options": [
+    "Uttar Pradesh",
+    "Bihar",
+    "Maharashtra",
+    "West Bengal"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Largest.",
+   "topic": "Distribution"
+  },
+  {
+   "id": "12-legy2-1.q3",
+   "q": "Sex ratio means number of females per:",
+   "options": [
+    "1000 males",
+    "100 males",
+    "10,000 people",
+    "Family"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ratio.",
+   "topic": "Composition"
+  },
+  {
+   "id": "12-legy2-1.q4",
+   "q": "Period of population explosion:",
+   "options": [
+    "1951–81",
+    "1901–21",
+    "1921–51",
+    "After 2011"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rapid growth.",
+   "topic": "Growth phases"
+  },
+  {
+   "id": "12-legy2-1.q5",
+   "q": "Largest share of workers is in the:",
+   "options": [
+    "Primary sector",
+    "Secondary",
+    "Tertiary",
+    "Quaternary"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Agriculture.",
+   "topic": "Occupational structure"
+  }
+ ],
+ "12-legy2-2": [
+  {
+   "id": "12-legy2-2.q1",
+   "q": "Compact villages are:",
+   "options": [
+    "Clustered settlements",
+    "Dispersed",
+    "Hamleted",
+    "Isolated"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Plains.",
+   "topic": "Rural settlements"
+  },
+  {
+   "id": "12-legy2-2.q2",
+   "q": "A city of over 1 million is a:",
+   "options": [
+    "Million city",
+    "Town",
+    "Village",
+    "Hamlet"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Size.",
+   "topic": "Urbanisation"
+  },
+  {
+   "id": "12-legy2-2.q3",
+   "q": "Chandigarh is an example of a:",
+   "options": [
+    "Planned city",
+    "Ancient town",
+    "Mining town",
+    "Port"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Le Corbusier.",
+   "topic": "Classification"
+  },
+  {
+   "id": "12-legy2-2.q4",
+   "q": "Jamshedpur is an:",
+   "options": [
+    "Industrial town",
+    "Religious town",
+    "Hill station",
+    "Port"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Steel.",
+   "topic": "Classification"
+  },
+  {
+   "id": "12-legy2-2.q5",
+   "q": "Smart Cities Mission began in:",
+   "options": [
+    "2015",
+    "2000",
+    "1991",
+    "2020"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Urban.",
+   "topic": "Smart cities"
+  }
+ ],
+ "12-legy2-3": [
+  {
+   "id": "12-legy2-3.q1",
+   "q": "Wheat is a:",
+   "options": [
+    "Rabi crop",
+    "Kharif crop",
+    "Zaid crop",
+    "Plantation crop"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Winter.",
+   "topic": "Seasons"
+  },
+  {
+   "id": "12-legy2-3.q2",
+   "q": "Rice is mainly a:",
+   "options": [
+    "Kharif crop",
+    "Rabi crop",
+    "Zaid crop",
+    "Desert crop"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Monsoon.",
+   "topic": "Seasons"
+  },
+  {
+   "id": "12-legy2-3.q3",
+   "q": "India's top tea-producing state:",
+   "options": [
+    "Assam",
+    "Punjab",
+    "Gujarat",
+    "Rajasthan"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "North-east.",
+   "topic": "Major crops"
+  },
+  {
+   "id": "12-legy2-3.q4",
+   "q": "Land left uncultivated for a short time:",
+   "options": [
+    "Fallow land",
+    "Barren land",
+    "Forest",
+    "Net sown area"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rest.",
+   "topic": "Land use"
+  },
+  {
+   "id": "12-legy2-3.q5",
+   "q": "A key problem of Indian farming:",
+   "options": [
+    "Small land holdings",
+    "Too much land",
+    "Excess machines",
+    "No crops"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fragmentation.",
+   "topic": "Problems"
+  }
+ ],
+ "12-legy2-4": [
+  {
+   "id": "12-legy2-4.q1",
+   "q": "Largest use of water in India:",
+   "options": [
+    "Irrigation",
+    "Industry",
+    "Drinking",
+    "Tourism"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Agriculture.",
+   "topic": "Demand"
+  },
+  {
+   "id": "12-legy2-4.q2",
+   "q": "Collecting rain for later use:",
+   "options": [
+    "Rainwater harvesting",
+    "Irrigation",
+    "Desalination",
+    "Flooding"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Storage.",
+   "topic": "Conservation"
+  },
+  {
+   "id": "12-legy2-4.q3",
+   "q": "Over-use of groundwater is serious in:",
+   "options": [
+    "Punjab and Haryana",
+    "Kerala",
+    "Assam",
+    "Meghalaya"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tube wells.",
+   "topic": "Problems"
+  },
+  {
+   "id": "12-legy2-4.q4",
+   "q": "Managing water of an area draining into one stream:",
+   "options": [
+    "Watershed management",
+    "Dam building",
+    "Mining",
+    "Urbanisation"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Watershed.",
+   "topic": "Conservation"
+  },
+  {
+   "id": "12-legy2-4.q5",
+   "q": "Namami Gange aims to:",
+   "options": [
+    "Clean the Ganga",
+    "Build ports",
+    "Make roads",
+    "Plant tea"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "River.",
+   "topic": "Problems"
+  }
+ ],
+ "12-legy2-5": [
+  {
+   "id": "12-legy2-5.q1",
+   "q": "Mumbai High is famous for:",
+   "options": [
+    "Petroleum",
+    "Coal",
+    "Iron",
+    "Gold"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Offshore.",
+   "topic": "Energy"
+  },
+  {
+   "id": "12-legy2-5.q2",
+   "q": "Jharia coalfield is in:",
+   "options": [
+    "Jharkhand",
+    "Odisha",
+    "Assam",
+    "Gujarat"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Coal.",
+   "topic": "Energy"
+  },
+  {
+   "id": "12-legy2-5.q3",
+   "q": "Bauxite is the ore of:",
+   "options": [
+    "Aluminium",
+    "Iron",
+    "Copper",
+    "Zinc"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Metal.",
+   "topic": "Metallic minerals"
+  },
+  {
+   "id": "12-legy2-5.q4",
+   "q": "A non-conventional energy source:",
+   "options": [
+    "Solar energy",
+    "Coal",
+    "Petroleum",
+    "Natural gas"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Renewable.",
+   "topic": "Non-conventional"
+  },
+  {
+   "id": "12-legy2-5.q5",
+   "q": "Digboi oil field is in:",
+   "options": [
+    "Assam",
+    "Gujarat",
+    "Rajasthan",
+    "Kerala"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Oldest.",
+   "topic": "Energy"
+  }
+ ],
+ "12-legy2-6": [
+  {
+   "id": "12-legy2-6.q1",
+   "q": "Bharmaur region is in:",
+   "options": [
+    "Himachal Pradesh",
+    "Rajasthan",
+    "Assam",
+    "Gujarat"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Gaddi tribe.",
+   "topic": "Bharmaur"
+  },
+  {
+   "id": "12-legy2-6.q2",
+   "q": "The Indira Gandhi Canal is in:",
+   "options": [
+    "Rajasthan",
+    "Punjab only",
+    "Haryana",
+    "Gujarat"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Thar.",
+   "topic": "Indira Gandhi Canal"
+  },
+  {
+   "id": "12-legy2-6.q3",
+   "q": "Gaddis are traditionally:",
+   "options": [
+    "Pastoralists",
+    "Fishermen",
+    "Industrialists",
+    "Traders"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shepherds.",
+   "topic": "Bharmaur"
+  },
+  {
+   "id": "12-legy2-6.q4",
+   "q": "A problem caused by canal irrigation:",
+   "options": [
+    "Waterlogging and salinity",
+    "Desertification only",
+    "Snow",
+    "Coastal erosion"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Over-irrigation.",
+   "topic": "Indira Gandhi Canal"
+  },
+  {
+   "id": "12-legy2-6.q5",
+   "q": "DPAP stands for:",
+   "options": [
+    "Drought Prone Area Programme",
+    "Delhi Planning Area Project",
+    "District Population Action Plan",
+    "Dry Plant Area Project"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Drought.",
+   "topic": "Special programmes"
+  }
+ ],
+ "12-legy2-7": [
+  {
+   "id": "12-legy2-7.q1",
+   "q": "The Golden Quadrilateral links:",
+   "options": [
+    "Delhi, Mumbai, Chennai, Kolkata",
+    "Delhi and Agra only",
+    "Kashmir to Kerala",
+    "Ports only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Metros.",
+   "topic": "Roads"
+  },
+  {
+   "id": "12-legy2-7.q2",
+   "q": "National Waterway 1 is on the:",
+   "options": [
+    "Ganga",
+    "Brahmaputra",
+    "Godavari",
+    "Narmada"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Allahabad–Haldia.",
+   "topic": "Water and air"
+  },
+  {
+   "id": "12-legy2-7.q3",
+   "q": "Gauge with 1.676 m width:",
+   "options": [
+    "Broad gauge",
+    "Metre gauge",
+    "Narrow gauge",
+    "Standard"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Widest.",
+   "topic": "Railways"
+  },
+  {
+   "id": "12-legy2-7.q4",
+   "q": "HVJ pipeline carries:",
+   "options": [
+    "Natural gas",
+    "Water",
+    "Milk",
+    "Coal"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Gas.",
+   "topic": "Pipelines and communication"
+  },
+  {
+   "id": "12-legy2-7.q5",
+   "q": "Indian railways are owned by:",
+   "options": [
+    "Government",
+    "Private firms",
+    "States only",
+    "Foreign firms"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Public.",
+   "topic": "Railways"
+  }
+ ],
+ "12-legy2-8": [
+  {
+   "id": "12-legy2-8.q1",
+   "q": "India's largest import item:",
+   "options": [
+    "Crude petroleum",
+    "Tea",
+    "Spices",
+    "Jute"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Energy.",
+   "topic": "Imports"
+  },
+  {
+   "id": "12-legy2-8.q2",
+   "q": "A tidal port in Gujarat:",
+   "options": [
+    "Kandla (Deendayal)",
+    "Chennai",
+    "Kochi",
+    "Paradip"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Gulf of Kachchh.",
+   "topic": "Ports"
+  },
+  {
+   "id": "12-legy2-8.q3",
+   "q": "JNPT is near:",
+   "options": [
+    "Mumbai",
+    "Chennai",
+    "Kolkata",
+    "Kochi"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nhava Sheva.",
+   "topic": "Ports"
+  },
+  {
+   "id": "12-legy2-8.q4",
+   "q": "A growing export of India:",
+   "options": [
+    "Software services",
+    "Raw cotton only",
+    "Ivory",
+    "Opium"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "IT.",
+   "topic": "Exports"
+  },
+  {
+   "id": "12-legy2-8.q5",
+   "q": "Trade grew rapidly after:",
+   "options": [
+    "1991",
+    "1947",
+    "1971",
+    "1962"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Reforms.",
+   "topic": "Changing trade"
+  }
+ ],
+ "12-legy2-9": [
+  {
+   "id": "12-legy2-9.q1",
+   "q": "Asia's largest slum is often said to be:",
+   "options": [
+    "Dharavi",
+    "Chandni Chowk",
+    "Howrah",
+    "Shimla"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mumbai.",
+   "topic": "Slums"
+  },
+  {
+   "id": "12-legy2-9.q2",
+   "q": "Ganga pollution is mainly due to:",
+   "options": [
+    "Sewage and industrial waste",
+    "Snow",
+    "Rocks",
+    "Fish"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Cities.",
+   "topic": "Pollution"
+  },
+  {
+   "id": "12-legy2-9.q3",
+   "q": "Noise pollution is measured in:",
+   "options": [
+    "Decibels",
+    "Litres",
+    "Kelvin",
+    "Hectares"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sound.",
+   "topic": "Pollution"
+  },
+  {
+   "id": "12-legy2-9.q4",
+   "q": "Jhabua district is known for:",
+   "options": [
+    "Watershed management",
+    "Steel",
+    "Tea",
+    "Ports"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "MP.",
+   "topic": "Land degradation"
+  },
+  {
+   "id": "12-legy2-9.q5",
+   "q": "A cause of rural-urban migration:",
+   "options": [
+    "Jobs in cities",
+    "Clean villages",
+    "Better farms",
+    "Peace"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pull factor.",
+   "topic": "Slums"
+  }
  ]
 }
