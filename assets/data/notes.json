@@ -14365,5 +14365,455 @@
    "Benefits",
    "Safety"
   ]
+ },
+ "11-kehe1-1": {
+  "summary": "Human Ecology and Family Sciences (HEFS), earlier called Home Science, studies people in their environment to improve quality of life. It covers food, human development, resources, fabrics and communication.",
+  "ideas": [
+   "From Home Science to HEFS, a broad interdisciplinary field.",
+   "Food and nutrition, human development, fabric and apparel, resource management, communication and extension.",
+   "Applies science to daily living.",
+   "Dietitian, counsellor, designer, resource manager, communicator."
+  ],
+  "quiz": [
+   "Name the five areas of HEFS.",
+   "Why was Home Science renamed HEFS?"
+  ],
+  "labels": [
+   "Evolution",
+   "Five areas",
+   "Quality of life",
+   "Careers"
+  ],
+  "visuals": [
+   "HEFS",
+   "Five areas",
+   "Quality of life",
+   "Careers"
+  ]
+ },
+ "11-kehe1-2": {
+  "summary": "Understanding the self covers self-concept, identity and the factors that shape them, especially during adolescence.",
+  "ideas": [
+   "Who we think we are: self-concept and self-esteem.",
+   "Personal and social identity form in adolescence.",
+   "Family, peers, school, culture and media.",
+   "Physical, cognitive, social and emotional aspects."
+  ],
+  "quiz": [
+   "What is self-esteem?",
+   "How do peers influence adolescents?"
+  ],
+  "labels": [
+   "Self",
+   "Identity",
+   "Influences",
+   "Development"
+  ],
+  "visuals": [
+   "Self",
+   "Identity",
+   "Influences",
+   "Development"
+  ]
+ },
+ "11-kehe1-3": {
+  "summary": "Food provides nutrients for health and fitness. The chapter covers nutrients, balanced diet, food groups and nutrition for different age groups.",
+  "ideas": [
+   "Carbohydrates, proteins, fats, vitamins, minerals, water, fibre.",
+   "Right amounts from all food groups.",
+   "Lack of nutrients causes diseases like anaemia and rickets.",
+   "Diet plus activity for health."
+  ],
+  "quiz": [
+   "What is a balanced diet?",
+   "Name deficiency diseases and their causes."
+  ],
+  "labels": [
+   "Nutrients",
+   "Balanced diet",
+   "Deficiency",
+   "Fitness"
+  ],
+  "visuals": [
+   "Nutrients",
+   "Balanced diet",
+   "Deficiency",
+   "Fitness"
+  ]
+ },
+ "11-kehe1-4": {
+  "summary": "Resource management means using time, money, energy and space wisely to meet goals. The chapter covers types of resources and the management process.",
+  "ideas": [
+   "Human (time, energy, skills) and non-human (money, materials).",
+   "Planning, organising, implementing, evaluating.",
+   "Plan schedules, avoid wastage.",
+   "Conserve resources for the future."
+  ],
+  "quiz": [
+   "What are the steps of management?",
+   "Distinguish human and non-human resources."
+  ],
+  "labels": [
+   "Resources",
+   "Management process",
+   "Time and energy",
+   "Sustainability"
+  ],
+  "visuals": [
+   "Resources",
+   "Process",
+   "Time",
+   "Conserve"
+  ]
+ },
+ "11-kehe1-5": {
+  "summary": "Fabrics are made from natural and man-made fibres through yarn making, weaving or knitting. The chapter covers fibre properties and fabric production.",
+  "ideas": [
+   "Natural (cotton, wool, silk, jute) and man-made (nylon, polyester, rayon).",
+   "Fibres spun into yarn.",
+   "Weaving, knitting, non-woven methods.",
+   "Strength, absorbency, warmth decide use."
+  ],
+  "quiz": [
+   "Distinguish natural and synthetic fibres.",
+   "How is a woven fabric made?"
+  ],
+  "labels": [
+   "Fibres",
+   "Yarn",
+   "Fabric making",
+   "Properties"
+  ],
+  "visuals": [
+   "Fibres",
+   "Yarn",
+   "Weaving",
+   "Properties"
+  ]
+ },
+ "11-kehe1-6": {
+  "summary": "Media and communication technology help share information. The chapter covers types of communication, media and their role in development.",
+  "ideas": [
+   "Sharing information; verbal and non-verbal.",
+   "Source, message, channel, receiver, feedback.",
+   "Print, broadcast, digital and folk media.",
+   "ICT and social media in daily life and development."
+  ],
+  "quiz": [
+   "Explain the communication process.",
+   "Give examples of folk media."
+  ],
+  "labels": [
+   "Communication",
+   "Process",
+   "Media",
+   "Technology"
+  ],
+  "visuals": [
+   "Communication",
+   "Process",
+   "Media",
+   "ICT"
+  ]
+ },
+ "11-kehe1-7": {
+  "summary": "Different groups have different concerns and needs based on age, gender, region and ability. The chapter covers health, nutrition, education and work needs in diverse contexts.",
+  "ideas": [
+   "People differ by age, gender, culture and ability.",
+   "Malnutrition, hunger and food security concerns.",
+   "Access to schooling and decent work; child labour.",
+   "Needs of persons with disabilities, elderly and marginalised groups."
+  ],
+  "quiz": [
+   "What is food security?",
+   "Why must we consider diverse needs?"
+  ],
+  "labels": [
+   "Diversity",
+   "Health and nutrition",
+   "Education and work",
+   "Inclusion"
+  ],
+  "visuals": [
+   "Diversity",
+   "Food security",
+   "Work",
+   "Inclusion"
+  ]
+ },
+ "11-kehe2-1": {
+  "summary": "Nutrition, health and well-being are linked. The chapter covers nutritional needs across life stages, meal planning and healthy food habits.",
+  "ideas": [
+   "Needs change in infancy, childhood, adolescence, pregnancy and old age.",
+   "Plan meals using food groups and budget.",
+   "Eat fresh food, limit junk food, drink water.",
+   "Hygiene and safe storage prevent illness."
+  ],
+  "quiz": [
+   "How do nutritional needs change in adolescence?",
+   "What principles guide meal planning?"
+  ],
+  "labels": [
+   "Life stages",
+   "Meal planning",
+   "Healthy habits",
+   "Food safety"
+  ],
+  "visuals": [
+   "Life stages",
+   "Meal planning",
+   "Habits",
+   "Food safety"
+  ]
+ },
+ "11-kehe2-2": {
+  "summary": "Apparel meets our needs for protection, modesty and expression. The chapter covers choosing clothes by age, occasion, climate and budget.",
+  "ideas": [
+   "Protection, modesty, adornment, identity.",
+   "Choose by age, occasion, season, figure and budget.",
+   "Good fit, sturdy seams and suitable fabric.",
+   "Comfort, safety and easy wear."
+  ],
+  "quiz": [
+   "What factors affect choice of clothes?",
+   "How do you judge garment quality?"
+  ],
+  "labels": [
+   "Functions",
+   "Selection",
+   "Fit and quality",
+   "Children's clothes"
+  ],
+  "visuals": [
+   "Functions",
+   "Selection",
+   "Quality",
+   "Children"
+  ]
+ },
+ "11-kehe2-3": {
+  "summary": "Financial management helps families use income wisely through budgeting, saving, investing and avoiding debt.",
+  "ideas": [
+   "Money, real and psychic income.",
+   "Planning spending to match income.",
+   "Banks, post office schemes, insurance.",
+   "Use credit carefully; avoid over-borrowing."
+  ],
+  "quiz": [
+   "Why is budgeting important?",
+   "Name safe ways of saving money."
+  ],
+  "labels": [
+   "Income",
+   "Budgeting",
+   "Saving and investing",
+   "Credit"
+  ],
+  "visuals": [
+   "Income",
+   "Budget",
+   "Savings",
+   "Credit"
+  ]
+ },
+ "11-kehe2-4": {
+  "summary": "Fabric care keeps clothes clean and long-lasting. The chapter covers stain removal, laundering, ironing and storage.",
+  "ideas": [
+   "Identify stain and fabric before removing it.",
+   "Washing with soaps and detergents; water softness.",
+   "Starching, bluing, ironing at the right temperature.",
+   "Clean, dry storage with protection from insects."
+  ],
+  "quiz": [
+   "How do you remove a tea stain?",
+   "Why read care labels?"
+  ],
+  "labels": [
+   "Stains",
+   "Laundering",
+   "Finishing",
+   "Storage"
+  ],
+  "visuals": [
+   "Stains",
+   "Washing",
+   "Ironing",
+   "Storage"
+  ]
+ },
+ "12-lehe2-1": {
+  "summary": "Design for fabric and apparel uses elements (line, colour, texture) and principles (balance, rhythm, emphasis) to create attractive clothes.",
+  "ideas": [
+   "Line, shape, colour, texture.",
+   "Balance, proportion, emphasis, rhythm, harmony.",
+   "Monochromatic, analogous, complementary.",
+   "Design suited to body type and occasion."
+  ],
+  "quiz": [
+   "Name the elements of design.",
+   "Explain complementary colour scheme."
+  ],
+  "labels": [
+   "Elements",
+   "Principles",
+   "Colour schemes",
+   "Application"
+  ],
+  "visuals": [
+   "Elements",
+   "Principles",
+   "Colour wheel",
+   "Use"
+  ]
+ },
+ "12-lehe2-2": {
+  "summary": "Fashion design and merchandising cover the fashion cycle, design process, and how fashion goods are planned, priced and sold.",
+  "ideas": [
+   "Style, fashion, fad, classic.",
+   "Introduction, rise, peak, decline, obsolescence.",
+   "Research, sketching, sampling, production.",
+   "Right product, place, time, quantity, price."
+  ],
+  "quiz": [
+   "Describe the fashion cycle.",
+   "What does a merchandiser do?"
+  ],
+  "labels": [
+   "Fashion terms",
+   "Fashion cycle",
+   "Design process",
+   "Merchandising"
+  ],
+  "visuals": [
+   "Terms",
+   "Cycle",
+   "Process",
+   "Merchandising"
+  ]
+ },
+ "12-lehe2-3": {
+  "summary": "Institutions like hotels and hospitals need large-scale fabric care: laundries with machines, washing processes, and quality control.",
+  "ideas": [
+   "Hotels, hospitals and hostels need bulk washing.",
+   "Washers, extractors, tumble dryers, flatwork ironers.",
+   "Sorting, washing, drying, finishing, storage.",
+   "Disinfection especially for hospital linen."
+  ],
+  "quiz": [
+   "What equipment is used in an institutional laundry?",
+   "Why is disinfection important in hospital laundry?"
+  ],
+  "labels": [
+   "Institutional laundry",
+   "Equipment",
+   "Process",
+   "Hygiene"
+  ],
+  "visuals": [
+   "Laundry",
+   "Machines",
+   "Process",
+   "Hygiene"
+  ]
+ },
+ "12-lehe2-4": {
+  "summary": "Hospitality management covers running hotels and other lodging: front office, housekeeping, food and beverage, and guest services.",
+  "ideas": [
+   "Welcoming and serving guests.",
+   "Front office, housekeeping, food and beverage, maintenance.",
+   "Cleanliness, rooms and linen management.",
+   "Hotels, airlines, hospitals, cruise lines."
+  ],
+  "quiz": [
+   "What does the housekeeping department do?",
+   "Name departments of a hotel."
+  ],
+  "labels": [
+   "Hospitality",
+   "Departments",
+   "Housekeeping",
+   "Careers"
+  ],
+  "visuals": [
+   "Hospitality",
+   "Departments",
+   "Housekeeping",
+   "Careers"
+  ]
+ },
+ "12-lehe2-5": {
+  "summary": "Consumers have rights and responsibilities. The chapter covers consumer problems, rights, the Consumer Protection Act 2019, standard marks and grievance redressal.",
+  "ideas": [
+   "Adulteration, faulty weights, misleading ads.",
+   "Safety, information, choice, being heard, redressal, education.",
+   "ISI, Agmark, Hallmark, FPO, BEE star labels.",
+   "Consumer commissions at district, state and national levels."
+  ],
+  "quiz": [
+   "Name six consumer rights.",
+   "How can a consumer file a complaint?"
+  ],
+  "labels": [
+   "Problems",
+   "Rights",
+   "Standard marks",
+   "Redressal"
+  ],
+  "visuals": [
+   "Problems",
+   "Rights",
+   "Marks",
+   "Commissions"
+  ]
+ },
+ "12-lehe2-6": {
+  "summary": "Development communication uses media to support social change, while journalism gathers and reports news responsibly.",
+  "ideas": [
+   "Communication for social change: health, farming, education.",
+   "Campaigns, community radio, folk media, social media.",
+   "News gathering, writing and editing; ethics.",
+   "Reporter, editor, communication officer."
+  ],
+  "quiz": [
+   "What is development communication?",
+   "What are the ethics of journalism?"
+  ],
+  "labels": [
+   "Development communication",
+   "Methods",
+   "Journalism",
+   "Careers"
+  ],
+  "visuals": [
+   "Dev comm",
+   "Methods",
+   "Journalism",
+   "Careers"
+  ]
+ },
+ "12-lehe2-7": {
+  "summary": "Corporate communication and public relations manage how organisations talk to employees, customers, media and the public to build trust and reputation.",
+  "ideas": [
+   "Internal and external communication of an organisation.",
+   "Building goodwill and reputation.",
+   "Press releases, events, newsletters, social media.",
+   "Clear, honest response during problems."
+  ],
+  "quiz": [
+   "What is the role of public relations?",
+   "Name tools used in corporate communication."
+  ],
+  "labels": [
+   "Corporate communication",
+   "Public relations",
+   "Tools",
+   "Crisis communication"
+  ],
+  "visuals": [
+   "Corporate",
+   "PR",
+   "Tools",
+   "Crisis"
+  ]
  }
 }

@@ -41254,5 +41254,1301 @@
    "explain": "Himalayan.",
    "topic": "Meaning"
   }
+ ],
+ "11-kehe1-1": [
+  {
+   "id": "11-kehe1-1.q1",
+   "q": "HEFS stands for Human Ecology and:",
+   "options": [
+    "Family Sciences",
+    "Food Studies",
+    "Fashion Sciences",
+    "Farm Sciences"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Name.",
+   "topic": "Evolution"
+  },
+  {
+   "id": "11-kehe1-1.q2",
+   "q": "HEFS aims to improve:",
+   "options": [
+    "Quality of life",
+    "Only cooking",
+    "Only sewing",
+    "Only cleaning"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Goal.",
+   "topic": "Quality of life"
+  },
+  {
+   "id": "11-kehe1-1.q3",
+   "q": "A career in HEFS:",
+   "options": [
+    "Dietitian",
+    "Pilot",
+    "Miner",
+    "Sailor"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nutrition.",
+   "topic": "Careers"
+  },
+  {
+   "id": "11-kehe1-1.q4",
+   "q": "HEFS is an:",
+   "options": [
+    "Interdisciplinary field",
+    "Single subject",
+    "Sport",
+    "Language"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Broad.",
+   "topic": "Evolution"
+  },
+  {
+   "id": "11-kehe1-1.q5",
+   "q": "Studying textiles falls under:",
+   "options": [
+    "Fabric and apparel",
+    "Nutrition",
+    "Extension",
+    "Child development"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Area.",
+   "topic": "Five areas"
+  }
+ ],
+ "11-kehe1-2": [
+  {
+   "id": "11-kehe1-2.q1",
+   "q": "How one values oneself:",
+   "options": [
+    "Self-esteem",
+    "Self-concept",
+    "Ego",
+    "Peer"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Worth.",
+   "topic": "Self"
+  },
+  {
+   "id": "11-kehe1-2.q2",
+   "q": "Identity formation is key in:",
+   "options": [
+    "Adolescence",
+    "Infancy",
+    "Old age",
+    "Prenatal"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Erikson.",
+   "topic": "Identity"
+  },
+  {
+   "id": "11-kehe1-2.q3",
+   "q": "A strong influence on teenagers:",
+   "options": [
+    "Peers",
+    "Planets",
+    "Weather",
+    "Rocks"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Friends.",
+   "topic": "Influences"
+  },
+  {
+   "id": "11-kehe1-2.q4",
+   "q": "Thinking abilities belong to:",
+   "options": [
+    "Cognitive development",
+    "Physical development",
+    "Motor only",
+    "None"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mind.",
+   "topic": "Development"
+  },
+  {
+   "id": "11-kehe1-2.q5",
+   "q": "Self-concept means:",
+   "options": [
+    "How we see ourselves",
+    "How others dress",
+    "Our height",
+    "Our school"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Image.",
+   "topic": "Self"
+  }
+ ],
+ "11-kehe1-3": [
+  {
+   "id": "11-kehe1-3.q1",
+   "q": "Iron deficiency causes:",
+   "options": [
+    "Anaemia",
+    "Scurvy",
+    "Rickets",
+    "Goitre"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Blood.",
+   "topic": "Deficiency"
+  },
+  {
+   "id": "11-kehe1-3.q2",
+   "q": "Vitamin C deficiency causes:",
+   "options": [
+    "Scurvy",
+    "Rickets",
+    "Night blindness",
+    "Beriberi"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Gums.",
+   "topic": "Deficiency"
+  },
+  {
+   "id": "11-kehe1-3.q3",
+   "q": "Body-building nutrient:",
+   "options": [
+    "Protein",
+    "Carbohydrate",
+    "Fat",
+    "Fibre"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Growth.",
+   "topic": "Nutrients"
+  },
+  {
+   "id": "11-kehe1-3.q4",
+   "q": "Iodine deficiency causes:",
+   "options": [
+    "Goitre",
+    "Anaemia",
+    "Scurvy",
+    "Pellagra"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Thyroid.",
+   "topic": "Deficiency"
+  },
+  {
+   "id": "11-kehe1-3.q5",
+   "q": "A diet with all nutrients in the right amount:",
+   "options": [
+    "Balanced diet",
+    "Crash diet",
+    "Junk diet",
+    "Fasting"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Balance.",
+   "topic": "Balanced diet"
+  }
+ ],
+ "11-kehe1-4": [
+  {
+   "id": "11-kehe1-4.q1",
+   "q": "A human resource:",
+   "options": [
+    "Time",
+    "Money",
+    "Land",
+    "Furniture"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Personal.",
+   "topic": "Resources"
+  },
+  {
+   "id": "11-kehe1-4.q2",
+   "q": "First step of management:",
+   "options": [
+    "Planning",
+    "Evaluating",
+    "Implementing",
+    "Controlling"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Start.",
+   "topic": "Management process"
+  },
+  {
+   "id": "11-kehe1-4.q3",
+   "q": "Money is a:",
+   "options": [
+    "Non-human resource",
+    "Human resource",
+    "Skill",
+    "Value"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Material.",
+   "topic": "Resources"
+  },
+  {
+   "id": "11-kehe1-4.q4",
+   "q": "Using resources without waste:",
+   "options": [
+    "Conservation",
+    "Wastage",
+    "Hoarding",
+    "Spending"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Save.",
+   "topic": "Sustainability"
+  },
+  {
+   "id": "11-kehe1-4.q5",
+   "q": "Checking results of a plan:",
+   "options": [
+    "Evaluation",
+    "Planning",
+    "Organising",
+    "Buying"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Review.",
+   "topic": "Management process"
+  }
+ ],
+ "11-kehe1-5": [
+  {
+   "id": "11-kehe1-5.q1",
+   "q": "A natural animal fibre:",
+   "options": [
+    "Silk",
+    "Nylon",
+    "Polyester",
+    "Rayon"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Silkworm.",
+   "topic": "Fibres"
+  },
+  {
+   "id": "11-kehe1-5.q2",
+   "q": "A synthetic fibre:",
+   "options": [
+    "Polyester",
+    "Cotton",
+    "Wool",
+    "Jute"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Man-made.",
+   "topic": "Fibres"
+  },
+  {
+   "id": "11-kehe1-5.q3",
+   "q": "Interlacing two sets of yarns:",
+   "options": [
+    "Weaving",
+    "Knitting",
+    "Felting",
+    "Bonding"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Loom.",
+   "topic": "Fabric making"
+  },
+  {
+   "id": "11-kehe1-5.q4",
+   "q": "Cotton is known for:",
+   "options": [
+    "Absorbency",
+    "Being water-proof",
+    "Melting",
+    "Shine only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Summer wear.",
+   "topic": "Properties"
+  },
+  {
+   "id": "11-kehe1-5.q5",
+   "q": "Fibres twisted together form:",
+   "options": [
+    "Yarn",
+    "Fabric",
+    "Garment",
+    "Dye"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Spinning.",
+   "topic": "Yarn"
+  }
+ ],
+ "11-kehe1-6": [
+  {
+   "id": "11-kehe1-6.q1",
+   "q": "Gestures are:",
+   "options": [
+    "Non-verbal communication",
+    "Verbal communication",
+    "Print media",
+    "Digital media"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Body.",
+   "topic": "Communication"
+  },
+  {
+   "id": "11-kehe1-6.q2",
+   "q": "Response from the receiver:",
+   "options": [
+    "Feedback",
+    "Noise",
+    "Channel",
+    "Source"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Reply.",
+   "topic": "Process"
+  },
+  {
+   "id": "11-kehe1-6.q3",
+   "q": "Puppetry is a type of:",
+   "options": [
+    "Folk media",
+    "Print media",
+    "Digital media",
+    "Satellite"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Traditional.",
+   "topic": "Media"
+  },
+  {
+   "id": "11-kehe1-6.q4",
+   "q": "Newspapers are:",
+   "options": [
+    "Print media",
+    "Folk media",
+    "Broadcast",
+    "Interpersonal"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Print.",
+   "topic": "Media"
+  },
+  {
+   "id": "11-kehe1-6.q5",
+   "q": "ICT stands for Information and:",
+   "options": [
+    "Communication Technology",
+    "Computer Training",
+    "Creative Tools",
+    "Cable Television"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tech.",
+   "topic": "Technology"
+  }
+ ],
+ "11-kehe1-7": [
+  {
+   "id": "11-kehe1-7.q1",
+   "q": "Availability and access to enough food for all:",
+   "options": [
+    "Food security",
+    "Food waste",
+    "Fasting",
+    "Dieting"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Access.",
+   "topic": "Health and nutrition"
+  },
+  {
+   "id": "11-kehe1-7.q2",
+   "q": "Children working instead of studying:",
+   "options": [
+    "Child labour",
+    "Education",
+    "Play",
+    "Sport"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Concern.",
+   "topic": "Education and work"
+  },
+  {
+   "id": "11-kehe1-7.q3",
+   "q": "Including everyone regardless of ability:",
+   "options": [
+    "Inclusion",
+    "Exclusion",
+    "Segregation",
+    "Discrimination"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "All.",
+   "topic": "Inclusion"
+  },
+  {
+   "id": "11-kehe1-7.q4",
+   "q": "Undernutrition is a type of:",
+   "options": [
+    "Malnutrition",
+    "Obesity only",
+    "Fitness",
+    "Allergy"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Lack.",
+   "topic": "Health and nutrition"
+  },
+  {
+   "id": "11-kehe1-7.q5",
+   "q": "Needs differ by age, gender and:",
+   "options": [
+    "Ability and region",
+    "Shoe size",
+    "Favourite colour",
+    "Hobby only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Diversity.",
+   "topic": "Diversity"
+  }
+ ],
+ "11-kehe2-1": [
+  {
+   "id": "11-kehe2-1.q1",
+   "q": "Adolescents need extra:",
+   "options": [
+    "Protein and iron",
+    "Salt",
+    "Sugar",
+    "Fat only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Growth.",
+   "topic": "Life stages"
+  },
+  {
+   "id": "11-kehe2-1.q2",
+   "q": "Planning balanced meals is:",
+   "options": [
+    "Meal planning",
+    "Fasting",
+    "Snacking",
+    "Dieting"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Plan.",
+   "topic": "Meal planning"
+  },
+  {
+   "id": "11-kehe2-1.q3",
+   "q": "A healthy habit:",
+   "options": [
+    "Eating fresh fruits",
+    "Skipping breakfast daily",
+    "Too much soda",
+    "Eating late always"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Good.",
+   "topic": "Healthy habits"
+  },
+  {
+   "id": "11-kehe2-1.q4",
+   "q": "Storing food safely prevents:",
+   "options": [
+    "Food poisoning",
+    "Growth",
+    "Fitness",
+    "Digestion"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Safety.",
+   "topic": "Food safety"
+  },
+  {
+   "id": "11-kehe2-1.q5",
+   "q": "Pregnant women need more:",
+   "options": [
+    "Folic acid and iron",
+    "Caffeine",
+    "Salt",
+    "Sugar"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Baby.",
+   "topic": "Life stages"
+  }
+ ],
+ "11-kehe2-2": [
+  {
+   "id": "11-kehe2-2.q1",
+   "q": "Cotton is best for:",
+   "options": [
+    "Hot weather",
+    "Snow",
+    "Rain only",
+    "Space"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Cool.",
+   "topic": "Selection"
+  },
+  {
+   "id": "11-kehe2-2.q2",
+   "q": "Woollens are worn in:",
+   "options": [
+    "Winter",
+    "Summer",
+    "Monsoon only",
+    "Never"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Warm.",
+   "topic": "Selection"
+  },
+  {
+   "id": "11-kehe2-2.q3",
+   "q": "A function of clothing:",
+   "options": [
+    "Protection",
+    "Cooking",
+    "Writing",
+    "Driving"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Need.",
+   "topic": "Functions"
+  },
+  {
+   "id": "11-kehe2-2.q4",
+   "q": "Children's clothes should be:",
+   "options": [
+    "Comfortable and safe",
+    "Tight and heavy",
+    "Full of pins",
+    "Expensive only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Safety.",
+   "topic": "Children's clothes"
+  },
+  {
+   "id": "11-kehe2-2.q5",
+   "q": "Checking stitches and seams judges:",
+   "options": [
+    "Quality",
+    "Price",
+    "Colour",
+    "Brand"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Durable.",
+   "topic": "Fit and quality"
+  }
+ ],
+ "11-kehe2-3": [
+  {
+   "id": "11-kehe2-3.q1",
+   "q": "A plan of income and expenses:",
+   "options": [
+    "Budget",
+    "Loan",
+    "Debt",
+    "Bill"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Plan.",
+   "topic": "Budgeting"
+  },
+  {
+   "id": "11-kehe2-3.q2",
+   "q": "Satisfaction from using resources is:",
+   "options": [
+    "Psychic income",
+    "Money income",
+    "Real income",
+    "Salary"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Feeling.",
+   "topic": "Income"
+  },
+  {
+   "id": "11-kehe2-3.q3",
+   "q": "A safe saving option:",
+   "options": [
+    "Post office savings",
+    "Gambling",
+    "Lottery",
+    "Betting"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Secure.",
+   "topic": "Saving and investing"
+  },
+  {
+   "id": "11-kehe2-3.q4",
+   "q": "Spending more than income leads to:",
+   "options": [
+    "Debt",
+    "Savings",
+    "Profit",
+    "Wealth"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Borrowing.",
+   "topic": "Credit"
+  },
+  {
+   "id": "11-kehe2-3.q5",
+   "q": "Insurance protects against:",
+   "options": [
+    "Risk",
+    "Profit",
+    "Saving",
+    "Income"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Safety.",
+   "topic": "Saving and investing"
+  }
+ ],
+ "11-kehe2-4": [
+  {
+   "id": "11-kehe2-4.q1",
+   "q": "Instructions on clothes for washing:",
+   "options": [
+    "Care labels",
+    "Price tags",
+    "Brand logos",
+    "Barcodes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Symbols.",
+   "topic": "Laundering"
+  },
+  {
+   "id": "11-kehe2-4.q2",
+   "q": "Silk should be washed:",
+   "options": [
+    "Gently in mild soap",
+    "With bleach",
+    "In boiling water",
+    "Never"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Delicate.",
+   "topic": "Laundering"
+  },
+  {
+   "id": "11-kehe2-4.q3",
+   "q": "Starch gives fabric:",
+   "options": [
+    "Stiffness",
+    "Colour",
+    "Smell",
+    "Holes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Crisp.",
+   "topic": "Finishing"
+  },
+  {
+   "id": "11-kehe2-4.q4",
+   "q": "Naphthalene balls protect from:",
+   "options": [
+    "Moths",
+    "Water",
+    "Sun",
+    "Dust only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Insects.",
+   "topic": "Storage"
+  },
+  {
+   "id": "11-kehe2-4.q5",
+   "q": "Fresh stains are:",
+   "options": [
+    "Easier to remove",
+    "Harder",
+    "Permanent",
+    "Invisible"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Act fast.",
+   "topic": "Stains"
+  }
+ ],
+ "12-lehe2-1": [
+  {
+   "id": "12-lehe2-1.q1",
+   "q": "Colours opposite on the colour wheel:",
+   "options": [
+    "Complementary",
+    "Analogous",
+    "Monochromatic",
+    "Neutral"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Opposite.",
+   "topic": "Colour schemes"
+  },
+  {
+   "id": "12-lehe2-1.q2",
+   "q": "Shades of one colour:",
+   "options": [
+    "Monochromatic",
+    "Complementary",
+    "Triad",
+    "Split"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Single.",
+   "topic": "Colour schemes"
+  },
+  {
+   "id": "12-lehe2-1.q3",
+   "q": "Surface feel of fabric:",
+   "options": [
+    "Texture",
+    "Line",
+    "Shape",
+    "Rhythm"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Touch.",
+   "topic": "Elements"
+  },
+  {
+   "id": "12-lehe2-1.q4",
+   "q": "Equal visual weight on both sides:",
+   "options": [
+    "Balance",
+    "Emphasis",
+    "Rhythm",
+    "Harmony"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Symmetry.",
+   "topic": "Principles"
+  },
+  {
+   "id": "12-lehe2-1.q5",
+   "q": "Vertical lines make a person look:",
+   "options": [
+    "Taller",
+    "Shorter",
+    "Wider",
+    "Older"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Lines.",
+   "topic": "Application"
+  }
+ ],
+ "12-lehe2-2": [
+  {
+   "id": "12-lehe2-2.q1",
+   "q": "A short-lived fashion:",
+   "options": [
+    "Fad",
+    "Classic",
+    "Style",
+    "Trend forever"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Brief.",
+   "topic": "Fashion terms"
+  },
+  {
+   "id": "12-lehe2-2.q2",
+   "q": "A style that stays popular long:",
+   "options": [
+    "Classic",
+    "Fad",
+    "Craze",
+    "Flash"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Lasting.",
+   "topic": "Fashion terms"
+  },
+  {
+   "id": "12-lehe2-2.q3",
+   "q": "Peak of the fashion cycle:",
+   "options": [
+    "Culmination",
+    "Introduction",
+    "Decline",
+    "Obsolescence"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Top.",
+   "topic": "Fashion cycle"
+  },
+  {
+   "id": "12-lehe2-2.q4",
+   "q": "Merchandising means right product at right:",
+   "options": [
+    "Time, place and price",
+    "Colour only",
+    "Size only",
+    "Shop only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "5 Rs.",
+   "topic": "Merchandising"
+  },
+  {
+   "id": "12-lehe2-2.q5",
+   "q": "First step of design process:",
+   "options": [
+    "Research",
+    "Selling",
+    "Shipping",
+    "Pricing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Start.",
+   "topic": "Design process"
+  }
+ ],
+ "12-lehe2-3": [
+  {
+   "id": "12-lehe2-3.q1",
+   "q": "Machine that removes water by spinning:",
+   "options": [
+    "Extractor",
+    "Iron",
+    "Sewing machine",
+    "Loom"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Spin.",
+   "topic": "Equipment"
+  },
+  {
+   "id": "12-lehe2-3.q2",
+   "q": "First step in laundry process:",
+   "options": [
+    "Sorting",
+    "Ironing",
+    "Folding",
+    "Storing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Separate.",
+   "topic": "Process"
+  },
+  {
+   "id": "12-lehe2-3.q3",
+   "q": "Hospital linen must be:",
+   "options": [
+    "Disinfected",
+    "Coloured",
+    "Scented only",
+    "Starched only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Hygiene.",
+   "topic": "Hygiene"
+  },
+  {
+   "id": "12-lehe2-3.q4",
+   "q": "Machine for ironing flat linen:",
+   "options": [
+    "Flatwork ironer",
+    "Dryer",
+    "Washer",
+    "Steamer only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sheets.",
+   "topic": "Equipment"
+  },
+  {
+   "id": "12-lehe2-3.q5",
+   "q": "Institutional laundries handle:",
+   "options": [
+    "Large volumes",
+    "Single garments",
+    "No clothes",
+    "Only shoes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bulk.",
+   "topic": "Institutional laundry"
+  }
+ ],
+ "12-lehe2-4": [
+  {
+   "id": "12-lehe2-4.q1",
+   "q": "Department that checks guests in:",
+   "options": [
+    "Front office",
+    "Housekeeping",
+    "Kitchen",
+    "Laundry"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Reception.",
+   "topic": "Departments"
+  },
+  {
+   "id": "12-lehe2-4.q2",
+   "q": "Cleaning guest rooms is done by:",
+   "options": [
+    "Housekeeping",
+    "Front office",
+    "Accounts",
+    "Security only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rooms.",
+   "topic": "Housekeeping"
+  },
+  {
+   "id": "12-lehe2-4.q3",
+   "q": "Restaurants in a hotel are under:",
+   "options": [
+    "Food and beverage",
+    "Housekeeping",
+    "Front office",
+    "Maintenance"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "F&B.",
+   "topic": "Departments"
+  },
+  {
+   "id": "12-lehe2-4.q4",
+   "q": "Hospitality means:",
+   "options": [
+    "Serving guests",
+    "Building roads",
+    "Mining",
+    "Farming"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Welcome.",
+   "topic": "Hospitality"
+  },
+  {
+   "id": "12-lehe2-4.q5",
+   "q": "A hospitality career:",
+   "options": [
+    "Hotel manager",
+    "Geologist",
+    "Pilot only",
+    "Miner"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Jobs.",
+   "topic": "Careers"
+  }
+ ],
+ "12-lehe2-5": [
+  {
+   "id": "12-lehe2-5.q1",
+   "q": "Mark for gold jewellery purity:",
+   "options": [
+    "Hallmark",
+    "ISI",
+    "Agmark",
+    "FPO"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Gold.",
+   "topic": "Standard marks"
+  },
+  {
+   "id": "12-lehe2-5.q2",
+   "q": "Mark on agricultural products:",
+   "options": [
+    "Agmark",
+    "ISI",
+    "Hallmark",
+    "Ecomark"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Farm.",
+   "topic": "Standard marks"
+  },
+  {
+   "id": "12-lehe2-5.q3",
+   "q": "Consumer Protection Act latest version:",
+   "options": [
+    "2019",
+    "1986",
+    "1950",
+    "2005"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "New law.",
+   "topic": "Redressal"
+  },
+  {
+   "id": "12-lehe2-5.q4",
+   "q": "Mixing cheap substances in food:",
+   "options": [
+    "Adulteration",
+    "Fortification",
+    "Preservation",
+    "Cooking"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Cheating.",
+   "topic": "Problems"
+  },
+  {
+   "id": "12-lehe2-5.q5",
+   "q": "Consumer cases are heard by:",
+   "options": [
+    "Consumer commissions",
+    "Panchayats",
+    "Schools",
+    "Police only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Forums.",
+   "topic": "Redressal"
+  }
+ ],
+ "12-lehe2-6": [
+  {
+   "id": "12-lehe2-6.q1",
+   "q": "Communication aimed at social change:",
+   "options": [
+    "Development communication",
+    "Advertising only",
+    "Gossip",
+    "Propaganda"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Purpose.",
+   "topic": "Development communication"
+  },
+  {
+   "id": "12-lehe2-6.q2",
+   "q": "Local radio run by a community:",
+   "options": [
+    "Community radio",
+    "National TV",
+    "Private satellite",
+    "Cinema"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Local.",
+   "topic": "Methods"
+  },
+  {
+   "id": "12-lehe2-6.q3",
+   "q": "Basic news questions are the:",
+   "options": [
+    "5 Ws and 1 H",
+    "3 Rs",
+    "4 Ps",
+    "2 Cs"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Who, what...",
+   "topic": "Journalism"
+  },
+  {
+   "id": "12-lehe2-6.q4",
+   "q": "A journalist must report:",
+   "options": [
+    "Accurately and fairly",
+    "Only rumours",
+    "Only ads",
+    "Only gossip"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ethics.",
+   "topic": "Journalism"
+  },
+  {
+   "id": "12-lehe2-6.q5",
+   "q": "An editor:",
+   "options": [
+    "Checks and improves news",
+    "Prints only",
+    "Sells papers",
+    "Delivers"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Role.",
+   "topic": "Careers"
+  }
+ ],
+ "12-lehe2-7": [
+  {
+   "id": "12-lehe2-7.q1",
+   "q": "Official statement sent to media:",
+   "options": [
+    "Press release",
+    "Invoice",
+    "Receipt",
+    "Ledger"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "News.",
+   "topic": "Tools"
+  },
+  {
+   "id": "12-lehe2-7.q2",
+   "q": "Building an organisation's goodwill:",
+   "options": [
+    "Public relations",
+    "Accounting",
+    "Manufacturing",
+    "Mining"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Image.",
+   "topic": "Public relations"
+  },
+  {
+   "id": "12-lehe2-7.q3",
+   "q": "Communication with employees is:",
+   "options": [
+    "Internal communication",
+    "External communication",
+    "Advertising",
+    "Sales"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Inside.",
+   "topic": "Corporate communication"
+  },
+  {
+   "id": "12-lehe2-7.q4",
+   "q": "During a crisis, communication should be:",
+   "options": [
+    "Clear and honest",
+    "Hidden",
+    "Delayed",
+    "False"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Trust.",
+   "topic": "Crisis communication"
+  },
+  {
+   "id": "12-lehe2-7.q5",
+   "q": "Company newsletters are a:",
+   "options": [
+    "Communication tool",
+    "Product",
+    "Machine",
+    "Tax"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tool.",
+   "topic": "Tools"
+  }
  ]
 }
