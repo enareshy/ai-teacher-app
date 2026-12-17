@@ -11265,5 +11265,1555 @@
    "Old vs new",
    "Movements"
   ]
+ },
+ "11-keac1-1": {
+  "summary": "Accounting identifies, records, classifies and summarises financial transactions and communicates the results to users. The chapter covers its meaning, objectives, users and basic terms.",
+  "ideas": [
+   "Process of identifying, measuring, recording and communicating financial information.",
+   "Owners, managers, investors, lenders, government, employees.",
+   "Keep records, find profit or loss, show financial position.",
+   "Assets, liabilities, capital, revenue, expenses, debtors, creditors."
+  ],
+  "quiz": [
+   "Who are the users of accounting information?",
+   "Distinguish book-keeping and accounting."
+  ],
+  "labels": [
+   "Meaning",
+   "Users",
+   "Objectives",
+   "Basic terms"
+  ],
+  "visuals": [
+   "Process",
+   "Users",
+   "Objectives",
+   "Terms"
+  ]
+ },
+ "11-keac1-2": {
+  "summary": "Accounting follows Generally Accepted Accounting Principles, basic assumptions and accounting standards so that records are uniform and comparable.",
+  "ideas": [
+   "Common rules followed in preparing accounts.",
+   "Business entity, money measurement, going concern, accounting period, cost, dual aspect, revenue recognition, matching, prudence, consistency, materiality.",
+   "Cash basis and accrual basis of accounting.",
+   "Accounting Standards and Ind AS bring uniformity."
+  ],
+  "quiz": [
+   "Explain the dual aspect concept.",
+   "Distinguish cash basis and accrual basis."
+  ],
+  "labels": [
+   "GAAP",
+   "Concepts",
+   "Bases",
+   "Standards"
+  ],
+  "visuals": [
+   "GAAP",
+   "Concepts",
+   "Accrual",
+   "Standards"
+  ]
+ },
+ "11-keac1-3": {
+  "summary": "Transactions are recorded from source documents in the journal using debit and credit rules, then posted to the ledger.",
+  "ideas": [
+   "Bills, receipts and vouchers are evidence.",
+   "Every transaction keeps Assets = Liabilities + Capital.",
+   "Assets and expenses increase with debit; liabilities, capital and income with credit.",
+   "Journal records in date order; ledger groups by account."
+  ],
+  "quiz": [
+   "State the rules of debit and credit.",
+   "What is posting?"
+  ],
+  "labels": [
+   "Source vouchers",
+   "Accounting equation",
+   "Rules of debit and credit",
+   "Journal and ledger"
+  ],
+  "visuals": [
+   "Vouchers",
+   "Equation",
+   "Debit-credit",
+   "Journal to ledger"
+  ]
+ },
+ "11-keac1-4": {
+  "summary": "Special purpose books like cash book, purchases book, sales book and returns books make recording faster. The chapter explains each.",
+  "ideas": [
+   "Records all cash receipts and payments; simple and with bank columns.",
+   "Records small expenses under imprest system.",
+   "Record credit purchases and credit sales of goods.",
+   "Purchase returns and sales returns books; journal proper for others."
+  ],
+  "quiz": [
+   "What is a petty cash book?",
+   "Why are special purpose books used?"
+  ],
+  "labels": [
+   "Cash book",
+   "Petty cash book",
+   "Purchases and sales books",
+   "Returns books"
+  ],
+  "visuals": [
+   "Cash book",
+   "Petty cash",
+   "Day books",
+   "Returns"
+  ]
+ },
+ "11-keac1-5": {
+  "summary": "A Bank Reconciliation Statement explains differences between the cash book's bank column and the bank passbook balance on a date.",
+  "ideas": [
+   "Find and explain differences between cash book and passbook.",
+   "Cheques issued but not presented, deposited but not cleared, bank charges, interest, direct payments.",
+   "Start from one balance and add or subtract differences.",
+   "Negative bank balance handled with reversed signs."
+  ],
+  "quiz": [
+   "Why do cash book and passbook balances differ?",
+   "How is a BRS prepared?"
+  ],
+  "labels": [
+   "Purpose",
+   "Causes",
+   "Preparation",
+   "Overdraft"
+  ],
+  "visuals": [
+   "Match",
+   "Causes",
+   "Steps",
+   "Overdraft"
+  ]
+ },
+ "11-keac1-6": {
+  "summary": "A trial balance lists ledger balances to check arithmetical accuracy. Errors of omission, commission, principle and compensating errors are found and rectified, sometimes using a suspense account.",
+  "ideas": [
+   "Debit total should equal credit total.",
+   "Omission, commission, principle, compensating.",
+   "Some errors do not affect agreement of trial balance.",
+   "Correcting entries; suspense account for temporary difference."
+  ],
+  "quiz": [
+   "What errors are not revealed by a trial balance?",
+   "What is a suspense account?"
+  ],
+  "labels": [
+   "Trial balance",
+   "Types of errors",
+   "Errors not shown",
+   "Rectification"
+  ],
+  "visuals": [
+   "Totals",
+   "Errors",
+   "Hidden errors",
+   "Suspense"
+  ]
+ },
+ "11-keac1-7": {
+  "summary": "Depreciation is the fall in value of fixed assets over time. The chapter covers straight line and written down value methods, and provisions and reserves.",
+  "ideas": [
+   "Allocation of asset cost over its useful life; causes: wear and tear, obsolescence.",
+   "Equal amount every year: (Cost − Scrap)/Life.",
+   "Fixed rate on reducing balance.",
+   "Provisions for known liabilities; reserves are appropriations of profit."
+  ],
+  "quiz": [
+   "Compare SLM and WDV methods.",
+   "Distinguish provision and reserve."
+  ],
+  "labels": [
+   "Depreciation",
+   "Straight line method",
+   "Written down value",
+   "Provisions and reserves"
+  ],
+  "visuals": [
+   "Wear",
+   "SLM",
+   "WDV",
+   "Reserves"
+  ]
+ },
+ "11-keac2-1": {
+  "summary": "Financial statements include the Trading and Profit and Loss Account and the Balance Sheet, showing performance and position of a business.",
+  "ideas": [
+   "Shows gross profit: sales minus cost of goods sold.",
+   "Shows net profit after indirect expenses and incomes.",
+   "Capital expenditure creates assets; revenue expenditure is for running the business.",
+   "Assets, liabilities and capital on a date."
+  ],
+  "quiz": [
+   "Distinguish capital and revenue expenditure.",
+   "What does a balance sheet show?"
+  ],
+  "labels": [
+   "Trading account",
+   "Profit and loss account",
+   "Capital vs revenue",
+   "Balance sheet"
+  ],
+  "visuals": [
+   "Gross profit",
+   "Net profit",
+   "Capital vs revenue",
+   "Balance sheet"
+  ]
+ },
+ "11-keac2-2": {
+  "summary": "Adjustments like closing stock, outstanding and prepaid expenses, accrued and unearned income, depreciation and bad debts are made while preparing final accounts.",
+  "ideas": [
+   "To show true profit under accrual basis.",
+   "Outstanding expenses added; prepaid expenses subtracted.",
+   "Accrued income added; income received in advance subtracted.",
+   "Closing stock, depreciation, bad debts, provisions, interest on capital."
+  ],
+  "quiz": [
+   "Explain the treatment of outstanding expenses.",
+   "Why are adjustments needed?"
+  ],
+  "labels": [
+   "Need for adjustments",
+   "Expenses",
+   "Incomes",
+   "Others"
+  ],
+  "visuals": [
+   "Accuracy",
+   "Outstanding",
+   "Accrued",
+   "Adjustments"
+  ]
+ },
+ "12-leac1-1": {
+  "summary": "A partnership is an agreement between persons to share profits. The chapter covers the partnership deed, capital accounts, interest on capital, drawings and distribution of profit.",
+  "ideas": [
+   "Governed by the Indian Partnership Act 1932; partnership deed sets terms.",
+   "Fixed and fluctuating capital methods.",
+   "Shows interest on capital, salary, commission and sharing of profit.",
+   "Equal profit sharing, no interest on capital, 6% interest on loans."
+  ],
+  "quiz": [
+   "What happens if there is no partnership deed?",
+   "Distinguish fixed and fluctuating capital."
+  ],
+  "labels": [
+   "Partnership",
+   "Capital accounts",
+   "P&L Appropriation",
+   "No deed"
+  ],
+  "visuals": [
+   "Deed",
+   "Capital",
+   "Appropriation",
+   "Default rules"
+  ]
+ },
+ "12-leac1-2": {
+  "summary": "When a new partner is admitted, the firm is reconstituted: new profit-sharing ratio, sacrificing ratio, goodwill, revaluation and capital adjustments.",
+  "ideas": [
+   "Old partners give up shares to the new partner.",
+   "Old ratio minus new ratio.",
+   "Value of reputation; new partner compensates old partners.",
+   "Assets and liabilities revalued; gain or loss shared in old ratio."
+  ],
+  "quiz": [
+   "How is sacrificing ratio calculated?",
+   "Why is goodwill brought by a new partner?"
+  ],
+  "labels": [
+   "New ratio",
+   "Sacrificing ratio",
+   "Goodwill",
+   "Revaluation"
+  ],
+  "visuals": [
+   "New ratio",
+   "Sacrifice",
+   "Goodwill",
+   "Revaluation"
+  ]
+ },
+ "12-leac1-3": {
+  "summary": "On retirement or death of a partner, the gaining ratio, goodwill, revaluation and the amount due to the outgoing partner or executors are calculated.",
+  "ideas": [
+   "New ratio minus old ratio for remaining partners.",
+   "Remaining partners compensate the retiring partner.",
+   "Amount due paid in cash or kept as loan.",
+   "Share of profit till death and payment to executors."
+  ],
+  "quiz": [
+   "How is gaining ratio calculated?",
+   "How is a deceased partner's share of profit calculated?"
+  ],
+  "labels": [
+   "Gaining ratio",
+   "Goodwill",
+   "Settlement",
+   "Death"
+  ],
+  "visuals": [
+   "Gain",
+   "Goodwill",
+   "Payment",
+   "Executors"
+  ]
+ },
+ "12-leac1-4": {
+  "summary": "Dissolution ends a partnership firm. Assets are realised, liabilities paid, and accounts closed through the Realisation Account.",
+  "ideas": [
+   "Ending of firm by agreement, notice, court or event.",
+   "Assets sold, liabilities paid; profit or loss shared.",
+   "Outside liabilities first, then partners' loans, then capital.",
+   "Partners' capital accounts and cash/bank closed."
+  ],
+  "quiz": [
+   "What is the order of settlement of accounts on dissolution?",
+   "What is a realisation account?"
+  ],
+  "labels": [
+   "Dissolution",
+   "Realisation account",
+   "Order of payment",
+   "Closing"
+  ],
+  "visuals": [
+   "Closure",
+   "Realisation",
+   "Order",
+   "Close"
+  ]
+ },
+ "12-leac2-1": {
+  "summary": "Companies raise capital by issuing shares. The chapter covers types of shares, issue at par and premium, calls in arrears, forfeiture and re-issue.",
+  "ideas": [
+   "Authorised, issued, subscribed, called-up and paid-up capital.",
+   "Equity and preference shares.",
+   "At par or premium; Securities Premium account.",
+   "Shares cancelled for non-payment; gain to capital reserve."
+  ],
+  "quiz": [
+   "Distinguish equity and preference shares.",
+   "What happens on forfeiture of shares?"
+  ],
+  "labels": [
+   "Share capital",
+   "Types",
+   "Issue",
+   "Forfeiture and re-issue"
+  ],
+  "visuals": [
+   "Capital levels",
+   "Equity",
+   "Premium",
+   "Forfeiture"
+  ]
+ },
+ "12-leac2-2": {
+  "summary": "Debentures are borrowed capital with fixed interest. The chapter covers issue of debentures, as collateral, interest, and redemption.",
+  "ideas": [
+   "Acknowledgement of debt with fixed interest.",
+   "At par, premium or discount; redeemable at par or premium.",
+   "Issued as extra security for a loan.",
+   "Repayment of debentures; Debenture Redemption Reserve."
+  ],
+  "quiz": [
+   "Distinguish shares and debentures.",
+   "What is issue of debentures as collateral security?"
+  ],
+  "labels": [
+   "Debentures",
+   "Issue",
+   "Collateral",
+   "Redemption"
+  ],
+  "visuals": [
+   "Debt",
+   "Issue",
+   "Collateral",
+   "Redemption"
+  ]
+ },
+ "12-leac2-3": {
+  "summary": "Company financial statements follow Schedule III of the Companies Act 2013, presenting the balance sheet and statement of profit and loss in a set format.",
+  "ideas": [
+   "Prescribed format for company accounts.",
+   "Equity and liabilities; assets (non-current and current).",
+   "Revenue, expenses and profit for the period.",
+   "Give details of items in statements."
+  ],
+  "quiz": [
+   "What are the main headings of a company balance sheet?",
+   "What is the use of notes to accounts?"
+  ],
+  "labels": [
+   "Schedule III",
+   "Balance sheet",
+   "Statement of profit and loss",
+   "Notes to accounts"
+  ],
+  "visuals": [
+   "Format",
+   "Balance sheet",
+   "P&L",
+   "Notes"
+  ]
+ },
+ "12-leac2-4": {
+  "summary": "Analysis of financial statements uses tools like comparative statements, common-size statements, ratios and cash flow to assess performance.",
+  "ideas": [
+   "Judge profitability, liquidity, solvency and efficiency.",
+   "Compare figures of two or more years.",
+   "Show items as % of a total.",
+   "Ignores price changes and qualitative factors."
+  ],
+  "quiz": [
+   "Distinguish comparative and common-size statements.",
+   "State limitations of financial analysis."
+  ],
+  "labels": [
+   "Objectives",
+   "Comparative statements",
+   "Common-size statements",
+   "Limitations"
+  ],
+  "visuals": [
+   "Purpose",
+   "Comparative",
+   "Common-size",
+   "Limits"
+  ]
+ },
+ "12-leac2-5": {
+  "summary": "Accounting ratios show relationships between figures. They include liquidity, solvency, activity and profitability ratios.",
+  "ideas": [
+   "Current ratio = CA/CL; quick ratio = quick assets/CL.",
+   "Debt-equity ratio, interest coverage.",
+   "Inventory turnover, trade receivables turnover.",
+   "Gross profit, net profit, return on investment ratios."
+  ],
+  "quiz": [
+   "Explain the current ratio.",
+   "What does debt-equity ratio show?"
+  ],
+  "labels": [
+   "Liquidity",
+   "Solvency",
+   "Activity",
+   "Profitability"
+  ],
+  "visuals": [
+   "Current ratio",
+   "Debt-equity",
+   "Turnover",
+   "Margins"
+  ]
+ },
+ "12-leac2-6": {
+  "summary": "A cash flow statement shows inflows and outflows of cash from operating, investing and financing activities during a period (AS-3).",
+  "ideas": [
+   "Shows sources and uses of cash.",
+   "Main business activities; indirect method adjusts net profit.",
+   "Purchase and sale of long-term assets and investments.",
+   "Shares, debentures, loans, dividends."
+  ],
+  "quiz": [
+   "Classify cash flows with examples.",
+   "Explain the indirect method."
+  ],
+  "labels": [
+   "Purpose",
+   "Operating",
+   "Investing",
+   "Financing"
+  ],
+  "visuals": [
+   "Cash flows",
+   "Operating",
+   "Investing",
+   "Financing"
+  ]
+ },
+ "12-leca1-1": {
+  "summary": "A computerised accounting system records and processes transactions using software. It is faster, accurate and produces reports instantly.",
+  "ideas": [
+   "Accounting using computers and software.",
+   "Hardware, software, people, procedures, data.",
+   "Speed, accuracy, reports, storage.",
+   "Cost, training, security risks, system failure."
+  ],
+  "quiz": [
+   "State the advantages of computerised accounting.",
+   "What are the components of a CAS?"
+  ],
+  "labels": [
+   "Meaning",
+   "Components",
+   "Advantages",
+   "Limitations"
+  ],
+  "visuals": [
+   "Software",
+   "Components",
+   "Advantages",
+   "Limits"
+  ]
+ },
+ "12-leca1-2": {
+  "summary": "A spreadsheet arranges data in rows and columns and uses formulas and functions for calculations. It is widely used in business.",
+  "ideas": [
+   "Workbook, worksheets, cells, rows and columns.",
+   "Start with =; use cell references.",
+   "SUM, AVERAGE, IF, VLOOKUP and others.",
+   "Relative, absolute ($A$1) and mixed references."
+  ],
+  "quiz": [
+   "What is the difference between relative and absolute references?",
+   "Name common spreadsheet functions."
+  ],
+  "labels": [
+   "Structure",
+   "Formulas",
+   "Functions",
+   "References"
+  ],
+  "visuals": [
+   "Cells",
+   "Formula",
+   "Functions",
+   "References"
+  ]
+ },
+ "12-leca1-3": {
+  "summary": "Spreadsheets are used for business tasks like payroll, loan repayment schedules and depreciation using built-in functions.",
+  "ideas": [
+   "Calculate salary, allowances and deductions.",
+   "PMT function finds instalments.",
+   "SLN and DDB functions.",
+   "Track assets and their values."
+  ],
+  "quiz": [
+   "How is PMT used for a loan?",
+   "Prepare payroll steps in a spreadsheet."
+  ],
+  "labels": [
+   "Payroll",
+   "Loan schedule",
+   "Depreciation",
+   "Asset accounting"
+  ],
+  "visuals": [
+   "Payroll",
+   "PMT",
+   "SLN",
+   "Assets"
+  ]
+ },
+ "12-leca1-4": {
+  "summary": "Graphs and charts present business data visually. Types include column, bar, line, pie and others, created from spreadsheet data.",
+  "ideas": [
+   "Make data easy to understand and compare.",
+   "Compare values across categories.",
+   "Show trends over time.",
+   "Show parts of a whole."
+  ],
+  "quiz": [
+   "Which chart shows trend over time?",
+   "When is a pie chart suitable?"
+  ],
+  "labels": [
+   "Purpose",
+   "Column and bar",
+   "Line",
+   "Pie"
+  ],
+  "visuals": [
+   "Visuals",
+   "Bars",
+   "Line",
+   "Pie"
+  ]
+ },
+ "11-kecs1-1": {
+  "summary": "A computer system takes input, processes it and gives output. The chapter covers its components, memory types, software and the evolution of computers.",
+  "ideas": [
+   "Input, output, CPU (ALU, CU, registers), memory, storage.",
+   "Primary (RAM, ROM, cache) and secondary (HDD, SSD).",
+   "System software (OS), application software, programming tools.",
+   "Bit, byte, KB, MB, GB, TB."
+  ],
+  "quiz": [
+   "Draw the block diagram of a computer.",
+   "Distinguish RAM and ROM."
+  ],
+  "labels": [
+   "Components",
+   "Memory",
+   "Software",
+   "Units"
+  ],
+  "visuals": [
+   "Block diagram",
+   "Memory",
+   "Software",
+   "Units"
+  ]
+ },
+ "11-kecs1-2": {
+  "summary": "Computers store text using encoding schemes like ASCII and Unicode, and numbers using number systems such as binary, octal, decimal and hexadecimal.",
+  "ideas": [
+   "ASCII (7-bit), ISCII, Unicode (UTF-8, UTF-32).",
+   "Binary (2), octal (8), decimal (10), hexadecimal (16).",
+   "Divide by base for decimal to other; multiply by place value back.",
+   "Convert fractional parts by multiplying by base."
+  ],
+  "quiz": [
+   "Convert 25 to binary.",
+   "Why is Unicode needed?"
+  ],
+  "labels": [
+   "Encoding",
+   "Number systems",
+   "Conversion",
+   "Fractions"
+  ],
+  "visuals": [
+   "Unicode",
+   "Bases",
+   "Conversion",
+   "Fractions"
+  ]
+ },
+ "11-kecs1-3": {
+  "summary": "Emerging trends in computing include artificial intelligence, big data, IoT, cloud computing, blockchain and immersive technologies like AR and VR.",
+  "ideas": [
+   "Machines that learn from data and make decisions.",
+   "Huge volume, velocity and variety of data.",
+   "Connected devices; computing services over the internet (IaaS, PaaS, SaaS).",
+   "Shared secure ledger; augmented and virtual reality."
+  ],
+  "quiz": [
+   "What are the characteristics of big data?",
+   "Explain types of cloud services."
+  ],
+  "labels": [
+   "AI and ML",
+   "Big data",
+   "IoT and cloud",
+   "Blockchain and AR/VR"
+  ],
+  "visuals": [
+   "AI",
+   "Big data",
+   "Cloud",
+   "Blockchain"
+  ]
+ },
+ "11-kecs1-4": {
+  "summary": "Problem solving with computers involves analysing the problem, developing an algorithm, coding, testing and debugging. Algorithms can be shown as flowcharts and pseudocode.",
+  "ideas": [
+   "Analyse, design algorithm, code, test and debug.",
+   "Finite, clear step-by-step solution.",
+   "Flowcharts and pseudocode.",
+   "Breaking a complex problem into smaller parts."
+  ],
+  "quiz": [
+   "What makes a good algorithm?",
+   "Draw a flowchart to find the larger of two numbers."
+  ],
+  "labels": [
+   "Steps",
+   "Algorithm",
+   "Representation",
+   "Decomposition"
+  ],
+  "visuals": [
+   "Steps",
+   "Algorithm",
+   "Flowchart",
+   "Decompose"
+  ]
+ },
+ "11-kecs1-5": {
+  "summary": "Python is a simple, high-level language. The chapter covers keywords, identifiers, variables, data types, operators, expressions, input/output and errors.",
+  "ideas": [
+   "Interactive and script modes; keywords and identifiers.",
+   "int, float, complex, str, list, tuple, dict, bool; mutable and immutable.",
+   "Arithmetic, relational, logical, assignment, membership, identity.",
+   "Syntax, logical and runtime errors."
+  ],
+  "quiz": [
+   "Distinguish mutable and immutable types.",
+   "What are the types of errors in Python?"
+  ],
+  "labels": [
+   "Basics",
+   "Data types",
+   "Operators",
+   "Errors"
+  ],
+  "visuals": [
+   "Python",
+   "Types",
+   "Operators",
+   "Errors"
+  ]
+ },
+ "11-kecs1-6": {
+  "summary": "Flow of control decides the order of execution: sequence, selection with if-elif-else, and repetition with for and while loops, plus break and continue.",
+  "ideas": [
+   "if, if-else, if-elif-else.",
+   "Python uses indentation to form blocks.",
+   "for with range(), while with a condition.",
+   "Exit loop or skip to next iteration; nested loops."
+  ],
+  "quiz": [
+   "Write a loop to print numbers 1 to 10.",
+   "Distinguish break and continue."
+  ],
+  "labels": [
+   "Selection",
+   "Indentation",
+   "Loops",
+   "break and continue"
+  ],
+  "visuals": [
+   "if",
+   "Blocks",
+   "Loops",
+   "break"
+  ]
+ },
+ "11-kecs1-7": {
+  "summary": "Functions are named blocks of reusable code. The chapter covers user-defined functions, arguments, return values, scope of variables and built-in modules like math and random.",
+  "ideas": [
+   "def name(parameters): body.",
+   "Positional, default; return statement sends value back.",
+   "Local and global variables.",
+   "import math, random, statistics."
+  ],
+  "quiz": [
+   "Write a function that returns the square of a number.",
+   "Distinguish local and global variables."
+  ],
+  "labels": [
+   "Defining",
+   "Arguments",
+   "Scope",
+   "Modules"
+  ],
+  "visuals": [
+   "def",
+   "Arguments",
+   "Scope",
+   "Modules"
+  ]
+ },
+ "11-kecs1-8": {
+  "summary": "Strings are sequences of characters. The chapter covers indexing, slicing, operations, traversal and built-in string methods.",
+  "ideas": [
+   "Immutable sequences in quotes.",
+   "s[0], s[-1], s[1:4].",
+   "Concatenation (+), repetition (*), membership (in).",
+   "len(), upper(), lower(), find(), split(), replace()."
+  ],
+  "quiz": [
+   "Explain string slicing with an example.",
+   "Why are strings immutable?"
+  ],
+  "labels": [
+   "Strings",
+   "Indexing and slicing",
+   "Operations",
+   "Methods"
+  ],
+  "visuals": [
+   "Strings",
+   "Slicing",
+   "Operations",
+   "Methods"
+  ]
+ },
+ "11-kecs1-9": {
+  "summary": "Lists are ordered, mutable collections. The chapter covers creating, indexing, slicing, list operations, traversal, methods and nested lists.",
+  "ideas": [
+   "Mutable, ordered, can hold mixed types.",
+   "Concatenation, repetition, membership, slicing.",
+   "append(), insert(), extend(), remove(), pop(), sort(), reverse().",
+   "Lists inside lists; copy() vs assignment."
+  ],
+  "quiz": [
+   "Distinguish append() and extend().",
+   "How do you copy a list?"
+  ],
+  "labels": [
+   "Lists",
+   "Operations",
+   "Methods",
+   "Nested and copying"
+  ],
+  "visuals": [
+   "List",
+   "Operations",
+   "Methods",
+   "Nested"
+  ]
+ },
+ "11-kecs1-10": {
+  "summary": "Tuples are immutable ordered sequences; dictionaries store key-value pairs. The chapter covers their operations and methods.",
+  "ideas": [
+   "Immutable, written with ( ); tuple assignment.",
+   "Mutable mapping of unique keys to values.",
+   "keys(), values(), items(), get(), update(), pop().",
+   "Counting frequencies, storing records."
+  ],
+  "quiz": [
+   "Distinguish tuples and lists.",
+   "Write code to count letters using a dictionary."
+  ],
+  "labels": [
+   "Tuples",
+   "Dictionaries",
+   "Dict methods",
+   "Uses"
+  ],
+  "visuals": [
+   "Tuple",
+   "Dict",
+   "Methods",
+   "Uses"
+  ]
+ },
+ "11-kecs1-11": {
+  "summary": "Technology affects society. The chapter covers digital footprints, netiquette, data protection, intellectual property, cybercrime, cyber safety, e-waste and health concerns.",
+  "ideas": [
+   "Trail of data we leave online.",
+   "Net and communication etiquette; respect online.",
+   "Copyright, patents, trademarks; open source and Creative Commons.",
+   "Hacking, phishing, cyberbullying; IT Act 2000; e-waste."
+  ],
+  "quiz": [
+   "What is a digital footprint?",
+   "How can we stay safe online?"
+  ],
+  "labels": [
+   "Digital footprint",
+   "Etiquette",
+   "IPR and licences",
+   "Cyber safety"
+  ],
+  "visuals": [
+   "Footprint",
+   "Netiquette",
+   "IPR",
+   "Safety"
+  ]
+ },
+ "12-lecs1-1": {
+  "summary": "Exceptions are runtime errors. Python handles them using try, except, else and finally blocks, and programs can raise exceptions.",
+  "ideas": [
+   "Syntax errors vs exceptions at runtime.",
+   "ZeroDivisionError, ValueError, NameError, IndexError, TypeError.",
+   "try-except-else-finally.",
+   "raise and assert statements."
+  ],
+  "quiz": [
+   "Explain try-except-finally with an example.",
+   "Name common built-in exceptions."
+  ],
+  "labels": [
+   "Errors",
+   "Built-in exceptions",
+   "Handling",
+   "Raising"
+  ],
+  "visuals": [
+   "Errors",
+   "Built-in",
+   "try-except",
+   "raise"
+  ]
+ },
+ "12-lecs1-2": {
+  "summary": "File handling lets programs store data permanently. The chapter covers text and binary files, opening modes, reading and writing, and the pickle module.",
+  "ideas": [
+   "Text files and binary files.",
+   "open(name, mode); modes r, w, a, rb, wb; with statement.",
+   "read(), readline(), readlines(), write(), writelines(); seek() and tell().",
+   "dump() and load() for binary storage of objects."
+  ],
+  "quiz": [
+   "Distinguish write and append modes.",
+   "How is pickle used?"
+  ],
+  "labels": [
+   "File types",
+   "Opening",
+   "Reading and writing",
+   "Pickle"
+  ],
+  "visuals": [
+   "Types",
+   "Modes",
+   "Read/write",
+   "Pickle"
+  ]
+ },
+ "12-lecs1-3": {
+  "summary": "A stack is a linear data structure following LIFO. Operations are push and pop. Stacks are used in expression conversion and evaluation.",
+  "ideas": [
+   "Last In First Out.",
+   "Push, pop, peek; overflow and underflow.",
+   "Implemented with list append() and pop().",
+   "Undo, reversing, infix to postfix conversion and evaluation."
+  ],
+  "quiz": [
+   "Implement a stack using a list.",
+   "Convert A+B*C to postfix."
+  ],
+  "labels": [
+   "LIFO",
+   "Operations",
+   "Python",
+   "Applications"
+  ],
+  "visuals": [
+   "LIFO",
+   "Push/pop",
+   "List",
+   "Postfix"
+  ]
+ },
+ "12-lecs1-4": {
+  "summary": "A queue is a linear data structure following FIFO. The chapter covers enqueue, dequeue, implementation in Python and deque.",
+  "ideas": [
+   "First In First Out.",
+   "Enqueue at rear, dequeue at front; peek, isEmpty.",
+   "Double-ended queue: insert/delete at both ends.",
+   "Printer jobs, call centres, CPU scheduling."
+  ],
+  "quiz": [
+   "Implement a queue using a list.",
+   "What is a deque?"
+  ],
+  "labels": [
+   "FIFO",
+   "Operations",
+   "Deque",
+   "Applications"
+  ],
+  "visuals": [
+   "FIFO",
+   "Enqueue",
+   "Deque",
+   "Uses"
+  ]
+ },
+ "12-lecs1-5": {
+  "summary": "Sorting arranges data in order. The chapter covers bubble sort, selection sort and insertion sort and their time complexity.",
+  "ideas": [
+   "Repeatedly swap adjacent elements.",
+   "Select smallest and place at front.",
+   "Insert each element into sorted part.",
+   "These take O(n²) time in the worst case."
+  ],
+  "quiz": [
+   "Trace bubble sort on [5,3,1].",
+   "Compare selection and insertion sort."
+  ],
+  "labels": [
+   "Bubble sort",
+   "Selection sort",
+   "Insertion sort",
+   "Complexity"
+  ],
+  "visuals": [
+   "Bubble",
+   "Selection",
+   "Insertion",
+   "Big O"
+  ]
+ },
+ "12-lecs1-6": {
+  "summary": "Searching finds an element in a collection. The chapter covers linear search, binary search and hashing.",
+  "ideas": [
+   "Check each element one by one; O(n).",
+   "Works on sorted data, halves the range; O(log n).",
+   "Hash function maps key to position for O(1) search.",
+   "Two keys mapping to same position."
+  ],
+  "quiz": [
+   "Why must data be sorted for binary search?",
+   "What is a hash collision?"
+  ],
+  "labels": [
+   "Linear search",
+   "Binary search",
+   "Hashing",
+   "Collision"
+  ],
+  "visuals": [
+   "Linear",
+   "Binary",
+   "Hash",
+   "Collision"
+  ]
+ },
+ "12-lecs1-7": {
+  "summary": "Data is collected, stored and processed to give information. The chapter covers types of data, data collection, storage, processing and basic statistics like mean, median, mode, range and standard deviation.",
+  "ideas": [
+   "Raw facts become meaningful information after processing.",
+   "Structured, unstructured, semi-structured.",
+   "Collection, storage, processing, retrieval.",
+   "Mean, median, mode, range, standard deviation."
+  ],
+  "quiz": [
+   "Distinguish structured and unstructured data.",
+   "Find the median of 3, 7, 9, 2, 5."
+  ],
+  "labels": [
+   "Data and information",
+   "Types",
+   "Processing",
+   "Statistics"
+  ],
+  "visuals": [
+   "Data",
+   "Types",
+   "Processing",
+   "Stats"
+  ]
+ },
+ "12-lecs1-8": {
+  "summary": "A database is an organised collection of data managed by a DBMS. The chapter covers the relational model, keys and advantages over file systems.",
+  "ideas": [
+   "Redundancy, inconsistency, poor access.",
+   "Software to create and manage databases.",
+   "Data in tables: relations, tuples, attributes, domain, degree, cardinality.",
+   "Candidate, primary, alternate and foreign keys."
+  ],
+  "quiz": [
+   "Distinguish primary key and foreign key.",
+   "What are the drawbacks of a file system?"
+  ],
+  "labels": [
+   "File system limits",
+   "DBMS",
+   "Relational model",
+   "Keys"
+  ],
+  "visuals": [
+   "Limits",
+   "DBMS",
+   "Tables",
+   "Keys"
+  ]
+ },
+ "12-lecs1-9": {
+  "summary": "SQL is used to create, change and query relational databases. The chapter covers DDL, DML, SELECT with WHERE, ORDER BY, functions, GROUP BY and joins, and connecting Python with MySQL.",
+  "ideas": [
+   "CREATE, ALTER, DROP.",
+   "INSERT, UPDATE, DELETE, SELECT.",
+   "WHERE, LIKE, BETWEEN, ORDER BY, GROUP BY, HAVING, aggregate functions.",
+   "Cartesian product, equi-join; mysql.connector."
+  ],
+  "quiz": [
+   "Distinguish DDL and DML commands.",
+   "Write a query to show names of students with marks above 80."
+  ],
+  "labels": [
+   "DDL",
+   "DML",
+   "Queries",
+   "Joins and Python"
+  ],
+  "visuals": [
+   "DDL",
+   "DML",
+   "SELECT",
+   "Join"
+  ]
+ },
+ "12-lecs1-10": {
+  "summary": "Computer networks connect devices to share data and resources. The chapter covers types of networks, devices, topologies, IP and MAC addresses, the internet and DNS.",
+  "ideas": [
+   "PAN, LAN, MAN, WAN.",
+   "Modem, hub, switch, router, gateway, repeater.",
+   "Bus, star, ring, mesh, tree.",
+   "MAC address, IP address, DNS converts names to IP."
+  ],
+  "quiz": [
+   "Compare star and bus topology.",
+   "What is the role of DNS?"
+  ],
+  "labels": [
+   "Types",
+   "Devices",
+   "Topologies",
+   "Addressing"
+  ],
+  "visuals": [
+   "Network types",
+   "Devices",
+   "Topologies",
+   "DNS"
+  ]
+ },
+ "12-lecs1-11": {
+  "summary": "Data communication is the exchange of data between devices. The chapter covers components, bandwidth, switching, transmission media and protocols like HTTP, FTP and TCP/IP.",
+  "ideas": [
+   "Sender, receiver, message, medium, protocol.",
+   "Bandwidth and data transfer rate (bps).",
+   "Guided (twisted pair, coaxial, fibre) and unguided (radio, microwave, infrared).",
+   "HTTP, FTP, SMTP, POP3, TCP/IP, PPP."
+  ],
+  "quiz": [
+   "Distinguish guided and unguided media.",
+   "Name protocols used for email."
+  ],
+  "labels": [
+   "Components",
+   "Measures",
+   "Media",
+   "Protocols"
+  ],
+  "visuals": [
+   "Components",
+   "Bandwidth",
+   "Media",
+   "Protocols"
+  ]
+ },
+ "12-lecs1-12": {
+  "summary": "Security threats like malware, spam, phishing and hacking put data at risk. The chapter covers antivirus, firewalls, HTTPS, cookies and safe practices.",
+  "ideas": [
+   "Virus, worm, trojan, ransomware, spyware, adware.",
+   "Spam, phishing, eavesdropping, denial of service.",
+   "Antivirus, firewall, updates, strong passwords.",
+   "HTTPS, careful use of cookies, hacking types."
+  ],
+  "quiz": [
+   "Distinguish virus and worm.",
+   "How does a firewall protect a network?"
+  ],
+  "labels": [
+   "Malware",
+   "Threats",
+   "Protection",
+   "Safe web"
+  ],
+  "visuals": [
+   "Malware",
+   "Threats",
+   "Firewall",
+   "HTTPS"
+  ]
+ },
+ "12-lecs1-13": {
+  "summary": "Project based learning applies computer science to real problems through teamwork: identify a problem, plan, build, test and present a solution.",
+  "ideas": [
+   "Learning by solving a real-world problem.",
+   "Divide roles and collaborate.",
+   "Identify problem, plan, design, implement, test, document.",
+   "Share results and reflect."
+  ],
+  "quiz": [
+   "Describe the steps of a project.",
+   "Why is teamwork important in projects?"
+  ],
+  "labels": [
+   "Approach",
+   "Teamwork",
+   "Steps",
+   "Presentation"
+  ],
+  "visuals": [
+   "Projects",
+   "Team",
+   "Steps",
+   "Present"
+  ]
+ },
+ "11-keip1-1": {
+  "summary": "A computer system has hardware and software working together. The chapter covers components, memory, data and information, and types of software.",
+  "ideas": [
+   "Input, output, CPU, memory, storage devices.",
+   "Primary (RAM, ROM, cache), secondary storage.",
+   "Data capture, storage and retrieval.",
+   "System, application, programming tools; OS functions."
+  ],
+  "quiz": [
+   "What are the functions of an operating system?",
+   "Distinguish primary and secondary memory."
+  ],
+  "labels": [
+   "Components",
+   "Memory",
+   "Data",
+   "Software"
+  ],
+  "visuals": [
+   "Components",
+   "Memory",
+   "Data",
+   "Software"
+  ]
+ },
+ "11-keip1-2": {
+  "summary": "Emerging trends include AI, machine learning, NLP, immersive experiences, robotics, big data, IoT, cloud computing and blockchain.",
+  "ideas": [
+   "Machines that think and learn.",
+   "Understanding language; robots and drones.",
+   "Large datasets; smart connected devices and sensors.",
+   "On-demand computing; secure distributed ledger."
+  ],
+  "quiz": [
+   "Give examples of NLP in daily life.",
+   "What is grid computing?"
+  ],
+  "labels": [
+   "AI and ML",
+   "NLP and robotics",
+   "Big data and IoT",
+   "Cloud and blockchain"
+  ],
+  "visuals": [
+   "AI",
+   "Robots",
+   "IoT",
+   "Cloud"
+  ]
+ },
+ "11-keip1-3": {
+  "summary": "Python is an easy, high-level language. The chapter overviews keywords, variables, data types, operators, input/output, conditional statements and loops.",
+  "ideas": [
+   "Execution modes, keywords, identifiers, comments.",
+   "Numbers, strings, lists, tuples, dictionaries, None.",
+   "Arithmetic, relational, logical, assignment.",
+   "if-else, for and while loops."
+  ],
+  "quiz": [
+   "Write a program to check if a number is even.",
+   "What are valid identifiers in Python?"
+  ],
+  "labels": [
+   "Basics",
+   "Data types",
+   "Operators",
+   "Flow"
+  ],
+  "visuals": [
+   "Python",
+   "Types",
+   "Operators",
+   "Control"
+  ]
+ },
+ "11-keip1-4": {
+  "summary": "Lists and dictionaries are key Python data structures. The chapter covers list operations and methods, and dictionary creation, access, and methods.",
+  "ideas": [
+   "Ordered, mutable; indexing, slicing.",
+   "append, extend, insert, remove, pop, sort, count, index.",
+   "Key-value pairs; mutable; unique keys.",
+   "keys, values, items, get, update, del."
+  ],
+  "quiz": [
+   "Write code to find the largest number in a list.",
+   "How do you add a key to a dictionary?"
+  ],
+  "labels": [
+   "Lists",
+   "List methods",
+   "Dictionaries",
+   "Dict methods"
+  ],
+  "visuals": [
+   "List",
+   "Methods",
+   "Dict",
+   "Dict methods"
+  ]
+ },
+ "11-keip1-5": {
+  "summary": "Understanding data covers its importance, collection, storage, processing and basic statistical techniques.",
+  "ideas": [
+   "Data supports decisions.",
+   "Surveys, sensors, records.",
+   "Files, databases; processing into information.",
+   "Mean, median, mode, range, standard deviation."
+  ],
+  "quiz": [
+   "How is data collected and processed?",
+   "Find mode of 2, 3, 3, 5."
+  ],
+  "labels": [
+   "Importance",
+   "Collection",
+   "Storage and processing",
+   "Statistics"
+  ],
+  "visuals": [
+   "Data",
+   "Collection",
+   "Processing",
+   "Stats"
+  ]
+ },
+ "11-keip1-6": {
+  "summary": "NumPy is a Python library for fast numerical arrays. The chapter covers creating arrays, indexing, slicing, operations, concatenation, reshaping and statistical functions.",
+  "ideas": [
+   "Same-type elements; faster than lists.",
+   "np.array(), zeros(), ones(), arange().",
+   "Element-wise arithmetic, slicing, reshape(), concatenate().",
+   "sum, mean, max, min, std; loading data from files."
+  ],
+  "quiz": [
+   "Why are NumPy arrays faster than lists?",
+   "Write code to create a 2x3 array."
+  ],
+  "labels": [
+   "Arrays",
+   "Creating",
+   "Operations",
+   "Statistics"
+  ],
+  "visuals": [
+   "ndarray",
+   "Create",
+   "Operations",
+   "Stats"
+  ]
+ },
+ "11-keip1-7": {
+  "summary": "Databases store data in organised tables managed by a DBMS. The chapter covers limitations of files, relational model and keys.",
+  "ideas": [
+   "Redundancy and inconsistency.",
+   "MySQL, Oracle; manage and query data.",
+   "Tables, rows (tuples), columns (attributes).",
+   "Primary, candidate, alternate and foreign keys."
+  ],
+  "quiz": [
+   "What problems does a DBMS solve?",
+   "Explain primary key with an example."
+  ],
+  "labels": [
+   "File limits",
+   "DBMS",
+   "Relational model",
+   "Keys"
+  ],
+  "visuals": [
+   "Limits",
+   "DBMS",
+   "Tables",
+   "Keys"
+  ]
+ },
+ "11-keip1-8": {
+  "summary": "SQL is used to work with relational databases. The chapter covers data types, constraints, creating tables, inserting, selecting, updating and deleting data.",
+  "ideas": [
+   "CHAR, VARCHAR, INT, FLOAT, DATE.",
+   "NOT NULL, UNIQUE, DEFAULT, PRIMARY KEY, FOREIGN KEY.",
+   "CREATE DATABASE, CREATE TABLE, ALTER, DROP, DESCRIBE.",
+   "INSERT, SELECT with WHERE, UPDATE, DELETE."
+  ],
+  "quiz": [
+   "Write SQL to create a table Student.",
+   "Distinguish CHAR and VARCHAR."
+  ],
+  "labels": [
+   "Data types",
+   "Constraints",
+   "DDL",
+   "DML and queries"
+  ],
+  "visuals": [
+   "Types",
+   "Constraints",
+   "DDL",
+   "DML"
+  ]
+ },
+ "12-leip1-1": {
+  "summary": "SQL functions and grouping help analyse data. The chapter covers single-row functions (math, text, date), aggregate functions, GROUP BY, HAVING and joins on two tables.",
+  "ideas": [
+   "POWER, ROUND, MOD.",
+   "UPPER, LOWER, LENGTH, SUBSTR, NOW, MONTH, YEAR.",
+   "MAX, MIN, AVG, SUM, COUNT; GROUP BY and HAVING.",
+   "Cartesian product and equi-join of two tables."
+  ],
+  "quiz": [
+   "Distinguish single-row and aggregate functions.",
+   "Write a query using GROUP BY."
+  ],
+  "labels": [
+   "Math functions",
+   "Text and date",
+   "Aggregate",
+   "Joins"
+  ],
+  "visuals": [
+   "Math",
+   "Text, date",
+   "Aggregates",
+   "Joins"
+  ]
+ },
+ "12-leip1-2": {
+  "summary": "Pandas is a Python library for data analysis. Part I covers Series and DataFrames: creation, indexing, slicing, adding and deleting data, and importing CSV files.",
+  "ideas": [
+   "One-dimensional labelled array.",
+   "Two-dimensional table with rows and columns.",
+   "loc, iloc, head(), tail(), boolean indexing.",
+   "read_csv() and to_csv()."
+  ],
+  "quiz": [
+   "Distinguish Series and DataFrame.",
+   "How do you read a CSV file in Pandas?"
+  ],
+  "labels": [
+   "Series",
+   "DataFrame",
+   "Access",
+   "CSV"
+  ],
+  "visuals": [
+   "Series",
+   "DataFrame",
+   "loc/iloc",
+   "CSV"
+  ]
+ },
+ "12-leip1-3": {
+  "summary": "Pandas Part II covers descriptive statistics, sorting, grouping, handling missing values, and data operations like merge and pivot.",
+  "ideas": [
+   "max, min, mean, median, mode, std, describe().",
+   "sort_values() and sort_index().",
+   "Split-apply-combine aggregation.",
+   "isnull(), dropna(), fillna()."
+  ],
+  "quiz": [
+   "How do you handle missing values in Pandas?",
+   "Explain groupby with an example."
+  ],
+  "labels": [
+   "Statistics",
+   "Sorting",
+   "GroupBy",
+   "Missing values"
+  ],
+  "visuals": [
+   "describe",
+   "Sorting",
+   "groupby",
+   "NaN"
+  ]
+ },
+ "12-leip1-4": {
+  "summary": "Matplotlib draws charts from data. The chapter covers line, bar, histogram, scatter and pie plots, labels, titles, legends and plotting from Pandas.",
+  "ideas": [
+   "import matplotlib.pyplot as plt; plt.plot(), plt.show().",
+   "Line, bar, histogram, scatter, pie, box.",
+   "title, xlabel, ylabel, legend, colours, markers.",
+   "df.plot(kind='bar') etc.; savefig()."
+  ],
+  "quiz": [
+   "Write code to draw a bar chart.",
+   "When should a histogram be used?"
+  ],
+  "labels": [
+   "pyplot",
+   "Chart types",
+   "Customising",
+   "Pandas plot"
+  ],
+  "visuals": [
+   "pyplot",
+   "Charts",
+   "Labels",
+   "df.plot"
+  ]
+ },
+ "12-leip1-5": {
+  "summary": "The internet connects networks worldwide. The chapter covers networks, devices, topologies, the web, URLs, websites, web servers, hosting and browsers.",
+  "ideas": [
+   "PAN, LAN, MAN, WAN; devices like router, switch, modem.",
+   "Web pages linked with hyperlinks; HTML; URLs.",
+   "Static and dynamic; web servers and hosting.",
+   "Chrome, Firefox; settings, add-ons, cookies."
+  ],
+  "quiz": [
+   "Distinguish static and dynamic web pages.",
+   "What is a URL?"
+  ],
+  "labels": [
+   "Networks",
+   "Internet and WWW",
+   "Websites",
+   "Browsers"
+  ],
+  "visuals": [
+   "Networks",
+   "WWW",
+   "Websites",
+   "Browsers"
+  ]
+ },
+ "12-leip1-6": {
+  "summary": "Societal impacts of technology include digital footprints, netiquette, data protection, IPR, licensing, cybercrime, cyber laws, e-waste and health concerns.",
+  "ideas": [
+   "Active and passive traces online.",
+   "Copyright, patent, trademark; plagiarism; open source licences (GPL, CC).",
+   "Hacking, phishing, identity theft, ransomware; IT Act 2000.",
+   "Proper disposal; ergonomics and screen time."
+  ],
+  "quiz": [
+   "What is a digital footprint?",
+   "How should e-waste be managed?"
+  ],
+  "labels": [
+   "Digital footprint",
+   "IPR",
+   "Cybercrime",
+   "E-waste and health"
+  ],
+  "visuals": [
+   "Footprint",
+   "IPR",
+   "Cybercrime",
+   "E-waste"
+  ]
+ },
+ "12-leip1-7": {
+  "summary": "Project based learning applies data skills to real problems: collect data, clean it with Pandas, analyse it, visualise it with Matplotlib and present findings.",
+  "ideas": [
+   "Pick a real question to answer with data.",
+   "Collect, clean and store data.",
+   "Use Pandas and SQL to find patterns.",
+   "Charts and report of findings."
+  ],
+  "quiz": [
+   "Outline the steps of a data project.",
+   "Why is data cleaning important?"
+  ],
+  "labels": [
+   "Problem",
+   "Data",
+   "Analysis",
+   "Presentation"
+  ],
+  "visuals": [
+   "Question",
+   "Data",
+   "Analyse",
+   "Present"
+  ]
  }
 }

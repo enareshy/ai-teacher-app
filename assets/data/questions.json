@@ -32326,5 +32326,4469 @@
    "explain": "Feature.",
    "topic": "Features"
   }
+ ],
+ "11-keac1-1": [
+  {
+   "id": "11-keac1-1.q1",
+   "q": "Money invested by the owner is:",
+   "options": [
+    "Capital",
+    "Liability",
+    "Expense",
+    "Revenue"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Owner.",
+   "topic": "Basic terms"
+  },
+  {
+   "id": "11-keac1-1.q2",
+   "q": "A person who owes money to the business:",
+   "options": [
+    "Debtor",
+    "Creditor",
+    "Proprietor",
+    "Supplier only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Receivable.",
+   "topic": "Basic terms"
+  },
+  {
+   "id": "11-keac1-1.q3",
+   "q": "Accounting is called the:",
+   "options": [
+    "Language of business",
+    "Art of trade",
+    "Science of tax",
+    "Law of contract"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Communication.",
+   "topic": "Meaning"
+  },
+  {
+   "id": "11-keac1-1.q4",
+   "q": "An external user of accounts:",
+   "options": [
+    "Bank (lender)",
+    "Manager",
+    "Owner-manager",
+    "Accountant"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Outside.",
+   "topic": "Users"
+  },
+  {
+   "id": "11-keac1-1.q5",
+   "q": "Recording transactions is called:",
+   "options": [
+    "Book-keeping",
+    "Auditing",
+    "Costing",
+    "Taxation"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "First step.",
+   "topic": "Objectives"
+  }
+ ],
+ "11-keac1-2": [
+  {
+   "id": "11-keac1-2.q1",
+   "q": "Business and owner are separate under the:",
+   "options": [
+    "Business entity concept",
+    "Going concern",
+    "Matching",
+    "Prudence"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Separate.",
+   "topic": "Concepts"
+  },
+  {
+   "id": "11-keac1-2.q2",
+   "q": "Assets = Liabilities + Capital comes from the:",
+   "options": [
+    "Dual aspect concept",
+    "Money measurement",
+    "Cost concept",
+    "Materiality"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Equation.",
+   "topic": "Concepts"
+  },
+  {
+   "id": "11-keac1-2.q3",
+   "q": "Expenses matched with revenues of same period:",
+   "options": [
+    "Matching concept",
+    "Cost concept",
+    "Consistency",
+    "Entity"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Period.",
+   "topic": "Concepts"
+  },
+  {
+   "id": "11-keac1-2.q4",
+   "q": "Recording income when earned, not received:",
+   "options": [
+    "Accrual basis",
+    "Cash basis",
+    "Hybrid",
+    "Single entry"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Earned.",
+   "topic": "Bases"
+  },
+  {
+   "id": "11-keac1-2.q5",
+   "q": "Business will continue for a long time:",
+   "options": [
+    "Going concern",
+    "Accounting period",
+    "Prudence",
+    "Materiality"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Continuity.",
+   "topic": "Concepts"
+  }
+ ],
+ "11-keac1-3": [
+  {
+   "id": "11-keac1-3.q1",
+   "q": "An increase in assets is:",
+   "options": [
+    "Debited",
+    "Credited",
+    "Ignored",
+    "Halved"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rule.",
+   "topic": "Rules of debit and credit"
+  },
+  {
+   "id": "11-keac1-3.q2",
+   "q": "An increase in liabilities is:",
+   "options": [
+    "Credited",
+    "Debited",
+    "Ignored",
+    "Doubled"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rule.",
+   "topic": "Rules of debit and credit"
+  },
+  {
+   "id": "11-keac1-3.q3",
+   "q": "The book of original entry:",
+   "options": [
+    "Journal",
+    "Ledger",
+    "Trial balance",
+    "Balance sheet"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "First record.",
+   "topic": "Journal and ledger"
+  },
+  {
+   "id": "11-keac1-3.q4",
+   "q": "Transferring entries to accounts is:",
+   "options": [
+    "Posting",
+    "Balancing",
+    "Casting",
+    "Auditing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ledger.",
+   "topic": "Journal and ledger"
+  },
+  {
+   "id": "11-keac1-3.q5",
+   "q": "Goods bought for cash: debit",
+   "options": [
+    "Purchases account",
+    "Cash account",
+    "Sales account",
+    "Capital account"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Expense.",
+   "topic": "Rules of debit and credit"
+  }
+ ],
+ "11-keac1-4": [
+  {
+   "id": "11-keac1-4.q1",
+   "q": "Credit purchases of goods are recorded in the:",
+   "options": [
+    "Purchases book",
+    "Cash book",
+    "Sales book",
+    "Journal proper"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Credit only.",
+   "topic": "Purchases and sales books"
+  },
+  {
+   "id": "11-keac1-4.q2",
+   "q": "Cash book is both a journal and a:",
+   "options": [
+    "Ledger",
+    "Balance sheet",
+    "Trial balance",
+    "Voucher"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dual role.",
+   "topic": "Cash book"
+  },
+  {
+   "id": "11-keac1-4.q3",
+   "q": "Fixed amount given to petty cashier:",
+   "options": [
+    "Imprest system",
+    "Float",
+    "Advance",
+    "Salary"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Imprest.",
+   "topic": "Petty cash book"
+  },
+  {
+   "id": "11-keac1-4.q4",
+   "q": "Goods returned by customers go to:",
+   "options": [
+    "Sales returns book",
+    "Purchases book",
+    "Cash book",
+    "Petty cash book"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Returns inward.",
+   "topic": "Returns books"
+  },
+  {
+   "id": "11-keac1-4.q5",
+   "q": "A contra entry affects:",
+   "options": [
+    "Cash and bank columns",
+    "Sales only",
+    "Capital only",
+    "Purchases only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Both.",
+   "topic": "Cash book"
+  }
+ ],
+ "11-keac1-5": [
+  {
+   "id": "11-keac1-5.q1",
+   "q": "BRS is prepared by the:",
+   "options": [
+    "Business",
+    "Bank",
+    "Customer's friend",
+    "Government"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Customer.",
+   "topic": "Purpose"
+  },
+  {
+   "id": "11-keac1-5.q2",
+   "q": "Bank charges not recorded in cash book make the passbook balance:",
+   "options": [
+    "Lower",
+    "Higher",
+    "Same",
+    "Zero"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Debited by bank.",
+   "topic": "Causes"
+  },
+  {
+   "id": "11-keac1-5.q3",
+   "q": "Cheques deposited but not yet credited make the passbook balance:",
+   "options": [
+    "Lower",
+    "Higher",
+    "Same",
+    "Negative always"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Not cleared.",
+   "topic": "Causes"
+  },
+  {
+   "id": "11-keac1-5.q4",
+   "q": "Interest allowed by bank increases the:",
+   "options": [
+    "Passbook balance",
+    "Cash book balance only",
+    "Capital",
+    "Liabilities"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Credit.",
+   "topic": "Causes"
+  },
+  {
+   "id": "11-keac1-5.q5",
+   "q": "Excess of payments over deposits in bank:",
+   "options": [
+    "Overdraft",
+    "Surplus",
+    "Reserve",
+    "Capital"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Negative.",
+   "topic": "Overdraft"
+  }
+ ],
+ "11-keac1-6": [
+  {
+   "id": "11-keac1-6.q1",
+   "q": "Recording a capital item as revenue is an error of:",
+   "options": [
+    "Principle",
+    "Omission",
+    "Commission",
+    "Compensation"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Wrong rule.",
+   "topic": "Types of errors"
+  },
+  {
+   "id": "11-keac1-6.q2",
+   "q": "Transaction not recorded at all is an error of:",
+   "options": [
+    "Complete omission",
+    "Commission",
+    "Principle",
+    "Compensation"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Missed.",
+   "topic": "Types of errors"
+  },
+  {
+   "id": "11-keac1-6.q3",
+   "q": "A trial balance checks:",
+   "options": [
+    "Arithmetical accuracy",
+    "Profit",
+    "Tax",
+    "Cash only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Totals.",
+   "topic": "Trial balance"
+  },
+  {
+   "id": "11-keac1-6.q4",
+   "q": "Temporary account to balance the trial balance:",
+   "options": [
+    "Suspense account",
+    "Capital account",
+    "Sales account",
+    "Cash account"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Placeholder.",
+   "topic": "Rectification"
+  },
+  {
+   "id": "11-keac1-6.q5",
+   "q": "Errors that cancel each other:",
+   "options": [
+    "Compensating errors",
+    "Errors of principle",
+    "Omission",
+    "Duplication"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Offset.",
+   "topic": "Types of errors"
+  }
+ ],
+ "11-keac1-7": [
+  {
+   "id": "11-keac1-7.q1",
+   "q": "Equal depreciation every year:",
+   "options": [
+    "Straight line method",
+    "WDV method",
+    "Annuity method",
+    "Sinking fund"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fixed amount.",
+   "topic": "Straight line method"
+  },
+  {
+   "id": "11-keac1-7.q2",
+   "q": "Depreciation on reducing balance:",
+   "options": [
+    "WDV method",
+    "SLM",
+    "Revaluation",
+    "Depletion"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rate.",
+   "topic": "Written down value"
+  },
+  {
+   "id": "11-keac1-7.q3",
+   "q": "A cause of depreciation:",
+   "options": [
+    "Wear and tear",
+    "Inflation only",
+    "Taxes",
+    "Dividends"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Use.",
+   "topic": "Depreciation"
+  },
+  {
+   "id": "11-keac1-7.q4",
+   "q": "Provision for doubtful debts is a:",
+   "options": [
+    "Charge against profit",
+    "Appropriation of profit",
+    "Capital",
+    "Asset"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Expected loss.",
+   "topic": "Provisions and reserves"
+  },
+  {
+   "id": "11-keac1-7.q5",
+   "q": "General reserve is an:",
+   "options": [
+    "Appropriation of profit",
+    "Expense",
+    "Liability to outsiders",
+    "Asset"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Retained.",
+   "topic": "Provisions and reserves"
+  }
+ ],
+ "11-keac2-1": [
+  {
+   "id": "11-keac2-1.q1",
+   "q": "Gross profit is found in the:",
+   "options": [
+    "Trading account",
+    "Balance sheet",
+    "Cash book",
+    "Journal"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Direct.",
+   "topic": "Trading account"
+  },
+  {
+   "id": "11-keac2-1.q2",
+   "q": "Office rent is shown in the:",
+   "options": [
+    "Profit and loss account",
+    "Trading account",
+    "Balance sheet",
+    "Cash book only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Indirect.",
+   "topic": "Profit and loss account"
+  },
+  {
+   "id": "11-keac2-1.q3",
+   "q": "Purchase of machinery is:",
+   "options": [
+    "Capital expenditure",
+    "Revenue expenditure",
+    "Deferred revenue",
+    "Income"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Asset.",
+   "topic": "Capital vs revenue"
+  },
+  {
+   "id": "11-keac2-1.q4",
+   "q": "The balance sheet shows financial position on:",
+   "options": [
+    "A particular date",
+    "A period",
+    "A month only",
+    "Never"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Snapshot.",
+   "topic": "Balance sheet"
+  },
+  {
+   "id": "11-keac2-1.q5",
+   "q": "Carriage inward is shown in the:",
+   "options": [
+    "Trading account",
+    "P&L account",
+    "Balance sheet",
+    "Capital account"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Direct expense.",
+   "topic": "Trading account"
+  }
+ ],
+ "11-keac2-2": [
+  {
+   "id": "11-keac2-2.q1",
+   "q": "Outstanding salary is shown as a:",
+   "options": [
+    "Liability",
+    "Asset",
+    "Income",
+    "Capital"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Unpaid.",
+   "topic": "Expenses"
+  },
+  {
+   "id": "11-keac2-2.q2",
+   "q": "Prepaid insurance is an:",
+   "options": [
+    "Asset",
+    "Liability",
+    "Expense only",
+    "Income"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Paid ahead.",
+   "topic": "Expenses"
+  },
+  {
+   "id": "11-keac2-2.q3",
+   "q": "Accrued income is shown on the:",
+   "options": [
+    "Assets side",
+    "Liabilities side",
+    "Capital",
+    "Not shown"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Receivable.",
+   "topic": "Incomes"
+  },
+  {
+   "id": "11-keac2-2.q4",
+   "q": "Closing stock in trading account is shown on the:",
+   "options": [
+    "Credit side",
+    "Debit side",
+    "Not shown",
+    "Capital"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Reduces cost.",
+   "topic": "Others"
+  },
+  {
+   "id": "11-keac2-2.q5",
+   "q": "Income received in advance is a:",
+   "options": [
+    "Liability",
+    "Asset",
+    "Expense",
+    "Gain"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Unearned.",
+   "topic": "Incomes"
+  }
+ ],
+ "12-leac1-1": [
+  {
+   "id": "12-leac1-1.q1",
+   "q": "Partnership is governed by the Act of:",
+   "options": [
+    "1932",
+    "1956",
+    "2013",
+    "1872"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Indian Partnership Act.",
+   "topic": "Partnership"
+  },
+  {
+   "id": "12-leac1-1.q2",
+   "q": "Without a deed, profits are shared:",
+   "options": [
+    "Equally",
+    "By capital",
+    "By age",
+    "Not at all"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Default.",
+   "topic": "No deed"
+  },
+  {
+   "id": "12-leac1-1.q3",
+   "q": "Interest on a partner's loan without deed:",
+   "options": [
+    "6% p.a.",
+    "12% p.a.",
+    "No interest",
+    "10% p.a."
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Default.",
+   "topic": "No deed"
+  },
+  {
+   "id": "12-leac1-1.q4",
+   "q": "Appropriation of profits is shown in:",
+   "options": [
+    "P&L Appropriation account",
+    "Trading account",
+    "Cash book",
+    "Balance sheet only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Distribution.",
+   "topic": "P&L Appropriation"
+  },
+  {
+   "id": "12-leac1-1.q5",
+   "q": "Under fixed capital method, current accounts record:",
+   "options": [
+    "Drawings and interest",
+    "Only capital",
+    "Only assets",
+    "Loans"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Changes.",
+   "topic": "Capital accounts"
+  }
+ ],
+ "12-leac1-2": [
+  {
+   "id": "12-leac1-2.q1",
+   "q": "Sacrificing ratio = old ratio minus:",
+   "options": [
+    "New ratio",
+    "Gaining ratio",
+    "Capital ratio",
+    "Equal ratio"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Formula.",
+   "topic": "Sacrificing ratio"
+  },
+  {
+   "id": "12-leac1-2.q2",
+   "q": "Revaluation profit is shared in the:",
+   "options": [
+    "Old ratio",
+    "New ratio",
+    "Equal ratio",
+    "Capital ratio"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Before admission.",
+   "topic": "Revaluation"
+  },
+  {
+   "id": "12-leac1-2.q3",
+   "q": "Goodwill is an:",
+   "options": [
+    "Intangible asset",
+    "Tangible asset",
+    "Liability",
+    "Expense"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Reputation.",
+   "topic": "Goodwill"
+  },
+  {
+   "id": "12-leac1-2.q4",
+   "q": "Premium for goodwill is shared by old partners in:",
+   "options": [
+    "Sacrificing ratio",
+    "Gaining ratio",
+    "New ratio",
+    "Capital ratio"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Compensation.",
+   "topic": "Goodwill"
+  },
+  {
+   "id": "12-leac1-2.q5",
+   "q": "Revaluation account is also called:",
+   "options": [
+    "Profit and loss adjustment account",
+    "Realisation account",
+    "Capital account",
+    "Current account"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Name.",
+   "topic": "Revaluation"
+  }
+ ],
+ "12-leac1-3": [
+  {
+   "id": "12-leac1-3.q1",
+   "q": "Gaining ratio = new ratio minus:",
+   "options": [
+    "Old ratio",
+    "Sacrificing ratio",
+    "Capital ratio",
+    "Equal ratio"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Formula.",
+   "topic": "Gaining ratio"
+  },
+  {
+   "id": "12-leac1-3.q2",
+   "q": "Goodwill of retiring partner is borne by gaining partners in:",
+   "options": [
+    "Gaining ratio",
+    "Old ratio",
+    "Equal ratio",
+    "Capital ratio"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Compensation.",
+   "topic": "Goodwill"
+  },
+  {
+   "id": "12-leac1-3.q3",
+   "q": "Amount due to a deceased partner goes to:",
+   "options": [
+    "Executors",
+    "Creditors",
+    "Bank",
+    "Government"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Legal heirs.",
+   "topic": "Death"
+  },
+  {
+   "id": "12-leac1-3.q4",
+   "q": "Unpaid amount to retiring partner is shown as:",
+   "options": [
+    "Loan",
+    "Capital",
+    "Income",
+    "Expense"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Liability.",
+   "topic": "Settlement"
+  },
+  {
+   "id": "12-leac1-3.q5",
+   "q": "Profit till date of death can be based on:",
+   "options": [
+    "Time or turnover",
+    "Guesswork",
+    "Age",
+    "Capital only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Basis.",
+   "topic": "Death"
+  }
+ ],
+ "12-leac1-4": [
+  {
+   "id": "12-leac1-4.q1",
+   "q": "Assets are transferred on dissolution to:",
+   "options": [
+    "Realisation account",
+    "Revaluation account",
+    "Trading account",
+    "Capital account"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sale.",
+   "topic": "Realisation account"
+  },
+  {
+   "id": "12-leac1-4.q2",
+   "q": "First to be paid on dissolution:",
+   "options": [
+    "Outside creditors",
+    "Partners' capital",
+    "Partners' loans",
+    "Goodwill"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Priority.",
+   "topic": "Order of payment"
+  },
+  {
+   "id": "12-leac1-4.q3",
+   "q": "Profit on realisation is shared in:",
+   "options": [
+    "Profit-sharing ratio",
+    "Capital ratio",
+    "Equal ratio always",
+    "Sacrificing ratio"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ratio.",
+   "topic": "Realisation account"
+  },
+  {
+   "id": "12-leac1-4.q4",
+   "q": "Dissolution of partnership firm means:",
+   "options": [
+    "Firm closes",
+    "Partner joins",
+    "Profit rises",
+    "New deed"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "End.",
+   "topic": "Dissolution"
+  },
+  {
+   "id": "12-leac1-4.q5",
+   "q": "Realisation expenses are debited to:",
+   "options": [
+    "Realisation account",
+    "Capital account",
+    "Cash only",
+    "Revaluation"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Cost of closing.",
+   "topic": "Realisation account"
+  }
+ ],
+ "12-leac2-1": [
+  {
+   "id": "12-leac2-1.q1",
+   "q": "Maximum capital a company can raise:",
+   "options": [
+    "Authorised capital",
+    "Paid-up capital",
+    "Called-up capital",
+    "Reserve capital"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "MoA.",
+   "topic": "Share capital"
+  },
+  {
+   "id": "12-leac2-1.q2",
+   "q": "Issue above face value is at:",
+   "options": [
+    "Premium",
+    "Discount",
+    "Par",
+    "Loss"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Extra.",
+   "topic": "Issue"
+  },
+  {
+   "id": "12-leac2-1.q3",
+   "q": "Premium is credited to:",
+   "options": [
+    "Securities Premium account",
+    "Capital account",
+    "Revenue",
+    "Sales"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Reserve.",
+   "topic": "Issue"
+  },
+  {
+   "id": "12-leac2-1.q4",
+   "q": "Gain on re-issue of forfeited shares goes to:",
+   "options": [
+    "Capital reserve",
+    "General reserve",
+    "P&L",
+    "Cash"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Capital profit.",
+   "topic": "Forfeiture and re-issue"
+  },
+  {
+   "id": "12-leac2-1.q5",
+   "q": "Shares with fixed dividend priority:",
+   "options": [
+    "Preference shares",
+    "Equity shares",
+    "Debentures",
+    "Bonds"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Priority.",
+   "topic": "Types"
+  }
+ ],
+ "12-leac2-2": [
+  {
+   "id": "12-leac2-2.q1",
+   "q": "Debenture holders are:",
+   "options": [
+    "Creditors",
+    "Owners",
+    "Partners",
+    "Directors"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Lenders.",
+   "topic": "Debentures"
+  },
+  {
+   "id": "12-leac2-2.q2",
+   "q": "Interest on debentures is a:",
+   "options": [
+    "Charge against profit",
+    "Appropriation",
+    "Dividend",
+    "Capital"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fixed.",
+   "topic": "Debentures"
+  },
+  {
+   "id": "12-leac2-2.q3",
+   "q": "Loss on issue of debentures is written off from:",
+   "options": [
+    "Securities premium or P&L",
+    "Capital",
+    "Cash",
+    "Sales"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Write-off.",
+   "topic": "Issue"
+  },
+  {
+   "id": "12-leac2-2.q4",
+   "q": "Debentures given as extra security:",
+   "options": [
+    "Collateral",
+    "Premium",
+    "Par",
+    "Discount"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Security.",
+   "topic": "Collateral"
+  },
+  {
+   "id": "12-leac2-2.q5",
+   "q": "Repayment of debentures is:",
+   "options": [
+    "Redemption",
+    "Forfeiture",
+    "Reissue",
+    "Allotment"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Return.",
+   "topic": "Redemption"
+  }
+ ],
+ "12-leac2-3": [
+  {
+   "id": "12-leac2-3.q1",
+   "q": "Company accounts follow:",
+   "options": [
+    "Schedule III of Companies Act 2013",
+    "Partnership Act",
+    "Income Tax Act only",
+    "GST rules"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Format.",
+   "topic": "Schedule III"
+  },
+  {
+   "id": "12-leac2-3.q2",
+   "q": "Trade receivables are:",
+   "options": [
+    "Current assets",
+    "Non-current assets",
+    "Equity",
+    "Liabilities"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Short term.",
+   "topic": "Balance sheet"
+  },
+  {
+   "id": "12-leac2-3.q3",
+   "q": "Long-term borrowings are:",
+   "options": [
+    "Non-current liabilities",
+    "Current liabilities",
+    "Equity",
+    "Assets"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Over a year.",
+   "topic": "Balance sheet"
+  },
+  {
+   "id": "12-leac2-3.q4",
+   "q": "Share capital comes under:",
+   "options": [
+    "Shareholders' funds",
+    "Current liabilities",
+    "Assets",
+    "Revenue"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Equity.",
+   "topic": "Balance sheet"
+  },
+  {
+   "id": "12-leac2-3.q5",
+   "q": "Details of items are given in:",
+   "options": [
+    "Notes to accounts",
+    "Cash book",
+    "Journal",
+    "Ledger"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Explanation.",
+   "topic": "Notes to accounts"
+  }
+ ],
+ "12-leac2-4": [
+  {
+   "id": "12-leac2-4.q1",
+   "q": "Items as percentage of total:",
+   "options": [
+    "Common-size statement",
+    "Comparative statement",
+    "Ratio",
+    "Cash flow"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Percent.",
+   "topic": "Common-size statements"
+  },
+  {
+   "id": "12-leac2-4.q2",
+   "q": "Comparing two years' figures:",
+   "options": [
+    "Comparative statement",
+    "Common-size",
+    "Trial balance",
+    "Journal"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Years.",
+   "topic": "Comparative statements"
+  },
+  {
+   "id": "12-leac2-4.q3",
+   "q": "Ability to pay short-term debts:",
+   "options": [
+    "Liquidity",
+    "Solvency",
+    "Profitability",
+    "Efficiency"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Short term.",
+   "topic": "Objectives"
+  },
+  {
+   "id": "12-leac2-4.q4",
+   "q": "A limitation of analysis:",
+   "options": [
+    "Ignores price-level changes",
+    "Too accurate",
+    "Free of errors",
+    "Includes everything"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Inflation.",
+   "topic": "Limitations"
+  },
+  {
+   "id": "12-leac2-4.q5",
+   "q": "Horizontal analysis is the same as:",
+   "options": [
+    "Comparative analysis",
+    "Vertical analysis",
+    "Ratio",
+    "Fund flow"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Across years.",
+   "topic": "Comparative statements"
+  }
+ ],
+ "12-leac2-5": [
+  {
+   "id": "12-leac2-5.q1",
+   "q": "Current ratio = current assets divided by:",
+   "options": [
+    "Current liabilities",
+    "Total assets",
+    "Equity",
+    "Sales"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Formula.",
+   "topic": "Liquidity"
+  },
+  {
+   "id": "12-leac2-5.q2",
+   "q": "Ideal current ratio is often said to be:",
+   "options": [
+    "2:1",
+    "1:2",
+    "5:1",
+    "1:1 always"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Norm.",
+   "topic": "Liquidity"
+  },
+  {
+   "id": "12-leac2-5.q3",
+   "q": "Quick ratio excludes:",
+   "options": [
+    "Inventory and prepaid expenses",
+    "Cash",
+    "Debtors",
+    "Bank"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Liquid.",
+   "topic": "Liquidity"
+  },
+  {
+   "id": "12-leac2-5.q4",
+   "q": "Debt-equity ratio measures:",
+   "options": [
+    "Solvency",
+    "Liquidity",
+    "Activity",
+    "Market value"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Long term.",
+   "topic": "Solvency"
+  },
+  {
+   "id": "12-leac2-5.q5",
+   "q": "Gross profit ratio = gross profit divided by:",
+   "options": [
+    "Revenue from operations",
+    "Assets",
+    "Equity",
+    "Debt"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sales.",
+   "topic": "Profitability"
+  }
+ ],
+ "12-leac2-6": [
+  {
+   "id": "12-leac2-6.q1",
+   "q": "Cash flow statement is prepared as per:",
+   "options": [
+    "AS-3",
+    "AS-1",
+    "AS-10",
+    "AS-26"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Standard.",
+   "topic": "Purpose"
+  },
+  {
+   "id": "12-leac2-6.q2",
+   "q": "Purchase of machinery is:",
+   "options": [
+    "Investing activity",
+    "Operating activity",
+    "Financing activity",
+    "None"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Asset.",
+   "topic": "Investing"
+  },
+  {
+   "id": "12-leac2-6.q3",
+   "q": "Issue of shares is:",
+   "options": [
+    "Financing activity",
+    "Investing",
+    "Operating",
+    "None"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Capital.",
+   "topic": "Financing"
+  },
+  {
+   "id": "12-leac2-6.q4",
+   "q": "Depreciation is added back because it is:",
+   "options": [
+    "Non-cash expense",
+    "Cash expense",
+    "Income",
+    "Liability"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Indirect.",
+   "topic": "Operating"
+  },
+  {
+   "id": "12-leac2-6.q5",
+   "q": "Cash received from customers is:",
+   "options": [
+    "Operating activity",
+    "Financing",
+    "Investing",
+    "None"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Main business.",
+   "topic": "Operating"
+  }
+ ],
+ "12-leca1-1": [
+  {
+   "id": "12-leca1-1.q1",
+   "q": "A benefit of computerised accounting:",
+   "options": [
+    "Speed and accuracy",
+    "More paper",
+    "Slow reports",
+    "No backups"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Advantage.",
+   "topic": "Advantages"
+  },
+  {
+   "id": "12-leca1-1.q2",
+   "q": "A limitation of CAS:",
+   "options": [
+    "Risk of data loss",
+    "Too accurate",
+    "Never needs training",
+    "Free forever"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Risk.",
+   "topic": "Limitations"
+  },
+  {
+   "id": "12-leca1-1.q3",
+   "q": "Accounting software example:",
+   "options": [
+    "Tally",
+    "Paint",
+    "Chrome",
+    "WhatsApp"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Software.",
+   "topic": "Meaning"
+  },
+  {
+   "id": "12-leca1-1.q4",
+   "q": "People who use the system are a:",
+   "options": [
+    "Component",
+    "Liability",
+    "Ledger",
+    "Ratio"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Parts.",
+   "topic": "Components"
+  },
+  {
+   "id": "12-leca1-1.q5",
+   "q": "Grouping accounts in software uses:",
+   "options": [
+    "Codes",
+    "Colours",
+    "Pictures",
+    "Songs"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Coding.",
+   "topic": "Meaning"
+  }
+ ],
+ "12-leca1-2": [
+  {
+   "id": "12-leca1-2.q1",
+   "q": "A formula in a spreadsheet begins with:",
+   "options": [
+    "=",
+    "#",
+    "@",
+    "%"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Start.",
+   "topic": "Formulas"
+  },
+  {
+   "id": "12-leca1-2.q2",
+   "q": "Intersection of row and column:",
+   "options": [
+    "Cell",
+    "Sheet",
+    "Book",
+    "Chart"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Unit.",
+   "topic": "Structure"
+  },
+  {
+   "id": "12-leca1-2.q3",
+   "q": "$A$1 is an:",
+   "options": [
+    "Absolute reference",
+    "Relative reference",
+    "Function",
+    "Chart"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fixed.",
+   "topic": "References"
+  },
+  {
+   "id": "12-leca1-2.q4",
+   "q": "Function to add numbers:",
+   "options": [
+    "SUM",
+    "IF",
+    "LEN",
+    "NOW"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Total.",
+   "topic": "Functions"
+  },
+  {
+   "id": "12-leca1-2.q5",
+   "q": "Function to test a condition:",
+   "options": [
+    "IF",
+    "SUM",
+    "MAX",
+    "COUNT"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Logic.",
+   "topic": "Functions"
+  }
+ ],
+ "12-leca1-3": [
+  {
+   "id": "12-leca1-3.q1",
+   "q": "Function for loan instalment:",
+   "options": [
+    "PMT",
+    "SUM",
+    "IF",
+    "LEN"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Payment.",
+   "topic": "Loan schedule"
+  },
+  {
+   "id": "12-leca1-3.q2",
+   "q": "Function for straight line depreciation:",
+   "options": [
+    "SLN",
+    "DDB",
+    "PV",
+    "NPV"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Straight line.",
+   "topic": "Depreciation"
+  },
+  {
+   "id": "12-leca1-3.q3",
+   "q": "Payroll includes basic pay and:",
+   "options": [
+    "Allowances and deductions",
+    "Only tax",
+    "Only bonus",
+    "Nothing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Salary.",
+   "topic": "Payroll"
+  },
+  {
+   "id": "12-leca1-3.q4",
+   "q": "DA in payroll stands for:",
+   "options": [
+    "Dearness allowance",
+    "Daily account",
+    "Direct asset",
+    "Due amount"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Allowance.",
+   "topic": "Payroll"
+  },
+  {
+   "id": "12-leca1-3.q5",
+   "q": "Business data in spreadsheets helps:",
+   "options": [
+    "Quick calculations",
+    "Slower work",
+    "More errors",
+    "Lost data"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Use.",
+   "topic": "Asset accounting"
+  }
+ ],
+ "12-leca1-4": [
+  {
+   "id": "12-leca1-4.q1",
+   "q": "Parts of a whole are shown by a:",
+   "options": [
+    "Pie chart",
+    "Line chart",
+    "Scatter",
+    "Bar only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Share.",
+   "topic": "Pie"
+  },
+  {
+   "id": "12-leca1-4.q2",
+   "q": "Trends over time are shown by a:",
+   "options": [
+    "Line chart",
+    "Pie chart",
+    "Table",
+    "Map"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Time.",
+   "topic": "Line"
+  },
+  {
+   "id": "12-leca1-4.q3",
+   "q": "Vertical bars are a:",
+   "options": [
+    "Column chart",
+    "Pie chart",
+    "Line chart",
+    "Doughnut"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Columns.",
+   "topic": "Column and bar"
+  },
+  {
+   "id": "12-leca1-4.q4",
+   "q": "Charts make data:",
+   "options": [
+    "Easier to understand",
+    "Harder",
+    "Secret",
+    "Wrong"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Purpose.",
+   "topic": "Purpose"
+  },
+  {
+   "id": "12-leca1-4.q5",
+   "q": "Horizontal bars are a:",
+   "options": [
+    "Bar chart",
+    "Column chart",
+    "Line chart",
+    "Pie"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bars.",
+   "topic": "Column and bar"
+  }
+ ],
+ "11-kecs1-1": [
+  {
+   "id": "11-kecs1-1.q1",
+   "q": "The brain of the computer:",
+   "options": [
+    "CPU",
+    "Monitor",
+    "Keyboard",
+    "Printer"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Processing.",
+   "topic": "Components"
+  },
+  {
+   "id": "11-kecs1-1.q2",
+   "q": "Volatile memory:",
+   "options": [
+    "RAM",
+    "ROM",
+    "HDD",
+    "SSD"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Loses data.",
+   "topic": "Memory"
+  },
+  {
+   "id": "11-kecs1-1.q3",
+   "q": "Operating system is:",
+   "options": [
+    "System software",
+    "Application software",
+    "Hardware",
+    "Virus"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Manages.",
+   "topic": "Software"
+  },
+  {
+   "id": "11-kecs1-1.q4",
+   "q": "1 byte equals:",
+   "options": [
+    "8 bits",
+    "4 bits",
+    "16 bits",
+    "1024 bits"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Unit.",
+   "topic": "Units"
+  },
+  {
+   "id": "11-kecs1-1.q5",
+   "q": "Fastest memory close to CPU:",
+   "options": [
+    "Cache",
+    "HDD",
+    "Pen drive",
+    "DVD"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Speed.",
+   "topic": "Memory"
+  }
+ ],
+ "11-kecs1-2": [
+  {
+   "id": "11-kecs1-2.q1",
+   "q": "Binary uses base:",
+   "options": [
+    "2",
+    "8",
+    "10",
+    "16"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Two digits.",
+   "topic": "Number systems"
+  },
+  {
+   "id": "11-kecs1-2.q2",
+   "q": "Decimal 10 in binary:",
+   "options": [
+    "1010",
+    "1001",
+    "1100",
+    "0110"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "8+2.",
+   "topic": "Conversion"
+  },
+  {
+   "id": "11-kecs1-2.q3",
+   "q": "Hexadecimal digit F equals:",
+   "options": [
+    "15",
+    "16",
+    "14",
+    "10"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Max digit.",
+   "topic": "Number systems"
+  },
+  {
+   "id": "11-kecs1-2.q4",
+   "q": "Encoding for all world scripts:",
+   "options": [
+    "Unicode",
+    "ASCII",
+    "EBCDIC",
+    "BCD"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Universal.",
+   "topic": "Encoding"
+  },
+  {
+   "id": "11-kecs1-2.q5",
+   "q": "ASCII uses how many bits?",
+   "options": [
+    "7",
+    "16",
+    "32",
+    "4"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Original.",
+   "topic": "Encoding"
+  }
+ ],
+ "11-kecs1-3": [
+  {
+   "id": "11-kecs1-3.q1",
+   "q": "Devices connected over the internet:",
+   "options": [
+    "IoT",
+    "AI",
+    "VR",
+    "OS"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Things.",
+   "topic": "IoT and cloud"
+  },
+  {
+   "id": "11-kecs1-3.q2",
+   "q": "Software delivered over the internet:",
+   "options": [
+    "SaaS",
+    "IaaS",
+    "Hardware",
+    "ROM"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Service.",
+   "topic": "IoT and cloud"
+  },
+  {
+   "id": "11-kecs1-3.q3",
+   "q": "A distributed shared ledger:",
+   "options": [
+    "Blockchain",
+    "Cache",
+    "Compiler",
+    "RAM"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Secure.",
+   "topic": "Blockchain and AR/VR"
+  },
+  {
+   "id": "11-kecs1-3.q4",
+   "q": "Overlaying digital objects on the real world:",
+   "options": [
+    "Augmented reality",
+    "Virtual reality",
+    "Big data",
+    "Cloud"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "AR.",
+   "topic": "Blockchain and AR/VR"
+  },
+  {
+   "id": "11-kecs1-3.q5",
+   "q": "Machines learning from data:",
+   "options": [
+    "Machine learning",
+    "Compilation",
+    "Encoding",
+    "Printing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "ML.",
+   "topic": "AI and ML"
+  }
+ ],
+ "11-kecs1-4": [
+  {
+   "id": "11-kecs1-4.q1",
+   "q": "Step-by-step solution to a problem:",
+   "options": [
+    "Algorithm",
+    "Compiler",
+    "Bug",
+    "Virus"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Steps.",
+   "topic": "Algorithm"
+  },
+  {
+   "id": "11-kecs1-4.q2",
+   "q": "Diamond shape in flowchart means:",
+   "options": [
+    "Decision",
+    "Process",
+    "Start",
+    "Input"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Condition.",
+   "topic": "Representation"
+  },
+  {
+   "id": "11-kecs1-4.q3",
+   "q": "Fixing errors in a program:",
+   "options": [
+    "Debugging",
+    "Compiling",
+    "Coding",
+    "Typing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bugs.",
+   "topic": "Steps"
+  },
+  {
+   "id": "11-kecs1-4.q4",
+   "q": "Breaking a problem into parts:",
+   "options": [
+    "Decomposition",
+    "Iteration",
+    "Selection",
+    "Sorting"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Divide.",
+   "topic": "Decomposition"
+  },
+  {
+   "id": "11-kecs1-4.q5",
+   "q": "Algorithm written in plain English-like steps:",
+   "options": [
+    "Pseudocode",
+    "Machine code",
+    "Binary",
+    "Assembly"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Informal.",
+   "topic": "Representation"
+  }
+ ],
+ "11-kecs1-5": [
+  {
+   "id": "11-kecs1-5.q1",
+   "q": "Output of 7 // 2 in Python:",
+   "options": [
+    "3",
+    "3.5",
+    "4",
+    "1"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Floor division.",
+   "topic": "Operators"
+  },
+  {
+   "id": "11-kecs1-5.q2",
+   "q": "Output of 7 % 3:",
+   "options": [
+    "1",
+    "2",
+    "0",
+    "3"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Remainder.",
+   "topic": "Operators"
+  },
+  {
+   "id": "11-kecs1-5.q3",
+   "q": "An immutable type:",
+   "options": [
+    "tuple",
+    "list",
+    "dict",
+    "set"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fixed.",
+   "topic": "Data types"
+  },
+  {
+   "id": "11-kecs1-5.q4",
+   "q": "Function to take user input:",
+   "options": [
+    "input()",
+    "print()",
+    "len()",
+    "type()"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Read.",
+   "topic": "Basics"
+  },
+  {
+   "id": "11-kecs1-5.q5",
+   "q": "Missing colon after if gives a:",
+   "options": [
+    "Syntax error",
+    "Logical error",
+    "Runtime error",
+    "No error"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Grammar.",
+   "topic": "Errors"
+  }
+ ],
+ "11-kecs1-6": [
+  {
+   "id": "11-kecs1-6.q1",
+   "q": "range(1,5) gives:",
+   "options": [
+    "1,2,3,4",
+    "1,2,3,4,5",
+    "0,1,2,3,4",
+    "2,3,4,5"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Stop excluded.",
+   "topic": "Loops"
+  },
+  {
+   "id": "11-kecs1-6.q2",
+   "q": "Exit a loop immediately:",
+   "options": [
+    "break",
+    "continue",
+    "pass",
+    "return"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Stop.",
+   "topic": "break and continue"
+  },
+  {
+   "id": "11-kecs1-6.q3",
+   "q": "Skip to the next iteration:",
+   "options": [
+    "continue",
+    "break",
+    "exit",
+    "stop"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Skip.",
+   "topic": "break and continue"
+  },
+  {
+   "id": "11-kecs1-6.q4",
+   "q": "Python blocks are made by:",
+   "options": [
+    "Indentation",
+    "Braces",
+    "Semicolons",
+    "Brackets"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Spaces.",
+   "topic": "Indentation"
+  },
+  {
+   "id": "11-kecs1-6.q5",
+   "q": "A loop that runs while a condition is true:",
+   "options": [
+    "while",
+    "for",
+    "if",
+    "def"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Condition.",
+   "topic": "Loops"
+  }
+ ],
+ "11-kecs1-7": [
+  {
+   "id": "11-kecs1-7.q1",
+   "q": "Keyword to define a function:",
+   "options": [
+    "def",
+    "func",
+    "define",
+    "fun"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Python.",
+   "topic": "Defining"
+  },
+  {
+   "id": "11-kecs1-7.q2",
+   "q": "Keyword to send a value back:",
+   "options": [
+    "return",
+    "print",
+    "yield only",
+    "break"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Output.",
+   "topic": "Arguments"
+  },
+  {
+   "id": "11-kecs1-7.q3",
+   "q": "Variable defined inside a function is:",
+   "options": [
+    "Local",
+    "Global",
+    "Constant",
+    "Built-in"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Scope.",
+   "topic": "Scope"
+  },
+  {
+   "id": "11-kecs1-7.q4",
+   "q": "math.sqrt(16) returns:",
+   "options": [
+    "4.0",
+    "16",
+    "8",
+    "2"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Square root.",
+   "topic": "Modules"
+  },
+  {
+   "id": "11-kecs1-7.q5",
+   "q": "random.randint(1,6) gives a number from:",
+   "options": [
+    "1 to 6",
+    "0 to 5",
+    "1 to 5",
+    "0 to 6"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Inclusive.",
+   "topic": "Modules"
+  }
+ ],
+ "11-kecs1-8": [
+  {
+   "id": "11-kecs1-8.q1",
+   "q": "'abc'[1] is:",
+   "options": [
+    "'b'",
+    "'a'",
+    "'c'",
+    "Error"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Index from 0.",
+   "topic": "Indexing and slicing"
+  },
+  {
+   "id": "11-kecs1-8.q2",
+   "q": "'hello'[-1] is:",
+   "options": [
+    "'o'",
+    "'h'",
+    "'l'",
+    "Error"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Last.",
+   "topic": "Indexing and slicing"
+  },
+  {
+   "id": "11-kecs1-8.q3",
+   "q": "'ab' * 3 gives:",
+   "options": [
+    "'ababab'",
+    "'ab3'",
+    "Error",
+    "'aaabbb'"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Repeat.",
+   "topic": "Operations"
+  },
+  {
+   "id": "11-kecs1-8.q4",
+   "q": "len('python') is:",
+   "options": [
+    "6",
+    "5",
+    "7",
+    "0"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Length.",
+   "topic": "Methods"
+  },
+  {
+   "id": "11-kecs1-8.q5",
+   "q": "'Hello'.upper() gives:",
+   "options": [
+    "'HELLO'",
+    "'hello'",
+    "'Hello'",
+    "Error"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Case.",
+   "topic": "Methods"
+  }
+ ],
+ "11-kecs1-9": [
+  {
+   "id": "11-kecs1-9.q1",
+   "q": "Add an item at the end:",
+   "options": [
+    "append()",
+    "insert()",
+    "pop()",
+    "remove()"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "End.",
+   "topic": "Methods"
+  },
+  {
+   "id": "11-kecs1-9.q2",
+   "q": "Remove and return last item:",
+   "options": [
+    "pop()",
+    "remove()",
+    "del",
+    "clear()"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Last.",
+   "topic": "Methods"
+  },
+  {
+   "id": "11-kecs1-9.q3",
+   "q": "Lists are:",
+   "options": [
+    "Mutable",
+    "Immutable",
+    "Fixed",
+    "Read-only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Changeable.",
+   "topic": "Lists"
+  },
+  {
+   "id": "11-kecs1-9.q4",
+   "q": "[1,2]+[3] gives:",
+   "options": [
+    "[1,2,3]",
+    "[4,5]",
+    "Error",
+    "[1,2,[3]]"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Join.",
+   "topic": "Operations"
+  },
+  {
+   "id": "11-kecs1-9.q5",
+   "q": "Sort a list in place:",
+   "options": [
+    "sort()",
+    "sorted only",
+    "order()",
+    "arrange()"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Method.",
+   "topic": "Methods"
+  }
+ ],
+ "11-kecs1-10": [
+  {
+   "id": "11-kecs1-10.q1",
+   "q": "Tuples are:",
+   "options": [
+    "Immutable",
+    "Mutable",
+    "Unordered",
+    "Key-value"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fixed.",
+   "topic": "Tuples"
+  },
+  {
+   "id": "11-kecs1-10.q2",
+   "q": "Dictionary stores data as:",
+   "options": [
+    "Key-value pairs",
+    "Only values",
+    "Only keys",
+    "Indexes only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mapping.",
+   "topic": "Dictionaries"
+  },
+  {
+   "id": "11-kecs1-10.q3",
+   "q": "d.get('a') returns None if the key is:",
+   "options": [
+    "Missing",
+    "Present",
+    "Number",
+    "String"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Safe.",
+   "topic": "Dict methods"
+  },
+  {
+   "id": "11-kecs1-10.q4",
+   "q": "Dictionary keys must be:",
+   "options": [
+    "Unique",
+    "Repeated",
+    "Lists",
+    "Mutable"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rule.",
+   "topic": "Dictionaries"
+  },
+  {
+   "id": "11-kecs1-10.q5",
+   "q": "A single-element tuple is written as:",
+   "options": [
+    "(5,)",
+    "(5)",
+    "[5]",
+    "{5}"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Comma.",
+   "topic": "Tuples"
+  }
+ ],
+ "11-kecs1-11": [
+  {
+   "id": "11-kecs1-11.q1",
+   "q": "Fraudulent emails asking for passwords:",
+   "options": [
+    "Phishing",
+    "Spamming",
+    "Encryption",
+    "Licensing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Trick.",
+   "topic": "Cyber safety"
+  },
+  {
+   "id": "11-kecs1-11.q2",
+   "q": "India's cyber law:",
+   "options": [
+    "IT Act 2000",
+    "IPC 1860",
+    "Companies Act",
+    "RTI Act"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Law.",
+   "topic": "Cyber safety"
+  },
+  {
+   "id": "11-kecs1-11.q3",
+   "q": "Using others' work as your own:",
+   "options": [
+    "Plagiarism",
+    "Licensing",
+    "Citation",
+    "Sharing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Copying.",
+   "topic": "IPR and licences"
+  },
+  {
+   "id": "11-kecs1-11.q4",
+   "q": "Discarded electronic devices are:",
+   "options": [
+    "E-waste",
+    "Malware",
+    "Firmware",
+    "Cookies"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Waste.",
+   "topic": "Cyber safety"
+  },
+  {
+   "id": "11-kecs1-11.q5",
+   "q": "Good manners online:",
+   "options": [
+    "Netiquette",
+    "Hacking",
+    "Trolling",
+    "Spamming"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Etiquette.",
+   "topic": "Etiquette"
+  }
+ ],
+ "12-lecs1-1": [
+  {
+   "id": "12-lecs1-1.q1",
+   "q": "Dividing by zero raises:",
+   "options": [
+    "ZeroDivisionError",
+    "ValueError",
+    "NameError",
+    "IndexError"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Math.",
+   "topic": "Built-in exceptions"
+  },
+  {
+   "id": "12-lecs1-1.q2",
+   "q": "Block that always runs:",
+   "options": [
+    "finally",
+    "else",
+    "except",
+    "try"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Cleanup.",
+   "topic": "Handling"
+  },
+  {
+   "id": "12-lecs1-1.q3",
+   "q": "Using an undefined variable raises:",
+   "options": [
+    "NameError",
+    "TypeError",
+    "KeyError",
+    "IOError"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Name.",
+   "topic": "Built-in exceptions"
+  },
+  {
+   "id": "12-lecs1-1.q4",
+   "q": "Keyword to throw an exception:",
+   "options": [
+    "raise",
+    "throw",
+    "error",
+    "catch"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Raise.",
+   "topic": "Raising"
+  },
+  {
+   "id": "12-lecs1-1.q5",
+   "q": "int('abc') raises:",
+   "options": [
+    "ValueError",
+    "TypeError",
+    "NameError",
+    "ZeroDivisionError"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bad value.",
+   "topic": "Built-in exceptions"
+  }
+ ],
+ "12-lecs1-2": [
+  {
+   "id": "12-lecs1-2.q1",
+   "q": "Mode to add data at the end:",
+   "options": [
+    "a",
+    "w",
+    "r",
+    "x only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Append.",
+   "topic": "Opening"
+  },
+  {
+   "id": "12-lecs1-2.q2",
+   "q": "Mode 'w' on an existing file:",
+   "options": [
+    "Overwrites it",
+    "Appends",
+    "Reads",
+    "Errors"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Truncate.",
+   "topic": "Opening"
+  },
+  {
+   "id": "12-lecs1-2.q3",
+   "q": "Module for binary object storage:",
+   "options": [
+    "pickle",
+    "math",
+    "csv",
+    "os only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Serialise.",
+   "topic": "Pickle"
+  },
+  {
+   "id": "12-lecs1-2.q4",
+   "q": "Function returning current file position:",
+   "options": [
+    "tell()",
+    "seek()",
+    "read()",
+    "close()"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Position.",
+   "topic": "Reading and writing"
+  },
+  {
+   "id": "12-lecs1-2.q5",
+   "q": "readlines() returns a:",
+   "options": [
+    "List of lines",
+    "Single string",
+    "Number",
+    "Tuple"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Lines.",
+   "topic": "Reading and writing"
+  }
+ ],
+ "12-lecs1-3": [
+  {
+   "id": "12-lecs1-3.q1",
+   "q": "Stack follows:",
+   "options": [
+    "LIFO",
+    "FIFO",
+    "Random",
+    "Sorted"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Last in.",
+   "topic": "LIFO"
+  },
+  {
+   "id": "12-lecs1-3.q2",
+   "q": "Adding an element to a stack:",
+   "options": [
+    "Push",
+    "Pop",
+    "Enqueue",
+    "Dequeue"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Add.",
+   "topic": "Operations"
+  },
+  {
+   "id": "12-lecs1-3.q3",
+   "q": "Popping from an empty stack is:",
+   "options": [
+    "Underflow",
+    "Overflow",
+    "Error-free",
+    "Sorting"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Empty.",
+   "topic": "Operations"
+  },
+  {
+   "id": "12-lecs1-3.q4",
+   "q": "Postfix of A+B*C:",
+   "options": [
+    "ABC*+",
+    "AB+C*",
+    "+A*BC",
+    "A*BC+"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Precedence.",
+   "topic": "Applications"
+  },
+  {
+   "id": "12-lecs1-3.q5",
+   "q": "Undo feature uses a:",
+   "options": [
+    "Stack",
+    "Queue",
+    "Tree",
+    "Graph"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Reverse.",
+   "topic": "Applications"
+  }
+ ],
+ "12-lecs1-4": [
+  {
+   "id": "12-lecs1-4.q1",
+   "q": "Queue follows:",
+   "options": [
+    "FIFO",
+    "LIFO",
+    "Random",
+    "Priority only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "First in.",
+   "topic": "FIFO"
+  },
+  {
+   "id": "12-lecs1-4.q2",
+   "q": "Adding to a queue is:",
+   "options": [
+    "Enqueue",
+    "Dequeue",
+    "Push only",
+    "Pop only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rear.",
+   "topic": "Operations"
+  },
+  {
+   "id": "12-lecs1-4.q3",
+   "q": "Removing from a queue is:",
+   "options": [
+    "Dequeue",
+    "Enqueue",
+    "Peek",
+    "Push"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Front.",
+   "topic": "Operations"
+  },
+  {
+   "id": "12-lecs1-4.q4",
+   "q": "Insertion and deletion at both ends:",
+   "options": [
+    "Deque",
+    "Stack",
+    "Tree",
+    "Array"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Double.",
+   "topic": "Deque"
+  },
+  {
+   "id": "12-lecs1-4.q5",
+   "q": "Printer jobs are handled by a:",
+   "options": [
+    "Queue",
+    "Stack",
+    "Tree",
+    "Graph"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Order.",
+   "topic": "Applications"
+  }
+ ],
+ "12-lecs1-5": [
+  {
+   "id": "12-lecs1-5.q1",
+   "q": "Swapping adjacent elements repeatedly:",
+   "options": [
+    "Bubble sort",
+    "Selection sort",
+    "Insertion sort",
+    "Binary search"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bubble.",
+   "topic": "Bubble sort"
+  },
+  {
+   "id": "12-lecs1-5.q2",
+   "q": "Finding minimum and placing it first:",
+   "options": [
+    "Selection sort",
+    "Bubble sort",
+    "Merge sort",
+    "Quick sort"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Select.",
+   "topic": "Selection sort"
+  },
+  {
+   "id": "12-lecs1-5.q3",
+   "q": "Worst case of bubble sort:",
+   "options": [
+    "O(n²)",
+    "O(n)",
+    "O(log n)",
+    "O(1)"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Quadratic.",
+   "topic": "Complexity"
+  },
+  {
+   "id": "12-lecs1-5.q4",
+   "q": "Building sorted part one item at a time:",
+   "options": [
+    "Insertion sort",
+    "Bubble sort",
+    "Linear search",
+    "Hashing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Insert.",
+   "topic": "Insertion sort"
+  },
+  {
+   "id": "12-lecs1-5.q5",
+   "q": "Insertion sort is efficient for:",
+   "options": [
+    "Nearly sorted data",
+    "Huge random data",
+    "No data",
+    "Graphs"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Best case.",
+   "topic": "Insertion sort"
+  }
+ ],
+ "12-lecs1-6": [
+  {
+   "id": "12-lecs1-6.q1",
+   "q": "Binary search requires data to be:",
+   "options": [
+    "Sorted",
+    "Unsorted",
+    "Text only",
+    "Small"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Condition.",
+   "topic": "Binary search"
+  },
+  {
+   "id": "12-lecs1-6.q2",
+   "q": "Time complexity of binary search:",
+   "options": [
+    "O(log n)",
+    "O(n)",
+    "O(n²)",
+    "O(1)"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Halving.",
+   "topic": "Binary search"
+  },
+  {
+   "id": "12-lecs1-6.q3",
+   "q": "Checking each item in order:",
+   "options": [
+    "Linear search",
+    "Binary search",
+    "Hashing",
+    "Sorting"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sequential.",
+   "topic": "Linear search"
+  },
+  {
+   "id": "12-lecs1-6.q4",
+   "q": "Hashing aims for search in:",
+   "options": [
+    "Constant time",
+    "Linear time",
+    "Quadratic time",
+    "Never"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Direct.",
+   "topic": "Hashing"
+  },
+  {
+   "id": "12-lecs1-6.q5",
+   "q": "Two keys at same hash position:",
+   "options": [
+    "Collision",
+    "Overflow",
+    "Underflow",
+    "Sorting"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Clash.",
+   "topic": "Collision"
+  }
+ ],
+ "12-lecs1-7": [
+  {
+   "id": "12-lecs1-7.q1",
+   "q": "Mean of 2, 4, 6:",
+   "options": [
+    "4",
+    "3",
+    "6",
+    "12"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Average.",
+   "topic": "Statistics"
+  },
+  {
+   "id": "12-lecs1-7.q2",
+   "q": "Most frequent value:",
+   "options": [
+    "Mode",
+    "Mean",
+    "Median",
+    "Range"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Frequency.",
+   "topic": "Statistics"
+  },
+  {
+   "id": "12-lecs1-7.q3",
+   "q": "Emails and images are mostly:",
+   "options": [
+    "Unstructured data",
+    "Structured data",
+    "Tables",
+    "Metadata only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Type.",
+   "topic": "Types"
+  },
+  {
+   "id": "12-lecs1-7.q4",
+   "q": "Processed meaningful data is:",
+   "options": [
+    "Information",
+    "Noise",
+    "Bit",
+    "Byte"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Meaning.",
+   "topic": "Data and information"
+  },
+  {
+   "id": "12-lecs1-7.q5",
+   "q": "Range = maximum minus:",
+   "options": [
+    "Minimum",
+    "Mean",
+    "Median",
+    "Mode"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Spread.",
+   "topic": "Statistics"
+  }
+ ],
+ "12-lecs1-8": [
+  {
+   "id": "12-lecs1-8.q1",
+   "q": "A row in a table is a:",
+   "options": [
+    "Tuple",
+    "Attribute",
+    "Domain",
+    "Key"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Record.",
+   "topic": "Relational model"
+  },
+  {
+   "id": "12-lecs1-8.q2",
+   "q": "Number of columns is the:",
+   "options": [
+    "Degree",
+    "Cardinality",
+    "Domain",
+    "Key"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Columns.",
+   "topic": "Relational model"
+  },
+  {
+   "id": "12-lecs1-8.q3",
+   "q": "Number of rows is the:",
+   "options": [
+    "Cardinality",
+    "Degree",
+    "Schema",
+    "Domain"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rows.",
+   "topic": "Relational model"
+  },
+  {
+   "id": "12-lecs1-8.q4",
+   "q": "Key linking two tables:",
+   "options": [
+    "Foreign key",
+    "Primary key",
+    "Alternate key",
+    "Super key"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Link.",
+   "topic": "Keys"
+  },
+  {
+   "id": "12-lecs1-8.q5",
+   "q": "Unique identifier of a row:",
+   "options": [
+    "Primary key",
+    "Foreign key",
+    "Domain",
+    "Attribute"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Unique.",
+   "topic": "Keys"
+  }
+ ],
+ "12-lecs1-9": [
+  {
+   "id": "12-lecs1-9.q1",
+   "q": "Command to add rows:",
+   "options": [
+    "INSERT",
+    "CREATE",
+    "ALTER",
+    "DROP"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "DML.",
+   "topic": "DML"
+  },
+  {
+   "id": "12-lecs1-9.q2",
+   "q": "Command to change table structure:",
+   "options": [
+    "ALTER",
+    "UPDATE",
+    "SELECT",
+    "INSERT"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "DDL.",
+   "topic": "DDL"
+  },
+  {
+   "id": "12-lecs1-9.q3",
+   "q": "Clause to sort results:",
+   "options": [
+    "ORDER BY",
+    "GROUP BY",
+    "WHERE",
+    "HAVING"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sort.",
+   "topic": "Queries"
+  },
+  {
+   "id": "12-lecs1-9.q4",
+   "q": "Condition on groups is given by:",
+   "options": [
+    "HAVING",
+    "WHERE",
+    "ORDER BY",
+    "LIKE"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Groups.",
+   "topic": "Queries"
+  },
+  {
+   "id": "12-lecs1-9.q5",
+   "q": "COUNT(*) is an:",
+   "options": [
+    "Aggregate function",
+    "DDL command",
+    "Key",
+    "Join"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Count.",
+   "topic": "Queries"
+  }
+ ],
+ "12-lecs1-10": [
+  {
+   "id": "12-lecs1-10.q1",
+   "q": "Network spread over a city:",
+   "options": [
+    "MAN",
+    "LAN",
+    "PAN",
+    "WAN"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Metro.",
+   "topic": "Types"
+  },
+  {
+   "id": "12-lecs1-10.q2",
+   "q": "Device connecting different networks:",
+   "options": [
+    "Router",
+    "Hub",
+    "Repeater",
+    "Modem only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Route.",
+   "topic": "Devices"
+  },
+  {
+   "id": "12-lecs1-10.q3",
+   "q": "All devices connected to a central hub:",
+   "options": [
+    "Star topology",
+    "Bus",
+    "Ring",
+    "Mesh"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Centre.",
+   "topic": "Topologies"
+  },
+  {
+   "id": "12-lecs1-10.q4",
+   "q": "Converts domain names to IP addresses:",
+   "options": [
+    "DNS",
+    "HTTP",
+    "MAC",
+    "FTP"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Lookup.",
+   "topic": "Addressing"
+  },
+  {
+   "id": "12-lecs1-10.q5",
+   "q": "Permanent hardware address:",
+   "options": [
+    "MAC address",
+    "IP address",
+    "URL",
+    "Email"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "NIC.",
+   "topic": "Addressing"
+  }
+ ],
+ "12-lecs1-11": [
+  {
+   "id": "12-lecs1-11.q1",
+   "q": "Fastest guided medium:",
+   "options": [
+    "Optical fibre",
+    "Twisted pair",
+    "Coaxial",
+    "Radio"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Light.",
+   "topic": "Media"
+  },
+  {
+   "id": "12-lecs1-11.q2",
+   "q": "Protocol for web pages:",
+   "options": [
+    "HTTP",
+    "FTP",
+    "SMTP",
+    "POP3"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Web.",
+   "topic": "Protocols"
+  },
+  {
+   "id": "12-lecs1-11.q3",
+   "q": "Protocol for sending email:",
+   "options": [
+    "SMTP",
+    "HTTP",
+    "FTP",
+    "DNS"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mail.",
+   "topic": "Protocols"
+  },
+  {
+   "id": "12-lecs1-11.q4",
+   "q": "Data rate is measured in:",
+   "options": [
+    "bps",
+    "Hz only",
+    "Volts",
+    "Bytes per km"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Speed.",
+   "topic": "Measures"
+  },
+  {
+   "id": "12-lecs1-11.q5",
+   "q": "Rules for communication are called:",
+   "options": [
+    "Protocols",
+    "Media",
+    "Messages",
+    "Topologies"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rules.",
+   "topic": "Components"
+  }
+ ],
+ "12-lecs1-12": [
+  {
+   "id": "12-lecs1-12.q1",
+   "q": "Malware that locks files for money:",
+   "options": [
+    "Ransomware",
+    "Adware",
+    "Spyware",
+    "Cookie"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ransom.",
+   "topic": "Malware"
+  },
+  {
+   "id": "12-lecs1-12.q2",
+   "q": "Self-replicating malware that spreads over networks:",
+   "options": [
+    "Worm",
+    "Trojan",
+    "Cookie",
+    "Spam"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Spreads.",
+   "topic": "Malware"
+  },
+  {
+   "id": "12-lecs1-12.q3",
+   "q": "Blocks unauthorised network traffic:",
+   "options": [
+    "Firewall",
+    "Router",
+    "Modem",
+    "Hub"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Wall.",
+   "topic": "Protection"
+  },
+  {
+   "id": "12-lecs1-12.q4",
+   "q": "Secure version of HTTP:",
+   "options": [
+    "HTTPS",
+    "FTP",
+    "SMTP",
+    "HTML"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Encrypted.",
+   "topic": "Safe web"
+  },
+  {
+   "id": "12-lecs1-12.q5",
+   "q": "Ethical hacking is done to:",
+   "options": [
+    "Find security weaknesses",
+    "Steal data",
+    "Spread viruses",
+    "Send spam"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "White hat.",
+   "topic": "Safe web"
+  }
+ ],
+ "12-lecs1-13": [
+  {
+   "id": "12-lecs1-13.q1",
+   "q": "First step of a project:",
+   "options": [
+    "Identify the problem",
+    "Write code",
+    "Test",
+    "Present"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Start.",
+   "topic": "Steps"
+  },
+  {
+   "id": "12-lecs1-13.q2",
+   "q": "Writing down the work is:",
+   "options": [
+    "Documentation",
+    "Debugging",
+    "Compiling",
+    "Hacking"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Records.",
+   "topic": "Steps"
+  },
+  {
+   "id": "12-lecs1-13.q3",
+   "q": "Checking if the solution works:",
+   "options": [
+    "Testing",
+    "Planning",
+    "Designing",
+    "Copying"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Verify.",
+   "topic": "Steps"
+  },
+  {
+   "id": "12-lecs1-13.q4",
+   "q": "Projects build:",
+   "options": [
+    "Teamwork and skills",
+    "Only marks",
+    "Nothing",
+    "Errors"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Value.",
+   "topic": "Teamwork"
+  },
+  {
+   "id": "12-lecs1-13.q5",
+   "q": "Assigning tasks to members is part of:",
+   "options": [
+    "Planning",
+    "Testing",
+    "Debugging",
+    "Ending"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Roles.",
+   "topic": "Teamwork"
+  }
+ ],
+ "11-keip1-1": [
+  {
+   "id": "11-keip1-1.q1",
+   "q": "Permanent storage device:",
+   "options": [
+    "Hard disk",
+    "RAM",
+    "Cache",
+    "Register"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Secondary.",
+   "topic": "Memory"
+  },
+  {
+   "id": "11-keip1-1.q2",
+   "q": "Microsoft Word is:",
+   "options": [
+    "Application software",
+    "System software",
+    "Hardware",
+    "Firmware"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Use.",
+   "topic": "Software"
+  },
+  {
+   "id": "11-keip1-1.q3",
+   "q": "CPU contains ALU and:",
+   "options": [
+    "Control unit",
+    "Monitor",
+    "Mouse",
+    "Printer"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Parts.",
+   "topic": "Components"
+  },
+  {
+   "id": "11-keip1-1.q4",
+   "q": "Converts high-level code all at once:",
+   "options": [
+    "Compiler",
+    "Interpreter",
+    "Assembler",
+    "Editor"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Translator.",
+   "topic": "Software"
+  },
+  {
+   "id": "11-keip1-1.q5",
+   "q": "1 KB equals:",
+   "options": [
+    "1024 bytes",
+    "1000 bits",
+    "8 bytes",
+    "100 bytes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Unit.",
+   "topic": "Memory"
+  }
+ ],
+ "11-keip1-2": [
+  {
+   "id": "11-keip1-2.q1",
+   "q": "Voice assistants use:",
+   "options": [
+    "NLP",
+    "Spreadsheets",
+    "Firewalls",
+    "Compilers"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Language.",
+   "topic": "NLP and robotics"
+  },
+  {
+   "id": "11-keip1-2.q2",
+   "q": "Five Vs describe:",
+   "options": [
+    "Big data",
+    "Cache",
+    "Firewall",
+    "ROM"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Volume, velocity...",
+   "topic": "Big data and IoT"
+  },
+  {
+   "id": "11-keip1-2.q3",
+   "q": "Smart homes use:",
+   "options": [
+    "IoT",
+    "DOS",
+    "BIOS",
+    "FTP"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Devices.",
+   "topic": "Big data and IoT"
+  },
+  {
+   "id": "11-keip1-2.q4",
+   "q": "Renting computing resources online:",
+   "options": [
+    "Cloud computing",
+    "Grid only",
+    "Batch",
+    "Local"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Cloud.",
+   "topic": "Cloud and blockchain"
+  },
+  {
+   "id": "11-keip1-2.q5",
+   "q": "Cryptocurrency is based on:",
+   "options": [
+    "Blockchain",
+    "RAM",
+    "HTML",
+    "SQL"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ledger.",
+   "topic": "Cloud and blockchain"
+  }
+ ],
+ "11-keip1-3": [
+  {
+   "id": "11-keip1-3.q1",
+   "q": "Comment in Python starts with:",
+   "options": [
+    "#",
+    "//",
+    "/*",
+    "--"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Comment.",
+   "topic": "Basics"
+  },
+  {
+   "id": "11-keip1-3.q2",
+   "q": "2 ** 3 gives:",
+   "options": [
+    "8",
+    "6",
+    "9",
+    "5"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Power.",
+   "topic": "Operators"
+  },
+  {
+   "id": "11-keip1-3.q3",
+   "q": "type(3.5) is:",
+   "options": [
+    "float",
+    "int",
+    "str",
+    "bool"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Decimal.",
+   "topic": "Data types"
+  },
+  {
+   "id": "11-keip1-3.q4",
+   "q": "A valid identifier:",
+   "options": [
+    "my_var",
+    "2var",
+    "my-var",
+    "for"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rules.",
+   "topic": "Basics"
+  },
+  {
+   "id": "11-keip1-3.q5",
+   "q": "Loop with range() is a:",
+   "options": [
+    "for loop",
+    "while loop",
+    "if",
+    "def"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Iterate.",
+   "topic": "Flow"
+  }
+ ],
+ "11-keip1-4": [
+  {
+   "id": "11-keip1-4.q1",
+   "q": "[3,1,2] after sort():",
+   "options": [
+    "[1,2,3]",
+    "[3,2,1]",
+    "[3,1,2]",
+    "Error"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ascending.",
+   "topic": "List methods"
+  },
+  {
+   "id": "11-keip1-4.q2",
+   "q": "Count occurrences in list:",
+   "options": [
+    "count()",
+    "index()",
+    "len()",
+    "sum()"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Frequency.",
+   "topic": "List methods"
+  },
+  {
+   "id": "11-keip1-4.q3",
+   "q": "d['x'] = 5 does:",
+   "options": [
+    "Adds or updates key x",
+    "Deletes x",
+    "Errors always",
+    "Nothing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Assign.",
+   "topic": "Dict methods"
+  },
+  {
+   "id": "11-keip1-4.q4",
+   "q": "d.items() returns:",
+   "options": [
+    "Key-value pairs",
+    "Only keys",
+    "Only values",
+    "Length"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pairs.",
+   "topic": "Dict methods"
+  },
+  {
+   "id": "11-keip1-4.q5",
+   "q": "len([1,2,3]) is:",
+   "options": [
+    "3",
+    "2",
+    "6",
+    "1"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Length.",
+   "topic": "Lists"
+  }
+ ],
+ "11-keip1-5": [
+  {
+   "id": "11-keip1-5.q1",
+   "q": "Median of 1, 3, 5:",
+   "options": [
+    "3",
+    "1",
+    "5",
+    "9"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Middle.",
+   "topic": "Statistics"
+  },
+  {
+   "id": "11-keip1-5.q2",
+   "q": "Data processed into meaning:",
+   "options": [
+    "Information",
+    "Noise",
+    "Hardware",
+    "Software"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Meaning.",
+   "topic": "Storage and processing"
+  },
+  {
+   "id": "11-keip1-5.q3",
+   "q": "Measure of spread:",
+   "options": [
+    "Standard deviation",
+    "Mean",
+    "Mode",
+    "Median"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Spread.",
+   "topic": "Statistics"
+  },
+  {
+   "id": "11-keip1-5.q4",
+   "q": "Data from sensors is an example of:",
+   "options": [
+    "Data collection",
+    "Deletion",
+    "Encryption",
+    "Printing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Source.",
+   "topic": "Collection"
+  },
+  {
+   "id": "11-keip1-5.q5",
+   "q": "Mean of 3, 5, 7:",
+   "options": [
+    "5",
+    "3",
+    "7",
+    "15"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Average.",
+   "topic": "Statistics"
+  }
+ ],
+ "11-keip1-6": [
+  {
+   "id": "11-keip1-6.q1",
+   "q": "NumPy is imported as:",
+   "options": [
+    "import numpy as np",
+    "import np",
+    "from numpy import all",
+    "import numbers"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Convention.",
+   "topic": "Arrays"
+  },
+  {
+   "id": "11-keip1-6.q2",
+   "q": "np.arange(0,5) gives:",
+   "options": [
+    "[0 1 2 3 4]",
+    "[0 1 2 3 4 5]",
+    "[1 2 3 4 5]",
+    "[5]"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Range.",
+   "topic": "Creating"
+  },
+  {
+   "id": "11-keip1-6.q3",
+   "q": "Change array shape with:",
+   "options": [
+    "reshape()",
+    "resize only",
+    "append()",
+    "sort()"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shape.",
+   "topic": "Operations"
+  },
+  {
+   "id": "11-keip1-6.q4",
+   "q": "np.array([1,2])*2 gives:",
+   "options": [
+    "[2 4]",
+    "[1 2 1 2]",
+    "Error",
+    "[3 4]"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Element-wise.",
+   "topic": "Operations"
+  },
+  {
+   "id": "11-keip1-6.q5",
+   "q": "Number of dimensions:",
+   "options": [
+    "ndim",
+    "size",
+    "shape",
+    "dtype"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Attribute.",
+   "topic": "Arrays"
+  }
+ ],
+ "11-keip1-7": [
+  {
+   "id": "11-keip1-7.q1",
+   "q": "Repeated data is called:",
+   "options": [
+    "Redundancy",
+    "Integrity",
+    "Security",
+    "Key"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Duplicate.",
+   "topic": "File limits"
+  },
+  {
+   "id": "11-keip1-7.q2",
+   "q": "A column in a table is an:",
+   "options": [
+    "Attribute",
+    "Tuple",
+    "Relation",
+    "Key only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Field.",
+   "topic": "Relational model"
+  },
+  {
+   "id": "11-keip1-7.q3",
+   "q": "Candidate keys not chosen as primary:",
+   "options": [
+    "Alternate keys",
+    "Foreign keys",
+    "Super keys",
+    "Domains"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Others.",
+   "topic": "Keys"
+  },
+  {
+   "id": "11-keip1-7.q4",
+   "q": "MySQL is a:",
+   "options": [
+    "DBMS",
+    "Browser",
+    "Compiler",
+    "OS"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Database.",
+   "topic": "DBMS"
+  },
+  {
+   "id": "11-keip1-7.q5",
+   "q": "A table is also called a:",
+   "options": [
+    "Relation",
+    "Tuple",
+    "Domain",
+    "Degree"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Model.",
+   "topic": "Relational model"
+  }
+ ],
+ "11-keip1-8": [
+  {
+   "id": "11-keip1-8.q1",
+   "q": "Command to view table structure:",
+   "options": [
+    "DESCRIBE",
+    "SELECT",
+    "SHOW only",
+    "VIEW"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Structure.",
+   "topic": "DDL"
+  },
+  {
+   "id": "11-keip1-8.q2",
+   "q": "Constraint preventing empty values:",
+   "options": [
+    "NOT NULL",
+    "UNIQUE",
+    "DEFAULT",
+    "CHECK"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Required.",
+   "topic": "Constraints"
+  },
+  {
+   "id": "11-keip1-8.q3",
+   "q": "Variable-length string type:",
+   "options": [
+    "VARCHAR",
+    "CHAR",
+    "INT",
+    "DATE"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Flexible.",
+   "topic": "Data types"
+  },
+  {
+   "id": "11-keip1-8.q4",
+   "q": "Change existing records:",
+   "options": [
+    "UPDATE",
+    "ALTER",
+    "INSERT",
+    "CREATE"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Modify.",
+   "topic": "DML and queries"
+  },
+  {
+   "id": "11-keip1-8.q5",
+   "q": "Remove rows matching a condition:",
+   "options": [
+    "DELETE",
+    "DROP",
+    "ALTER",
+    "REMOVE"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "DML.",
+   "topic": "DML and queries"
+  }
+ ],
+ "12-leip1-1": [
+  {
+   "id": "12-leip1-1.q1",
+   "q": "ROUND(5.678,1) gives:",
+   "options": [
+    "5.7",
+    "5.6",
+    "6",
+    "5.68"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Round.",
+   "topic": "Math functions"
+  },
+  {
+   "id": "12-leip1-1.q2",
+   "q": "MOD(10,3) gives:",
+   "options": [
+    "1",
+    "3",
+    "0",
+    "10"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Remainder.",
+   "topic": "Math functions"
+  },
+  {
+   "id": "12-leip1-1.q3",
+   "q": "Average of a column:",
+   "options": [
+    "AVG()",
+    "SUM()",
+    "COUNT()",
+    "MAX()"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mean.",
+   "topic": "Aggregate"
+  },
+  {
+   "id": "12-leip1-1.q4",
+   "q": "Filter after grouping:",
+   "options": [
+    "HAVING",
+    "WHERE",
+    "ORDER BY",
+    "LIKE"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Groups.",
+   "topic": "Aggregate"
+  },
+  {
+   "id": "12-leip1-1.q5",
+   "q": "LENGTH('SQL') gives:",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "0"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Text.",
+   "topic": "Text and date"
+  }
+ ],
+ "12-leip1-2": [
+  {
+   "id": "12-leip1-2.q1",
+   "q": "One-dimensional pandas object:",
+   "options": [
+    "Series",
+    "DataFrame",
+    "Panel",
+    "Array"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1D.",
+   "topic": "Series"
+  },
+  {
+   "id": "12-leip1-2.q2",
+   "q": "Read a CSV into a DataFrame:",
+   "options": [
+    "pd.read_csv()",
+    "pd.open()",
+    "pd.load()",
+    "pd.csv()"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Import.",
+   "topic": "CSV"
+  },
+  {
+   "id": "12-leip1-2.q3",
+   "q": "First 5 rows of df:",
+   "options": [
+    "df.head()",
+    "df.tail()",
+    "df.top()",
+    "df.first()"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Head.",
+   "topic": "Access"
+  },
+  {
+   "id": "12-leip1-2.q4",
+   "q": "Access by label:",
+   "options": [
+    "loc",
+    "iloc",
+    "at only",
+    "ix"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Label.",
+   "topic": "Access"
+  },
+  {
+   "id": "12-leip1-2.q5",
+   "q": "Pandas is imported as:",
+   "options": [
+    "import pandas as pd",
+    "import pd",
+    "import panda",
+    "from pandas import *"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Convention.",
+   "topic": "Series"
+  }
+ ],
+ "12-leip1-3": [
+  {
+   "id": "12-leip1-3.q1",
+   "q": "Summary statistics of a DataFrame:",
+   "options": [
+    "describe()",
+    "info() only",
+    "head()",
+    "sum()"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Summary.",
+   "topic": "Statistics"
+  },
+  {
+   "id": "12-leip1-3.q2",
+   "q": "Remove rows with missing values:",
+   "options": [
+    "dropna()",
+    "fillna()",
+    "isnull()",
+    "drop_duplicates()"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Drop.",
+   "topic": "Missing values"
+  },
+  {
+   "id": "12-leip1-3.q3",
+   "q": "Replace missing values:",
+   "options": [
+    "fillna()",
+    "dropna()",
+    "sort()",
+    "merge()"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fill.",
+   "topic": "Missing values"
+  },
+  {
+   "id": "12-leip1-3.q4",
+   "q": "Sort by column values:",
+   "options": [
+    "sort_values()",
+    "sort_index()",
+    "order()",
+    "arrange()"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sort.",
+   "topic": "Sorting"
+  },
+  {
+   "id": "12-leip1-3.q5",
+   "q": "Split-apply-combine:",
+   "options": [
+    "groupby()",
+    "pivot only",
+    "merge",
+    "concat"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Group.",
+   "topic": "GroupBy"
+  }
+ ],
+ "12-leip1-4": [
+  {
+   "id": "12-leip1-4.q1",
+   "q": "Matplotlib module usually imported as:",
+   "options": [
+    "matplotlib.pyplot as plt",
+    "mat as m",
+    "plot as p",
+    "pyplot only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Convention.",
+   "topic": "pyplot"
+  },
+  {
+   "id": "12-leip1-4.q2",
+   "q": "Display a plot:",
+   "options": [
+    "plt.show()",
+    "plt.print()",
+    "plt.view()",
+    "plt.open()"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Show.",
+   "topic": "pyplot"
+  },
+  {
+   "id": "12-leip1-4.q3",
+   "q": "Frequency distribution chart:",
+   "options": [
+    "Histogram",
+    "Pie",
+    "Line",
+    "Scatter"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bins.",
+   "topic": "Chart types"
+  },
+  {
+   "id": "12-leip1-4.q4",
+   "q": "Add a title:",
+   "options": [
+    "plt.title()",
+    "plt.name()",
+    "plt.head()",
+    "plt.label()"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Title.",
+   "topic": "Customising"
+  },
+  {
+   "id": "12-leip1-4.q5",
+   "q": "Save chart to file:",
+   "options": [
+    "savefig()",
+    "save()",
+    "export()",
+    "write()"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Save.",
+   "topic": "Pandas plot"
+  }
+ ],
+ "12-leip1-5": [
+  {
+   "id": "12-leip1-5.q1",
+   "q": "Language for web pages:",
+   "options": [
+    "HTML",
+    "SQL",
+    "Python only",
+    "C"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Markup.",
+   "topic": "Internet and WWW"
+  },
+  {
+   "id": "12-leip1-5.q2",
+   "q": "Web address is called a:",
+   "options": [
+    "URL",
+    "IP only",
+    "MAC",
+    "DNS"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Locator.",
+   "topic": "Internet and WWW"
+  },
+  {
+   "id": "12-leip1-5.q3",
+   "q": "Software to view websites:",
+   "options": [
+    "Browser",
+    "Compiler",
+    "Spreadsheet",
+    "Antivirus"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "View.",
+   "topic": "Browsers"
+  },
+  {
+   "id": "12-leip1-5.q4",
+   "q": "Small files websites store on your computer:",
+   "options": [
+    "Cookies",
+    "Viruses",
+    "Images only",
+    "Fonts"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tracking.",
+   "topic": "Browsers"
+  },
+  {
+   "id": "12-leip1-5.q5",
+   "q": "A page whose content changes per user:",
+   "options": [
+    "Dynamic web page",
+    "Static page",
+    "PDF",
+    "Image"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Changes.",
+   "topic": "Websites"
+  }
+ ],
+ "12-leip1-6": [
+  {
+   "id": "12-leip1-6.q1",
+   "q": "Using others' work without credit:",
+   "options": [
+    "Plagiarism",
+    "Licensing",
+    "Copyright",
+    "Citation"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Copying.",
+   "topic": "IPR"
+  },
+  {
+   "id": "12-leip1-6.q2",
+   "q": "Open licence for creative works:",
+   "options": [
+    "Creative Commons",
+    "Patent",
+    "Trademark",
+    "Firewall"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "CC.",
+   "topic": "IPR"
+  },
+  {
+   "id": "12-leip1-6.q3",
+   "q": "Stealing someone's personal details:",
+   "options": [
+    "Identity theft",
+    "Netiquette",
+    "Encryption",
+    "Blogging"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fraud.",
+   "topic": "Cybercrime"
+  },
+  {
+   "id": "12-leip1-6.q4",
+   "q": "Good posture at a computer relates to:",
+   "options": [
+    "Ergonomics",
+    "Economics",
+    "Ecology",
+    "Ethics"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Health.",
+   "topic": "E-waste and health"
+  },
+  {
+   "id": "12-leip1-6.q5",
+   "q": "Traces left online:",
+   "options": [
+    "Digital footprint",
+    "Cache",
+    "Firmware",
+    "Spam"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Trail.",
+   "topic": "Digital footprint"
+  }
+ ],
+ "12-leip1-7": [
+  {
+   "id": "12-leip1-7.q1",
+   "q": "Removing errors from data is:",
+   "options": [
+    "Data cleaning",
+    "Data hiding",
+    "Encryption",
+    "Printing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Clean.",
+   "topic": "Data"
+  },
+  {
+   "id": "12-leip1-7.q2",
+   "q": "Charts in a project help:",
+   "options": [
+    "Present findings",
+    "Delete data",
+    "Hide results",
+    "Slow work"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Visual.",
+   "topic": "Presentation"
+  },
+  {
+   "id": "12-leip1-7.q3",
+   "q": "Library for analysis:",
+   "options": [
+    "Pandas",
+    "Paint",
+    "Word",
+    "Browser"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tool.",
+   "topic": "Analysis"
+  },
+  {
+   "id": "12-leip1-7.q4",
+   "q": "First step in a project:",
+   "options": [
+    "Define the problem",
+    "Draw charts",
+    "Write report",
+    "Present"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Start.",
+   "topic": "Problem"
+  },
+  {
+   "id": "12-leip1-7.q5",
+   "q": "Teams divide work to:",
+   "options": [
+    "Collaborate efficiently",
+    "Avoid work",
+    "Copy",
+    "Compete"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Teamwork.",
+   "topic": "Problem"
+  }
  ]
 }
