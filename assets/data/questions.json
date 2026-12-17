@@ -38662,5 +38662,2597 @@
    "explain": "Layers.",
    "topic": "Analysis"
   }
+ ],
+ "11-kebt1-1": [
+  {
+   "id": "11-kebt1-1.q1",
+   "q": "Curd making is an example of:",
+   "options": [
+    "Traditional biotechnology",
+    "Genetic engineering",
+    "Nanotech",
+    "Robotics"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fermentation.",
+   "topic": "History"
+  },
+  {
+   "id": "11-kebt1-1.q2",
+   "q": "Medical biotechnology is called:",
+   "options": [
+    "Red biotechnology",
+    "Green",
+    "White",
+    "Blue"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Health.",
+   "topic": "Branches"
+  },
+  {
+   "id": "11-kebt1-1.q3",
+   "q": "India's Department of Biotechnology was set up in:",
+   "options": [
+    "1986",
+    "1947",
+    "2000",
+    "1975"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "DBT.",
+   "topic": "India"
+  },
+  {
+   "id": "11-kebt1-1.q4",
+   "q": "Recombinant DNA technology began in the:",
+   "options": [
+    "1970s",
+    "1900s",
+    "1850s",
+    "2010s"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Modern.",
+   "topic": "History"
+  },
+  {
+   "id": "11-kebt1-1.q5",
+   "q": "Agricultural biotechnology is:",
+   "options": [
+    "Green biotechnology",
+    "Red",
+    "Blue",
+    "White"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Crops.",
+   "topic": "Branches"
+  }
+ ],
+ "11-kebt1-2": [
+  {
+   "id": "11-kebt1-2.q1",
+   "q": "Powerhouse of the cell:",
+   "options": [
+    "Mitochondria",
+    "Golgi",
+    "Lysosome",
+    "Ribosome"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "ATP.",
+   "topic": "Energy organelles"
+  },
+  {
+   "id": "11-kebt1-2.q2",
+   "q": "Site of protein synthesis:",
+   "options": [
+    "Ribosome",
+    "Lysosome",
+    "Vacuole",
+    "Centriole"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Translation.",
+   "topic": "Others"
+  },
+  {
+   "id": "11-kebt1-2.q3",
+   "q": "Suicide bags of the cell:",
+   "options": [
+    "Lysosomes",
+    "Ribosomes",
+    "Mitochondria",
+    "Plastids"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Enzymes.",
+   "topic": "Others"
+  },
+  {
+   "id": "11-kebt1-2.q4",
+   "q": "Model of membrane structure:",
+   "options": [
+    "Fluid mosaic model",
+    "Lock and key",
+    "Double helix",
+    "Wobble"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Singer-Nicolson.",
+   "topic": "Membranes"
+  },
+  {
+   "id": "11-kebt1-2.q5",
+   "q": "Cells without a nucleus membrane:",
+   "options": [
+    "Prokaryotes",
+    "Eukaryotes",
+    "Plants",
+    "Animals"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bacteria.",
+   "topic": "Cell types"
+  }
+ ],
+ "11-kebt1-3": [
+  {
+   "id": "11-kebt1-3.q1",
+   "q": "Building blocks of proteins:",
+   "options": [
+    "Amino acids",
+    "Nucleotides",
+    "Fatty acids",
+    "Glucose"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Monomers.",
+   "topic": "Proteins"
+  },
+  {
+   "id": "11-kebt1-3.q2",
+   "q": "Main component of plant cell walls:",
+   "options": [
+    "Cellulose",
+    "Starch",
+    "Glycogen",
+    "Chitin"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Structure.",
+   "topic": "Carbohydrates"
+  },
+  {
+   "id": "11-kebt1-3.q3",
+   "q": "Sugar in DNA:",
+   "options": [
+    "Deoxyribose",
+    "Ribose",
+    "Glucose",
+    "Fructose"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Name.",
+   "topic": "Nucleic acids"
+  },
+  {
+   "id": "11-kebt1-3.q4",
+   "q": "Uracil is found in:",
+   "options": [
+    "RNA",
+    "DNA",
+    "Proteins",
+    "Lipids"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Base.",
+   "topic": "Nucleic acids"
+  },
+  {
+   "id": "11-kebt1-3.q5",
+   "q": "Phospholipids form:",
+   "options": [
+    "Cell membranes",
+    "Ribosomes",
+    "Chromosomes",
+    "Enzymes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bilayer.",
+   "topic": "Lipids"
+  }
+ ],
+ "11-kebt1-4": [
+  {
+   "id": "11-kebt1-4.q1",
+   "q": "Enzymes lower the:",
+   "options": [
+    "Activation energy",
+    "Temperature",
+    "pH",
+    "Product amount"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Speed.",
+   "topic": "Enzymes"
+  },
+  {
+   "id": "11-kebt1-4.q2",
+   "q": "Energy currency of the cell:",
+   "options": [
+    "ATP",
+    "DNA",
+    "Glucose only",
+    "RNA"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Energy.",
+   "topic": "Bioenergetics"
+  },
+  {
+   "id": "11-kebt1-4.q3",
+   "q": "Inhibitor competing for the active site:",
+   "options": [
+    "Competitive inhibitor",
+    "Non-competitive",
+    "Allosteric activator",
+    "Cofactor"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Site.",
+   "topic": "Factors"
+  },
+  {
+   "id": "11-kebt1-4.q4",
+   "q": "Km is the substrate concentration at:",
+   "options": [
+    "Half Vmax",
+    "Full Vmax",
+    "Zero rate",
+    "Equilibrium"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Constant.",
+   "topic": "Kinetics"
+  },
+  {
+   "id": "11-kebt1-4.q5",
+   "q": "Most enzymes are:",
+   "options": [
+    "Proteins",
+    "Lipids",
+    "Carbohydrates",
+    "Minerals"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nature.",
+   "topic": "Enzymes"
+  }
+ ],
+ "11-kebt1-5": [
+  {
+   "id": "11-kebt1-5.q1",
+   "q": "Movement against concentration gradient using energy:",
+   "options": [
+    "Active transport",
+    "Diffusion",
+    "Osmosis",
+    "Facilitated diffusion"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "ATP.",
+   "topic": "Transport"
+  },
+  {
+   "id": "11-kebt1-5.q2",
+   "q": "Division producing gametes:",
+   "options": [
+    "Meiosis",
+    "Mitosis",
+    "Binary fission",
+    "Budding"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Half.",
+   "topic": "Division"
+  },
+  {
+   "id": "11-kebt1-5.q3",
+   "q": "Programmed cell death:",
+   "options": [
+    "Apoptosis",
+    "Necrosis",
+    "Mitosis",
+    "Osmosis"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Planned.",
+   "topic": "Signalling and death"
+  },
+  {
+   "id": "11-kebt1-5.q4",
+   "q": "DNA replicates in the:",
+   "options": [
+    "S phase",
+    "G1",
+    "M phase",
+    "G2"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Synthesis.",
+   "topic": "Cell cycle"
+  },
+  {
+   "id": "11-kebt1-5.q5",
+   "q": "Water movement across membrane:",
+   "options": [
+    "Osmosis",
+    "Active transport",
+    "Endocytosis",
+    "Pinocytosis only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Water.",
+   "topic": "Transport"
+  }
+ ],
+ "11-kebt1-6": [
+  {
+   "id": "11-kebt1-6.q1",
+   "q": "Monohybrid F2 phenotypic ratio:",
+   "options": [
+    "3:1",
+    "9:3:3:1",
+    "1:2:1",
+    "1:1"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mendel.",
+   "topic": "Crosses"
+  },
+  {
+   "id": "11-kebt1-6.q2",
+   "q": "Dihybrid F2 ratio:",
+   "options": [
+    "9:3:3:1",
+    "3:1",
+    "1:1",
+    "1:2:1"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Two traits.",
+   "topic": "Crosses"
+  },
+  {
+   "id": "11-kebt1-6.q3",
+   "q": "ABO blood group shows:",
+   "options": [
+    "Co-dominance and multiple alleles",
+    "Incomplete dominance",
+    "Linkage only",
+    "Mutation"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "IA IB.",
+   "topic": "Deviations"
+  },
+  {
+   "id": "11-kebt1-6.q4",
+   "q": "Pink snapdragon flowers show:",
+   "options": [
+    "Incomplete dominance",
+    "Co-dominance",
+    "Dominance",
+    "Linkage"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Blend.",
+   "topic": "Deviations"
+  },
+  {
+   "id": "11-kebt1-6.q5",
+   "q": "Genes close together are inherited together:",
+   "options": [
+    "Linkage",
+    "Segregation",
+    "Dominance",
+    "Mutation"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Morgan.",
+   "topic": "Chromosomal theory"
+  }
+ ],
+ "11-kebt1-7": [
+  {
+   "id": "11-kebt1-7.q1",
+   "q": "DNA replication is:",
+   "options": [
+    "Semi-conservative",
+    "Conservative",
+    "Dispersive",
+    "Random"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Meselson-Stahl.",
+   "topic": "Replication"
+  },
+  {
+   "id": "11-kebt1-7.q2",
+   "q": "Making RNA from DNA:",
+   "options": [
+    "Transcription",
+    "Translation",
+    "Replication",
+    "Mutation"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Copy.",
+   "topic": "Transcription"
+  },
+  {
+   "id": "11-kebt1-7.q3",
+   "q": "Start codon:",
+   "options": [
+    "AUG",
+    "UAA",
+    "UGA",
+    "UAG"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Methionine.",
+   "topic": "Translation"
+  },
+  {
+   "id": "11-kebt1-7.q4",
+   "q": "Enzyme for DNA synthesis:",
+   "options": [
+    "DNA polymerase",
+    "RNA polymerase",
+    "Ligase only",
+    "Helicase only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Copy.",
+   "topic": "Replication"
+  },
+  {
+   "id": "11-kebt1-7.q5",
+   "q": "Protein synthesis happens on:",
+   "options": [
+    "Ribosomes",
+    "Nucleus",
+    "Mitochondria only",
+    "Lysosomes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Site.",
+   "topic": "Translation"
+  }
+ ],
+ "11-kebt1-8": [
+  {
+   "id": "11-kebt1-8.q1",
+   "q": "Down syndrome is trisomy of chromosome:",
+   "options": [
+    "21",
+    "18",
+    "13",
+    "X"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Extra.",
+   "topic": "Chromosomal disorders"
+  },
+  {
+   "id": "11-kebt1-8.q2",
+   "q": "Haemophilia is:",
+   "options": [
+    "X-linked recessive",
+    "Autosomal dominant",
+    "Chromosomal",
+    "Viral"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sex-linked.",
+   "topic": "Mendelian disorders"
+  },
+  {
+   "id": "11-kebt1-8.q3",
+   "q": "Turner syndrome karyotype:",
+   "options": [
+    "45, XO",
+    "47, XXY",
+    "47, +21",
+    "46, XY"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Missing X.",
+   "topic": "Chromosomal disorders"
+  },
+  {
+   "id": "11-kebt1-8.q4",
+   "q": "Sickle cell anaemia changes:",
+   "options": [
+    "Haemoglobin",
+    "Insulin",
+    "Keratin",
+    "Collagen"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Blood.",
+   "topic": "Mendelian disorders"
+  },
+  {
+   "id": "11-kebt1-8.q5",
+   "q": "Family chart of a trait:",
+   "options": [
+    "Pedigree",
+    "Karyotype",
+    "Gel",
+    "Blot"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tree.",
+   "topic": "Diagnosis"
+  }
+ ],
+ "11-kebt1-9": [
+  {
+   "id": "11-kebt1-9.q1",
+   "q": "Tool for finding similar sequences:",
+   "options": [
+    "BLAST",
+    "PCR",
+    "ELISA",
+    "SDS-PAGE"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Search.",
+   "topic": "Sequence alignment"
+  },
+  {
+   "id": "11-kebt1-9.q2",
+   "q": "Database of protein 3D structures:",
+   "options": [
+    "PDB",
+    "GenBank",
+    "PubMed",
+    "OMIM"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Structures.",
+   "topic": "Databases"
+  },
+  {
+   "id": "11-kebt1-9.q3",
+   "q": "Nucleotide database in USA:",
+   "options": [
+    "GenBank",
+    "UniProt",
+    "PDB",
+    "KEGG"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "NCBI.",
+   "topic": "Databases"
+  },
+  {
+   "id": "11-kebt1-9.q4",
+   "q": "Bioinformatics combines biology and:",
+   "options": [
+    "Computer science",
+    "Geology",
+    "Music",
+    "History"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Field.",
+   "topic": "Meaning"
+  },
+  {
+   "id": "11-kebt1-9.q5",
+   "q": "Comparing two sequences is:",
+   "options": [
+    "Alignment",
+    "Ligation",
+    "Cloning",
+    "Culture"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Match.",
+   "topic": "Sequence alignment"
+  }
+ ],
+ "11-kebt1-10": [
+  {
+   "id": "11-kebt1-10.q1",
+   "q": "Predicting structure from similar known proteins:",
+   "options": [
+    "Homology modelling",
+    "PCR",
+    "Blotting",
+    "Culture"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Template.",
+   "topic": "Tools"
+  },
+  {
+   "id": "11-kebt1-10.q2",
+   "q": "Fitting a drug molecule into a protein:",
+   "options": [
+    "Docking",
+    "Cloning",
+    "Splicing",
+    "Ligation"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Drug design.",
+   "topic": "Drug discovery"
+  },
+  {
+   "id": "11-kebt1-10.q3",
+   "q": "SMILES is a way to write:",
+   "options": [
+    "Chemical structures",
+    "DNA",
+    "Proteins",
+    "Cells"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Notation.",
+   "topic": "Cheminformatics"
+  },
+  {
+   "id": "11-kebt1-10.q4",
+   "q": "Order of amino acids is:",
+   "options": [
+    "Primary structure",
+    "Secondary",
+    "Tertiary",
+    "Quaternary"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sequence.",
+   "topic": "Protein structure"
+  },
+  {
+   "id": "11-kebt1-10.q5",
+   "q": "Alpha helix is a:",
+   "options": [
+    "Secondary structure",
+    "Primary",
+    "Quaternary",
+    "Domain only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Folding.",
+   "topic": "Protein structure"
+  }
+ ],
+ "11-kebt1-11": [
+  {
+   "id": "11-kebt1-11.q1",
+   "q": "Studying biological networks as a whole:",
+   "options": [
+    "Systems biology",
+    "Taxonomy",
+    "Anatomy",
+    "Ecology only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Holistic.",
+   "topic": "Systems biology"
+  },
+  {
+   "id": "11-kebt1-11.q2",
+   "q": "A common language for bioinformatics:",
+   "options": [
+    "Python",
+    "HTML only",
+    "CSS",
+    "SQL only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Scripts.",
+   "topic": "Programming"
+  },
+  {
+   "id": "11-kebt1-11.q3",
+   "q": "Step-by-step procedure:",
+   "options": [
+    "Algorithm",
+    "Enzyme",
+    "Vector",
+    "Plasmid"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Method.",
+   "topic": "Algorithms"
+  },
+  {
+   "id": "11-kebt1-11.q4",
+   "q": "Mathematical description of a pathway:",
+   "options": [
+    "Model",
+    "Gel",
+    "Probe",
+    "Primer"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Simulation.",
+   "topic": "Modelling"
+  },
+  {
+   "id": "11-kebt1-11.q5",
+   "q": "Big biological datasets are called:",
+   "options": [
+    "Omics data",
+    "Toy data",
+    "Text",
+    "Images only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Genomics.",
+   "topic": "Systems biology"
+  }
+ ],
+ "11-kebt1-12": [
+  {
+   "id": "11-kebt1-12.q1",
+   "q": "Technique to make many DNA copies:",
+   "options": [
+    "PCR",
+    "ELISA",
+    "Western blot",
+    "Centrifugation"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Amplify.",
+   "topic": "Others"
+  },
+  {
+   "id": "11-kebt1-12.q2",
+   "q": "DNA moves in gel toward the:",
+   "options": [
+    "Positive electrode",
+    "Negative electrode",
+    "Top",
+    "Nowhere"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Charge.",
+   "topic": "Electrophoresis"
+  },
+  {
+   "id": "11-kebt1-12.q3",
+   "q": "Separates particles by spinning:",
+   "options": [
+    "Centrifugation",
+    "Chromatography",
+    "Microscopy",
+    "Filtration"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Spin.",
+   "topic": "Separation"
+  },
+  {
+   "id": "11-kebt1-12.q4",
+   "q": "Microscope with highest resolution:",
+   "options": [
+    "Electron microscope",
+    "Light microscope",
+    "Hand lens",
+    "Telescope"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Electrons.",
+   "topic": "Microscopy"
+  },
+  {
+   "id": "11-kebt1-12.q5",
+   "q": "Measures light absorbed by a solution:",
+   "options": [
+    "Spectrophotometer",
+    "Centrifuge",
+    "Gel tank",
+    "PCR machine"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Absorbance.",
+   "topic": "Others"
+  }
+ ],
+ "12-lebt1-1": [
+  {
+   "id": "12-lebt1-1.q1",
+   "q": "Molecular scissors are:",
+   "options": [
+    "Restriction enzymes",
+    "Ligases",
+    "Polymerases",
+    "Helicases"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Cut.",
+   "topic": "Restriction enzymes"
+  },
+  {
+   "id": "12-lebt1-1.q2",
+   "q": "DNA ligase:",
+   "options": [
+    "Joins DNA fragments",
+    "Cuts DNA",
+    "Copies DNA",
+    "Unwinds DNA"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Join.",
+   "topic": "Ligase"
+  },
+  {
+   "id": "12-lebt1-1.q3",
+   "q": "EcoRI comes from:",
+   "options": [
+    "E. coli",
+    "Yeast",
+    "Plants",
+    "Humans"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Name.",
+   "topic": "Restriction enzymes"
+  },
+  {
+   "id": "12-lebt1-1.q4",
+   "q": "Restriction sites are often:",
+   "options": [
+    "Palindromic",
+    "Random",
+    "Single bases",
+    "RNA"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Same both ways.",
+   "topic": "Restriction enzymes"
+  },
+  {
+   "id": "12-lebt1-1.q5",
+   "q": "First recombinant DNA was made by:",
+   "options": [
+    "Cohen and Boyer",
+    "Watson and Crick",
+    "Mendel",
+    "Darwin"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1973.",
+   "topic": "Meaning"
+  }
+ ],
+ "12-lebt1-2": [
+  {
+   "id": "12-lebt1-2.q1",
+   "q": "Circular extra-chromosomal DNA in bacteria:",
+   "options": [
+    "Plasmid",
+    "Chromosome",
+    "Ribosome",
+    "Mitochondrion"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Vector.",
+   "topic": "Types"
+  },
+  {
+   "id": "12-lebt1-2.q2",
+   "q": "Ori in a vector is the:",
+   "options": [
+    "Origin of replication",
+    "Antibiotic gene",
+    "Promoter",
+    "Terminator"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Copying.",
+   "topic": "Vector features"
+  },
+  {
+   "id": "12-lebt1-2.q3",
+   "q": "Antibiotic resistance genes act as:",
+   "options": [
+    "Selectable markers",
+    "Promoters",
+    "Restriction sites",
+    "Ligases"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Selection.",
+   "topic": "Vector features"
+  },
+  {
+   "id": "12-lebt1-2.q4",
+   "q": "Using electric pulses to insert DNA:",
+   "options": [
+    "Electroporation",
+    "Microinjection",
+    "Biolistics",
+    "Transduction"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pores.",
+   "topic": "Transfer"
+  },
+  {
+   "id": "12-lebt1-2.q5",
+   "q": "A widely used bacterial host:",
+   "options": [
+    "E. coli",
+    "Plasmodium",
+    "Amoeba",
+    "HIV"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Host.",
+   "topic": "Hosts"
+  }
+ ],
+ "12-lebt1-3": [
+  {
+   "id": "12-lebt1-3.q1",
+   "q": "In blue-white screening, recombinant colonies are:",
+   "options": [
+    "White",
+    "Blue",
+    "Red",
+    "Green"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "lacZ disrupted.",
+   "topic": "Screening"
+  },
+  {
+   "id": "12-lebt1-3.q2",
+   "q": "cDNA is made from:",
+   "options": [
+    "mRNA",
+    "Proteins",
+    "Lipids",
+    "tRNA"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Reverse transcriptase.",
+   "topic": "Libraries"
+  },
+  {
+   "id": "12-lebt1-3.q3",
+   "q": "Enzyme making DNA from RNA:",
+   "options": [
+    "Reverse transcriptase",
+    "Ligase",
+    "Restriction enzyme",
+    "DNA polymerase I"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Retroviruses.",
+   "topic": "Libraries"
+  },
+  {
+   "id": "12-lebt1-3.q4",
+   "q": "Loss of a gene's function by inserting DNA:",
+   "options": [
+    "Insertional inactivation",
+    "Transformation",
+    "Ligation",
+    "Transcription"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Disruption.",
+   "topic": "Screening"
+  },
+  {
+   "id": "12-lebt1-3.q5",
+   "q": "Collection of clones of all DNA of an organism:",
+   "options": [
+    "Genomic library",
+    "cDNA library",
+    "Gel",
+    "Blot"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Whole genome.",
+   "topic": "Libraries"
+  }
+ ],
+ "12-lebt1-4": [
+  {
+   "id": "12-lebt1-4.q1",
+   "q": "Bt toxin comes from:",
+   "options": [
+    "Bacillus thuringiensis",
+    "E. coli",
+    "Yeast",
+    "Agrobacterium"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bacterium.",
+   "topic": "Agriculture"
+  },
+  {
+   "id": "12-lebt1-4.q2",
+   "q": "First gene therapy was for:",
+   "options": [
+    "ADA deficiency",
+    "Diabetes",
+    "Malaria",
+    "Cancer"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1990.",
+   "topic": "Gene therapy"
+  },
+  {
+   "id": "12-lebt1-4.q3",
+   "q": "Recombinant insulin was produced by:",
+   "options": [
+    "Eli Lilly",
+    "WHO",
+    "ISRO",
+    "NASA"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1983.",
+   "topic": "Medicine"
+  },
+  {
+   "id": "12-lebt1-4.q4",
+   "q": "Golden Rice is rich in:",
+   "options": [
+    "Vitamin A precursor",
+    "Iron only",
+    "Protein",
+    "Fat"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Beta-carotene.",
+   "topic": "Agriculture"
+  },
+  {
+   "id": "12-lebt1-4.q5",
+   "q": "Recombinant vaccine example:",
+   "options": [
+    "Hepatitis B vaccine",
+    "BCG",
+    "Polio oral",
+    "Smallpox original"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Yeast.",
+   "topic": "Medicine"
+  }
+ ],
+ "12-lebt1-5": [
+  {
+   "id": "12-lebt1-5.q1",
+   "q": "Human Genome Project was completed in:",
+   "options": [
+    "2003",
+    "1990",
+    "2010",
+    "1953"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Draft.",
+   "topic": "Genome projects"
+  },
+  {
+   "id": "12-lebt1-5.q2",
+   "q": "CRISPR uses the enzyme:",
+   "options": [
+    "Cas9",
+    "Taq",
+    "EcoRI",
+    "Ligase"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Cutter.",
+   "topic": "Genome editing"
+  },
+  {
+   "id": "12-lebt1-5.q3",
+   "q": "CRISPR is guided by a:",
+   "options": [
+    "Guide RNA",
+    "Protein",
+    "Lipid",
+    "Sugar"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Target.",
+   "topic": "Genome editing"
+  },
+  {
+   "id": "12-lebt1-5.q4",
+   "q": "Chain termination sequencing is by:",
+   "options": [
+    "Sanger",
+    "Mullis",
+    "Watson",
+    "Mendel"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Method.",
+   "topic": "Sequencing"
+  },
+  {
+   "id": "12-lebt1-5.q5",
+   "q": "Editing genes raises:",
+   "options": [
+    "Ethical concerns",
+    "No issues",
+    "Only cost",
+    "Only speed"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ethics.",
+   "topic": "Ethics"
+  }
+ ],
+ "12-lebt1-6": [
+  {
+   "id": "12-lebt1-6.q1",
+   "q": "Device sterilising with steam under pressure:",
+   "options": [
+    "Autoclave",
+    "Centrifuge",
+    "Incubator",
+    "Microscope"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "121°C.",
+   "topic": "Sterilisation"
+  },
+  {
+   "id": "12-lebt1-6.q2",
+   "q": "Phase of fastest growth:",
+   "options": [
+    "Log phase",
+    "Lag phase",
+    "Stationary phase",
+    "Death phase"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Exponential.",
+   "topic": "Growth curve"
+  },
+  {
+   "id": "12-lebt1-6.q3",
+   "q": "Solidifying agent in media:",
+   "options": [
+    "Agar",
+    "Sugar",
+    "Salt",
+    "Starch only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Seaweed.",
+   "topic": "Media"
+  },
+  {
+   "id": "12-lebt1-6.q4",
+   "q": "Method to get single colonies:",
+   "options": [
+    "Streak plate",
+    "Autoclaving",
+    "Filtration",
+    "Staining"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Isolation.",
+   "topic": "Isolation"
+  },
+  {
+   "id": "12-lebt1-6.q5",
+   "q": "Phase with no growth at start:",
+   "options": [
+    "Lag phase",
+    "Log phase",
+    "Death phase",
+    "Stationary"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Adjusting.",
+   "topic": "Growth curve"
+  }
+ ],
+ "12-lebt1-7": [
+  {
+   "id": "12-lebt1-7.q1",
+   "q": "Ability of a cell to form a whole plant:",
+   "options": [
+    "Totipotency",
+    "Mitosis",
+    "Plasmolysis",
+    "Osmosis"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Potential.",
+   "topic": "Totipotency"
+  },
+  {
+   "id": "12-lebt1-7.q2",
+   "q": "Undifferentiated mass of cells:",
+   "options": [
+    "Callus",
+    "Embryo",
+    "Seed",
+    "Root"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mass.",
+   "topic": "Techniques"
+  },
+  {
+   "id": "12-lebt1-7.q3",
+   "q": "Virus-free plants are grown from:",
+   "options": [
+    "Meristem",
+    "Old leaves",
+    "Roots only",
+    "Bark"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tip.",
+   "topic": "Uses"
+  },
+  {
+   "id": "12-lebt1-7.q4",
+   "q": "Common tissue culture medium:",
+   "options": [
+    "MS medium",
+    "LB broth",
+    "Blood agar",
+    "Nutrient broth only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Murashige-Skoog.",
+   "topic": "Media"
+  },
+  {
+   "id": "12-lebt1-7.q5",
+   "q": "Fusion of protoplasts gives:",
+   "options": [
+    "Somatic hybrids",
+    "Seeds",
+    "Pollen",
+    "Fruit"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pomato.",
+   "topic": "Techniques"
+  }
+ ],
+ "12-lebt1-8": [
+  {
+   "id": "12-lebt1-8.q1",
+   "q": "Monoclonal antibodies are made using:",
+   "options": [
+    "Hybridoma technology",
+    "PCR",
+    "Gel electrophoresis",
+    "Agar"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fusion.",
+   "topic": "Hybridoma"
+  },
+  {
+   "id": "12-lebt1-8.q2",
+   "q": "Animal cells are grown in a:",
+   "options": [
+    "CO₂ incubator",
+    "Freezer",
+    "Autoclave",
+    "Oven"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "pH.",
+   "topic": "Requirements"
+  },
+  {
+   "id": "12-lebt1-8.q3",
+   "q": "Cells that keep dividing indefinitely:",
+   "options": [
+    "Continuous cell lines",
+    "Primary culture",
+    "Dead cells",
+    "Gametes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Immortal.",
+   "topic": "Culture types"
+  },
+  {
+   "id": "12-lebt1-8.q4",
+   "q": "HeLa cells came from:",
+   "options": [
+    "Human cervical cancer",
+    "Mice",
+    "Plants",
+    "Yeast"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Famous line.",
+   "topic": "Culture types"
+  },
+  {
+   "id": "12-lebt1-8.q5",
+   "q": "Serum in media provides:",
+   "options": [
+    "Growth factors",
+    "Antibiotics only",
+    "Salt only",
+    "Light"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nutrients.",
+   "topic": "Requirements"
+  }
+ ],
+ "12-lebt1-9": [
+  {
+   "id": "12-lebt1-9.q1",
+   "q": "Cells that can form any body cell type:",
+   "options": [
+    "Pluripotent",
+    "Unipotent",
+    "Dead",
+    "Gametes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Potential.",
+   "topic": "Types"
+  },
+  {
+   "id": "12-lebt1-9.q2",
+   "q": "iPSCs are made by:",
+   "options": [
+    "Reprogramming adult cells",
+    "Fertilisation",
+    "Cloning plants",
+    "Mutation only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Yamanaka.",
+   "topic": "Types"
+  },
+  {
+   "id": "12-lebt1-9.q3",
+   "q": "A source of adult stem cells:",
+   "options": [
+    "Bone marrow",
+    "Hair only",
+    "Nails",
+    "Teeth enamel"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Blood.",
+   "topic": "Types"
+  },
+  {
+   "id": "12-lebt1-9.q4",
+   "q": "Mini-organs grown in lab:",
+   "options": [
+    "Organoids",
+    "Callus",
+    "Hybridoma",
+    "Plasmid"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "3D culture.",
+   "topic": "Organ culture"
+  },
+  {
+   "id": "12-lebt1-9.q5",
+   "q": "Stem cells help in:",
+   "options": [
+    "Regenerative medicine",
+    "Weather prediction",
+    "Mining",
+    "Shipping"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Repair.",
+   "topic": "Uses"
+  }
+ ],
+ "12-lebt1-10": [
+  {
+   "id": "12-lebt1-10.q1",
+   "q": "Vessel for large-scale culture:",
+   "options": [
+    "Bioreactor",
+    "Test tube",
+    "Petri dish",
+    "Beaker only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Scale.",
+   "topic": "Bioreactors"
+  },
+  {
+   "id": "12-lebt1-10.q2",
+   "q": "Purification after fermentation:",
+   "options": [
+    "Downstream processing",
+    "Upstream",
+    "Inoculation",
+    "Sterilisation only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Recovery.",
+   "topic": "Downstream"
+  },
+  {
+   "id": "12-lebt1-10.q3",
+   "q": "Adding nutrients during fermentation:",
+   "options": [
+    "Fed-batch",
+    "Batch",
+    "Continuous only",
+    "None"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Feeding.",
+   "topic": "Fermentation types"
+  },
+  {
+   "id": "12-lebt1-10.q4",
+   "q": "Common bioreactor type:",
+   "options": [
+    "Stirred tank",
+    "Flat plate",
+    "Sieve",
+    "Funnel"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mixing.",
+   "topic": "Bioreactors"
+  },
+  {
+   "id": "12-lebt1-10.q5",
+   "q": "Penicillin is produced by:",
+   "options": [
+    "Fermentation",
+    "Mining",
+    "Weaving",
+    "Distillation of oil"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fungus.",
+   "topic": "Upstream"
+  }
+ ],
+ "12-lebt1-11": [
+  {
+   "id": "12-lebt1-11.q1",
+   "q": "Using plants to clean pollution:",
+   "options": [
+    "Phytoremediation",
+    "Biomining",
+    "Fermentation",
+    "Grafting"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Plants.",
+   "topic": "Phytoremediation"
+  },
+  {
+   "id": "12-lebt1-11.q2",
+   "q": "Oil-degrading 'superbug' was made by:",
+   "options": [
+    "Ananda Chakrabarty",
+    "Har Gobind Khorana",
+    "Watson",
+    "Swaminathan"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pseudomonas.",
+   "topic": "Microbes"
+  },
+  {
+   "id": "12-lebt1-11.q3",
+   "q": "Treatment at the polluted site:",
+   "options": [
+    "In situ",
+    "Ex situ",
+    "In vitro",
+    "In silico"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "On site.",
+   "topic": "In situ and ex situ"
+  },
+  {
+   "id": "12-lebt1-11.q4",
+   "q": "Bioremediation uses:",
+   "options": [
+    "Living organisms",
+    "Explosives",
+    "Fire only",
+    "Plastics"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Biology.",
+   "topic": "Meaning"
+  },
+  {
+   "id": "12-lebt1-11.q5",
+   "q": "Heavy metal accumulator plants are used in:",
+   "options": [
+    "Phytoremediation",
+    "Brewing",
+    "Baking",
+    "Dyeing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Uptake.",
+   "topic": "Phytoremediation"
+  }
+ ],
+ "12-lebt1-12": [
+  {
+   "id": "12-lebt1-12.q1",
+   "q": "COVID-19 vaccines by Pfizer and Moderna used:",
+   "options": [
+    "mRNA",
+    "Live virus",
+    "DNA plasmid only",
+    "Toxoid"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "New.",
+   "topic": "mRNA vaccines"
+  },
+  {
+   "id": "12-lebt1-12.q2",
+   "q": "Designing new biological systems:",
+   "options": [
+    "Synthetic biology",
+    "Taxonomy",
+    "Ecology",
+    "Anatomy"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Design.",
+   "topic": "Synthetic biology"
+  },
+  {
+   "id": "12-lebt1-12.q3",
+   "q": "Very small particles for drug delivery:",
+   "options": [
+    "Nanoparticles",
+    "Ribosomes",
+    "Chloroplasts",
+    "Cells"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nano.",
+   "topic": "Nanobiotech"
+  },
+  {
+   "id": "12-lebt1-12.q4",
+   "q": "Medicine tailored to a person's genes:",
+   "options": [
+    "Personalised medicine",
+    "Generic medicine",
+    "Herbal only",
+    "Placebo"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Precision.",
+   "topic": "Personalised medicine"
+  },
+  {
+   "id": "12-lebt1-12.q5",
+   "q": "Glucose meters are a type of:",
+   "options": [
+    "Biosensor",
+    "Bioreactor",
+    "Vector",
+    "Plasmid"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Detect.",
+   "topic": "Nanobiotech"
+  }
+ ],
+ "12-lebt1-13": [
+  {
+   "id": "12-lebt1-13.q1",
+   "q": "Body approving GM organisms in India:",
+   "options": [
+    "GEAC",
+    "ISRO",
+    "RBI",
+    "SEBI"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Regulator.",
+   "topic": "Regulation and ethics"
+  },
+  {
+   "id": "12-lebt1-13.q2",
+   "q": "Government support agency for biotech startups:",
+   "options": [
+    "BIRAC",
+    "NITI only",
+    "CBSE",
+    "IMD"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Industry council.",
+   "topic": "Support"
+  },
+  {
+   "id": "12-lebt1-13.q3",
+   "q": "Legal protection for an invention:",
+   "options": [
+    "Patent",
+    "Licence plate",
+    "Trademark only",
+    "Copyright only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "IPR.",
+   "topic": "IPR"
+  },
+  {
+   "id": "12-lebt1-13.q4",
+   "q": "Using biological resources without fair sharing:",
+   "options": [
+    "Biopiracy",
+    "Bioremediation",
+    "Biosensor",
+    "Bioprocess"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Exploitation.",
+   "topic": "Regulation and ethics"
+  },
+  {
+   "id": "12-lebt1-13.q5",
+   "q": "A new small business is a:",
+   "options": [
+    "Startup",
+    "Monopoly",
+    "Ministry",
+    "Court"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Venture.",
+   "topic": "Entrepreneurship"
+  }
+ ],
+ "11-kehp1-1": [
+  {
+   "id": "11-kehp1-1.q1",
+   "q": "Physical education aims at:",
+   "options": [
+    "All-round development",
+    "Only muscles",
+    "Only marks",
+    "Only games"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Holistic.",
+   "topic": "Aims"
+  },
+  {
+   "id": "11-kehp1-1.q2",
+   "q": "A career in sport:",
+   "options": [
+    "Coach",
+    "Pilot only",
+    "Banker only",
+    "Chef only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Options.",
+   "topic": "Careers"
+  },
+  {
+   "id": "11-kehp1-1.q3",
+   "q": "Improving fitness is an:",
+   "options": [
+    "Objective of PE",
+    "Obstacle",
+    "Disease",
+    "Punishment"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Goal.",
+   "topic": "Objectives"
+  },
+  {
+   "id": "11-kehp1-1.q4",
+   "q": "PE builds values like:",
+   "options": [
+    "Teamwork and discipline",
+    "Cheating",
+    "Laziness",
+    "Rudeness"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Character.",
+   "topic": "Objectives"
+  },
+  {
+   "id": "11-kehp1-1.q5",
+   "q": "Physical education is education through:",
+   "options": [
+    "Physical activities",
+    "Only books",
+    "Only exams",
+    "Only TV"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Definition.",
+   "topic": "Meaning"
+  }
+ ],
+ "11-kehp1-2": [
+  {
+   "id": "11-kehp1-2.q1",
+   "q": "WHO defines health as complete physical, mental and:",
+   "options": [
+    "Social well-being",
+    "Wealth",
+    "Height",
+    "Strength only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Definition.",
+   "topic": "WHO definition"
+  },
+  {
+   "id": "11-kehp1-2.q2",
+   "q": "A communicable disease:",
+   "options": [
+    "Tuberculosis",
+    "Diabetes",
+    "Obesity",
+    "Hypertension"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Spreads.",
+   "topic": "Diseases"
+  },
+  {
+   "id": "11-kehp1-2.q3",
+   "q": "Washing hands is part of:",
+   "options": [
+    "Personal hygiene",
+    "Exercise",
+    "Diet",
+    "Sleep"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Clean.",
+   "topic": "Hygiene"
+  },
+  {
+   "id": "11-kehp1-2.q4",
+   "q": "A non-communicable disease:",
+   "options": [
+    "Diabetes",
+    "Malaria",
+    "COVID-19",
+    "Measles"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Lifestyle.",
+   "topic": "Diseases"
+  },
+  {
+   "id": "11-kehp1-2.q5",
+   "q": "Mental health is a:",
+   "options": [
+    "Dimension of health",
+    "Disease",
+    "Sport",
+    "Nutrient"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Part.",
+   "topic": "Dimensions"
+  }
+ ],
+ "11-kehp1-3": [
+  {
+   "id": "11-kehp1-3.q1",
+   "q": "Regular exercise lowers the:",
+   "options": [
+    "Resting heart rate",
+    "Lung capacity",
+    "Bone strength",
+    "Muscle size"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Efficient.",
+   "topic": "Exercise effects"
+  },
+  {
+   "id": "11-kehp1-3.q2",
+   "q": "Muscular body type:",
+   "options": [
+    "Mesomorph",
+    "Ectomorph",
+    "Endomorph",
+    "Micromorph"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sheldon.",
+   "topic": "Body types"
+  },
+  {
+   "id": "11-kehp1-3.q3",
+   "q": "Voluntary muscles are:",
+   "options": [
+    "Skeletal muscles",
+    "Cardiac muscles",
+    "Smooth muscles",
+    "None"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Control.",
+   "topic": "Muscles"
+  },
+  {
+   "id": "11-kehp1-3.q4",
+   "q": "Thin, lean body type:",
+   "options": [
+    "Ectomorph",
+    "Endomorph",
+    "Mesomorph",
+    "Megamorph"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Slim.",
+   "topic": "Body types"
+  },
+  {
+   "id": "11-kehp1-3.q5",
+   "q": "Exercise increases:",
+   "options": [
+    "Vital capacity",
+    "Fat only",
+    "Stress",
+    "Fatigue"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Lungs.",
+   "topic": "Exercise effects"
+  }
+ ],
+ "11-kehp1-4": [
+  {
+   "id": "11-kehp1-4.q1",
+   "q": "Shot put is a:",
+   "options": [
+    "Field event",
+    "Track event",
+    "Team game",
+    "Water sport"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Throw.",
+   "topic": "Athletics"
+  },
+  {
+   "id": "11-kehp1-4.q2",
+   "q": "Shuttlecock is used in:",
+   "options": [
+    "Badminton",
+    "Tennis",
+    "Squash",
+    "Table tennis"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Racket.",
+   "topic": "Racket sports"
+  },
+  {
+   "id": "11-kehp1-4.q3",
+   "q": "100 m race is a:",
+   "options": [
+    "Track event",
+    "Field event",
+    "Team game",
+    "Combat sport"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Running.",
+   "topic": "Athletics"
+  },
+  {
+   "id": "11-kehp1-4.q4",
+   "q": "Freestyle is a stroke in:",
+   "options": [
+    "Swimming",
+    "Gymnastics",
+    "Boxing",
+    "Archery"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Water.",
+   "topic": "Gymnastics and swimming"
+  },
+  {
+   "id": "11-kehp1-4.q5",
+   "q": "Individual games are played:",
+   "options": [
+    "By one person per side",
+    "By teams of 11",
+    "Only in water",
+    "Only indoors"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Solo.",
+   "topic": "Skills"
+  }
+ ],
+ "11-kehp1-5": [
+  {
+   "id": "11-kehp1-5.q1",
+   "q": "Players per side in football:",
+   "options": [
+    "11",
+    "6",
+    "5",
+    "7"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Squad on field.",
+   "topic": "Major games"
+  },
+  {
+   "id": "11-kehp1-5.q2",
+   "q": "Players per side in volleyball:",
+   "options": [
+    "6",
+    "5",
+    "11",
+    "7"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Court.",
+   "topic": "Major games"
+  },
+  {
+   "id": "11-kehp1-5.q3",
+   "q": "A traditional Indian team game:",
+   "options": [
+    "Kabaddi",
+    "Baseball",
+    "Rugby",
+    "Lacrosse"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "India.",
+   "topic": "Major games"
+  },
+  {
+   "id": "11-kehp1-5.q4",
+   "q": "Players per side in basketball:",
+   "options": [
+    "5",
+    "6",
+    "11",
+    "9"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Court.",
+   "topic": "Rules"
+  },
+  {
+   "id": "11-kehp1-5.q5",
+   "q": "Team games mainly build:",
+   "options": [
+    "Cooperation",
+    "Isolation",
+    "Laziness",
+    "Anger"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Team.",
+   "topic": "Team play"
+  }
+ ],
+ "11-kehp1-6": [
+  {
+   "id": "11-kehp1-6.q1",
+   "q": "Yoga comes from the root word:",
+   "options": [
+    "Yuj",
+    "Yog",
+    "Yug",
+    "Yaj"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Union.",
+   "topic": "Meaning"
+  },
+  {
+   "id": "11-kehp1-6.q2",
+   "q": "Ashtanga yoga has how many limbs?",
+   "options": [
+    "8",
+    "5",
+    "6",
+    "10"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Patanjali.",
+   "topic": "Ashtanga yoga"
+  },
+  {
+   "id": "11-kehp1-6.q3",
+   "q": "Breath control is:",
+   "options": [
+    "Pranayama",
+    "Asana",
+    "Dhyana",
+    "Niyama"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Breath.",
+   "topic": "Asanas and pranayama"
+  },
+  {
+   "id": "11-kehp1-6.q4",
+   "q": "Meditation is:",
+   "options": [
+    "Dhyana",
+    "Yama",
+    "Asana",
+    "Pratyahara"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Focus.",
+   "topic": "Ashtanga yoga"
+  },
+  {
+   "id": "11-kehp1-6.q5",
+   "q": "International Yoga Day is on:",
+   "options": [
+    "21 June",
+    "5 June",
+    "15 August",
+    "2 October"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Solstice.",
+   "topic": "Benefits"
+  }
+ ],
+ "11-kehp1-7": [
+  {
+   "id": "11-kehp1-7.q1",
+   "q": "Injury to a ligament:",
+   "options": [
+    "Sprain",
+    "Strain",
+    "Fracture",
+    "Bruise"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Joint.",
+   "topic": "Injuries"
+  },
+  {
+   "id": "11-kehp1-7.q2",
+   "q": "Injury to a muscle:",
+   "options": [
+    "Strain",
+    "Sprain",
+    "Dislocation",
+    "Fracture"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Muscle.",
+   "topic": "Injuries"
+  },
+  {
+   "id": "11-kehp1-7.q3",
+   "q": "I in PRICE stands for:",
+   "options": [
+    "Ice",
+    "Injury",
+    "Iodine",
+    "Insulin"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Cold.",
+   "topic": "First aid"
+  },
+  {
+   "id": "11-kehp1-7.q4",
+   "q": "Warm-up helps to:",
+   "options": [
+    "Prevent injuries",
+    "Cause injuries",
+    "Waste time",
+    "Reduce skill"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Prepare.",
+   "topic": "Prevention"
+  },
+  {
+   "id": "11-kehp1-7.q5",
+   "q": "Broken bone is a:",
+   "options": [
+    "Fracture",
+    "Sprain",
+    "Strain",
+    "Cramp"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bone.",
+   "topic": "Injuries"
+  }
+ ],
+ "11-kehp1-8": [
+  {
+   "id": "11-kehp1-8.q1",
+   "q": "Range of motion at joints:",
+   "options": [
+    "Flexibility",
+    "Speed",
+    "Power",
+    "Agility"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Stretch.",
+   "topic": "Strength and flexibility"
+  },
+  {
+   "id": "11-kehp1-8.q2",
+   "q": "Ability of heart and lungs to work long:",
+   "options": [
+    "Cardiovascular endurance",
+    "Strength",
+    "Balance",
+    "Reaction time"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Aerobic.",
+   "topic": "Endurance"
+  },
+  {
+   "id": "11-kehp1-8.q3",
+   "q": "BMI uses weight and:",
+   "options": [
+    "Height",
+    "Age",
+    "Speed",
+    "Pulse"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Formula.",
+   "topic": "Body composition"
+  },
+  {
+   "id": "11-kehp1-8.q4",
+   "q": "Push-ups test:",
+   "options": [
+    "Muscular endurance",
+    "Flexibility",
+    "Speed",
+    "Balance"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Repeat.",
+   "topic": "Strength and flexibility"
+  },
+  {
+   "id": "11-kehp1-8.q5",
+   "q": "Body composition compares fat and:",
+   "options": [
+    "Lean mass",
+    "Height",
+    "Age",
+    "Speed"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ratio.",
+   "topic": "Body composition"
+  }
+ ],
+ "11-kehp1-9": [
+  {
+   "id": "11-kehp1-9.q1",
+   "q": "BMI = weight in kg divided by height in:",
+   "options": [
+    "Metres squared",
+    "Centimetres",
+    "Feet",
+    "Metres"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Formula.",
+   "topic": "Body measures"
+  },
+  {
+   "id": "11-kehp1-9.q2",
+   "q": "Sit and reach test measures:",
+   "options": [
+    "Flexibility",
+    "Speed",
+    "Strength",
+    "Endurance"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Hamstrings.",
+   "topic": "Tests"
+  },
+  {
+   "id": "11-kehp1-9.q3",
+   "q": "Collecting numbers about performance:",
+   "options": [
+    "Measurement",
+    "Evaluation",
+    "Training",
+    "Coaching"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Data.",
+   "topic": "Meaning"
+  },
+  {
+   "id": "11-kehp1-9.q4",
+   "q": "Judging the meaning of measurements:",
+   "options": [
+    "Evaluation",
+    "Measurement",
+    "Testing",
+    "Warm-up"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Judgement.",
+   "topic": "Meaning"
+  },
+  {
+   "id": "11-kehp1-9.q5",
+   "q": "A normal BMI range is about:",
+   "options": [
+    "18.5 to 24.9",
+    "30 to 40",
+    "10 to 15",
+    "25 to 35"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Healthy.",
+   "topic": "Body measures"
+  }
+ ],
+ "11-kehp1-10": [
+  {
+   "id": "11-kehp1-10.q1",
+   "q": "Matches in a knock-out of 8 teams:",
+   "options": [
+    "7",
+    "8",
+    "28",
+    "16"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "n−1.",
+   "topic": "Knock-out"
+  },
+  {
+   "id": "11-kehp1-10.q2",
+   "q": "Matches in a single league of 6 teams:",
+   "options": [
+    "15",
+    "5",
+    "30",
+    "12"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "n(n−1)/2.",
+   "topic": "Fixtures"
+  },
+  {
+   "id": "11-kehp1-10.q3",
+   "q": "Free pass to the next round:",
+   "options": [
+    "Bye",
+    "Seed",
+    "Foul",
+    "Draw"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Knock-out.",
+   "topic": "Knock-out"
+  },
+  {
+   "id": "11-kehp1-10.q4",
+   "q": "Every team plays every other team in a:",
+   "options": [
+    "League tournament",
+    "Knock-out",
+    "Challenge",
+    "Exhibition"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Round robin.",
+   "topic": "League"
+  },
+  {
+   "id": "11-kehp1-10.q5",
+   "q": "Placing strong teams apart:",
+   "options": [
+    "Seeding",
+    "Bye",
+    "Fixture",
+    "Draw"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fairness.",
+   "topic": "Fixtures"
+  }
+ ],
+ "11-kehp1-11": [
+  {
+   "id": "11-kehp1-11.q1",
+   "q": "Going down rivers in rubber boats:",
+   "options": [
+    "River rafting",
+    "Skiing",
+    "Trekking",
+    "Surfing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Water.",
+   "topic": "Types"
+  },
+  {
+   "id": "11-kehp1-11.q2",
+   "q": "Long walks in hills:",
+   "options": [
+    "Trekking",
+    "Rafting",
+    "Diving",
+    "Gliding"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Hike.",
+   "topic": "Types"
+  },
+  {
+   "id": "11-kehp1-11.q3",
+   "q": "A key benefit of adventure sports:",
+   "options": [
+    "Confidence",
+    "Laziness",
+    "Fear only",
+    "Pollution"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Growth.",
+   "topic": "Benefits"
+  },
+  {
+   "id": "11-kehp1-11.q4",
+   "q": "Helmets and ropes are for:",
+   "options": [
+    "Safety",
+    "Decoration",
+    "Speed",
+    "Noise"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Gear.",
+   "topic": "Safety"
+  },
+  {
+   "id": "11-kehp1-11.q5",
+   "q": "Mountaineering institute in Darjeeling:",
+   "options": [
+    "HMI",
+    "NIS",
+    "SAI",
+    "IOA"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Himalayan.",
+   "topic": "Meaning"
+  }
  ]
 }

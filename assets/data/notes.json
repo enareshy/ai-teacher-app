@@ -13465,5 +13465,905 @@
    "Raster/vector",
    "Overlay"
   ]
+ },
+ "11-kebt1-1": {
+  "summary": "Biotechnology uses living organisms and their parts to make useful products. The chapter covers its history, from fermentation to modern genetic engineering, and its uses in health, farming and industry.",
+  "ideas": [
+   "Using living cells or molecules to make products and solve problems.",
+   "Traditional (fermentation) to modern (rDNA, 1970s).",
+   "Red (medical), green (agriculture), white (industry), blue (marine).",
+   "DBT set up in 1986; growing biotech industry."
+  ],
+  "quiz": [
+   "Distinguish traditional and modern biotechnology.",
+   "Give examples of biotechnology in daily life."
+  ],
+  "labels": [
+   "Meaning",
+   "History",
+   "Branches",
+   "India"
+  ],
+  "visuals": [
+   "Biotech",
+   "Timeline",
+   "Colours",
+   "DBT"
+  ]
+ },
+ "11-kebt1-2": {
+  "summary": "Cells contain organelles that perform specific jobs: nucleus, mitochondria, chloroplasts, endoplasmic reticulum, Golgi, lysosomes and more.",
+  "ideas": [
+   "Prokaryotic and eukaryotic cells.",
+   "Plasma membrane controls entry and exit (fluid mosaic model).",
+   "Mitochondria (respiration) and chloroplasts (photosynthesis).",
+   "ER, Golgi, lysosomes, ribosomes, nucleus, cytoskeleton."
+  ],
+  "quiz": [
+   "Describe the structure of mitochondria.",
+   "What is the role of the Golgi apparatus?"
+  ],
+  "labels": [
+   "Cell types",
+   "Membranes",
+   "Energy organelles",
+   "Others"
+  ],
+  "visuals": [
+   "Cell types",
+   "Membrane",
+   "Mitochondria",
+   "Organelles"
+  ]
+ },
+ "11-kebt1-3": {
+  "summary": "Biomolecules like carbohydrates, proteins, lipids and nucleic acids build cells and carry out life processes.",
+  "ideas": [
+   "Sugars and polysaccharides for energy and structure.",
+   "Made of amino acids; four levels of structure.",
+   "Fats, oils, phospholipids; energy store and membranes.",
+   "DNA and RNA made of nucleotides."
+  ],
+  "quiz": [
+   "Describe the levels of protein structure.",
+   "Distinguish DNA and RNA."
+  ],
+  "labels": [
+   "Carbohydrates",
+   "Proteins",
+   "Lipids",
+   "Nucleic acids"
+  ],
+  "visuals": [
+   "Sugars",
+   "Proteins",
+   "Lipids",
+   "DNA"
+  ]
+ },
+ "11-kebt1-4": {
+  "summary": "Enzymes are biological catalysts that speed up reactions. Bioenergetics studies energy flow in cells, with ATP as the energy currency.",
+  "ideas": [
+   "Proteins that lower activation energy; active site.",
+   "Temperature, pH, substrate concentration, inhibitors.",
+   "Michaelis-Menten: Vmax and Km.",
+   "ATP, free energy, coupled reactions."
+  ],
+  "quiz": [
+   "Explain the lock and key model.",
+   "How do inhibitors affect enzymes?"
+  ],
+  "labels": [
+   "Enzymes",
+   "Factors",
+   "Kinetics",
+   "Bioenergetics"
+  ],
+  "visuals": [
+   "Catalyst",
+   "Factors",
+   "Km",
+   "ATP"
+  ]
+ },
+ "11-kebt1-5": {
+  "summary": "Cellular processes include transport across membranes, cell division (mitosis and meiosis), cell signalling and cell death.",
+  "ideas": [
+   "Diffusion, osmosis, active transport, endocytosis.",
+   "Interphase and M phase; checkpoints.",
+   "Mitosis gives identical cells; meiosis halves chromosomes.",
+   "Receptors and signals; apoptosis."
+  ],
+  "quiz": [
+   "Distinguish mitosis and meiosis.",
+   "What is active transport?"
+  ],
+  "labels": [
+   "Transport",
+   "Cell cycle",
+   "Division",
+   "Signalling and death"
+  ],
+  "visuals": [
+   "Transport",
+   "Cycle",
+   "Mitosis, meiosis",
+   "Apoptosis"
+  ]
+ },
+ "11-kebt1-6": {
+  "summary": "Inheritance follows Mendel's principles of dominance, segregation and independent assortment, with extensions like incomplete dominance, co-dominance and linkage.",
+  "ideas": [
+   "Dominance, segregation, independent assortment.",
+   "Monohybrid 3:1 and dihybrid 9:3:3:1 ratios.",
+   "Incomplete dominance, co-dominance, multiple alleles.",
+   "Genes on chromosomes; linkage and crossing over."
+  ],
+  "quiz": [
+   "Explain the law of segregation.",
+   "Give an example of co-dominance."
+  ],
+  "labels": [
+   "Mendel's laws",
+   "Crosses",
+   "Deviations",
+   "Chromosomal theory"
+  ],
+  "visuals": [
+   "Mendel",
+   "Ratios",
+   "Deviations",
+   "Linkage"
+  ]
+ },
+ "11-kebt1-7": {
+  "summary": "Basic molecular processes are DNA replication, transcription and translation, which together carry out the central dogma.",
+  "ideas": [
+   "DNA → RNA → protein.",
+   "Semi-conservative copying by DNA polymerase.",
+   "RNA polymerase makes mRNA from DNA.",
+   "Ribosomes read codons to build proteins."
+  ],
+  "quiz": [
+   "Explain semi-conservative replication.",
+   "What is the genetic code?"
+  ],
+  "labels": [
+   "Central dogma",
+   "Replication",
+   "Transcription",
+   "Translation"
+  ],
+  "visuals": [
+   "Central dogma",
+   "Replication",
+   "Transcription",
+   "Translation"
+  ]
+ },
+ "11-kebt1-8": {
+  "summary": "Genetic disorders arise from changes in genes or chromosomes. Examples include sickle cell anaemia, haemophilia, Down syndrome and thalassemia.",
+  "ideas": [
+   "Changes in DNA: point mutations, deletions.",
+   "Sickle cell anaemia, haemophilia, thalassemia, phenylketonuria.",
+   "Down, Turner and Klinefelter syndromes.",
+   "Pedigree analysis, karyotyping, genetic counselling."
+  ],
+  "quiz": [
+   "Explain the cause of sickle cell anaemia.",
+   "What is Down syndrome?"
+  ],
+  "labels": [
+   "Mutations",
+   "Mendelian disorders",
+   "Chromosomal disorders",
+   "Diagnosis"
+  ],
+  "visuals": [
+   "Mutation",
+   "Single gene",
+   "Chromosomal",
+   "Pedigree"
+  ]
+ },
+ "11-kebt1-9": {
+  "summary": "Bioinformatics uses computers to store and analyse biological data such as DNA and protein sequences, using databases and alignment tools.",
+  "ideas": [
+   "Biology plus computer science and statistics.",
+   "GenBank, EMBL, DDBJ (nucleotides), UniProt, PDB (proteins).",
+   "BLAST finds similar sequences.",
+   "Gene finding, evolution, drug design."
+  ],
+  "quiz": [
+   "What is BLAST used for?",
+   "Name some biological databases."
+  ],
+  "labels": [
+   "Meaning",
+   "Databases",
+   "Sequence alignment",
+   "Uses"
+  ],
+  "visuals": [
+   "Bioinformatics",
+   "Databases",
+   "BLAST",
+   "Uses"
+  ]
+ },
+ "11-kebt1-10": {
+  "summary": "Protein informatics predicts protein structure and function from sequence; cheminformatics manages chemical data for drug discovery.",
+  "ideas": [
+   "Primary to quaternary; prediction methods.",
+   "Homology modelling, AlphaFold-style prediction.",
+   "Storing and searching chemical structures (SMILES).",
+   "Docking molecules to target proteins."
+  ],
+  "quiz": [
+   "What is homology modelling?",
+   "How does cheminformatics help drug design?"
+  ],
+  "labels": [
+   "Protein structure",
+   "Tools",
+   "Cheminformatics",
+   "Drug discovery"
+  ],
+  "visuals": [
+   "Structure",
+   "Prediction",
+   "Chemicals",
+   "Docking"
+  ]
+ },
+ "11-kebt1-11": {
+  "summary": "Programming helps analyse biological data, and systems biology studies how genes, proteins and pathways work together as networks.",
+  "ideas": [
+   "Python and R scripts process sequence data.",
+   "Step-by-step methods for analysis.",
+   "Studies whole networks rather than single parts.",
+   "Mathematical models of pathways and cells."
+  ],
+  "quiz": [
+   "Why is programming useful in biology?",
+   "What is systems biology?"
+  ],
+  "labels": [
+   "Programming",
+   "Algorithms",
+   "Systems biology",
+   "Modelling"
+  ],
+  "visuals": [
+   "Code",
+   "Algorithms",
+   "Networks",
+   "Models"
+  ]
+ },
+ "11-kebt1-12": {
+  "summary": "Biotechnology uses tools like microscopy, centrifugation, chromatography, electrophoresis, spectrophotometry and PCR.",
+  "ideas": [
+   "Light and electron microscopes.",
+   "Centrifugation and chromatography.",
+   "Separates DNA or proteins by size in a gel.",
+   "Spectrophotometry, PCR, ELISA."
+  ],
+  "quiz": [
+   "How does gel electrophoresis separate DNA?",
+   "What is PCR?"
+  ],
+  "labels": [
+   "Microscopy",
+   "Separation",
+   "Electrophoresis",
+   "Others"
+  ],
+  "visuals": [
+   "Microscope",
+   "Centrifuge",
+   "Gel",
+   "PCR"
+  ]
+ },
+ "12-lebt1-1": {
+  "summary": "Recombinant DNA technology joins DNA from different sources to make new combinations. Key tools are restriction enzymes, ligases and vectors.",
+  "ideas": [
+   "Cutting and joining DNA to create recombinant molecules.",
+   "Cut DNA at specific palindromic sites; EcoRI.",
+   "Joins DNA fragments.",
+   "Isolate DNA, cut, insert into vector, transfer to host, select, express."
+  ],
+  "quiz": [
+   "What are restriction enzymes?",
+   "List the steps of rDNA technology."
+  ],
+  "labels": [
+   "Meaning",
+   "Restriction enzymes",
+   "Ligase",
+   "Steps"
+  ],
+  "visuals": [
+   "rDNA",
+   "Molecular scissors",
+   "Glue",
+   "Steps"
+  ]
+ },
+ "12-lebt1-2": {
+  "summary": "In gene cloning a vector carries DNA into a host. Plasmids, phages and BACs are vectors; E. coli and yeast are common hosts.",
+  "ideas": [
+   "E. coli, yeast, plant and animal cells.",
+   "Origin of replication, selectable marker, cloning sites.",
+   "Plasmids (pBR322), bacteriophages, cosmids, BACs, YACs.",
+   "Transformation, electroporation, microinjection, gene gun."
+  ],
+  "quiz": [
+   "What features must a cloning vector have?",
+   "How is DNA put into a host cell?"
+  ],
+  "labels": [
+   "Hosts",
+   "Vector features",
+   "Types",
+   "Transfer"
+  ],
+  "visuals": [
+   "Hosts",
+   "Vector parts",
+   "Plasmid",
+   "Transfer"
+  ]
+ },
+ "12-lebt1-3": {
+  "summary": "Gene cloning makes many copies of a gene. Steps include isolating the gene, inserting it into a vector, transforming a host and screening for recombinants.",
+  "ideas": [
+   "Get DNA, cut with restriction enzymes or amplify by PCR.",
+   "Ligate the gene into a vector.",
+   "Blue-white screening, insertional inactivation.",
+   "Genomic and cDNA libraries."
+  ],
+  "quiz": [
+   "Explain blue-white screening.",
+   "Distinguish genomic and cDNA libraries."
+  ],
+  "labels": [
+   "Isolation",
+   "Insertion",
+   "Screening",
+   "Libraries"
+  ],
+  "visuals": [
+   "Isolate",
+   "Insert",
+   "Blue-white",
+   "Library"
+  ]
+ },
+ "12-lebt1-4": {
+  "summary": "rDNA technology is used to make insulin, vaccines, Bt crops, gene therapy and diagnostic tests.",
+  "ideas": [
+   "Recombinant insulin, growth hormone, vaccines (hepatitis B).",
+   "Bt cotton, Golden Rice; pest resistance.",
+   "Correcting faulty genes; ADA deficiency.",
+   "PCR, ELISA and DNA probes for disease detection."
+  ],
+  "quiz": [
+   "How is human insulin made by rDNA technology?",
+   "What is Bt cotton?"
+  ],
+  "labels": [
+   "Medicine",
+   "Agriculture",
+   "Gene therapy",
+   "Diagnosis"
+  ],
+  "visuals": [
+   "Insulin",
+   "Bt cotton",
+   "Gene therapy",
+   "Diagnosis"
+  ]
+ },
+ "12-lebt1-5": {
+  "summary": "Genome technology includes sequencing, genome projects and editing tools like CRISPR-Cas9 that change DNA precisely.",
+  "ideas": [
+   "Sanger and next-generation sequencing.",
+   "Human Genome Project (completed 2003).",
+   "ZFNs, TALENs and CRISPR-Cas9.",
+   "Safety and ethical concerns of editing."
+  ],
+  "quiz": [
+   "How does CRISPR-Cas9 work?",
+   "What was the Human Genome Project?"
+  ],
+  "labels": [
+   "Sequencing",
+   "Genome projects",
+   "Genome editing",
+   "Ethics"
+  ],
+  "visuals": [
+   "Sequencing",
+   "HGP",
+   "CRISPR",
+   "Ethics"
+  ]
+ },
+ "12-lebt1-6": {
+  "summary": "Microbial culture grows microbes in controlled media. The chapter covers media, sterilisation, isolation, growth curves and uses of microbes.",
+  "ideas": [
+   "Solid and liquid media with nutrients; agar.",
+   "Autoclave, filtration, aseptic technique.",
+   "Streak plate, pour plate, serial dilution.",
+   "Lag, log, stationary and death phases."
+  ],
+  "quiz": [
+   "Describe the phases of microbial growth.",
+   "Why is aseptic technique important?"
+  ],
+  "labels": [
+   "Media",
+   "Sterilisation",
+   "Isolation",
+   "Growth curve"
+  ],
+  "visuals": [
+   "Media",
+   "Autoclave",
+   "Streak",
+   "Growth curve"
+  ]
+ },
+ "12-lebt1-7": {
+  "summary": "Plant tissue culture grows plant cells in sterile nutrient media. It is based on totipotency and used for micropropagation, disease-free plants and somatic hybrids.",
+  "ideas": [
+   "A plant cell can grow into a whole plant.",
+   "MS medium with sugars, vitamins and hormones (auxin, cytokinin).",
+   "Callus culture, micropropagation, meristem culture, protoplast fusion.",
+   "Many identical plants, virus-free plants, somaclonal variation."
+  ],
+  "quiz": [
+   "What is totipotency?",
+   "How is a virus-free plant obtained?"
+  ],
+  "labels": [
+   "Totipotency",
+   "Media",
+   "Techniques",
+   "Uses"
+  ],
+  "visuals": [
+   "Totipotency",
+   "MS medium",
+   "Callus",
+   "Uses"
+  ]
+ },
+ "12-lebt1-8": {
+  "summary": "Animal cell culture grows animal cells outside the body for vaccines, antibodies and research, using special media and conditions.",
+  "ideas": [
+   "Sterile conditions, CO₂ incubator, media with serum.",
+   "Primary cultures and cell lines.",
+   "Vaccines, monoclonal antibodies, therapeutic proteins.",
+   "Fusing B cell with myeloma makes monoclonal antibodies."
+  ],
+  "quiz": [
+   "How are monoclonal antibodies produced?",
+   "What conditions do animal cells need?"
+  ],
+  "labels": [
+   "Requirements",
+   "Culture types",
+   "Products",
+   "Hybridoma"
+  ],
+  "visuals": [
+   "Conditions",
+   "Cell lines",
+   "Products",
+   "Hybridoma"
+  ]
+ },
+ "12-lebt1-9": {
+  "summary": "Stem cells can divide and become specialised cells. Stem cell and organ culture support regenerative medicine and research.",
+  "ideas": [
+   "Self-renewing cells that can differentiate.",
+   "Embryonic, adult and induced pluripotent stem cells (iPSCs).",
+   "Growing tissues or organoids in the lab.",
+   "Regenerative medicine, drug testing, cord blood banking."
+  ],
+  "quiz": [
+   "Distinguish embryonic and adult stem cells.",
+   "What are iPSCs?"
+  ],
+  "labels": [
+   "Stem cells",
+   "Types",
+   "Organ culture",
+   "Uses"
+  ],
+  "visuals": [
+   "Stem cell",
+   "iPSC",
+   "Organoids",
+   "Uses"
+  ]
+ },
+ "12-lebt1-10": {
+  "summary": "Bioprocessing uses cells or enzymes in bioreactors to make products at large scale, followed by downstream processing to purify them.",
+  "ideas": [
+   "Strain selection, media preparation, inoculation.",
+   "Stirred tank vessels controlling temperature, pH, oxygen.",
+   "Batch, fed-batch, continuous.",
+   "Separation, purification, formulation, quality control."
+  ],
+  "quiz": [
+   "What is downstream processing?",
+   "Compare batch and continuous fermentation."
+  ],
+  "labels": [
+   "Upstream",
+   "Bioreactors",
+   "Fermentation types",
+   "Downstream"
+  ],
+  "visuals": [
+   "Upstream",
+   "Bioreactor",
+   "Batch",
+   "Downstream"
+  ]
+ },
+ "12-lebt1-11": {
+  "summary": "Bioremediation uses microbes and plants to clean polluted soil and water, breaking down oil, pesticides and heavy metals.",
+  "ideas": [
+   "Using living organisms to remove pollutants.",
+   "Treatment at the site or after removal.",
+   "Oil-eating bacteria ('superbug' by Chakrabarty).",
+   "Plants absorb or break down contaminants."
+  ],
+  "quiz": [
+   "Distinguish in situ and ex situ bioremediation.",
+   "What is phytoremediation?"
+  ],
+  "labels": [
+   "Meaning",
+   "In situ and ex situ",
+   "Microbes",
+   "Phytoremediation"
+  ],
+  "visuals": [
+   "Clean-up",
+   "In situ",
+   "Oil spill",
+   "Plants"
+  ]
+ },
+ "12-lebt1-12": {
+  "summary": "Recent innovations in biotechnology include mRNA vaccines, synthetic biology, nanobiotechnology, personalised medicine and biosensors.",
+  "ideas": [
+   "Used against COVID-19; fast design.",
+   "Designing new biological parts and systems.",
+   "Nanoparticles for drug delivery and diagnosis.",
+   "Treatment based on a person's genes."
+  ],
+  "quiz": [
+   "How do mRNA vaccines work?",
+   "What is personalised medicine?"
+  ],
+  "labels": [
+   "mRNA vaccines",
+   "Synthetic biology",
+   "Nanobiotech",
+   "Personalised medicine"
+  ],
+  "visuals": [
+   "mRNA",
+   "Synthetic",
+   "Nano",
+   "Precision"
+  ]
+ },
+ "12-lebt1-13": {
+  "summary": "Biotechnology entrepreneurship turns research into products and businesses. The chapter covers ideas, startups, funding, intellectual property, regulation and bioethics.",
+  "ideas": [
+   "Starting ventures from biotech ideas.",
+   "BIRAC, incubators and funding in India.",
+   "Patents protect inventions.",
+   "GEAC approval; biosafety and bioethics."
+  ],
+  "quiz": [
+   "How do patents help biotech startups?",
+   "What is the role of GEAC?"
+  ],
+  "labels": [
+   "Entrepreneurship",
+   "Support",
+   "IPR",
+   "Regulation and ethics"
+  ],
+  "visuals": [
+   "Startups",
+   "BIRAC",
+   "Patents",
+   "GEAC"
+  ]
+ },
+ "11-kehp1-1": {
+  "summary": "Physical education develops the whole person through movement and sport. The chapter covers its meaning, aims, objectives, and career options.",
+  "ideas": [
+   "Education through physical activities.",
+   "All-round development: physical, mental, social, emotional.",
+   "Fitness, skills, knowledge, character.",
+   "Coach, PE teacher, physiotherapist, sports journalist."
+  ],
+  "quiz": [
+   "What are the aims of physical education?",
+   "Name careers in physical education."
+  ],
+  "labels": [
+   "Meaning",
+   "Aims",
+   "Objectives",
+   "Careers"
+  ],
+  "visuals": [
+   "Movement",
+   "Holistic",
+   "Objectives",
+   "Careers"
+  ]
+ },
+ "11-kehp1-2": {
+  "summary": "Health is complete physical, mental and social well-being. The chapter covers dimensions of health, hygiene, nutrition and common diseases.",
+  "ideas": [
+   "Health is complete physical, mental and social well-being.",
+   "Physical, mental, social, emotional, spiritual.",
+   "Personal and community hygiene prevent disease.",
+   "Communicable and non-communicable diseases; prevention."
+  ],
+  "quiz": [
+   "What are the dimensions of health?",
+   "How can communicable diseases be prevented?"
+  ],
+  "labels": [
+   "WHO definition",
+   "Dimensions",
+   "Hygiene",
+   "Diseases"
+  ],
+  "visuals": [
+   "WHO",
+   "Dimensions",
+   "Hygiene",
+   "Diseases"
+  ]
+ },
+ "11-kehp1-3": {
+  "summary": "Physical and physiological aspects explain how the body responds to exercise: muscles, heart, lungs, growth and development, and the effect of training.",
+  "ideas": [
+   "Body changes with age; individual differences.",
+   "Types of muscles and how they contract.",
+   "Stronger heart, better lung capacity, lower resting heart rate.",
+   "Endomorph, mesomorph, ectomorph."
+  ],
+  "quiz": [
+   "What are the effects of exercise on the heart?",
+   "Describe the three body types."
+  ],
+  "labels": [
+   "Growth and development",
+   "Muscles",
+   "Exercise effects",
+   "Body types"
+  ],
+  "visuals": [
+   "Growth",
+   "Muscles",
+   "Heart",
+   "Somatotypes"
+  ]
+ },
+ "11-kehp1-4": {
+  "summary": "Individual games like athletics, swimming, gymnastics, badminton and table tennis have their own rules, skills and equipment.",
+  "ideas": [
+   "Track and field events: running, jumping, throwing.",
+   "Badminton, tennis, table tennis.",
+   "Strength, flexibility and technique.",
+   "Fundamental skills and rules of each game."
+  ],
+  "quiz": [
+   "Name track and field events.",
+   "What skills are needed in badminton?"
+  ],
+  "labels": [
+   "Athletics",
+   "Racket sports",
+   "Gymnastics and swimming",
+   "Skills"
+  ],
+  "visuals": [
+   "Athletics",
+   "Rackets",
+   "Gymnastics",
+   "Skills"
+  ]
+ },
+ "11-kehp1-5": {
+  "summary": "Team games like football, hockey, cricket, basketball, volleyball and kabaddi build cooperation. The chapter covers rules, skills and team strategies.",
+  "ideas": [
+   "Cooperation, communication and roles.",
+   "Football, hockey, cricket, basketball, volleyball, kabaddi, kho-kho.",
+   "Field size, players, duration and fouls.",
+   "Offence, defence and set plays."
+  ],
+  "quiz": [
+   "How do team games build character?",
+   "Name the number of players in a football team."
+  ],
+  "labels": [
+   "Team play",
+   "Major games",
+   "Rules",
+   "Strategy"
+  ],
+  "visuals": [
+   "Teamwork",
+   "Games",
+   "Rules",
+   "Strategy"
+  ]
+ },
+ "11-kehp1-6": {
+  "summary": "Yoga unites body and mind through asanas, pranayama and meditation. The chapter covers its meaning, elements of Ashtanga yoga and benefits.",
+  "ideas": [
+   "Yoga means union; from 'yuj'.",
+   "Yama, niyama, asana, pranayama, pratyahara, dharana, dhyana, samadhi.",
+   "Postures and breath control.",
+   "Flexibility, calm mind, lower stress, better posture."
+  ],
+  "quiz": [
+   "Name the eight limbs of yoga.",
+   "What are the benefits of pranayama?"
+  ],
+  "labels": [
+   "Meaning",
+   "Ashtanga yoga",
+   "Asanas and pranayama",
+   "Benefits"
+  ],
+  "visuals": [
+   "Union",
+   "8 limbs",
+   "Asanas",
+   "Benefits"
+  ]
+ },
+ "11-kehp1-7": {
+  "summary": "Safety and security in sports means preventing injuries, giving first aid and knowing how to act in emergencies.",
+  "ideas": [
+   "Sprains, strains, fractures, dislocations.",
+   "Warm-up, right equipment, safe surfaces.",
+   "PRICE: protect, rest, ice, compression, elevation.",
+   "Disaster preparedness and CPR."
+  ],
+  "quiz": [
+   "What is PRICE in first aid?",
+   "How can sports injuries be prevented?"
+  ],
+  "labels": [
+   "Injuries",
+   "Prevention",
+   "First aid",
+   "Emergencies"
+  ],
+  "visuals": [
+   "Injuries",
+   "Prevention",
+   "PRICE",
+   "CPR"
+  ]
+ },
+ "11-kehp1-8": {
+  "summary": "Health-related physical fitness includes cardiovascular endurance, muscular strength, muscular endurance, flexibility and body composition.",
+  "ideas": [
+   "Five health-related fitness components.",
+   "Heart-lung fitness by running, swimming, cycling.",
+   "Resistance training and stretching.",
+   "Ratio of fat to lean mass."
+  ],
+  "quiz": [
+   "Name the components of health-related fitness.",
+   "How can flexibility be improved?"
+  ],
+  "labels": [
+   "Components",
+   "Endurance",
+   "Strength and flexibility",
+   "Body composition"
+  ],
+  "visuals": [
+   "Five components",
+   "Endurance",
+   "Strength",
+   "BMI"
+  ]
+ },
+ "11-kehp1-9": {
+  "summary": "Measurement and evaluation in physical education use tests to assess fitness and skills, such as BMI, sit and reach and fitness test batteries.",
+  "ideas": [
+   "Test, measurement and evaluation are different steps.",
+   "Track progress, set goals, select players.",
+   "BMI, sit and reach, 600 m run, push-ups.",
+   "Height, weight, waist-hip ratio."
+  ],
+  "quiz": [
+   "Distinguish measurement and evaluation.",
+   "How is BMI calculated?"
+  ],
+  "labels": [
+   "Meaning",
+   "Importance",
+   "Tests",
+   "Body measures"
+  ],
+  "visuals": [
+   "Test",
+   "Purpose",
+   "Fitness tests",
+   "Measures"
+  ]
+ },
+ "11-kehp1-10": {
+  "summary": "Tournaments and competitions are organised in formats like knock-out, league and combination, with planning committees and fixtures.",
+  "ideas": [
+   "Committees before, during and after events.",
+   "Losing team is out; byes used.",
+   "Every team plays every other team.",
+   "Formulas: matches in knock-out = n−1; league = n(n−1)/2."
+  ],
+  "quiz": [
+   "Distinguish knock-out and league tournaments.",
+   "How many matches in a league of 6 teams?"
+  ],
+  "labels": [
+   "Planning",
+   "Knock-out",
+   "League",
+   "Fixtures"
+  ],
+  "visuals": [
+   "Committees",
+   "Knock-out",
+   "League",
+   "Formulas"
+  ]
+ },
+ "11-kehp1-11": {
+  "summary": "Adventure sports like trekking, rock climbing, rafting, camping and paragliding build courage and teamwork but need safety training and gear.",
+  "ideas": [
+   "Outdoor activities with risk and challenge.",
+   "Trekking, rock climbing, river rafting, camping, skiing, paragliding.",
+   "Confidence, teamwork, love of nature.",
+   "Training, proper equipment, environmental care."
+  ],
+  "quiz": [
+   "What are the benefits of adventure sports?",
+   "What safety steps are needed in rock climbing?"
+  ],
+  "labels": [
+   "Meaning",
+   "Types",
+   "Benefits",
+   "Safety"
+  ],
+  "visuals": [
+   "Adventure",
+   "Types",
+   "Benefits",
+   "Safety"
+  ]
  }
 }
