@@ -65734,5 +65734,8141 @@
    "explain": "तरुण यानी युवा।",
    "topic": "युवाओं की भूमिका"
   }
+ ],
+ "9-iemh1-1": [
+  {
+   "id": "9-iemh1-1.q1",
+   "q": "The point where the axes meet is the:",
+   "options": [
+    "vertex",
+    "origin",
+    "quadrant",
+    "centre"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "(0, 0) is the origin.",
+   "topic": "Coordinate axes"
+  },
+  {
+   "id": "9-iemh1-1.q2",
+   "q": "The distance of a point from the y-axis is its:",
+   "options": [
+    "y-coordinate",
+    "x-coordinate",
+    "quadrant",
+    "slope"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Horizontal distance gives x.",
+   "topic": "Coordinates"
+  },
+  {
+   "id": "9-iemh1-1.q3",
+   "q": "The axes divide the plane into how many quadrants?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "8"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Four quadrants.",
+   "topic": "Quadrants"
+  },
+  {
+   "id": "9-iemh1-1.q4",
+   "q": "(−4, 5) lies in quadrant:",
+   "options": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "x negative, y positive.",
+   "topic": "Quadrants"
+  },
+  {
+   "id": "9-iemh1-1.q5",
+   "q": "The horizontal distance between (−7, 2) and (−3, 2) is:",
+   "options": [
+    "10",
+    "4",
+    "−4",
+    "5"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "−3 − (−7) = 4.",
+   "topic": "Distances on the grid"
+  }
+ ],
+ "9-iemh1-2": [
+  {
+   "id": "9-iemh1-2.q1",
+   "q": "Which is a linear polynomial?",
+   "options": [
+    "x² + 1",
+    "3x + 2",
+    "x³",
+    "1/x"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Highest power of x is 1.",
+   "topic": "Linear polynomials"
+  },
+  {
+   "id": "9-iemh1-2.q2",
+   "q": "The perimeter of a square of side x is:",
+   "options": [
+    "x²",
+    "4x",
+    "2x",
+    "x + 4"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Four equal sides.",
+   "topic": "Linear polynomials"
+  },
+  {
+   "id": "9-iemh1-2.q3",
+   "q": "Chess club: ₹200 joining + ₹50 per match. Cost for 4 matches:",
+   "options": [
+    "₹250",
+    "₹400",
+    "₹450",
+    "₹600"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "200 + 50 × 4 = 400.",
+   "topic": "Tables to rules"
+  },
+  {
+   "id": "9-iemh1-2.q4",
+   "q": "If side increases by 0.5 cm, a square's perimeter increases by:",
+   "options": [
+    "0.5 cm",
+    "1 cm",
+    "2 cm",
+    "4 cm"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "4 × 0.5 = 2 cm.",
+   "topic": "Linear patterns"
+  },
+  {
+   "id": "9-iemh1-2.q5",
+   "q": "The graph of a linear relationship is a:",
+   "options": [
+    "circle",
+    "straight line",
+    "curve",
+    "parabola"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Linear means a straight line.",
+   "topic": "Graphs"
+  }
+ ],
+ "9-iemh1-3": [
+  {
+   "id": "9-iemh1-3.q1",
+   "q": "Who formalised zero as a number?",
+   "options": [
+    "Aryabhata",
+    "Brahmagupta",
+    "Euclid",
+    "Bhaskara"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Brahmagupta, 629 CE.",
+   "topic": "Natural numbers and zero"
+  },
+  {
+   "id": "9-iemh1-3.q2",
+   "q": "Brahmagupta called negative numbers:",
+   "options": [
+    "fortunes",
+    "debts",
+    "zeros",
+    "fractions"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ṛiṇa, debts.",
+   "topic": "Integers"
+  },
+  {
+   "id": "9-iemh1-3.q3",
+   "q": "(−3) × (−4) equals:",
+   "options": [
+    "−12",
+    "12",
+    "−7",
+    "7"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Two debts make a fortune.",
+   "topic": "Integers"
+  },
+  {
+   "id": "9-iemh1-3.q4",
+   "q": "Which is irrational?",
+   "options": [
+    "0.5",
+    "3/4",
+    "√2",
+    "−2"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It cannot be a fraction.",
+   "topic": "Irrational numbers"
+  },
+  {
+   "id": "9-iemh1-3.q5",
+   "q": "Between any two rational numbers there is:",
+   "options": [
+    "nothing",
+    "always another rational number",
+    "only an integer",
+    "only zero"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rationals are dense.",
+   "topic": "Rational numbers"
+  }
+ ],
+ "9-iemh1-4": [
+  {
+   "id": "9-iemh1-4.q1",
+   "q": "(a − b)² equals:",
+   "options": [
+    "a² − b²",
+    "a² − 2ab + b²",
+    "a² + 2ab + b²",
+    "2a − 2b"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Square of a difference.",
+   "topic": "Square identities"
+  },
+  {
+   "id": "9-iemh1-4.q2",
+   "q": "(a + b + c)² has how many 'product' terms like 2ab?",
+   "options": [
+    "one",
+    "two",
+    "three",
+    "none"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "2ab, 2bc, 2ca.",
+   "topic": "Three terms"
+  },
+  {
+   "id": "9-iemh1-4.q3",
+   "q": "x² + 6x + 9 factorises as:",
+   "options": [
+    "(x + 9)(x + 1)",
+    "(x + 3)²",
+    "(x − 3)²",
+    "(x + 6)x"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "a = x, b = 3.",
+   "topic": "Factorising"
+  },
+  {
+   "id": "9-iemh1-4.q4",
+   "q": "9 + 25 − 2 × 16 equals:",
+   "options": [
+    "2",
+    "4",
+    "0",
+    "18"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The consecutive squares pattern.",
+   "topic": "Patterns lead to identities"
+  },
+  {
+   "id": "9-iemh1-4.q5",
+   "q": "102² equals:",
+   "options": [
+    "10404",
+    "10204",
+    "10044",
+    "10424"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "100² + 2×100×2 + 4.",
+   "topic": "Square identities"
+  }
+ ],
+ "9-iemh1-5": [
+  {
+   "id": "9-iemh1-5.q1",
+   "q": "A chord through the centre is a:",
+   "options": [
+    "radius",
+    "diameter",
+    "tangent",
+    "arc"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The longest chord.",
+   "topic": "Chords"
+  },
+  {
+   "id": "9-iemh1-5.q2",
+   "q": "How many circles pass through two given points?",
+   "options": [
+    "one",
+    "two",
+    "none",
+    "infinitely many"
+   ],
+   "answer": 3,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Centres lie on the perpendicular bisector.",
+   "topic": "Circles through points"
+  },
+  {
+   "id": "9-iemh1-5.q3",
+   "q": "Through three non-collinear points we can draw:",
+   "options": [
+    "no circle",
+    "exactly one circle",
+    "two circles",
+    "infinitely many"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The circumcircle.",
+   "topic": "Circles through points"
+  },
+  {
+   "id": "9-iemh1-5.q4",
+   "q": "The circumcentre lies where:",
+   "options": [
+    "medians meet",
+    "perpendicular bisectors meet",
+    "angle bisectors meet",
+    "altitudes meet"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Of the sides of the triangle.",
+   "topic": "Circles through points"
+  },
+  {
+   "id": "9-iemh1-5.q5",
+   "q": "A circle has reflection symmetry across:",
+   "options": [
+    "only one line",
+    "any diameter",
+    "no line",
+    "only the x-axis"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Every diameter.",
+   "topic": "Symmetry"
+  }
+ ],
+ "9-iemh1-6": [
+  {
+   "id": "9-iemh1-6.q1",
+   "q": "The circumference of a circle is:",
+   "options": [
+    "πr²",
+    "2πr",
+    "πd²",
+    "2r"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "C = 2πr.",
+   "topic": "Circle formulas"
+  },
+  {
+   "id": "9-iemh1-6.q2",
+   "q": "A triangle with sides 3, 4, 5 has area:",
+   "options": [
+    "6",
+    "12",
+    "7.5",
+    "10"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "s = 6; √(6×3×2×1) = 6.",
+   "topic": "Heron's formula"
+  },
+  {
+   "id": "9-iemh1-6.q3",
+   "q": "Āryabhaṭa's value of π was:",
+   "options": [
+    "3",
+    "3.14",
+    "3.1416",
+    "22/7"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "3.1416.",
+   "topic": "History of π"
+  },
+  {
+   "id": "9-iemh1-6.q4",
+   "q": "Area of a sector with angle 90° in a circle of radius r is:",
+   "options": [
+    "πr²/2",
+    "πr²/4",
+    "2πr",
+    "πr"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "θ/360 = 1/4.",
+   "topic": "Circle formulas"
+  },
+  {
+   "id": "9-iemh1-6.q5",
+   "q": "π is:",
+   "options": [
+    "rational",
+    "irrational",
+    "an integer",
+    "exactly 22/7"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It cannot be a fraction.",
+   "topic": "π"
+  }
+ ],
+ "9-iemh1-7": [
+  {
+   "id": "9-iemh1-7.q1",
+   "q": "The probability of a certain event is:",
+   "options": [
+    "0",
+    "0.5",
+    "1",
+    "2"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Certain = 1.",
+   "topic": "Probability scale"
+  },
+  {
+   "id": "9-iemh1-7.q2",
+   "q": "P(head) for a fair coin is:",
+   "options": [
+    "1",
+    "1/2",
+    "1/4",
+    "0"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "One of two equal outcomes.",
+   "topic": "Theoretical probability"
+  },
+  {
+   "id": "9-iemh1-7.q3",
+   "q": "The sample space for a die is:",
+   "options": [
+    "{1, 2}",
+    "{1, 2, 3, 4, 5, 6}",
+    "{0, 1}",
+    "{6}"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Six faces.",
+   "topic": "Sample space and events"
+  },
+  {
+   "id": "9-iemh1-7.q4",
+   "q": "P(even number) on a fair die is:",
+   "options": [
+    "1/6",
+    "1/3",
+    "1/2",
+    "2/3"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "3 of 6 outcomes.",
+   "topic": "Theoretical probability"
+  },
+  {
+   "id": "9-iemh1-7.q5",
+   "q": "8 sixes in 40 rolls gives an experimental probability of:",
+   "options": [
+    "1/6",
+    "1/5",
+    "1/8",
+    "8"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "8/40 = 1/5.",
+   "topic": "Experimental probability"
+  }
+ ],
+ "9-iemh1-8": [
+  {
+   "id": "9-iemh1-8.q1",
+   "q": "The 5th triangular number is:",
+   "options": [
+    "10",
+    "15",
+    "21",
+    "25"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1, 3, 6, 10, 15.",
+   "topic": "Triangular numbers"
+  },
+  {
+   "id": "9-iemh1-8.q2",
+   "q": "The sum of the first 10 natural numbers is:",
+   "options": [
+    "50",
+    "55",
+    "100",
+    "45"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "10 × 11 / 2.",
+   "topic": "Triangular numbers"
+  },
+  {
+   "id": "9-iemh1-8.q3",
+   "q": "The common difference of 7, 11, 15, 19 is:",
+   "options": [
+    "3",
+    "4",
+    "7",
+    "11"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "11 − 7 = 4.",
+   "topic": "Arithmetic progression"
+  },
+  {
+   "id": "9-iemh1-8.q4",
+   "q": "A rule using the previous term is called:",
+   "options": [
+    "explicit",
+    "recursive",
+    "constant",
+    "random"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Recursive.",
+   "topic": "Explicit and recursive rules"
+  },
+  {
+   "id": "9-iemh1-8.q5",
+   "q": "The 10th term of 2, 5, 8, … is:",
+   "options": [
+    "29",
+    "30",
+    "32",
+    "27"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "2 + 9 × 3 = 29.",
+   "topic": "Arithmetic progression"
+  }
+ ],
+ "9-iemh2-9": [
+  {
+   "id": "9-iemh2-9.q1",
+   "q": "The converse of 'if P then Q' is:",
+   "options": [
+    "if not P then Q",
+    "if Q then P",
+    "P and Q",
+    "if P then not Q"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Swap the parts.",
+   "topic": "Converse"
+  },
+  {
+   "id": "9-iemh2-9.q2",
+   "q": "'If a figure is a square, it is a rectangle.' Its converse is:",
+   "options": [
+    "true",
+    "false",
+    "meaningless",
+    "both"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A rectangle need not be a square.",
+   "topic": "Truth can differ"
+  },
+  {
+   "id": "9-iemh2-9.q3",
+   "q": "A counterexample to 'all primes are odd' is:",
+   "options": [
+    "3",
+    "9",
+    "2",
+    "15"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "2 is prime and even.",
+   "topic": "Counterexamples"
+  },
+  {
+   "id": "9-iemh2-9.q4",
+   "q": "A proposition must be:",
+   "options": [
+    "a question",
+    "either true or false",
+    "an order",
+    "a wish"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "That is its definition.",
+   "topic": "Propositions"
+  },
+  {
+   "id": "9-iemh2-9.q5",
+   "q": "If a statement is true, its converse is:",
+   "options": [
+    "always true",
+    "always false",
+    "sometimes true, sometimes false",
+    "never checked"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It must be checked separately.",
+   "topic": "Truth can differ"
+  }
+ ],
+ "9-iemh2-10": [
+  {
+   "id": "9-iemh2-10.q1",
+   "q": "Weighted mean of 70 (weight 30) and 80 (weight 20) is:",
+   "options": [
+    "75",
+    "74",
+    "76",
+    "72"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "(2100 + 1600) ÷ 50 = 74.",
+   "topic": "Average of averages"
+  },
+  {
+   "id": "9-iemh2-10.q2",
+   "q": "In a weighted mean, weights show:",
+   "options": [
+    "colour",
+    "size or importance",
+    "only zero",
+    "random order"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "How much each part counts.",
+   "topic": "When to use it"
+  },
+  {
+   "id": "9-iemh2-10.q3",
+   "q": "Mixing 1 L at 10% with 3 L at 30% gives:",
+   "options": [
+    "20%",
+    "25%",
+    "15%",
+    "40%"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "(10 + 90) ÷ 4 = 25%.",
+   "topic": "Mixtures"
+  },
+  {
+   "id": "9-iemh2-10.q4",
+   "q": "If every weight is equal, the weighted mean equals:",
+   "options": [
+    "zero",
+    "the ordinary mean",
+    "the median",
+    "the largest value"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Weights cancel.",
+   "topic": "Weighted mean"
+  },
+  {
+   "id": "9-iemh2-10.q5",
+   "q": "Adding a value larger than the mean makes the mean:",
+   "options": [
+    "fall",
+    "rise",
+    "stay same",
+    "zero"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It shifts up.",
+   "topic": "Average of averages"
+  }
+ ],
+ "9-iemh2-11": [
+  {
+   "id": "9-iemh2-11.q1",
+   "q": "An algorithm is:",
+   "options": [
+    "a random guess",
+    "a systematic procedure to solve a problem",
+    "a calculator",
+    "a number"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Definition.",
+   "topic": "Algorithm"
+  },
+  {
+   "id": "9-iemh2-11.q2",
+   "q": "To list divisors of n, we check each j from 1 to n and keep j if:",
+   "options": [
+    "j is even",
+    "j divides n",
+    "j is prime",
+    "j > n"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A conditional step.",
+   "topic": "Conditions"
+  },
+  {
+   "id": "9-iemh2-11.q3",
+   "q": "Efficiency of an algorithm is judged by:",
+   "options": [
+    "its colour",
+    "the number of steps for an input size",
+    "its name",
+    "the paper used"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Count steps.",
+   "topic": "Correctness and efficiency"
+  },
+  {
+   "id": "9-iemh2-11.q4",
+   "q": "A step done many times is called:",
+   "options": [
+    "a condition",
+    "repetition",
+    "an error",
+    "an output"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Repeated execution.",
+   "topic": "Repetition"
+  },
+  {
+   "id": "9-iemh2-11.q5",
+   "q": "Why justify an algorithm?",
+   "options": [
+    "to make it longer",
+    "to be sure it gives correct answers",
+    "to hide it",
+    "to slow it"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Correctness matters.",
+   "topic": "Correctness and efficiency"
+  }
+ ],
+ "9-iemh2-12": [
+  {
+   "id": "9-iemh2-12.q1",
+   "q": "A quadrilateral is convex when its diagonals:",
+   "options": [
+    "are equal",
+    "intersect",
+    "are parallel",
+    "do not exist"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Equivalent condition.",
+   "topic": "Convex 4-gons"
+  },
+  {
+   "id": "9-iemh2-12.q2",
+   "q": "If both pairs of opposite sides of a 4-gon are equal, it is a:",
+   "options": [
+    "kite",
+    "parallelogram",
+    "trapezium only",
+    "circle"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A true converse.",
+   "topic": "Converses"
+  },
+  {
+   "id": "9-iemh2-12.q3",
+   "q": "In a parallelogram, the diagonals:",
+   "options": [
+    "are always equal",
+    "bisect each other",
+    "are perpendicular always",
+    "never meet"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They bisect each other.",
+   "topic": "Parallelogram properties"
+  },
+  {
+   "id": "9-iemh2-12.q4",
+   "q": "Another name used for quadrilateral is:",
+   "options": [
+    "3-gon",
+    "4-gon",
+    "5-gon",
+    "polygon zero"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "4-gon.",
+   "topic": "Definition"
+  },
+  {
+   "id": "9-iemh2-12.q5",
+   "q": "In a convex quadrilateral every internal angle is:",
+   "options": [
+    "more than 180°",
+    "less than 180°",
+    "exactly 90°",
+    "zero"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Less than 180°.",
+   "topic": "Convex 4-gons"
+  }
+ ],
+ "9-iemh2-13": [
+  {
+   "id": "9-iemh2-13.q1",
+   "q": "How many solutions does 2x + 3y = 12 have?",
+   "options": [
+    "one",
+    "two",
+    "none",
+    "infinitely many"
+   ],
+   "answer": 3,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Every point on its line.",
+   "topic": "Infinitely many solutions"
+  },
+  {
+   "id": "9-iemh2-13.q2",
+   "q": "In y = 3x + 2, the y-intercept is at:",
+   "options": [
+    "(0, 3)",
+    "(0, 2)",
+    "(2, 0)",
+    "(3, 0)"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "d = 2.",
+   "topic": "Slope-intercept form"
+  },
+  {
+   "id": "9-iemh2-13.q3",
+   "q": "The slope of y = −2x + 5 is:",
+   "options": [
+    "5",
+    "−2",
+    "2",
+    "−5"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "m = −2.",
+   "topic": "Slope-intercept form"
+  },
+  {
+   "id": "9-iemh2-13.q4",
+   "q": "Is (2, 3) a solution of x + y = 5?",
+   "options": [
+    "Yes",
+    "No",
+    "Only if x = 0",
+    "Cannot say"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "2 + 3 = 5.",
+   "topic": "Infinitely many solutions"
+  },
+  {
+   "id": "9-iemh2-13.q5",
+   "q": "Two parallel lines have:",
+   "options": [
+    "one common solution",
+    "no common solution",
+    "infinitely many",
+    "two"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They never meet.",
+   "topic": "Pairs of equations"
+  }
+ ],
+ "9-iemh2-14": [
+  {
+   "id": "9-iemh2-14.q1",
+   "q": "Volume of a cuboid 2 × 3 × 4 is:",
+   "options": [
+    "9",
+    "24",
+    "26",
+    "52"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "l × w × h.",
+   "topic": "Cuboid"
+  },
+  {
+   "id": "9-iemh2-14.q2",
+   "q": "Curved surface area of a cylinder is:",
+   "options": [
+    "πr²h",
+    "2πrh",
+    "πrl",
+    "4πr²"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "2πrh.",
+   "topic": "Cylinder"
+  },
+  {
+   "id": "9-iemh2-14.q3",
+   "q": "Volume of a cone is:",
+   "options": [
+    "πr²h",
+    "⅓πr²h",
+    "4πr²",
+    "2πrh"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "One third of the cylinder.",
+   "topic": "Cone"
+  },
+  {
+   "id": "9-iemh2-14.q4",
+   "q": "Surface area of a sphere is:",
+   "options": [
+    "2πr²",
+    "4πr²",
+    "πr²",
+    "(4/3)πr³"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "4πr².",
+   "topic": "Sphere and hemisphere"
+  },
+  {
+   "id": "9-iemh2-14.q5",
+   "q": "A cone's volume is what fraction of a cylinder with the same base and height?",
+   "options": [
+    "1/2",
+    "1/3",
+    "2/3",
+    "1/4"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "⅓πr²h vs πr²h.",
+   "topic": "Cone"
+  }
+ ],
+ "9-iesc1-1": [
+  {
+   "id": "9-iesc1-1.q1",
+   "q": "Science is reliable mainly because:",
+   "options": [
+    "it never changes",
+    "ideas are tested and revised with evidence",
+    "it is old",
+    "it uses big words"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Evidence-based revision.",
+   "topic": "Testing and revising"
+  },
+  {
+   "id": "9-iesc1-1.q2",
+   "q": "Patterns in science are often expressed using:",
+   "options": [
+    "stories",
+    "symbols and equations",
+    "songs",
+    "colours"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Symbols and equations.",
+   "topic": "How we know"
+  },
+  {
+   "id": "9-iesc1-1.q3",
+   "q": "A model in science is used to:",
+   "options": [
+    "decorate",
+    "represent complex systems",
+    "replace experiments forever",
+    "avoid thinking"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Models represent systems.",
+   "topic": "Models"
+  },
+  {
+   "id": "9-iesc1-1.q4",
+   "q": "One strength of science is its ability to:",
+   "options": [
+    "guess randomly",
+    "make predictions",
+    "avoid questions",
+    "stop change"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Prediction.",
+   "topic": "Prediction"
+  },
+  {
+   "id": "9-iesc1-1.q5",
+   "q": "The Class 9 science textbook is called:",
+   "options": [
+    "Curiosity",
+    "Exploration",
+    "Ganita Manjari",
+    "Poorvi"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Exploration.",
+   "topic": "How we know"
+  }
+ ],
+ "9-iesc1-2": [
+  {
+   "id": "9-iesc1-2.q1",
+   "q": "Cells without a well-defined nucleus are:",
+   "options": [
+    "eukaryotic",
+    "prokaryotic",
+    "plant cells",
+    "nerve cells"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Prokaryotes.",
+   "topic": "Cell types"
+  },
+  {
+   "id": "9-iesc1-2.q2",
+   "q": "Which organelle is found in plant cells but not animal cells?",
+   "options": [
+    "mitochondria",
+    "plastids",
+    "ribosomes",
+    "nucleus"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Plastids such as chloroplasts.",
+   "topic": "Organelles"
+  },
+  {
+   "id": "9-iesc1-2.q3",
+   "q": "Chromosomes are made of:",
+   "options": [
+    "fat and sugar",
+    "DNA and proteins",
+    "water only",
+    "cellulose"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "DNA with proteins.",
+   "topic": "Organelles"
+  },
+  {
+   "id": "9-iesc1-2.q4",
+   "q": "Mitosis produces:",
+   "options": [
+    "four cells with half chromosomes",
+    "two identical daughter cells",
+    "one cell",
+    "eight cells"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Two identical cells.",
+   "topic": "Cell division"
+  },
+  {
+   "id": "9-iesc1-2.q5",
+   "q": "Cancer cells:",
+   "options": [
+    "die naturally",
+    "divide uncontrollably",
+    "stop dividing",
+    "have no nucleus"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They form tumours.",
+   "topic": "Cell division"
+  }
+ ],
+ "9-iesc1-3": [
+  {
+   "id": "9-iesc1-3.q1",
+   "q": "Xylem carries:",
+   "options": [
+    "food",
+    "water",
+    "air",
+    "hormones"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Water and minerals.",
+   "topic": "Plant tissues"
+  },
+  {
+   "id": "9-iesc1-3.q2",
+   "q": "Which is a complex permanent tissue?",
+   "options": [
+    "parenchyma",
+    "phloem",
+    "collenchyma",
+    "sclerenchyma"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Phloem has many cell types.",
+   "topic": "Plant tissues"
+  },
+  {
+   "id": "9-iesc1-3.q3",
+   "q": "Which tissue covers the body?",
+   "options": [
+    "nervous",
+    "epithelial",
+    "muscular",
+    "connective"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Epithelial tissue.",
+   "topic": "Epithelial and connective"
+  },
+  {
+   "id": "9-iesc1-3.q4",
+   "q": "Neurons belong to which tissue?",
+   "options": [
+    "connective",
+    "nervous",
+    "muscular",
+    "epithelial"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nervous tissue.",
+   "topic": "Muscular and nervous"
+  },
+  {
+   "id": "9-iesc1-3.q5",
+   "q": "Body movement is controlled by the:",
+   "options": [
+    "digestive system",
+    "nervous system",
+    "skin",
+    "blood only"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Muscles and bones under nervous control.",
+   "topic": "Musculoskeletal system"
+  }
+ ],
+ "9-iesc1-4": [
+  {
+   "id": "9-iesc1-4.q1",
+   "q": "Walking 250 m to a shop and back gives a displacement of:",
+   "options": [
+    "500 m",
+    "250 m",
+    "0 m",
+    "125 m"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Back to the start.",
+   "topic": "Motion and position"
+  },
+  {
+   "id": "9-iesc1-4.q2",
+   "q": "Average velocity equals:",
+   "options": [
+    "distance ÷ time",
+    "displacement ÷ time",
+    "speed × time",
+    "time ÷ distance"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Uses displacement.",
+   "topic": "Speed and velocity"
+  },
+  {
+   "id": "9-iesc1-4.q3",
+   "q": "A car goes from 0 to 20 m/s in 5 s. Its acceleration is:",
+   "options": [
+    "4 m/s²",
+    "100 m/s²",
+    "25 m/s²",
+    "0.25 m/s²"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "20 ÷ 5.",
+   "topic": "Acceleration"
+  },
+  {
+   "id": "9-iesc1-4.q4",
+   "q": "Which is an equation of motion?",
+   "options": [
+    "v = u + at",
+    "F = ma²",
+    "s = v/t²",
+    "a = s × t"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "First equation.",
+   "topic": "Equations of motion"
+  },
+  {
+   "id": "9-iesc1-4.q5",
+   "q": "Motion in a circle at constant speed is called:",
+   "options": [
+    "uniform linear motion",
+    "uniform circular motion",
+    "rest",
+    "oscillation"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Uniform circular motion.",
+   "topic": "Equations of motion"
+  }
+ ],
+ "9-iesc1-5": [
+  {
+   "id": "9-iesc1-5.q1",
+   "q": "Separating oil and water uses a:",
+   "options": [
+    "sieve",
+    "separating funnel",
+    "magnet",
+    "distillation flask"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Immiscible liquids by density.",
+   "topic": "Chromatography and funnels"
+  },
+  {
+   "id": "9-iesc1-5.q2",
+   "q": "Distillation separates miscible liquids whose boiling points differ by at least:",
+   "options": [
+    "5 °C",
+    "25 °C",
+    "100 °C",
+    "1 °C"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "25 °C.",
+   "topic": "Crystallisation and distillation"
+  },
+  {
+   "id": "9-iesc1-5.q3",
+   "q": "Solid changing directly into vapour is:",
+   "options": [
+    "melting",
+    "sublimation",
+    "condensation",
+    "deposition"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sublimation.",
+   "topic": "Sublimation, centrifugation, coagulation"
+  },
+  {
+   "id": "9-iesc1-5.q4",
+   "q": "Scattering of light by colloid particles is the:",
+   "options": [
+    "Raman effect",
+    "Tyndall effect",
+    "Doppler effect",
+    "greenhouse effect"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tyndall effect.",
+   "topic": "Kinds of mixtures"
+  },
+  {
+   "id": "9-iesc1-5.q5",
+   "q": "Colours in ink can be separated by:",
+   "options": [
+    "paper chromatography",
+    "filtration",
+    "decantation",
+    "magnetism"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Different movement rates on paper.",
+   "topic": "Chromatography and funnels"
+  }
+ ],
+ "9-iesc1-6": [
+  {
+   "id": "9-iesc1-6.q1",
+   "q": "An object keeps moving at constant velocity unless:",
+   "options": [
+    "it is heavy",
+    "a net force acts",
+    "it is small",
+    "it is cold"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "First law.",
+   "topic": "First law"
+  },
+  {
+   "id": "9-iesc1-6.q2",
+   "q": "For the same force, a heavier object's acceleration is:",
+   "options": [
+    "larger",
+    "smaller",
+    "the same",
+    "zero always"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Inversely proportional to mass.",
+   "topic": "Second law"
+  },
+  {
+   "id": "9-iesc1-6.q3",
+   "q": "A 2 kg box pushed with a net force of 10 N accelerates at:",
+   "options": [
+    "20 m/s²",
+    "5 m/s²",
+    "12 m/s²",
+    "0.2 m/s²"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "a = F/m.",
+   "topic": "Second law"
+  },
+  {
+   "id": "9-iesc1-6.q4",
+   "q": "Action and reaction forces are:",
+   "options": [
+    "equal and in the same direction",
+    "equal and opposite",
+    "unequal",
+    "on the same object"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Third law.",
+   "topic": "Third law"
+  },
+  {
+   "id": "9-iesc1-6.q5",
+   "q": "Friction acts:",
+   "options": [
+    "along the motion",
+    "opposite to the motion",
+    "upwards",
+    "sideways only"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Opposes motion.",
+   "topic": "Friction"
+  }
+ ],
+ "9-iesc1-7": [
+  {
+   "id": "9-iesc1-7.q1",
+   "q": "Work is done when:",
+   "options": [
+    "you hold a bag still",
+    "a force moves an object in its direction",
+    "you think hard",
+    "nothing moves"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Displacement along the force.",
+   "topic": "Work"
+  },
+  {
+   "id": "9-iesc1-7.q2",
+   "q": "The energy of a moving object is:",
+   "options": [
+    "potential",
+    "kinetic",
+    "chemical",
+    "nuclear"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Kinetic energy.",
+   "topic": "Kinetic and potential"
+  },
+  {
+   "id": "9-iesc1-7.q3",
+   "q": "Water stored in a dam has:",
+   "options": [
+    "kinetic energy",
+    "potential energy",
+    "no energy",
+    "sound energy"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Due to its position.",
+   "topic": "Kinetic and potential"
+  },
+  {
+   "id": "9-iesc1-7.q4",
+   "q": "Power is:",
+   "options": [
+    "force × time",
+    "work ÷ time",
+    "mass × speed",
+    "energy × time"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rate of doing work.",
+   "topic": "Power and machines"
+  },
+  {
+   "id": "9-iesc1-7.q5",
+   "q": "Simple machines:",
+   "options": [
+    "reduce total work",
+    "make work easier but don't reduce total work",
+    "create energy",
+    "stop motion"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They change force size or direction.",
+   "topic": "Power and machines"
+  }
+ ],
+ "9-iesc1-8": [
+  {
+   "id": "9-iesc1-8.q1",
+   "q": "Who discovered the neutron?",
+   "options": [
+    "J. J. Thomson",
+    "Rutherford",
+    "James Chadwick",
+    "Bohr"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "James Chadwick.",
+   "topic": "Subatomic particles"
+  },
+  {
+   "id": "9-iesc1-8.q2",
+   "q": "Atomic number equals the number of:",
+   "options": [
+    "neutrons",
+    "protons",
+    "nucleons",
+    "shells"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Protons.",
+   "topic": "Atomic and mass number"
+  },
+  {
+   "id": "9-iesc1-8.q3",
+   "q": "Mass number equals:",
+   "options": [
+    "protons only",
+    "protons + neutrons",
+    "electrons + protons",
+    "neutrons only"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Total nucleons.",
+   "topic": "Atomic and mass number"
+  },
+  {
+   "id": "9-iesc1-8.q4",
+   "q": "Atoms of the same element with different mass numbers are:",
+   "options": [
+    "isobars",
+    "isotopes",
+    "ions",
+    "molecules"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Isotopes.",
+   "topic": "Valency, isotopes, isobars"
+  },
+  {
+   "id": "9-iesc1-8.q5",
+   "q": "The first shell of an atom is called:",
+   "options": [
+    "L",
+    "K",
+    "M",
+    "N"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "K shell.",
+   "topic": "Shells"
+  }
+ ],
+ "9-iesc1-9": [
+  {
+   "id": "9-iesc1-9.q1",
+   "q": "A covalent bond forms by:",
+   "options": [
+    "transfer of electrons",
+    "sharing of electrons",
+    "losing protons",
+    "adding neutrons"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sharing.",
+   "topic": "Covalent bonds"
+  },
+  {
+   "id": "9-iesc1-9.q2",
+   "q": "An atom that loses electrons becomes a:",
+   "options": [
+    "anion",
+    "cation",
+    "neutron",
+    "molecule"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Positive ion.",
+   "topic": "Ionic bonds"
+  },
+  {
+   "id": "9-iesc1-9.q3",
+   "q": "The molecular mass of H₂O (H = 1 u, O = 16 u) is:",
+   "options": [
+    "17 u",
+    "18 u",
+    "32 u",
+    "16 u"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "2 + 16.",
+   "topic": "Formulae and masses"
+  },
+  {
+   "id": "9-iesc1-9.q4",
+   "q": "NaCl is held together by:",
+   "options": [
+    "covalent bonds",
+    "ionic bonds",
+    "no bonds",
+    "metallic glue"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ionic bond.",
+   "topic": "Ionic bonds"
+  },
+  {
+   "id": "9-iesc1-9.q5",
+   "q": "The formula of an ionic compound shows:",
+   "options": [
+    "exact molecules",
+    "the simplest whole number ratio of ions",
+    "only metals",
+    "only gases"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Simplest ratio.",
+   "topic": "Formulae and masses"
+  }
+ ],
+ "9-iesc1-10": [
+  {
+   "id": "9-iesc1-10.q1",
+   "q": "Sound waves below 20 Hz are called:",
+   "options": [
+    "ultrasonic",
+    "infrasonic",
+    "audible",
+    "light waves"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Infrasonic.",
+   "topic": "Hearing range"
+  },
+  {
+   "id": "9-iesc1-10.q2",
+   "q": "Sound above 20 kHz is:",
+   "options": [
+    "infrasonic",
+    "ultrasonic",
+    "silent always",
+    "light"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ultrasonic.",
+   "topic": "Hearing range"
+  },
+  {
+   "id": "9-iesc1-10.q3",
+   "q": "An echo is caused by:",
+   "options": [
+    "absorption",
+    "reflection of sound",
+    "refraction of light",
+    "vacuum"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Reflection.",
+   "topic": "Reflection"
+  },
+  {
+   "id": "9-iesc1-10.q4",
+   "q": "The number of oscillations per second is the:",
+   "options": [
+    "amplitude",
+    "frequency",
+    "wavelength",
+    "intensity"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Frequency.",
+   "topic": "Wave features"
+  },
+  {
+   "id": "9-iesc1-10.q5",
+   "q": "Sound needs a medium because it travels as:",
+   "options": [
+    "light rays",
+    "density changes in the medium",
+    "electric current",
+    "magnetic lines"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Compressions and rarefactions.",
+   "topic": "Sound waves"
+  }
+ ],
+ "9-iesc1-11": [
+  {
+   "id": "9-iesc1-11.q1",
+   "q": "Yeast reproduces mainly by:",
+   "options": [
+    "budding",
+    "seeds",
+    "pollination",
+    "fission of seeds"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Budding.",
+   "topic": "Asexual reproduction"
+  },
+  {
+   "id": "9-iesc1-11.q2",
+   "q": "The male part of a flower is the:",
+   "options": [
+    "pistil",
+    "stamen",
+    "ovary",
+    "stigma"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Stamen.",
+   "topic": "Flowers"
+  },
+  {
+   "id": "9-iesc1-11.q3",
+   "q": "Transfer of pollen from anther to stigma is:",
+   "options": [
+    "fertilisation",
+    "pollination",
+    "germination",
+    "budding"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pollination.",
+   "topic": "Flowers"
+  },
+  {
+   "id": "9-iesc1-11.q4",
+   "q": "After fertilisation the ovary becomes the:",
+   "options": [
+    "seed",
+    "fruit",
+    "leaf",
+    "root"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ovary → fruit.",
+   "topic": "After fertilisation"
+  },
+  {
+   "id": "9-iesc1-11.q5",
+   "q": "Reproduction ensures:",
+   "options": [
+    "only growth",
+    "continuity of life",
+    "faster running",
+    "more sunlight"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Continuity and transfer of genes.",
+   "topic": "Why reproduce"
+  }
+ ],
+ "9-iesc1-12": [
+  {
+   "id": "9-iesc1-12.q1",
+   "q": "Who proposed the five kingdom classification?",
+   "options": [
+    "Linnaeus",
+    "Whittaker",
+    "Darwin",
+    "Mendel"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Whittaker.",
+   "topic": "Five kingdoms"
+  },
+  {
+   "id": "9-iesc1-12.q2",
+   "q": "Mushrooms belong to kingdom:",
+   "options": [
+    "Plantae",
+    "Fungi",
+    "Monera",
+    "Animalia"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fungi.",
+   "topic": "Five kingdoms"
+  },
+  {
+   "id": "9-iesc1-12.q3",
+   "q": "Ferns belong to:",
+   "options": [
+    "Bryophyta",
+    "Pteridophyta",
+    "Gymnosperms",
+    "Thallophyta"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pteridophyta.",
+   "topic": "Plants"
+  },
+  {
+   "id": "9-iesc1-12.q4",
+   "q": "Earthworms belong to phylum:",
+   "options": [
+    "Arthropoda",
+    "Annelida",
+    "Mollusca",
+    "Cnidaria"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Annelida.",
+   "topic": "Invertebrates"
+  },
+  {
+   "id": "9-iesc1-12.q5",
+   "q": "Animals are divided into chordates and non-chordates based on the:",
+   "options": [
+    "notochord",
+    "colour",
+    "size",
+    "diet"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Presence of notochord.",
+   "topic": "Chordates"
+  }
+ ],
+ "9-iesc1-13": [
+  {
+   "id": "9-iesc1-13.q1",
+   "q": "The main source of energy on Earth is the:",
+   "options": [
+    "Moon",
+    "Sun",
+    "ocean",
+    "wind"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Solar radiation.",
+   "topic": "Energy from the Sun"
+  },
+  {
+   "id": "9-iesc1-13.q2",
+   "q": "Most weather happens in the:",
+   "options": [
+    "stratosphere",
+    "troposphere",
+    "mesosphere",
+    "thermosphere"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Troposphere.",
+   "topic": "Weather in the troposphere"
+  },
+  {
+   "id": "9-iesc1-13.q3",
+   "q": "Atmospheric oxygen is restored mainly by:",
+   "options": [
+    "burning",
+    "photosynthesis",
+    "respiration",
+    "rusting"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Photosynthesis.",
+   "topic": "Biogeochemical cycles"
+  },
+  {
+   "id": "9-iesc1-13.q4",
+   "q": "Winds and ocean currents are caused by:",
+   "options": [
+    "uneven heating of Earth",
+    "the Moon only",
+    "mountains only",
+    "sound"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Uneven heating.",
+   "topic": "Uneven heating"
+  },
+  {
+   "id": "9-iesc1-13.q5",
+   "q": "Which is a biogeochemical cycle?",
+   "options": [
+    "nitrogen cycle",
+    "bicycle",
+    "life cycle of a car",
+    "rock song"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nitrogen cycle.",
+   "topic": "Biogeochemical cycles"
+  }
+ ],
+ "9-iest1-1": [
+  {
+   "id": "9-iest1-1.q1",
+   "q": "Social Science is the systematic study of:",
+   "options": [
+    "stars",
+    "human society",
+    "chemicals",
+    "machines"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Human society.",
+   "topic": "What Social Science is"
+  },
+  {
+   "id": "9-iest1-1.q2",
+   "q": "Which discipline studies systems of governance and citizens' rights?",
+   "options": [
+    "Geography",
+    "Political Science",
+    "Economics",
+    "History"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Political Science.",
+   "topic": "Four core disciplines"
+  },
+  {
+   "id": "9-iest1-1.q3",
+   "q": "Economics explores how societies:",
+   "options": [
+    "build volcanoes",
+    "produce, distribute and use resources",
+    "measure stars",
+    "write poems"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Resources.",
+   "topic": "Four core disciplines"
+  },
+  {
+   "id": "9-iest1-1.q4",
+   "q": "Social Science seeks answers through:",
+   "options": [
+    "guesswork",
+    "observation, evidence and reasoning",
+    "only stories",
+    "luck"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Evidence-based reasoning.",
+   "topic": "Evidence and reasoning"
+  },
+  {
+   "id": "9-iest1-1.q5",
+   "q": "Which is part of the broader Social Science family?",
+   "options": [
+    "Physics",
+    "Sociology",
+    "Chemistry",
+    "Geology only"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sociology.",
+   "topic": "Four core disciplines"
+  }
+ ],
+ "9-iest1-2": [
+  {
+   "id": "9-iest1-2.q1",
+   "q": "The three layers of the Earth are:",
+   "options": [
+    "crust, mantle, core",
+    "air, water, land",
+    "rock, soil, sand",
+    "north, south, centre"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Crust, mantle, core.",
+   "topic": "Earth's layers"
+  },
+  {
+   "id": "9-iest1-2.q2",
+   "q": "The Himalaya formed when:",
+   "options": [
+    "two continental plates collided",
+    "a river eroded rock",
+    "wind blew sand",
+    "a glacier melted"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fold mountains from collision.",
+   "topic": "Internal forces"
+  },
+  {
+   "id": "9-iest1-2.q3",
+   "q": "Weathering and erosion are:",
+   "options": [
+    "internal forces",
+    "external forces",
+    "layers",
+    "plates"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "External forces.",
+   "topic": "External forces"
+  },
+  {
+   "id": "9-iest1-2.q4",
+   "q": "Which is an agent of gradation?",
+   "options": [
+    "running water",
+    "the core",
+    "a fault line",
+    "magma"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Running water.",
+   "topic": "External forces"
+  },
+  {
+   "id": "9-iest1-2.q5",
+   "q": "Sandstorms are linked mainly to:",
+   "options": [
+    "deserts",
+    "glaciers",
+    "oceans",
+    "forests"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Desert landforms.",
+   "topic": "Landform disasters"
+  }
+ ],
+ "9-iest1-3": [
+  {
+   "id": "9-iest1-3.q1",
+   "q": "The two main gases of the atmosphere are:",
+   "options": [
+    "nitrogen and oxygen",
+    "hydrogen and helium",
+    "carbon dioxide and neon",
+    "oxygen and argon only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nitrogen and oxygen.",
+   "topic": "Composition"
+  },
+  {
+   "id": "9-iest1-3.q2",
+   "q": "The average weather of a place over a long time is:",
+   "options": [
+    "weather",
+    "climate",
+    "season",
+    "forecast"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Climate.",
+   "topic": "Weather and climate"
+  },
+  {
+   "id": "9-iest1-3.q3",
+   "q": "The layer closest to Earth's surface is the:",
+   "options": [
+    "exosphere",
+    "troposphere",
+    "thermosphere",
+    "mesosphere"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Troposphere.",
+   "topic": "Layers"
+  },
+  {
+   "id": "9-iest1-3.q4",
+   "q": "India's climate type is:",
+   "options": [
+    "polar",
+    "tropical monsoon",
+    "desert only",
+    "Mediterranean"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tropical monsoon.",
+   "topic": "Weather and climate"
+  },
+  {
+   "id": "9-iest1-3.q5",
+   "q": "Which reduces the carbon footprint?",
+   "options": [
+    "burning more fuel",
+    "using renewable energy",
+    "cutting trees",
+    "wasting power"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Renewables.",
+   "topic": "Climate change"
+  }
+ ],
+ "9-iest1-4": [
+  {
+   "id": "9-iest1-4.q1",
+   "q": "Early humans evolved in:",
+   "options": [
+    "Europe",
+    "Africa",
+    "Australia",
+    "Antarctica"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Africa.",
+   "topic": "Studying early humans"
+  },
+  {
+   "id": "9-iest1-4.q2",
+   "q": "Small stone tools of the Mesolithic are called:",
+   "options": [
+    "handaxes",
+    "microliths",
+    "bronze blades",
+    "iron ploughs"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Microliths.",
+   "topic": "Palaeolithic and Mesolithic"
+  },
+  {
+   "id": "9-iest1-4.q3",
+   "q": "Farming and permanent villages began in the:",
+   "options": [
+    "Palaeolithic",
+    "Neolithic",
+    "Mesolithic",
+    "Iron Age only"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Neolithic.",
+   "topic": "Neolithic and Chalcolithic"
+  },
+  {
+   "id": "9-iest1-4.q4",
+   "q": "The Chalcolithic period saw the use of:",
+   "options": [
+    "copper with stone",
+    "iron only",
+    "plastic",
+    "steel"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Copper and stone.",
+   "topic": "Neolithic and Chalcolithic"
+  },
+  {
+   "id": "9-iest1-4.q5",
+   "q": "Which was an early river-valley civilisation?",
+   "options": [
+    "Mesopotamia",
+    "Roman Empire",
+    "Mughal Empire",
+    "British Raj"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mesopotamia.",
+   "topic": "River-valley civilisations"
+  }
+ ],
+ "9-iest1-5": [
+  {
+   "id": "9-iest1-5.q1",
+   "q": "Early clans were called:",
+   "options": [
+    "janas",
+    "guilds",
+    "sultanates",
+    "provinces"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Janas.",
+   "topic": "From janas to empires"
+  },
+  {
+   "id": "9-iest1-5.q2",
+   "q": "Republics in early India were called:",
+   "options": [
+    "ganas or samghas",
+    "nagaras",
+    "mandalas",
+    "durgas"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ganas or samghas.",
+   "topic": "From janas to empires"
+  },
+  {
+   "id": "9-iest1-5.q3",
+   "q": "Which was an empire before 1000 CE?",
+   "options": [
+    "Mauryas",
+    "Mughals",
+    "Marathas",
+    "British"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mauryas.",
+   "topic": "From janas to empires"
+  },
+  {
+   "id": "9-iest1-5.q4",
+   "q": "The economy was largely based on:",
+   "options": [
+    "agriculture",
+    "oil",
+    "software",
+    "mining only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Agriculture with irrigation.",
+   "topic": "Economy"
+  },
+  {
+   "id": "9-iest1-5.q5",
+   "q": "A devotional tradition that flourished was:",
+   "options": [
+    "Bhakti",
+    "Renaissance",
+    "Reformation",
+    "Enlightenment"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bhakti.",
+   "topic": "Culture"
+  }
+ ],
+ "9-iest1-6": [
+  {
+   "id": "9-iest1-6.q1",
+   "q": "Democracy is limited to elections only.",
+   "options": [
+    "True",
+    "False",
+    "Only in cities",
+    "Only for adults"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It includes institutions and practices too.",
+   "topic": "Meaning"
+  },
+  {
+   "id": "9-iest1-6.q2",
+   "q": "Ancient Indian assemblies in Vedic texts were the:",
+   "options": [
+    "Sabha and Samiti",
+    "Parliament and Senate",
+    "Diwan and Wazir",
+    "Council and Court"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sabha and Samiti.",
+   "topic": "Indian roots"
+  },
+  {
+   "id": "9-iest1-6.q3",
+   "q": "Which is a democratic principle?",
+   "options": [
+    "secrecy",
+    "accountability",
+    "favouritism",
+    "exclusion"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Accountability.",
+   "topic": "Principles"
+  },
+  {
+   "id": "9-iest1-6.q4",
+   "q": "India is called the largest democracy because of:",
+   "options": [
+    "its size in km",
+    "the number of registered voters",
+    "its mountains",
+    "its rivers"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Scale of citizen participation.",
+   "topic": "Constitution and citizens"
+  },
+  {
+   "id": "9-iest1-6.q5",
+   "q": "Separation of powers is provided by:",
+   "options": [
+    "the Constitution",
+    "a newspaper",
+    "a school",
+    "a company"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The Constitution.",
+   "topic": "Constitution and citizens"
+  }
+ ],
+ "9-iest1-7": [
+  {
+   "id": "9-iest1-7.q1",
+   "q": "Elections are called the soul of democracy because they:",
+   "options": [
+    "give every citizen an equal voice",
+    "are fun",
+    "are rare",
+    "cost money"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Equal voice.",
+   "topic": "Why vote"
+  },
+  {
+   "id": "9-iest1-7.q2",
+   "q": "Who conducts elections in India?",
+   "options": [
+    "the Supreme Court",
+    "the Election Commission of India",
+    "the RBI",
+    "the police"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "ECI.",
+   "topic": "Laws and bodies"
+  },
+  {
+   "id": "9-iest1-7.q3",
+   "q": "Which law deals with elections?",
+   "options": [
+    "Representation of the People Act",
+    "Motor Vehicles Act",
+    "Companies Act",
+    "Forest Act"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "RPA 1950 and 1951.",
+   "topic": "Laws and bodies"
+  },
+  {
+   "id": "9-iest1-7.q4",
+   "q": "Political parties help voters by:",
+   "options": [
+    "hiding plans",
+    "presenting programmes and policies",
+    "banning votes",
+    "counting money"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Informed choices.",
+   "topic": "Political parties"
+  },
+  {
+   "id": "9-iest1-7.q5",
+   "q": "EVMs with Braille help:",
+   "options": [
+    "visually impaired voters",
+    "pilots",
+    "teachers only",
+    "shopkeepers"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Inclusion.",
+   "topic": "Including every voter"
+  }
+ ],
+ "9-iest1-8": [
+  {
+   "id": "9-iest1-8.q1",
+   "q": "The basic economic problem arises from:",
+   "options": [
+    "unlimited resources",
+    "limited resources and unlimited wants",
+    "too much money",
+    "no wants"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Scarcity.",
+   "topic": "Scarcity"
+  },
+  {
+   "id": "9-iest1-8.q2",
+   "q": "The next best option given up is the:",
+   "options": [
+    "profit",
+    "opportunity cost",
+    "tax",
+    "price"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Opportunity cost.",
+   "topic": "Opportunity cost"
+  },
+  {
+   "id": "9-iest1-8.q3",
+   "q": "Which is a central question of an economy?",
+   "options": [
+    "What to produce",
+    "Who is tallest",
+    "Where to sleep",
+    "When to rain"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "What, how, for whom.",
+   "topic": "Central questions"
+  },
+  {
+   "id": "9-iest1-8.q4",
+   "q": "An economy relying on government control is:",
+   "options": [
+    "market",
+    "planned",
+    "mixed",
+    "barter"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Planned economy.",
+   "topic": "Economic systems"
+  },
+  {
+   "id": "9-iest1-8.q5",
+   "q": "A mixed economy combines:",
+   "options": [
+    "market and planned features",
+    "farming and fishing",
+    "imports and exports",
+    "cash and coins"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Both systems.",
+   "topic": "Economic systems"
+  }
+ ],
+ "9-iest1-9": [
+  {
+   "id": "9-iest1-9.q1",
+   "q": "By the Law of Demand, when price falls, quantity demanded:",
+   "options": [
+    "falls",
+    "rises",
+    "stays fixed",
+    "vanishes"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Inverse relation.",
+   "topic": "Demand"
+  },
+  {
+   "id": "9-iest1-9.q2",
+   "q": "By the Law of Supply, when price rises, quantity supplied:",
+   "options": [
+    "rises",
+    "falls",
+    "stays zero",
+    "halves always"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Direct relation.",
+   "topic": "Supply"
+  },
+  {
+   "id": "9-iest1-9.q3",
+   "q": "Market equilibrium is where:",
+   "options": [
+    "demand equals supply",
+    "price is zero",
+    "no one buys",
+    "supply is infinite"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Quantities match.",
+   "topic": "Equilibrium"
+  },
+  {
+   "id": "9-iest1-9.q4",
+   "q": "Which affects demand?",
+   "options": [
+    "consumers' income",
+    "rainfall on the moon",
+    "the seller's name only",
+    "factory colour"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Income.",
+   "topic": "Demand"
+  },
+  {
+   "id": "9-iest1-9.q5",
+   "q": "Governments may intervene when markets:",
+   "options": [
+    "work perfectly",
+    "fail and give unfair outcomes",
+    "are closed",
+    "have no goods"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Market failure.",
+   "topic": "Government role"
+  }
+ ],
+ "9-iest2-1": [
+  {
+   "id": "9-iest2-1.q1",
+   "q": "The shallow edge of a continent under the sea is the:",
+   "options": [
+    "trench",
+    "continental shelf",
+    "ridge",
+    "seamount"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Continental shelf.",
+   "topic": "Submarine relief"
+  },
+  {
+   "id": "9-iest2-1.q2",
+   "q": "Waves, tides and currents are:",
+   "options": [
+    "movements of ocean water",
+    "types of fish",
+    "maritime laws",
+    "volcanoes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ocean movements.",
+   "topic": "Ocean movements"
+  },
+  {
+   "id": "9-iest2-1.q3",
+   "q": "EEZ stands for:",
+   "options": [
+    "Exclusive Economic Zone",
+    "Eastern Energy Zone",
+    "Extra Earth Zone",
+    "Export Entry Zone"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Exclusive Economic Zone.",
+   "topic": "Maritime zones"
+  },
+  {
+   "id": "9-iest2-1.q4",
+   "q": "UNCLOS helps to:",
+   "options": [
+    "define maritime zones and settle disputes",
+    "build ships",
+    "measure rain",
+    "grow rice"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Law of the Sea.",
+   "topic": "Maritime zones"
+  },
+  {
+   "id": "9-iest2-1.q5",
+   "q": "Oceans help regulate:",
+   "options": [
+    "climate",
+    "traffic lights",
+    "school timings",
+    "prices of books"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Climate.",
+   "topic": "Why oceans matter"
+  }
+ ],
+ "9-iest2-2": [
+  {
+   "id": "9-iest2-2.q1",
+   "q": "A biome is classified by:",
+   "options": [
+    "temperature, rainfall, flora and fauna",
+    "population only",
+    "roads",
+    "language"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Climate and life.",
+   "topic": "Biomes"
+  },
+  {
+   "id": "9-iest2-2.q2",
+   "q": "Forests are often called the:",
+   "options": [
+    "lungs of the Earth",
+    "heart of the sea",
+    "roof of the world",
+    "bones of land"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They make oxygen.",
+   "topic": "Conservation"
+  },
+  {
+   "id": "9-iest2-2.q3",
+   "q": "Which is a forest-linked occupation?",
+   "options": [
+    "ecotourism",
+    "shipbuilding only",
+    "mining coal only",
+    "banking"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ecotourism.",
+   "topic": "Conservation"
+  },
+  {
+   "id": "9-iest2-2.q4",
+   "q": "Growing population puts pressure on forests causing:",
+   "options": [
+    "human-wildlife conflict",
+    "more rainfall always",
+    "fewer people",
+    "no change"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Conflict and depletion.",
+   "topic": "Pressure on forests"
+  },
+  {
+   "id": "9-iest2-2.q5",
+   "q": "Conservation today is supported by:",
+   "options": [
+    "a legal framework",
+    "nothing",
+    "only tourists",
+    "factories"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Laws.",
+   "topic": "Conservation"
+  }
+ ],
+ "9-iest2-3": [
+  {
+   "id": "9-iest2-3.q1",
+   "q": "Resilience means:",
+   "options": [
+    "giving up",
+    "enduring difficulties and adapting",
+    "always fighting",
+    "leaving home"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Endure and adapt.",
+   "topic": "Resilience"
+  },
+  {
+   "id": "9-iest2-3.q2",
+   "q": "Resistance can take the form of:",
+   "options": [
+    "alliances and diplomacy",
+    "sleeping",
+    "forgetting",
+    "only farming"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Many forms.",
+   "topic": "Resistance"
+  },
+  {
+   "id": "9-iest2-3.q3",
+   "q": "The Bhakti tradition used:",
+   "options": [
+    "local languages",
+    "only Latin",
+    "only Persian",
+    "no language"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Local languages.",
+   "topic": "Bhakti"
+  },
+  {
+   "id": "9-iest2-3.q4",
+   "q": "Economic strength came from:",
+   "options": [
+    "agriculture, markets and trade",
+    "only war",
+    "no work",
+    "only taxes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Economy built resilience.",
+   "topic": "Economic strength"
+  },
+  {
+   "id": "9-iest2-3.q5",
+   "q": "The period 1000-1700 CE was:",
+   "options": [
+    "only battles",
+    "also adaptation and exchange",
+    "empty",
+    "only peace"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "More than invasions.",
+   "topic": "Resilience"
+  }
+ ],
+ "9-iest2-4": [
+  {
+   "id": "9-iest2-4.q1",
+   "q": "Governance refers to:",
+   "options": [
+    "the process of making and implementing decisions for welfare",
+    "a building",
+    "one leader",
+    "a tax"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A process.",
+   "topic": "Governance vs government"
+  },
+  {
+   "id": "9-iest2-4.q2",
+   "q": "Which is a principle of good governance?",
+   "options": [
+    "transparency",
+    "secrecy",
+    "delay",
+    "favouritism"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Transparency.",
+   "topic": "Good governance"
+  },
+  {
+   "id": "9-iest2-4.q3",
+   "q": "Public policy is:",
+   "options": [
+    "government action to solve public problems",
+    "a private diary",
+    "a sport",
+    "a song"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Public problems.",
+   "topic": "Public policy"
+  },
+  {
+   "id": "9-iest2-4.q4",
+   "q": "Ideas like Rajadharma and Ram Rajya relate to:",
+   "options": [
+    "Indian ideas of governance",
+    "weather",
+    "mathematics",
+    "cooking"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Governance traditions.",
+   "topic": "Good governance"
+  },
+  {
+   "id": "9-iest2-4.q5",
+   "q": "Citizens strengthen good governance by:",
+   "options": [
+    "giving feedback and voting",
+    "ignoring laws",
+    "staying unaware",
+    "avoiding all duties"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Participation.",
+   "topic": "Many actors"
+  }
+ ],
+ "9-iest2-5": [
+  {
+   "id": "9-iest2-5.q1",
+   "q": "Which is a pillar of personal finance?",
+   "options": [
+    "budgeting",
+    "gambling",
+    "borrowing for fun",
+    "guessing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Budgeting.",
+   "topic": "Five pillars"
+  },
+  {
+   "id": "9-iest2-5.q2",
+   "q": "Investing helps protect money from:",
+   "options": [
+    "inflation",
+    "rain",
+    "noise",
+    "exams"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Inflation.",
+   "topic": "Saving and investing"
+  },
+  {
+   "id": "9-iest2-5.q3",
+   "q": "Higher return investments usually have:",
+   "options": [
+    "higher risk",
+    "no risk",
+    "lower risk always",
+    "no rules"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Risk and return go together.",
+   "topic": "Saving and investing"
+  },
+  {
+   "id": "9-iest2-5.q4",
+   "q": "Insurance protects against:",
+   "options": [
+    "financial losses in emergencies",
+    "all expenses",
+    "taxes",
+    "budgets"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Contingencies.",
+   "topic": "Protection and tax"
+  },
+  {
+   "id": "9-iest2-5.q5",
+   "q": "Paying income tax honestly helps:",
+   "options": [
+    "fund public services",
+    "only banks",
+    "nobody",
+    "shops"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Public services.",
+   "topic": "Protection and tax"
+  }
+ ],
+ "9-iest2-6": [
+  {
+   "id": "9-iest2-6.q1",
+   "q": "Entrepreneurship means:",
+   "options": [
+    "turning ideas into action and creating value",
+    "only saving money",
+    "avoiding risk always",
+    "working for others only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ideas into action.",
+   "topic": "Entrepreneurship"
+  },
+  {
+   "id": "9-iest2-6.q2",
+   "q": "A business plan acts as a:",
+   "options": [
+    "roadmap",
+    "toy",
+    "tax",
+    "ban"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Roadmap.",
+   "topic": "Business plan"
+  },
+  {
+   "id": "9-iest2-6.q3",
+   "q": "Profit equals:",
+   "options": [
+    "revenue minus expenses",
+    "expenses plus revenue",
+    "cash only",
+    "loans"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Revenue − expenses.",
+   "topic": "Money and learning"
+  },
+  {
+   "id": "9-iest2-6.q4",
+   "q": "Which is a functional area of business?",
+   "options": [
+    "marketing and sales",
+    "weather",
+    "sleeping",
+    "sports only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Marketing and sales.",
+   "topic": "Functional areas"
+  },
+  {
+   "id": "9-iest2-6.q5",
+   "q": "Startups contribute by:",
+   "options": [
+    "creating jobs and innovation",
+    "stopping trade",
+    "reducing ideas",
+    "closing schools"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Jobs and innovation.",
+   "topic": "Money and learning"
+  }
+ ],
+ "9-iebe1-1": [
+  {
+   "id": "9-iebe1-1.q1",
+   "q": "Who wrote the serial Kashi Yatre?",
+   "options": [
+    "Sudha Murty",
+    "Triveni",
+    "Krishtakka",
+    "R. K. Narayan"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Triveni, a Kannada writer.",
+   "topic": "Grandmother's longing"
+  },
+  {
+   "id": "9-iebe1-1.q2",
+   "q": "Why did the grandmother cry?",
+   "options": [
+    "She was ill",
+    "She could not read the story while the narrator was away",
+    "She lost money",
+    "She missed Kashi"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "She felt dependent.",
+   "topic": "Grandmother's longing"
+  },
+  {
+   "id": "9-iebe1-1.q3",
+   "q": "What deadline did she set to learn to read?",
+   "options": [
+    "Diwali",
+    "Saraswati Puja during Dassara",
+    "her birthday",
+    "New Year"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Saraswati Puja.",
+   "topic": "Determination"
+  },
+  {
+   "id": "9-iebe1-1.q4",
+   "q": "Why did the grandmother touch the narrator's feet?",
+   "options": [
+    "by mistake",
+    "to honour her teacher",
+    "to tease her",
+    "for a game"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "She respected her as a teacher.",
+   "topic": "Respect for a teacher"
+  },
+  {
+   "id": "9-iebe1-1.q5",
+   "q": "What gift did the narrator give her grandmother?",
+   "options": [
+    "a sari",
+    "the novel Kashi Yatre",
+    "spectacles",
+    "a radio"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Kashi Yatre by Triveni.",
+   "topic": "Independence"
+  }
+ ],
+ "9-iebe1-2": [
+  {
+   "id": "9-iebe1-2.q1",
+   "q": "Who is Sentila's mother?",
+   "options": [
+    "Onula",
+    "Arenla",
+    "Temsula",
+    "Leela"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Arenla.",
+   "topic": "Arenla's worry"
+  },
+  {
+   "id": "9-iebe1-2.q2",
+   "q": "Why didn't Arenla want to teach pot making?",
+   "options": [
+    "It was illegal",
+    "It was hard work for little money",
+    "She forgot how",
+    "Sentila was too young"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "She found it tiring and poorly paid.",
+   "topic": "Arenla's worry"
+  },
+  {
+   "id": "9-iebe1-2.q3",
+   "q": "What did the elders say about skills like pot making?",
+   "options": [
+    "They belong to one family",
+    "They must be passed on",
+    "They are useless",
+    "They should stop"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Skills don't belong to any individual.",
+   "topic": "Skills belong to all"
+  },
+  {
+   "id": "9-iebe1-2.q4",
+   "q": "Who helped Sentila practise?",
+   "options": [
+    "Onula",
+    "Mesoba",
+    "Gessler",
+    "the teacher"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Onula, the dormitory aunty.",
+   "topic": "A new pot maker"
+  },
+  {
+   "id": "9-iebe1-2.q5",
+   "q": "In Quality, the bootmaker Gessler was known for:",
+   "options": [
+    "cheap boots",
+    "the best quality boots",
+    "advertising",
+    "fast delivery"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "He made the best boots.",
+   "topic": "A new pot maker"
+  }
+ ],
+ "9-iebe1-3": [
+  {
+   "id": "9-iebe1-3.q1",
+   "q": "The word pankha comes from 'pankh', meaning:",
+   "options": [
+    "wind",
+    "a bird's feather",
+    "a leaf",
+    "a wheel"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Feather.",
+   "topic": "Origin of the pankha"
+  },
+  {
+   "id": "9-iebe1-3.q2",
+   "q": "Pankhis appear in the wall paintings at:",
+   "options": [
+    "Ajanta",
+    "Konark",
+    "Hampi",
+    "Sanchi"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ajanta, 2nd century CE.",
+   "topic": "Origin of the pankha"
+  },
+  {
+   "id": "9-iebe1-3.q3",
+   "q": "In ancient times pankhas were used to fan:",
+   "options": [
+    "deities and kings",
+    "cars",
+    "computers",
+    "animals only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Temples and royal courts.",
+   "topic": "Uses and materials"
+  },
+  {
+   "id": "9-iebe1-3.q4",
+   "q": "Zardozi and applique fans come from:",
+   "options": [
+    "Rajasthan",
+    "Kerala",
+    "Assam",
+    "Punjab"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rajasthan.",
+   "topic": "Regional crafts"
+  },
+  {
+   "id": "9-iebe1-3.q5",
+   "q": "Who painted the last leaf?",
+   "options": [
+    "Sue",
+    "Johnsy",
+    "Behrman",
+    "O. Henry"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Old Behrman.",
+   "topic": "The Last Leaf"
+  }
+ ],
+ "9-iebe1-4": [
+  {
+   "id": "9-iebe1-4.q1",
+   "q": "Ravi's mother wished someone would invent:",
+   "options": [
+    "a robot",
+    "a memory vitamin",
+    "a new TV",
+    "a medicine for eyes"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Vitamin-M for memory.",
+   "topic": "Grandpa moves in"
+  },
+  {
+   "id": "9-iebe1-4.q2",
+   "q": "Grandpa used to work as a:",
+   "options": [
+    "doctor",
+    "lawyer",
+    "teacher",
+    "pilot"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Lawyer.",
+   "topic": "Dignity of elders"
+  },
+  {
+   "id": "9-iebe1-4.q3",
+   "q": "Whose birthday did Ravi's mother forget?",
+   "options": [
+    "Ravi's",
+    "her own",
+    "Grandpa's",
+    "her husband's"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Grandpa's.",
+   "topic": "The twist"
+  },
+  {
+   "id": "9-iebe1-4.q4",
+   "q": "What gift did Ravi get?",
+   "options": [
+    "a cricket bat",
+    "The Best Detective Stories",
+    "a watch",
+    "chess"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A detective story book.",
+   "topic": "The twist"
+  },
+  {
+   "id": "9-iebe1-4.q5",
+   "q": "Who wrote The Lost Child?",
+   "options": [
+    "Mulk Raj Anand",
+    "Asha Nehemiah",
+    "O. Henry",
+    "Tagore"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mulk Raj Anand.",
+   "topic": "Caring for family"
+  }
+ ],
+ "9-iebe1-5": [
+  {
+   "id": "9-iebe1-5.q1",
+   "q": "India first took part in the Paralympics in:",
+   "options": [
+    "1948",
+    "1968",
+    "1984",
+    "2000"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1968.",
+   "topic": "India's journey"
+  },
+  {
+   "id": "9-iebe1-5.q2",
+   "q": "India's first Paralympic medal came in:",
+   "options": [
+    "shot put",
+    "swimming",
+    "archery",
+    "chess"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Swimming, 1972.",
+   "topic": "India's journey"
+  },
+  {
+   "id": "9-iebe1-5.q3",
+   "q": "Deepa Malik won silver at the 2016 Rio Paralympics in:",
+   "options": [
+    "javelin",
+    "shot put",
+    "swimming",
+    "archery"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shot put.",
+   "topic": "Deepa Malik"
+  },
+  {
+   "id": "9-iebe1-5.q4",
+   "q": "Deepa Malik believes in:",
+   "options": [
+    "giving up",
+    "ability beyond disability",
+    "luck only",
+    "staying indoors"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Her guiding thought.",
+   "topic": "Deepa Malik"
+  },
+  {
+   "id": "9-iebe1-5.q5",
+   "q": "The Paralympics include athletes with:",
+   "options": [
+    "only sight loss",
+    "locomotor, sensory or intellectual disabilities",
+    "no training",
+    "only children"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "All three.",
+   "topic": "Paralympics"
+  }
+ ],
+ "9-iebe1-6": [
+  {
+   "id": "9-iebe1-6.q1",
+   "q": "Shruti plays the:",
+   "options": [
+    "flute",
+    "violin",
+    "tabla",
+    "keyboard"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Violin.",
+   "topic": "Shruti's worry"
+  },
+  {
+   "id": "9-iebe1-6.q2",
+   "q": "Who plays the flute in the fusion group?",
+   "options": [
+    "Iqbal",
+    "Peter",
+    "Avinash",
+    "Nabin"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Iqbal.",
+   "topic": "Shruti's worry"
+  },
+  {
+   "id": "9-iebe1-6.q3",
+   "q": "Nabin's family were traditionally:",
+   "options": [
+    "violinists",
+    "vocalists",
+    "drummers",
+    "dancers"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Vocalists.",
+   "topic": "Leela's reminder"
+  },
+  {
+   "id": "9-iebe1-6.q4",
+   "q": "Who opened Nabin's eyes?",
+   "options": [
+    "Leela",
+    "Peter",
+    "the newspaper",
+    "Shruti's teacher"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "His wife Leela.",
+   "topic": "Leela's reminder"
+  },
+  {
+   "id": "9-iebe1-6.q5",
+   "q": "At the end, Nabin:",
+   "options": [
+    "forbids the group",
+    "supports Shruti's group",
+    "leaves music",
+    "sells his violin"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "He supports her.",
+   "topic": "Support and trust"
+  }
+ ],
+ "9-iebe1-7": [
+  {
+   "id": "9-iebe1-7.q1",
+   "q": "Khetaram works as a:",
+   "options": [
+    "soldier",
+    "Gramin Dak Sewak",
+    "teacher",
+    "farmer only"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Village postman.",
+   "topic": "Khetaram"
+  },
+  {
+   "id": "9-iebe1-7.q2",
+   "q": "He works in which desert?",
+   "options": [
+    "Thar",
+    "Sahara",
+    "Gobi",
+    "Kutch"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The Thar.",
+   "topic": "Khetaram"
+  },
+  {
+   "id": "9-iebe1-7.q3",
+   "q": "What does Khetaram do with a letter with a torn corner?",
+   "options": [
+    "delivers it inside",
+    "reads it outside and tears it up",
+    "burns it unread",
+    "returns it"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It carries bad news.",
+   "topic": "Trusted link"
+  },
+  {
+   "id": "9-iebe1-7.q4",
+   "q": "Who gives Khetaram a lift?",
+   "options": [
+    "the BSF",
+    "a bus",
+    "a camel owner",
+    "the patwari"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The BSF.",
+   "topic": "Trusted link"
+  },
+  {
+   "id": "9-iebe1-7.q5",
+   "q": "'Main tayyar hoon' means:",
+   "options": [
+    "I am tired",
+    "I am ready",
+    "I am leaving",
+    "I am late"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "I'm ready.",
+   "topic": "Gramin Dak Sewaks"
+  }
+ ],
+ "9-iebe1-8": [
+  {
+   "id": "9-iebe1-8.q1",
+   "q": "Follow That Dream is written as a:",
+   "options": [
+    "diary",
+    "letter from a mother to her daughter",
+    "play",
+    "news report"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A letter to Ming.",
+   "topic": "Dreams need effort"
+  },
+  {
+   "id": "9-iebe1-8.q2",
+   "q": "To reach world-class standard one needs to pursue a subject for at least:",
+   "options": [
+    "one year",
+    "ten years",
+    "a month",
+    "fifty years"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ten years.",
+   "topic": "Dreams need effort"
+  },
+  {
+   "id": "9-iebe1-8.q3",
+   "q": "Before you plunge into a dream you should:",
+   "options": [
+    "count the cost",
+    "ignore everything",
+    "quit school",
+    "copy others"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Count the cost.",
+   "topic": "Count the cost"
+  },
+  {
+   "id": "9-iebe1-8.q4",
+   "q": "Who is Ming?",
+   "options": [
+    "the writer's daughter",
+    "a teacher",
+    "a singer",
+    "a poet"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Irene Chua's daughter.",
+   "topic": "Dreams need effort"
+  },
+  {
+   "id": "9-iebe1-8.q5",
+   "q": "Believe in Yourself says that staying comfortable keeps:",
+   "options": [
+    "the status quo",
+    "the future",
+    "the crowd",
+    "fear away"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Growth needs change.",
+   "topic": "Believe in yourself"
+  }
+ ],
+ "9-iehp1-1": [
+  {
+   "id": "9-iehp1-1.q1",
+   "q": "NCF-SE 2023 names the subject:",
+   "options": [
+    "Games Period",
+    "Physical Education and Well-being",
+    "Sports Science",
+    "Drill"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Physical Education and Well-being.",
+   "topic": "Why the new name"
+  },
+  {
+   "id": "9-iehp1-1.q2",
+   "q": "Physical education is a process of learning:",
+   "options": [
+    "only from books",
+    "through the body",
+    "only for athletes",
+    "by watching TV"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Through the body.",
+   "topic": "Learning through the body"
+  },
+  {
+   "id": "9-iehp1-1.q3",
+   "q": "UNESCO's International Charter of Physical Education and Sport was in:",
+   "options": [
+    "1959",
+    "1978",
+    "2001",
+    "2023"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1978, Paris.",
+   "topic": "Definitions"
+  },
+  {
+   "id": "9-iehp1-1.q4",
+   "q": "Which text describes the benefits of exercise (vyayama)?",
+   "options": [
+    "Charaka-samhita",
+    "Panchatantra",
+    "Ramayana",
+    "Arthashastra"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Charaka-samhita 7.32.",
+   "topic": "Benefits of exercise"
+  },
+  {
+   "id": "9-iehp1-1.q5",
+   "q": "Physical education nurtures values like:",
+   "options": [
+    "fairness and co-operation",
+    "cheating",
+    "laziness",
+    "anger"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Respect, fairness, co-operation.",
+   "topic": "Why the new name"
+  }
+ ],
+ "9-iehp1-2": [
+  {
+   "id": "9-iehp1-2.q1",
+   "q": "In gurukulas, physical training came:",
+   "options": [
+    "after lessons",
+    "before lessons",
+    "never",
+    "only on holidays"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Before lessons.",
+   "topic": "Gurukula life"
+  },
+  {
+   "id": "9-iehp1-2.q2",
+   "q": "The ancient science of archery is called:",
+   "options": [
+    "Dhanurveda",
+    "Ayurveda",
+    "Gandharvaveda",
+    "Jyotisha"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dhanurveda.",
+   "topic": "Ancient texts"
+  },
+  {
+   "id": "9-iehp1-2.q3",
+   "q": "Which text mentions Mallakhamb?",
+   "options": [
+    "Manasollasa",
+    "Arthashastra",
+    "Rigveda",
+    "Malla-purana"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "12th century Manasollasa.",
+   "topic": "Later history"
+  },
+  {
+   "id": "9-iehp1-2.q4",
+   "q": "The Arthashastra describes:",
+   "options": [
+    "military training",
+    "cooking",
+    "music",
+    "astronomy only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Military training.",
+   "topic": "Ayurveda and statecraft"
+  },
+  {
+   "id": "9-iehp1-2.q5",
+   "q": "The Hanuman Vyayam Prasarak Mandal is in:",
+   "options": [
+    "Amravati",
+    "Delhi",
+    "Chennai",
+    "Kolkata"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Amravati, Maharashtra.",
+   "topic": "Later history"
+  }
+ ],
+ "9-iehp1-3": [
+  {
+   "id": "9-iehp1-3.q1",
+   "q": "Who helps athletes recover from injury?",
+   "options": [
+    "physiotherapist",
+    "announcer",
+    "referee",
+    "ticket seller"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Physiotherapist.",
+   "topic": "Therapy and science"
+  },
+  {
+   "id": "9-iehp1-3.q2",
+   "q": "A sports nutritionist plans:",
+   "options": [
+    "diet for performance and recovery",
+    "stadium seating",
+    "TV schedules",
+    "uniforms"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Diet.",
+   "topic": "Therapy and science"
+  },
+  {
+   "id": "9-iehp1-3.q3",
+   "q": "A biomechanist analyses:",
+   "options": [
+    "movement and technique",
+    "ticket sales",
+    "weather",
+    "music"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Movement.",
+   "topic": "Therapy and science"
+  },
+  {
+   "id": "9-iehp1-3.q4",
+   "q": "A para-sports trainer trains:",
+   "options": [
+    "differently-abled athletes",
+    "only horses",
+    "only referees",
+    "cars"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Para-athletes.",
+   "topic": "New paths"
+  },
+  {
+   "id": "9-iehp1-3.q5",
+   "q": "A sports event manager:",
+   "options": [
+    "organises tournaments and events",
+    "treats injuries",
+    "writes exams",
+    "bowls only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Management.",
+   "topic": "New paths"
+  }
+ ],
+ "9-iehp1-4": [
+  {
+   "id": "9-iehp1-4.q1",
+   "q": "The ability of heart and lungs to supply oxygen during activity is:",
+   "options": [
+    "flexibility",
+    "cardiovascular endurance",
+    "speed",
+    "balance"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Cardiovascular endurance.",
+   "topic": "Health-related fitness"
+  },
+  {
+   "id": "9-iehp1-4.q2",
+   "q": "Holding Vrikshasana for 20 seconds builds:",
+   "options": [
+    "muscular endurance",
+    "speed",
+    "agility",
+    "reaction time"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Muscular endurance.",
+   "topic": "Health-related fitness"
+  },
+  {
+   "id": "9-iehp1-4.q3",
+   "q": "Changing direction quickly while keeping balance is:",
+   "options": [
+    "agility",
+    "flexibility",
+    "body composition",
+    "strength"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Agility.",
+   "topic": "Skill-related fitness"
+  },
+  {
+   "id": "9-iehp1-4.q4",
+   "q": "The proportion of fat, muscle and bone is:",
+   "options": [
+    "body composition",
+    "speed",
+    "coordination",
+    "power"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Body composition.",
+   "topic": "Health-related fitness"
+  },
+  {
+   "id": "9-iehp1-4.q5",
+   "q": "Pushing against a wall is an example of:",
+   "options": [
+    "overcoming isometrics",
+    "yielding isometrics",
+    "speed",
+    "flexibility"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "PIMA.",
+   "topic": "Isometric strength"
+  }
+ ],
+ "9-iehp1-5": [
+  {
+   "id": "9-iehp1-5.q1",
+   "q": "The study of how body organs function is:",
+   "options": [
+    "anatomy",
+    "physiology",
+    "geology",
+    "botany"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Physiology.",
+   "topic": "Anatomy and physiology"
+  },
+  {
+   "id": "9-iehp1-5.q2",
+   "q": "Who is known as the Father of Surgery?",
+   "options": [
+    "Charaka",
+    "Sushruta",
+    "Aryabhata",
+    "Patanjali"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Maharshi Sushruta.",
+   "topic": "Sushruta"
+  },
+  {
+   "id": "9-iehp1-5.q3",
+   "q": "How many bones are in the adult human body?",
+   "options": [
+    "106",
+    "206",
+    "306",
+    "639"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "206.",
+   "topic": "Bones and joints"
+  },
+  {
+   "id": "9-iehp1-5.q4",
+   "q": "Muscles we control for voluntary movement are:",
+   "options": [
+    "smooth",
+    "skeletal",
+    "cardiac",
+    "none"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Skeletal muscles.",
+   "topic": "Muscles"
+  },
+  {
+   "id": "9-iehp1-5.q5",
+   "q": "Cardiac muscle is found in the:",
+   "options": [
+    "heart",
+    "stomach",
+    "arm",
+    "leg"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Heart.",
+   "topic": "Muscles"
+  }
+ ],
+ "9-iehp1-6": [
+  {
+   "id": "9-iehp1-6.q1",
+   "q": "Breathing involves the lungs, chest muscles and the:",
+   "options": [
+    "diaphragm",
+    "liver",
+    "kidney",
+    "stomach"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Diaphragm.",
+   "topic": "Mechanism"
+  },
+  {
+   "id": "9-iehp1-6.q2",
+   "q": "Cellular respiration releases:",
+   "options": [
+    "energy from food",
+    "only water",
+    "sound",
+    "light"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Energy.",
+   "topic": "Breathing vs respiration"
+  },
+  {
+   "id": "9-iehp1-6.q3",
+   "q": "When we inhale, the diaphragm:",
+   "options": [
+    "contracts and moves down",
+    "relaxes and moves up",
+    "stops",
+    "disappears"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Chest cavity enlarges.",
+   "topic": "Mechanism"
+  },
+  {
+   "id": "9-iehp1-6.q4",
+   "q": "Which heart chambers pump blood out to the body?",
+   "options": [
+    "ventricles",
+    "atria",
+    "valves",
+    "veins"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ventricles.",
+   "topic": "The heart"
+  },
+  {
+   "id": "9-iehp1-6.q5",
+   "q": "Exchange of gases with cells happens in:",
+   "options": [
+    "capillaries",
+    "bones",
+    "veins only",
+    "arteries only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Capillaries.",
+   "topic": "Blood vessels"
+  }
+ ],
+ "9-iekv1-1": [
+  {
+   "id": "9-iekv1-1.q1",
+   "q": "Wheat and mustard are:",
+   "options": [
+    "kharif crops",
+    "rabi crops",
+    "zaid crops",
+    "cash only"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Winter crops.",
+   "topic": "Crop calendar"
+  },
+  {
+   "id": "9-iekv1-1.q2",
+   "q": "Rice and cotton are sown in the:",
+   "options": [
+    "kharif season",
+    "rabi season",
+    "zaid season",
+    "no season"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Monsoon crops.",
+   "topic": "Crop calendar"
+  },
+  {
+   "id": "9-iekv1-1.q3",
+   "q": "Watermelon and cucumber are:",
+   "options": [
+    "zaid crops",
+    "rabi crops",
+    "kharif crops",
+    "plantation crops"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Summer crops.",
+   "topic": "Crop calendar"
+  },
+  {
+   "id": "9-iekv1-1.q4",
+   "q": "Which ancient text describes traditional farming?",
+   "options": [
+    "Krishi-parashara",
+    "Arthashastra",
+    "Natyashastra",
+    "Panchatantra"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Krishi-parashara.",
+   "topic": "India's farming heritage"
+  },
+  {
+   "id": "9-iekv1-1.q5",
+   "q": "Which body gives weather advisories to farmers?",
+   "options": [
+    "IMD",
+    "ISRO",
+    "RBI",
+    "UGC"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "India Meteorological Department.",
+   "topic": "Agro-climatic relationship"
+  }
+ ],
+ "9-iekv1-2": [
+  {
+   "id": "9-iekv1-2.q1",
+   "q": "A rooftop garden can yield from 1 m² about:",
+   "options": [
+    "1 kg a year",
+    "10 kg a year",
+    "100 kg a month",
+    "nothing"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "About 10 kg.",
+   "topic": "Small space, real yield"
+  },
+  {
+   "id": "9-iekv1-2.q2",
+   "q": "Rooftop gardens help to:",
+   "options": [
+    "cool buildings and reduce pollution",
+    "heat buildings",
+    "increase noise",
+    "block sunlight for all"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Benefits.",
+   "topic": "Why rooftop gardens"
+  },
+  {
+   "id": "9-iekv1-2.q3",
+   "q": "For rooftop beginners, choose plants with a life cycle of about:",
+   "options": [
+    "2-3 months",
+    "5 years",
+    "1 day",
+    "10 years"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Short life cycle.",
+   "topic": "Planning"
+  },
+  {
+   "id": "9-iekv1-2.q4",
+   "q": "A germination test checks:",
+   "options": [
+    "how many seeds sprout",
+    "soil colour",
+    "pot weight",
+    "roof height"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Seed viability.",
+   "topic": "Growing"
+  },
+  {
+   "id": "9-iekv1-2.q5",
+   "q": "Rooftop gardening is especially useful in:",
+   "options": [
+    "cities with little open land",
+    "deserts only",
+    "oceans",
+    "forests"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Cities.",
+   "topic": "Why rooftop gardens"
+  }
+ ],
+ "9-iekv1-3": [
+  {
+   "id": "9-iekv1-3.q1",
+   "q": "Precision farming gives plants:",
+   "options": [
+    "exactly what they need at the right time",
+    "random water",
+    "only chemicals",
+    "no care"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Precision.",
+   "topic": "Meaning of precision"
+  },
+  {
+   "id": "9-iekv1-3.q2",
+   "q": "Crop health maps are made using:",
+   "options": [
+    "satellite or drone imagery",
+    "guesswork",
+    "newspapers",
+    "radio"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Remote sensing.",
+   "topic": "Technology"
+  },
+  {
+   "id": "9-iekv1-3.q3",
+   "q": "Which saves water in precision farming?",
+   "options": [
+    "drip irrigation",
+    "flood irrigation",
+    "open drains",
+    "sprinkling roads"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Drip irrigation.",
+   "topic": "Technology"
+  },
+  {
+   "id": "9-iekv1-3.q4",
+   "q": "Greenhouses and shade nets help control:",
+   "options": [
+    "temperature, humidity and light",
+    "prices",
+    "rainfall everywhere",
+    "soil colour"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Climate control.",
+   "topic": "Protected cultivation"
+  },
+  {
+   "id": "9-iekv1-3.q5",
+   "q": "LAB culture is used as a:",
+   "options": [
+    "bio-fertiliser",
+    "pesticide spray only",
+    "building material",
+    "fuel"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Organic nutrients.",
+   "topic": "Organic inputs"
+  }
+ ],
+ "9-iekv1-4": [
+  {
+   "id": "9-iekv1-4.q1",
+   "q": "Mushrooms grow from:",
+   "options": [
+    "seeds",
+    "spores",
+    "bulbs",
+    "cuttings"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Spores.",
+   "topic": "Mushrooms"
+  },
+  {
+   "id": "9-iekv1-4.q2",
+   "q": "The root-like network of a mushroom is:",
+   "options": [
+    "mycelium",
+    "xylem",
+    "stolon",
+    "rhizome"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mycelium.",
+   "topic": "Mushrooms"
+  },
+  {
+   "id": "9-iekv1-4.q3",
+   "q": "Suitable humidity for mushrooms is about:",
+   "options": [
+    "20-30%",
+    "80-90%",
+    "5%",
+    "100% flooding"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "80-90 per cent.",
+   "topic": "Mushroom conditions"
+  },
+  {
+   "id": "9-iekv1-4.q4",
+   "q": "A brooder is used for:",
+   "options": [
+    "keeping chicks warm",
+    "storing grain",
+    "growing fish",
+    "drying clay"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Warm house for chicks.",
+   "topic": "Poultry"
+  },
+  {
+   "id": "9-iekv1-4.q5",
+   "q": "Aquaponics combines:",
+   "options": [
+    "fish farming and soil-less plant growing",
+    "cows and wheat",
+    "bees and flowers",
+    "goats and grass"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fish + plants.",
+   "topic": "Aquaponics"
+  }
+ ],
+ "9-iekv1-5": [
+  {
+   "id": "9-iekv1-5.q1",
+   "q": "Harappan houses used bricks that were:",
+   "options": [
+    "of standard size",
+    "all different",
+    "made of iron",
+    "plastic"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Standard size.",
+   "topic": "Heritage of making"
+  },
+  {
+   "id": "9-iekv1-5.q2",
+   "q": "The Dancing Girl was made by:",
+   "options": [
+    "casting",
+    "weaving",
+    "painting",
+    "carving wood"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Casting.",
+   "topic": "Heritage of making"
+  },
+  {
+   "id": "9-iekv1-5.q3",
+   "q": "The iron pillar that hasn't rusted stands in the:",
+   "options": [
+    "Qutub Minar complex",
+    "Taj Mahal",
+    "Red Fort",
+    "Ajanta"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Delhi.",
+   "topic": "Heritage of making"
+  },
+  {
+   "id": "9-iekv1-5.q4",
+   "q": "Materials are chosen based on their:",
+   "options": [
+    "characteristics",
+    "colour only",
+    "price only",
+    "name"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Properties.",
+   "topic": "Materials"
+  },
+  {
+   "id": "9-iekv1-5.q5",
+   "q": "A technical drawing shows:",
+   "options": [
+    "exact shapes and dimensions",
+    "a story",
+    "weather",
+    "prices"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Accurate plans.",
+   "topic": "Drawings and safety"
+  }
+ ],
+ "9-iekv1-6": [
+  {
+   "id": "9-iekv1-6.q1",
+   "q": "One of India's highest dams is the:",
+   "options": [
+    "Tehri dam",
+    "Hirakud dam",
+    "Bhakra dam",
+    "Sardar Sarovar"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tehri, 261 m.",
+   "topic": "Dams"
+  },
+  {
+   "id": "9-iekv1-6.q2",
+   "q": "Tehri dam is built on the:",
+   "options": [
+    "Bhagirathi",
+    "Ganga at Patna",
+    "Narmada",
+    "Kaveri"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bhagirathi.",
+   "topic": "Dams"
+  },
+  {
+   "id": "9-iekv1-6.q3",
+   "q": "A list of materials and quantities for a job is a:",
+   "options": [
+    "bill of materials",
+    "report card",
+    "map",
+    "receipt only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bill of materials.",
+   "topic": "Planning"
+  },
+  {
+   "id": "9-iekv1-6.q4",
+   "q": "Which comes first when building a wall?",
+   "options": [
+    "foundation",
+    "painting",
+    "plastering",
+    "curing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Foundation.",
+   "topic": "Building steps"
+  },
+  {
+   "id": "9-iekv1-6.q5",
+   "q": "Early humans first took shelter in:",
+   "options": [
+    "caves",
+    "skyscrapers",
+    "bridges",
+    "factories"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Caves.",
+   "topic": "Why we build"
+  }
+ ],
+ "9-iekv1-7": [
+  {
+   "id": "9-iekv1-7.q1",
+   "q": "Clothing evidence in India goes back to the:",
+   "options": [
+    "Sindhu-Sarasvati civilisation",
+    "British period",
+    "Mughal period only",
+    "20th century"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Harappan times.",
+   "topic": "Clothing and culture"
+  },
+  {
+   "id": "9-iekv1-7.q2",
+   "q": "The industry that produces fibre, yarn and fabric is:",
+   "options": [
+    "textile",
+    "fashion",
+    "retail",
+    "construction"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Textile.",
+   "topic": "Three linked industries"
+  },
+  {
+   "id": "9-iekv1-7.q3",
+   "q": "Before cutting fabric you should:",
+   "options": [
+    "mark it",
+    "wash the floor",
+    "paint it",
+    "burn it"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Marking.",
+   "topic": "Making"
+  },
+  {
+   "id": "9-iekv1-7.q4",
+   "q": "Garments are finished with:",
+   "options": [
+    "packaging and labelling",
+    "bricks",
+    "cement",
+    "soil"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Finishing.",
+   "topic": "Making"
+  },
+  {
+   "id": "9-iekv1-7.q5",
+   "q": "Fabric is selected based on its:",
+   "options": [
+    "properties",
+    "shop name",
+    "price tag only",
+    "smell"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Properties.",
+   "topic": "Planning a garment"
+  }
+ ],
+ "9-iekv1-8": [
+  {
+   "id": "9-iekv1-8.q1",
+   "q": "The sharp unwanted edge after cutting metal is a:",
+   "options": [
+    "burr",
+    "rivet",
+    "gauge",
+    "seam"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Burr.",
+   "topic": "Sheet metal"
+  },
+  {
+   "id": "9-iekv1-8.q2",
+   "q": "A fastener used to join metal sheets is a:",
+   "options": [
+    "rivet",
+    "scriber",
+    "file",
+    "burr"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rivet.",
+   "topic": "Sheet metal"
+  },
+  {
+   "id": "9-iekv1-8.q3",
+   "q": "Plumbing deals with systems that carry:",
+   "options": [
+    "water and waste through pipes",
+    "electricity",
+    "radio waves",
+    "letters"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pipes.",
+   "topic": "Plumbing"
+  },
+  {
+   "id": "9-iekv1-8.q4",
+   "q": "Food processing makes food:",
+   "options": [
+    "safe and longer-lasting",
+    "poisonous",
+    "raw again",
+    "heavier"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Safe and lasting.",
+   "topic": "Food processing"
+  },
+  {
+   "id": "9-iekv1-8.q5",
+   "q": "Pottery involves:",
+   "options": [
+    "shaping, drying and firing clay",
+    "welding",
+    "coding",
+    "plumbing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Clay work.",
+   "topic": "Furniture and pottery"
+  }
+ ],
+ "9-iekv1-9": [
+  {
+   "id": "9-iekv1-9.q1",
+   "q": "Seva means:",
+   "options": [
+    "selfless service",
+    "profit",
+    "competition",
+    "tax"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Selfless service.",
+   "topic": "Dignity of all work"
+  },
+  {
+   "id": "9-iekv1-9.q2",
+   "q": "The service sector contributes about what share of GVA?",
+   "options": [
+    "15%",
+    "55%",
+    "90%",
+    "5%"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nearly 55 per cent.",
+   "topic": "Service sector"
+  },
+  {
+   "id": "9-iekv1-9.q3",
+   "q": "All forms of service work deserve:",
+   "options": [
+    "equal dignity",
+    "no respect",
+    "less pay always",
+    "only praise for doctors"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dignity.",
+   "topic": "Dignity of all work"
+  },
+  {
+   "id": "9-iekv1-9.q4",
+   "q": "Before a service you should take the person's:",
+   "options": [
+    "consent",
+    "phone",
+    "money first",
+    "photo"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Consent.",
+   "topic": "Doing it well"
+  },
+  {
+   "id": "9-iekv1-9.q5",
+   "q": "Sahabhagita means:",
+   "options": [
+    "working together",
+    "working alone",
+    "resting",
+    "selling"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Co-operation.",
+   "topic": "Dignity of all work"
+  }
+ ],
+ "9-iekv1-10": [
+  {
+   "id": "9-iekv1-10.q1",
+   "q": "Health camps aim to:",
+   "options": [
+    "vaccinate and check health",
+    "sell medicines only",
+    "close hospitals",
+    "test exams"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Prevention and checks.",
+   "topic": "Health every day"
+  },
+  {
+   "id": "9-iekv1-10.q2",
+   "q": "ASHA workers are:",
+   "options": [
+    "community health volunteers",
+    "bank staff",
+    "police",
+    "teachers only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Village health volunteers.",
+   "topic": "ANMs and ASHAs"
+  },
+  {
+   "id": "9-iekv1-10.q3",
+   "q": "ANMs focus on:",
+   "options": [
+    "maternal and child health and immunisation",
+    "roads",
+    "farming",
+    "tourism"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mother and child care.",
+   "topic": "ANMs and ASHAs"
+  },
+  {
+   "id": "9-iekv1-10.q4",
+   "q": "During COVID-19, ASHA workers were called:",
+   "options": [
+    "Corona Warriors",
+    "Green Guards",
+    "Star Players",
+    "Health Kings"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Corona Warriors.",
+   "topic": "ANMs and ASHAs"
+  },
+  {
+   "id": "9-iekv1-10.q5",
+   "q": "Which text described principles of healthy living?",
+   "options": [
+    "Charaka-samhita",
+    "Kumarasambhava",
+    "Rigveda",
+    "Natyashastra"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Charaka-samhita.",
+   "topic": "Indian tradition"
+  }
+ ],
+ "9-iekv1-11": [
+  {
+   "id": "9-iekv1-11.q1",
+   "q": "The Incredible India campaign started in:",
+   "options": [
+    "1992",
+    "2002",
+    "2012",
+    "2022"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "2002.",
+   "topic": "Incredible India"
+  },
+  {
+   "id": "9-iekv1-11.q2",
+   "q": "Atithi Devo Bhava means:",
+   "options": [
+    "the guest is like God",
+    "travel alone",
+    "stay home",
+    "work hard"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Respect for guests.",
+   "topic": "People behind travel"
+  },
+  {
+   "id": "9-iekv1-11.q3",
+   "q": "Tourism depends on the work of:",
+   "options": [
+    "guides, drivers and artisans",
+    "nobody",
+    "only pilots",
+    "only hotels"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Many people.",
+   "topic": "People behind travel"
+  },
+  {
+   "id": "9-iekv1-11.q4",
+   "q": "Travel helps us:",
+   "options": [
+    "understand people and cultures",
+    "forget others",
+    "stop learning",
+    "fight"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Learning.",
+   "topic": "India's variety"
+  },
+  {
+   "id": "9-iekv1-11.q5",
+   "q": "Before offering a tourism service you should prepare a:",
+   "options": [
+    "consent form",
+    "bill only",
+    "exam",
+    "poster only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Consent.",
+   "topic": "Planning a service"
+  }
+ ],
+ "9-iekv1-12": [
+  {
+   "id": "9-iekv1-12.q1",
+   "q": "Good hospitality includes:",
+   "options": [
+    "polite greeting and clear guidance",
+    "ignoring guests",
+    "loud arguments",
+    "dirty spaces"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Welcome.",
+   "topic": "Hospitality"
+  },
+  {
+   "id": "9-iekv1-12.q2",
+   "q": "Event management means:",
+   "options": [
+    "planning and running events",
+    "building dams",
+    "growing crops",
+    "fixing pipes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Events.",
+   "topic": "Event management"
+  },
+  {
+   "id": "9-iekv1-12.q3",
+   "q": "Data-based services involve:",
+   "options": [
+    "collecting and analysing information",
+    "cooking only",
+    "painting walls",
+    "sports"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Data.",
+   "topic": "Data-based services"
+  },
+  {
+   "id": "9-iekv1-12.q4",
+   "q": "Interior design plans:",
+   "options": [
+    "indoor spaces",
+    "rivers",
+    "roads",
+    "forests"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Indoor spaces.",
+   "topic": "Interior design and citizen help"
+  },
+  {
+   "id": "9-iekv1-12.q5",
+   "q": "Sharing a guest's photo without consent is:",
+   "options": [
+    "not allowed",
+    "good practice",
+    "required",
+    "polite"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Respect privacy.",
+   "topic": "Hospitality"
+  }
+ ],
+ "9-iemr1-1": [
+  {
+   "id": "9-iemr1-1.q1",
+   "q": "Prehistoric rock paintings are found at:",
+   "options": [
+    "Bhimbetka",
+    "Ajanta",
+    "Konark",
+    "Sanchi"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bhimbetka, Madhya Pradesh.",
+   "topic": "Prehistoric art"
+  },
+  {
+   "id": "9-iemr1-1.q2",
+   "q": "Seals with pictographic script come from the:",
+   "options": [
+    "Sindhu-Sarasvati civilisation",
+    "Mughal period",
+    "Chola period",
+    "British period"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Harappan seals.",
+   "topic": "Sindhu-Sarasvati"
+  },
+  {
+   "id": "9-iemr1-1.q3",
+   "q": "Mural traditions developed at Ajanta and:",
+   "options": [
+    "Sittannavasal",
+    "Delhi",
+    "Mumbai",
+    "Agra"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sittannavasal.",
+   "topic": "500 BCE to 600 CE"
+  },
+  {
+   "id": "9-iemr1-1.q4",
+   "q": "Chola bronzes belong to which period?",
+   "options": [
+    "600-1200 CE",
+    "4000 BCE",
+    "1900 CE",
+    "10000 BCE"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "600-1200 CE.",
+   "topic": "600 to 1200 CE"
+  },
+  {
+   "id": "9-iemr1-1.q5",
+   "q": "Which text on theatre, music and dance was written in 500 BCE-600 CE?",
+   "options": [
+    "Natyashastra",
+    "Ramcharitmanas",
+    "Gitanjali",
+    "Panchatantra"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Natyashastra.",
+   "topic": "500 BCE to 600 CE"
+  }
+ ],
+ "9-iemr1-2": [
+  {
+   "id": "9-iemr1-2.q1",
+   "q": "How many kalas do ancient texts mention?",
+   "options": [
+    "16",
+    "32",
+    "64",
+    "108"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "64 kalas.",
+   "topic": "64 kalas"
+  },
+  {
+   "id": "9-iemr1-2.q2",
+   "q": "A Chhau mask is an example of:",
+   "options": [
+    "tangible heritage",
+    "intangible heritage",
+    "a monument",
+    "a manuscript"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A physical object.",
+   "topic": "Tangible and intangible"
+  },
+  {
+   "id": "9-iemr1-2.q3",
+   "q": "Living traditions passed down generations are:",
+   "options": [
+    "intangible heritage",
+    "tangible heritage",
+    "modern art",
+    "not heritage"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Intangible.",
+   "topic": "Tangible and intangible"
+  },
+  {
+   "id": "9-iemr1-2.q4",
+   "q": "'Shruti' means:",
+   "options": [
+    "that which is heard",
+    "that which is painted",
+    "that which is sold",
+    "that which is built"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Learning by listening.",
+   "topic": "Shruti and smriti"
+  },
+  {
+   "id": "9-iemr1-2.q5",
+   "q": "The Vedas were passed on through the:",
+   "options": [
+    "guru-shishya parampara",
+    "printing press",
+    "internet",
+    "radio"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Teacher-student tradition.",
+   "topic": "Shruti and smriti"
+  }
+ ],
+ "9-iemr1-3": [
+  {
+   "id": "9-iemr1-3.q1",
+   "q": "Malavikagnimitram was written by:",
+   "options": [
+    "Kalidasa",
+    "Bharata",
+    "Tulsidas",
+    "Bhasa"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Kalidasa.",
+   "topic": "Kalidasa's view"
+  },
+  {
+   "id": "9-iemr1-3.q2",
+   "q": "Theatre mainly thrives on:",
+   "options": [
+    "exploration and imagination",
+    "correct answers only",
+    "expensive sets",
+    "memorising alone"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Exploration.",
+   "topic": "No single right answer"
+  },
+  {
+   "id": "9-iemr1-3.q3",
+   "q": "Theatre needs:",
+   "options": [
+    "at least a big auditorium",
+    "only an empty space and imagination",
+    "costly lights",
+    "a cinema"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Any space works.",
+   "topic": "Any space is a stage"
+  },
+  {
+   "id": "9-iemr1-3.q4",
+   "q": "In a theatre group:",
+   "options": [
+    "only actors matter",
+    "every role matters",
+    "only the director matters",
+    "no one matters"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Collaboration.",
+   "topic": "Every role matters"
+  },
+  {
+   "id": "9-iemr1-3.q5",
+   "q": "Theatre can help students build:",
+   "options": [
+    "empathy",
+    "fear",
+    "anger",
+    "laziness"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Empathy.",
+   "topic": "No single right answer"
+  }
+ ],
+ "9-iemr1-4": [
+  {
+   "id": "9-iemr1-4.q1",
+   "q": "The witty companion in classical Indian theatre is the:",
+   "options": [
+    "Vidushaka",
+    "Sutradhara",
+    "Nayaka",
+    "Raja"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Vidushaka.",
+   "topic": "Basics with Vidushaka"
+  },
+  {
+   "id": "9-iemr1-4.q2",
+   "q": "How many rasas are in the navarasa?",
+   "options": [
+    "seven",
+    "eight",
+    "nine",
+    "ten"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nine.",
+   "topic": "Navarasa"
+  },
+  {
+   "id": "9-iemr1-4.q3",
+   "q": "Which is a rasa?",
+   "options": [
+    "hasya",
+    "tala",
+    "raga",
+    "sthayi"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Hasya (laughter).",
+   "topic": "Navarasa"
+  },
+  {
+   "id": "9-iemr1-4.q4",
+   "q": "Every scene needs a:",
+   "options": [
+    "beginning, middle and end",
+    "villain",
+    "song",
+    "costume change"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Story structure.",
+   "topic": "Basics with Vidushaka"
+  },
+  {
+   "id": "9-iemr1-4.q5",
+   "q": "Improvisation helps an actor:",
+   "options": [
+    "adapt quickly",
+    "forget lines",
+    "leave the stage",
+    "stop acting"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Adapting.",
+   "topic": "Basics with Vidushaka"
+  }
+ ],
+ "9-iemr1-5": [
+  {
+   "id": "9-iemr1-5.q1",
+   "q": "On stage, a single lamp might symbolise:",
+   "options": [
+    "hope",
+    "anger",
+    "hunger",
+    "noise"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Hope.",
+   "topic": "Symbolism"
+  },
+  {
+   "id": "9-iemr1-5.q2",
+   "q": "Symbolism is when an object represents:",
+   "options": [
+    "something deeper than its literal meaning",
+    "only itself",
+    "nothing",
+    "a price"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Deeper meaning.",
+   "topic": "Symbolism"
+  },
+  {
+   "id": "9-iemr1-5.q3",
+   "q": "Which communicates with the audience besides actors?",
+   "options": [
+    "lights and props",
+    "the ticket counter",
+    "parking",
+    "the canteen"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Stage elements.",
+   "topic": "Everything speaks"
+  },
+  {
+   "id": "9-iemr1-5.q4",
+   "q": "A red light could symbolise:",
+   "options": [
+    "passion or energy",
+    "sleep",
+    "peace only",
+    "cold"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Passion or energy.",
+   "topic": "Symbolism"
+  },
+  {
+   "id": "9-iemr1-5.q5",
+   "q": "Metaphors on stage help express:",
+   "options": [
+    "abstract ideas",
+    "prices",
+    "weather",
+    "timings"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Abstract ideas.",
+   "topic": "Metaphor"
+  }
+ ],
+ "9-iemr1-6": [
+  {
+   "id": "9-iemr1-6.q1",
+   "q": "Modern stage lighting mostly uses:",
+   "options": [
+    "LEDs",
+    "candles",
+    "fire",
+    "sunlight only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "LED lighting.",
+   "topic": "History of stage light"
+  },
+  {
+   "id": "9-iemr1-6.q2",
+   "q": "Before LEDs, theatre lighting was based on:",
+   "options": [
+    "tungsten bulbs",
+    "torches",
+    "fireflies",
+    "mirrors"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tungsten bulbs.",
+   "topic": "History of stage light"
+  },
+  {
+   "id": "9-iemr1-6.q3",
+   "q": "We see objects because light:",
+   "options": [
+    "reflects off them into our eyes",
+    "goes around them",
+    "stops",
+    "is absorbed fully"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Reflection.",
+   "topic": "How we see"
+  },
+  {
+   "id": "9-iemr1-6.q4",
+   "q": "A small mic clipped to clothes is a:",
+   "options": [
+    "lapel mic",
+    "dynamic stand",
+    "speaker",
+    "mixer"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Lapel mic.",
+   "topic": "Sound design"
+  },
+  {
+   "id": "9-iemr1-6.q5",
+   "q": "This chapter is linked with which rasa?",
+   "options": [
+    "Adbhuta",
+    "Karuna",
+    "Raudra",
+    "Bibhatsa"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Wonder.",
+   "topic": "Light creates worlds"
+  }
+ ],
+ "9-iemr1-7": [
+  {
+   "id": "9-iemr1-7.q1",
+   "q": "Who plans actors' movements, entries and exits?",
+   "options": [
+    "the director",
+    "the audience",
+    "the ticket seller",
+    "the stage hand only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The director.",
+   "topic": "The director"
+  },
+  {
+   "id": "9-iemr1-7.q2",
+   "q": "Deciding actors' positions on stage is called:",
+   "options": [
+    "blocking",
+    "lighting",
+    "casting",
+    "scripting"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Blocking.",
+   "topic": "Blocking"
+  },
+  {
+   "id": "9-iemr1-7.q3",
+   "q": "Aharya abhinaya refers to:",
+   "options": [
+    "costumes and make-up",
+    "speech",
+    "body movement",
+    "inner feeling"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Aharya.",
+   "topic": "Chaturvidha abhinaya"
+  },
+  {
+   "id": "9-iemr1-7.q4",
+   "q": "Vachika abhinaya refers to:",
+   "options": [
+    "speech and voice",
+    "costume",
+    "stage set",
+    "lighting"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Vachika.",
+   "topic": "Chaturvidha abhinaya"
+  },
+  {
+   "id": "9-iemr1-7.q5",
+   "q": "The 'magic if' is a technique from:",
+   "options": [
+    "Stanislavsky",
+    "Bharata",
+    "Kalidasa",
+    "Tagore"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Stanislavsky's method.",
+   "topic": "Acting methods"
+  }
+ ],
+ "9-iemr1-8": [
+  {
+   "id": "9-iemr1-8.q1",
+   "q": "The verse about nada comes from the:",
+   "options": [
+    "Sangitaratnakara",
+    "Ramayana",
+    "Arthashastra",
+    "Rigveda only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sangitaratnakara.",
+   "topic": "Nada"
+  },
+  {
+   "id": "9-iemr1-8.q2",
+   "q": "Nada means:",
+   "options": [
+    "musical sound",
+    "silence",
+    "a dance",
+    "a drum only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Musical sound.",
+   "topic": "Nada"
+  },
+  {
+   "id": "9-iemr1-8.q3",
+   "q": "Music can express:",
+   "options": [
+    "devotion, patriotism and stories",
+    "only sadness",
+    "only sports",
+    "nothing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Many themes.",
+   "topic": "Many expressions"
+  },
+  {
+   "id": "9-iemr1-8.q4",
+   "q": "A category of music is called a:",
+   "options": [
+    "genre or vidha",
+    "tala only",
+    "rasa",
+    "saptak"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Genre.",
+   "topic": "Genres from communities"
+  },
+  {
+   "id": "9-iemr1-8.q5",
+   "q": "Learning from a teacher closely is the:",
+   "options": [
+    "guru-shishya tradition",
+    "online exam",
+    "self study only",
+    "TV show"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Guru-shishya.",
+   "topic": "Guru-shishya"
+  }
+ ],
+ "9-iemr1-9": [
+  {
+   "id": "9-iemr1-9.q1",
+   "q": "A genre in music is also called:",
+   "options": [
+    "vidha",
+    "tala",
+    "sur",
+    "rasa"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Vidha.",
+   "topic": "Genre and shaili"
+  },
+  {
+   "id": "9-iemr1-9.q2",
+   "q": "Shaili refers to:",
+   "options": [
+    "a style within a genre",
+    "a drum",
+    "a dance",
+    "a rhythm cycle"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Style.",
+   "topic": "Genre and shaili"
+  },
+  {
+   "id": "9-iemr1-9.q3",
+   "q": "Kumar Gandharva lost his voice due to:",
+   "options": [
+    "tuberculosis",
+    "a fall",
+    "old age",
+    "a cold"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tuberculosis at 23.",
+   "topic": "Active listening"
+  },
+  {
+   "id": "9-iemr1-9.q4",
+   "q": "He rediscovered music by:",
+   "options": [
+    "listening to folk songs, bells and birds",
+    "reading only",
+    "stopping music",
+    "watching films"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Active listening.",
+   "topic": "Active listening"
+  },
+  {
+   "id": "9-iemr1-9.q5",
+   "q": "The pena instrument is from:",
+   "options": [
+    "Manipur",
+    "Goa",
+    "Punjab",
+    "Kerala"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Manipur.",
+   "topic": "India's diversity"
+  }
+ ],
+ "9-iemr1-10": [
+  {
+   "id": "9-iemr1-10.q1",
+   "q": "Who studied the sound of the mridangam and tabla?",
+   "options": [
+    "C.V. Raman",
+    "Homi Bhabha",
+    "Vikram Sarabhai",
+    "Ramanujan"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "C.V. Raman.",
+   "topic": "C.V. Raman"
+  },
+  {
+   "id": "9-iemr1-10.q2",
+   "q": "The black patch on a tabla is called:",
+   "options": [
+    "syahi or karanai",
+    "tanpura",
+    "mizrab",
+    "jawari"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Syahi.",
+   "topic": "C.V. Raman"
+  },
+  {
+   "id": "9-iemr1-10.q3",
+   "q": "Tightening a string makes the pitch:",
+   "options": [
+    "higher",
+    "lower",
+    "disappear",
+    "the same"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Higher.",
+   "topic": "Pitch"
+  },
+  {
+   "id": "9-iemr1-10.q4",
+   "q": "A hollow box under a string makes the sound:",
+   "options": [
+    "louder",
+    "softer",
+    "silent",
+    "lower only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Resonance.",
+   "topic": "Loudness and tone"
+  },
+  {
+   "id": "9-iemr1-10.q5",
+   "q": "String instruments are called:",
+   "options": [
+    "tata vadya",
+    "sushira vadya",
+    "avanaddha vadya",
+    "ghana vadya"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tata.",
+   "topic": "Art and science"
+  }
+ ],
+ "9-iemr1-11": [
+  {
+   "id": "9-iemr1-11.q1",
+   "q": "How many svaras are there in Indian music?",
+   "options": [
+    "5",
+    "7",
+    "12",
+    "22"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Seven.",
+   "topic": "Building blocks"
+  },
+  {
+   "id": "9-iemr1-11.q2",
+   "q": "Which two svaras are fixed (achala)?",
+   "options": [
+    "S and P",
+    "R and G",
+    "M and D",
+    "N and S"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sa and Pa.",
+   "topic": "12 note positions"
+  },
+  {
+   "id": "9-iemr1-11.q3",
+   "q": "The total number of note positions is:",
+   "options": [
+    "7",
+    "10",
+    "12",
+    "15"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Twelve.",
+   "topic": "12 note positions"
+  },
+  {
+   "id": "9-iemr1-11.q4",
+   "q": "The ascending scale of a raga is:",
+   "options": [
+    "arohana",
+    "avarohana",
+    "theka",
+    "vibhag"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Arohana.",
+   "topic": "Raga"
+  },
+  {
+   "id": "9-iemr1-11.q5",
+   "q": "A single beat in a tala is a:",
+   "options": [
+    "matra",
+    "raga",
+    "saptak",
+    "shaili"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Matra.",
+   "topic": "Tala"
+  }
+ ],
+ "9-iemr1-12": [
+  {
+   "id": "9-iemr1-12.q1",
+   "q": "People of one origin settled in a new country form a:",
+   "options": [
+    "diaspora",
+    "raga",
+    "colony only",
+    "tribe"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Diaspora.",
+   "topic": "Music and migration"
+  },
+  {
+   "id": "9-iemr1-12.q2",
+   "q": "Chutney music developed in the:",
+   "options": [
+    "Caribbean islands",
+    "Japan",
+    "Russia",
+    "Antarctica"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Caribbean.",
+   "topic": "Chutney music"
+  },
+  {
+   "id": "9-iemr1-12.q3",
+   "q": "Chutney music blends Bhojpuri songs with:",
+   "options": [
+    "soca and calypso",
+    "opera",
+    "jazz only",
+    "K-pop"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Caribbean styles.",
+   "topic": "Chutney music"
+  },
+  {
+   "id": "9-iemr1-12.q4",
+   "q": "Bhangra comes from:",
+   "options": [
+    "Punjab",
+    "Kerala",
+    "Assam",
+    "Goa"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Punjab.",
+   "topic": "Bhangra in the UK"
+  },
+  {
+   "id": "9-iemr1-12.q5",
+   "q": "Migrant music often creates:",
+   "options": [
+    "hybrid genres",
+    "silence",
+    "no change",
+    "only sad songs"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fusion.",
+   "topic": "Why migrants keep music"
+  }
+ ],
+ "9-iemr1-13": [
+  {
+   "id": "9-iemr1-13.q1",
+   "q": "Angika abhinaya uses the:",
+   "options": [
+    "body",
+    "voice",
+    "costume",
+    "mind only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Body.",
+   "topic": "Four abhinayas"
+  },
+  {
+   "id": "9-iemr1-13.q2",
+   "q": "Sattvika abhinaya expresses:",
+   "options": [
+    "mental states and emotions",
+    "costume",
+    "speech",
+    "stage lights"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Inner feeling.",
+   "topic": "Four abhinayas"
+  },
+  {
+   "id": "9-iemr1-13.q3",
+   "q": "Poikkal Kudirai is a folk dance of:",
+   "options": [
+    "Tamil Nadu",
+    "Punjab",
+    "Bengal",
+    "Gujarat"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tamil Nadu.",
+   "topic": "Folk traditions"
+  },
+  {
+   "id": "9-iemr1-13.q4",
+   "q": "How many abhinayas does the Natyashastra describe?",
+   "options": [
+    "two",
+    "three",
+    "four",
+    "nine"
+   ],
+   "answer": 2,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Four.",
+   "topic": "Four abhinayas"
+  },
+  {
+   "id": "9-iemr1-13.q5",
+   "q": "Grade 9 dance introduces:",
+   "options": [
+    "choreography and global dance forms",
+    "only exams",
+    "cooking",
+    "plumbing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "New concepts.",
+   "topic": "Grade 9 goals"
+  }
+ ],
+ "9-iemr1-14": [
+  {
+   "id": "9-iemr1-14.q1",
+   "q": "The aligned posture in dance is:",
+   "options": [
+    "sausthava",
+    "tala",
+    "raga",
+    "choreography"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sausthava.",
+   "topic": "Sausthava"
+  },
+  {
+   "id": "9-iemr1-14.q2",
+   "q": "In sausthava, which are aligned?",
+   "options": [
+    "ears, shoulders and waist",
+    "hands and feet only",
+    "eyes and knees",
+    "nothing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Central line.",
+   "topic": "Sausthava"
+  },
+  {
+   "id": "9-iemr1-14.q3",
+   "q": "The Koli dance comes from:",
+   "options": [
+    "Maharashtra",
+    "Assam",
+    "Punjab",
+    "Kerala"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Maharashtra.",
+   "topic": "Folk storytelling"
+  },
+  {
+   "id": "9-iemr1-14.q4",
+   "q": "Koli dance was presented at the first Republic Day parade in:",
+   "options": [
+    "1947",
+    "1950",
+    "1962",
+    "1975"
+   ],
+   "answer": 1,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "26 January 1950.",
+   "topic": "Folk storytelling"
+  },
+  {
+   "id": "9-iemr1-14.q5",
+   "q": "'Nitya nutana aur puratana' means:",
+   "options": [
+    "ever new and ancient",
+    "only modern",
+    "only old",
+    "forgotten"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Old yet new.",
+   "topic": "Old yet new"
+  }
+ ],
+ "9-iemr1-15": [
+  {
+   "id": "9-iemr1-15.q1",
+   "q": "Indian dance is often called drishya-kavya, meaning:",
+   "options": [
+    "visual poetry",
+    "loud music",
+    "silent film",
+    "fast rhythm"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Visual poetry.",
+   "topic": "Visual poetry"
+  },
+  {
+   "id": "9-iemr1-15.q2",
+   "q": "Romeo and Juliet has been performed in:",
+   "options": [
+    "Kathak",
+    "Bhangra",
+    "Garba",
+    "Lavani"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Kathak.",
+   "topic": "Many stories"
+  },
+  {
+   "id": "9-iemr1-15.q3",
+   "q": "The dice game scene from the Mahabharata is shown in:",
+   "options": [
+    "Kathakali",
+    "Kuchipudi",
+    "Odissi",
+    "Sattriya"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Kathakali.",
+   "topic": "Many stories"
+  },
+  {
+   "id": "9-iemr1-15.q4",
+   "q": "Using the body to communicate is:",
+   "options": [
+    "angika abhinaya",
+    "vachika abhinaya",
+    "aharya abhinaya",
+    "sattvika abhinaya"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Angika.",
+   "topic": "Angika abhinaya"
+  },
+  {
+   "id": "9-iemr1-15.q5",
+   "q": "Spins or turning movements are called:",
+   "options": [
+    "bhramari",
+    "sthana",
+    "hasta",
+    "chari"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bhramari.",
+   "topic": "Angika abhinaya"
+  }
+ ],
+ "9-iemr1-16": [
+  {
+   "id": "9-iemr1-16.q1",
+   "q": "Which dances travelled abroad with the Indian diaspora?",
+   "options": [
+    "Dandiya and Bhangra",
+    "Kathakali only",
+    "Chhau only",
+    "none"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dandiya and Bhangra.",
+   "topic": "Beyond borders"
+  },
+  {
+   "id": "9-iemr1-16.q2",
+   "q": "Sohar of Bihar celebrates:",
+   "options": [
+    "birth",
+    "harvest",
+    "war",
+    "funerals"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Birth.",
+   "topic": "Dances for life events"
+  },
+  {
+   "id": "9-iemr1-16.q3",
+   "q": "Chholiya of Kumaon is performed at:",
+   "options": [
+    "weddings",
+    "funerals",
+    "exams",
+    "sports"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Weddings and processions.",
+   "topic": "Dances for life events"
+  },
+  {
+   "id": "9-iemr1-16.q4",
+   "q": "Nata Sankirtana belongs to:",
+   "options": [
+    "Manipur",
+    "Rajasthan",
+    "Goa",
+    "Punjab"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Manipur.",
+   "topic": "Ritual dance"
+  },
+  {
+   "id": "9-iemr1-16.q5",
+   "q": "Sharing dance traditions builds:",
+   "options": [
+    "mutual respect",
+    "conflict",
+    "confusion",
+    "nothing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Respect.",
+   "topic": "Mutual respect"
+  }
+ ],
+ "9-iemr1-17": [
+  {
+   "id": "9-iemr1-17.q1",
+   "q": "The Indian term for choreography is:",
+   "options": [
+    "nritya-samrachana",
+    "raga-jati",
+    "abhinaya",
+    "tala"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dance creation.",
+   "topic": "What choreography is"
+  },
+  {
+   "id": "9-iemr1-17.q2",
+   "q": "Pindibandhas are:",
+   "options": [
+    "group formations",
+    "solo songs",
+    "costumes",
+    "drums"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Formations.",
+   "topic": "Pindibandhas"
+  },
+  {
+   "id": "9-iemr1-17.q3",
+   "q": "Pindibandhas were described by:",
+   "options": [
+    "Sage Bharata",
+    "Kalidasa",
+    "Tansen",
+    "Tyagaraja"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bharata.",
+   "topic": "Pindibandhas"
+  },
+  {
+   "id": "9-iemr1-17.q4",
+   "q": "A choreographer works:",
+   "options": [
+    "with the dancers",
+    "alone always",
+    "only with lights",
+    "only with audience"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Collaboratively.",
+   "topic": "Collaboration"
+  },
+  {
+   "id": "9-iemr1-17.q5",
+   "q": "Choreography uses:",
+   "options": [
+    "space, direction and formations",
+    "only costumes",
+    "only words",
+    "only lights"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Space and formations.",
+   "topic": "Space and sound"
+  }
+ ],
+ "9-ihga1-1": [
+  {
+   "id": "9-ihga1-1.q1",
+   "q": "‘दो बैलों की कथा’ के लेखक कौन हैं?",
+   "options": [
+    "प्रेमचंद",
+    "निराला",
+    "शेखर जोशी",
+    "मोहन राकेश"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "प्रेमचंद।",
+   "topic": "लेखक"
+  },
+  {
+   "id": "9-ihga1-1.q2",
+   "q": "झूरी के बैलों के नाम क्या थे?",
+   "options": [
+    "हीरा और मोती",
+    "राम और श्याम",
+    "गंगा और जमुना",
+    "भोला और शंभु"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "हीरा-मोती।",
+   "topic": "हीरा-मोती"
+  },
+  {
+   "id": "9-ihga1-1.q3",
+   "q": "बैलों को रोटियाँ किसने खिलाईं?",
+   "options": [
+    "भैरो की छोटी लड़की",
+    "झूरी की पत्नी",
+    "दढ़ियल",
+    "गया"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "भैरो की बेटी।",
+   "topic": "हीरा-मोती"
+  },
+  {
+   "id": "9-ihga1-1.q4",
+   "q": "बैलों को कहाँ बंद किया गया?",
+   "options": [
+    "काँजीहौस में",
+    "मंदिर में",
+    "स्कूल में",
+    "बाज़ार में"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "काँजीहौस।",
+   "topic": "संघर्ष"
+  },
+  {
+   "id": "9-ihga1-1.q5",
+   "q": "कहानी का मुख्य संदेश है कि स्वतंत्रता:",
+   "options": [
+    "संघर्ष से मिलती है",
+    "अपने आप मिलती है",
+    "खरीदी जाती है",
+    "ज़रूरी नहीं"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बार-बार संघर्ष।",
+   "topic": "संघर्ष"
+  }
+ ],
+ "9-ihga1-2": [
+  {
+   "id": "9-ihga1-2.q1",
+   "q": "‘क्या लिखूँ?’ किस विधा की रचना है?",
+   "options": [
+    "निबंध",
+    "कहानी",
+    "कविता",
+    "नाटक"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "निबंध।",
+   "topic": "लेखक"
+  },
+  {
+   "id": "9-ihga1-2.q2",
+   "q": "लेखक किन दो विषयों पर लिखने की बात करते हैं?",
+   "options": [
+    "दूर के ढोल सुहावने और समाज-सुधार",
+    "गाँव और शहर",
+    "बादल और वर्षा",
+    "खेल और पढ़ाई"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दो विषय।",
+   "topic": "दो विषय"
+  },
+  {
+   "id": "9-ihga1-2.q3",
+   "q": "किस अंग्रेज़ी निबंधकार का उल्लेख है?",
+   "options": [
+    "ए.जी. गार्डिनर",
+    "शेक्सपियर",
+    "डिकेंस",
+    "मिल्टन"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "गार्डिनर।",
+   "topic": "रचना प्रक्रिया"
+  },
+  {
+   "id": "9-ihga1-2.q4",
+   "q": "बख्शी जी ने किस पत्रिका का संपादन किया?",
+   "options": [
+    "सरस्वती",
+    "हंस",
+    "सारिका",
+    "कल्पना"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सरस्वती।",
+   "topic": "लेखक"
+  },
+  {
+   "id": "9-ihga1-2.q5",
+   "q": "आत्मपरक शैली में लेखक:",
+   "options": [
+    "पाठकों से सीधे संवाद करता है",
+    "केवल आँकड़े देता है",
+    "कविता लिखता है",
+    "चुप रहता है"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "संवाद।",
+   "topic": "आत्मपरक शैली"
+  }
+ ],
+ "9-ihga1-3": [
+  {
+   "id": "9-ihga1-3.q1",
+   "q": "‘संवादहीन’ के लेखक कौन हैं?",
+   "options": [
+    "शेखर जोशी",
+    "प्रेमचंद",
+    "मोहन राकेश",
+    "यतींद्र मिश्र"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शेखर जोशी।",
+   "topic": "लेखक"
+  },
+  {
+   "id": "9-ihga1-3.q2",
+   "q": "कहानी के दो मुख्य पात्र कौन हैं?",
+   "options": [
+    "ताई और मिट्ठू",
+    "उमा और शंकर",
+    "हीरा और मोती",
+    "लता और यतींद्र"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "ताई-मिट्ठू।",
+   "topic": "ताई और मिट्ठू"
+  },
+  {
+   "id": "9-ihga1-3.q3",
+   "q": "मिट्ठू कौन है?",
+   "options": [
+    "तोता",
+    "बिल्ली",
+    "नौकर",
+    "पोता"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "तोता।",
+   "topic": "ताई और मिट्ठू"
+  },
+  {
+   "id": "9-ihga1-3.q4",
+   "q": "ताई के बहू-बेटे कहाँ चले गए?",
+   "options": [
+    "शहरों में",
+    "विदेश",
+    "जंगल",
+    "मंदिर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पलायन।",
+   "topic": "पलायन"
+  },
+  {
+   "id": "9-ihga1-3.q5",
+   "q": "कहानी मुख्य रूप से किस समस्या को दिखाती है?",
+   "options": [
+    "वृद्धों का अकेलापन",
+    "बाढ़",
+    "चोरी",
+    "खेल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अकेलापन।",
+   "topic": "अकेलापन"
+  }
+ ],
+ "9-ihga1-4": [
+  {
+   "id": "9-ihga1-4.q1",
+   "q": "यह पाठ किस विधा में है?",
+   "options": [
+    "साक्षात्कार",
+    "कविता",
+    "एकांकी",
+    "यात्रा-वृत्तांत"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "साक्षात्कार।",
+   "topic": "साक्षात्कार विधा"
+  },
+  {
+   "id": "9-ihga1-4.q2",
+   "q": "साक्षात्कार किसने लिया?",
+   "options": [
+    "यतींद्र मिश्र",
+    "मोहन राकेश",
+    "प्रेमचंद",
+    "निराला"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "यतींद्र मिश्र।",
+   "topic": "साक्षात्कार विधा"
+  },
+  {
+   "id": "9-ihga1-4.q3",
+   "q": "लता मंगेशकर का जन्म कहाँ हुआ?",
+   "options": [
+    "इंदौर",
+    "मुंबई",
+    "पुणे",
+    "दिल्ली"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "इंदौर।",
+   "topic": "आरंभ"
+  },
+  {
+   "id": "9-ihga1-4.q4",
+   "q": "उन्होंने संगीत की पहली शिक्षा किससे ली?",
+   "options": [
+    "अपने पिता से",
+    "स्कूल से",
+    "रेडियो से",
+    "भाई से"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पिता से।",
+   "topic": "आरंभ"
+  },
+  {
+   "id": "9-ihga1-4.q5",
+   "q": "लता जी को कौन-सा सम्मान मिला?",
+   "options": [
+    "भारत रत्न",
+    "ज्ञानपीठ",
+    "नोबेल",
+    "बुकर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "भारत रत्न।",
+   "topic": "लता मंगेशकर"
+  }
+ ],
+ "9-ihga1-5": [
+  {
+   "id": "9-ihga1-5.q1",
+   "q": "‘आखिरी चट्टान तक’ किस विधा की रचना है?",
+   "options": [
+    "यात्रा-वृत्तांत",
+    "एकांकी",
+    "कविता",
+    "साक्षात्कार"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "यात्रा-वृत्तांत।",
+   "topic": "लेखक"
+  },
+  {
+   "id": "9-ihga1-5.q2",
+   "q": "इसमें किस स्थान की यात्रा है?",
+   "options": [
+    "कन्याकुमारी",
+    "शिमला",
+    "दार्जिलिंग",
+    "जैसलमेर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कन्याकुमारी।",
+   "topic": "कन्याकुमारी"
+  },
+  {
+   "id": "9-ihga1-5.q3",
+   "q": "कन्याकुमारी पर कितने समुद्र मिलते हैं?",
+   "options": [
+    "तीन",
+    "दो",
+    "चार",
+    "एक"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "तीन।",
+   "topic": "कन्याकुमारी"
+  },
+  {
+   "id": "9-ihga1-5.q4",
+   "q": "चट्टान पर किसने समाधि लगाई थी?",
+   "options": [
+    "स्वामी विवेकानंद",
+    "गांधीजी",
+    "तुलसीदास",
+    "रैदास"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "विवेकानंद।",
+   "topic": "विवेकानंद शिला"
+  },
+  {
+   "id": "9-ihga1-5.q5",
+   "q": "‘आषाढ़ का एक दिन’ किसका नाटक है?",
+   "options": [
+    "मोहन राकेश",
+    "जगदीशचंद्र माथुर",
+    "प्रेमचंद",
+    "निराला"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मोहन राकेश।",
+   "topic": "लेखक"
+  }
+ ],
+ "9-ihga1-6": [
+  {
+   "id": "9-ihga1-6.q1",
+   "q": "‘रीढ़ की हड्डी’ के लेखक कौन हैं?",
+   "options": [
+    "जगदीशचंद्र माथुर",
+    "मोहन राकेश",
+    "शेखर जोशी",
+    "बख्शी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "माथुर।",
+   "topic": "एकांकी"
+  },
+  {
+   "id": "9-ihga1-6.q2",
+   "q": "एकांकी की मुख्य पात्र कौन है?",
+   "options": [
+    "उमा",
+    "प्रेमा",
+    "ताई",
+    "लता"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "उमा।",
+   "topic": "पात्र"
+  },
+  {
+   "id": "9-ihga1-6.q3",
+   "q": "गोपालप्रसाद के बेटे का नाम क्या है?",
+   "options": [
+    "शंकर",
+    "रतन",
+    "मोहन",
+    "हीरा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शंकर।",
+   "topic": "पात्र"
+  },
+  {
+   "id": "9-ihga1-6.q4",
+   "q": "शीर्षक ‘रीढ़ की हड्डी’ किसका प्रतीक है?",
+   "options": [
+    "आत्म-सम्मान और नैतिक दृढ़ता",
+    "शारीरिक शक्ति",
+    "लंबाई",
+    "बीमारी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "आत्म-सम्मान।",
+   "topic": "उमा का साहस"
+  },
+  {
+   "id": "9-ihga1-6.q5",
+   "q": "यह एकांकी किस वर्ष लिखी गई?",
+   "options": [
+    "1939",
+    "1947",
+    "1965",
+    "1980"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1939।",
+   "topic": "कुरीतियाँ"
+  }
+ ],
+ "9-ihga1-7": [
+  {
+   "id": "9-ihga1-7.q1",
+   "q": "‘मैं और मेरा देश’ किस विधा की रचना है?",
+   "options": [
+    "निबंध",
+    "कविता",
+    "कहानी",
+    "एकांकी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "निबंध।",
+   "topic": "लेखक"
+  },
+  {
+   "id": "9-ihga1-7.q2",
+   "q": "लेखक को कौन-सा सम्मान मिला?",
+   "options": [
+    "पद्मश्री",
+    "भारत रत्न",
+    "ऑस्कर",
+    "नोबेल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पद्मश्री।",
+   "topic": "लेखक"
+  },
+  {
+   "id": "9-ihga1-7.q3",
+   "q": "निबंध के अनुसार देश का सम्मान किससे जुड़ा है?",
+   "options": [
+    "नागरिक के सम्मान से",
+    "केवल सेना से",
+    "केवल धन से",
+    "किसी से नहीं"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "नागरिक-सम्मान।",
+   "topic": "व्यक्ति और राष्ट्र"
+  },
+  {
+   "id": "9-ihga1-7.q4",
+   "q": "नागरिक को देश के किन बोधों को हानि नहीं पहुँचानी चाहिए?",
+   "options": [
+    "शक्तिबोध और सौंदर्यबोध",
+    "भूगोल और इतिहास",
+    "खेल और संगीत",
+    "धन और बल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दो बोध।",
+   "topic": "शक्तिबोध, सौंदर्यबोध"
+  },
+  {
+   "id": "9-ihga1-7.q5",
+   "q": "लेखक का मुख्य कार्यक्षेत्र क्या था?",
+   "options": [
+    "पत्रकारिता",
+    "चिकित्सा",
+    "खेती",
+    "सेना"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पत्रकारिता।",
+   "topic": "लेखक"
+  }
+ ],
+ "9-ihga1-8": [
+  {
+   "id": "9-ihga1-8.q1",
+   "q": "रैदास का जन्म कहाँ हुआ?",
+   "options": [
+    "काशी",
+    "अयोध्या",
+    "मथुरा",
+    "प्रयाग"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "काशी।",
+   "topic": "रैदास"
+  },
+  {
+   "id": "9-ihga1-8.q2",
+   "q": "‘प्रभु जी तुम चंदन हम …’",
+   "options": [
+    "पानी",
+    "मोती",
+    "बाती",
+    "धागा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पानी।",
+   "topic": "अटूट संबंध"
+  },
+  {
+   "id": "9-ihga1-8.q3",
+   "q": "‘प्रभु जी तुम दीपक हम …’",
+   "options": [
+    "बाती",
+    "मोरा",
+    "दासा",
+    "पानी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बाती।",
+   "topic": "उपमाएँ"
+  },
+  {
+   "id": "9-ihga1-8.q4",
+   "q": "रैदास के पद किस ग्रंथ में शामिल हैं?",
+   "options": [
+    "श्री गुरु ग्रंथ साहिब",
+    "रामचरितमानस",
+    "महाभारत",
+    "गीतांजलि"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "गुरु ग्रंथ साहिब।",
+   "topic": "रैदास"
+  },
+  {
+   "id": "9-ihga1-8.q5",
+   "q": "रैदास के अनुसार सच्चा धर्म है:",
+   "options": [
+    "मन की शुद्धता और आंतरिक भक्ति",
+    "बाहरी आडंबर",
+    "धन",
+    "केवल तीर्थ"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "आंतरिक भक्ति।",
+   "topic": "सच्ची भक्ति"
+  }
+ ],
+ "9-ihga1-9": [
+  {
+   "id": "9-ihga1-9.q1",
+   "q": "यह अंश किस ग्रंथ से है?",
+   "options": [
+    "रामचरितमानस",
+    "विनयपत्रिका",
+    "महाभारत",
+    "गीतगोविंद"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "रामचरितमानस।",
+   "topic": "तुलसीदास"
+  },
+  {
+   "id": "9-ihga1-9.q2",
+   "q": "यह अंश किस कांड से है?",
+   "options": [
+    "बालकांड",
+    "सुंदरकांड",
+    "लंकाकांड",
+    "अरण्यकांड"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बालकांड।",
+   "topic": "प्रसंग"
+  },
+  {
+   "id": "9-ihga1-9.q3",
+   "q": "परशुराम क्यों क्रोधित हुए?",
+   "options": [
+    "शिव-धनुष टूटने से",
+    "युद्ध हारने से",
+    "भूख से",
+    "वर्षा से"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "धनुष-भंग।",
+   "topic": "प्रसंग"
+  },
+  {
+   "id": "9-ihga1-9.q4",
+   "q": "रामचरितमानस किस भाषा में है?",
+   "options": [
+    "अवधी",
+    "ब्रज",
+    "खड़ी बोली",
+    "संस्कृत"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अवधी।",
+   "topic": "तुलसीदास"
+  },
+  {
+   "id": "9-ihga1-9.q5",
+   "q": "‘भृगुपति’ किसे कहा गया है?",
+   "options": [
+    "परशुराम",
+    "राम",
+    "जनक",
+    "विश्वामित्र"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "परशुराम।",
+   "topic": "परशुराम का क्रोध"
+  }
+ ],
+ "9-ihga1-10": [
+  {
+   "id": "9-ihga1-10.q1",
+   "q": "‘भारति, जय, विजय करे!’ के कवि कौन हैं?",
+   "options": [
+    "निराला",
+    "तुलसीदास",
+    "सुभद्रा कुमारी चौहान",
+    "भवानीप्रसाद मिश्र"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "निराला।",
+   "topic": "निराला"
+  },
+  {
+   "id": "9-ihga1-10.q2",
+   "q": "‘कनक-शस्य’ का अर्थ है:",
+   "options": [
+    "सुनहरी फसल",
+    "सोने का गहना",
+    "कमल",
+    "समुद्र"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सुनहरी फसल।",
+   "topic": "कनक-शस्य"
+  },
+  {
+   "id": "9-ihga1-10.q3",
+   "q": "कविता में भारत माता के चरण कौन धोता है?",
+   "options": [
+    "सागर",
+    "नदी",
+    "बादल",
+    "वर्षा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सागर।",
+   "topic": "भारत माता"
+  },
+  {
+   "id": "9-ihga1-10.q4",
+   "q": "छायावादी कवियों में सबसे पहले मुक्त छंद किसने अपनाया?",
+   "options": [
+    "निराला",
+    "रैदास",
+    "तुलसीदास",
+    "प्रेमचंद"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "निराला।",
+   "topic": "निराला"
+  },
+  {
+   "id": "9-ihga1-10.q5",
+   "q": "दिशाओं में किसकी गूँज बताई गई है?",
+   "options": [
+    "ओंकार",
+    "तोपों",
+    "बादलों",
+    "पक्षियों"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "ओंकार।",
+   "topic": "ओंकार"
+  }
+ ],
+ "9-ihga1-11": [
+  {
+   "id": "9-ihga1-11.q1",
+   "q": "‘झाँसी की रानी’ की कवयित्री कौन हैं?",
+   "options": [
+    "सुभद्रा कुमारी चौहान",
+    "महादेवी वर्मा",
+    "लता मंगेशकर",
+    "उमा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सुभद्रा जी।",
+   "topic": "कवयित्री"
+  },
+  {
+   "id": "9-ihga1-11.q2",
+   "q": "कविता किस संग्राम की पृष्ठभूमि पर है?",
+   "options": [
+    "1857",
+    "1942",
+    "1919",
+    "1930"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1857।",
+   "topic": "1857"
+  },
+  {
+   "id": "9-ihga1-11.q3",
+   "q": "झाँसी की रानी का नाम क्या था?",
+   "options": [
+    "लक्ष्मीबाई",
+    "अहिल्याबाई",
+    "दुर्गावती",
+    "चेन्नम्मा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "लक्ष्मीबाई।",
+   "topic": "लक्ष्मीबाई"
+  },
+  {
+   "id": "9-ihga1-11.q4",
+   "q": "सुभद्रा कुमारी चौहान कितनी बार जेल गईं?",
+   "options": [
+    "दो बार",
+    "कभी नहीं",
+    "पाँच बार",
+    "एक बार"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दो बार।",
+   "topic": "कवयित्री"
+  },
+  {
+   "id": "9-ihga1-11.q5",
+   "q": "इस कविता की शैली कैसी है?",
+   "options": [
+    "कथात्मक और गेय",
+    "गद्यात्मक",
+    "हास्य",
+    "संवाद"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कथात्मक।",
+   "topic": "शैली"
+  }
+ ],
+ "9-ihga1-12": [
+  {
+   "id": "9-ihga1-12.q1",
+   "q": "‘घर की याद’ के कवि कौन हैं?",
+   "options": [
+    "भवानीप्रसाद मिश्र",
+    "निराला",
+    "तुलसीदास",
+    "रैदास"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "भवानीप्रसाद मिश्र।",
+   "topic": "कवि"
+  },
+  {
+   "id": "9-ihga1-12.q2",
+   "q": "यह कविता कहाँ लिखी गई?",
+   "options": [
+    "जेल में",
+    "विद्यालय में",
+    "रेल में",
+    "मंदिर में"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "जेल में।",
+   "topic": "जेल में रचना"
+  },
+  {
+   "id": "9-ihga1-12.q3",
+   "q": "कवि किस आंदोलन में जेल गए?",
+   "options": [
+    "भारत छोड़ो (1942)",
+    "असहयोग (1920)",
+    "नमक सत्याग्रह",
+    "1857"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1942।",
+   "topic": "जेल में रचना"
+  },
+  {
+   "id": "9-ihga1-12.q4",
+   "q": "कवि किसके द्वारा संदेश भेजता है?",
+   "options": [
+    "सावन के बादल",
+    "कबूतर",
+    "पत्र",
+    "रेडियो"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बादल।",
+   "topic": "बादल संदेशवाहक"
+  },
+  {
+   "id": "9-ihga1-12.q5",
+   "q": "कविता की केंद्रीय संवेदना है:",
+   "options": [
+    "परिवार की स्मृति",
+    "युद्ध",
+    "प्रकृति-विनाश",
+    "खेल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "घर की याद।",
+   "topic": "परिवार की स्मृति"
+  }
+ ],
+ "9-ihsh1-1": [
+  {
+   "id": "9-ihsh1-1.q1",
+   "q": "गीत के अनुसार संस्कृत किसकी सम्पदा है?",
+   "options": [
+    "भारतदेशस्य",
+    "यूरोपस्य",
+    "चीनदेशस्य",
+    "केवलं पण्डितानाम्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "भारत की संपदा।",
+   "topic": "संस्कृत की महिमा"
+  },
+  {
+   "id": "9-ihsh1-1.q2",
+   "q": "‘भारतीयैकतासाधकं’ का अर्थ है:",
+   "options": [
+    "भारतीय एकता साधने वाली",
+    "युद्ध कराने वाली",
+    "केवल पूजा की",
+    "कठिन"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "एकता।",
+   "topic": "मन और वाणी"
+  },
+  {
+   "id": "9-ihsh1-1.q3",
+   "q": "‘सर्ववाणीपरिष्कारकं’ का अर्थ:",
+   "options": [
+    "वाणी को परिष्कृत करने वाली",
+    "धन देने वाली",
+    "डराने वाली",
+    "भूलने वाली"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "वाणी सुधार।",
+   "topic": "मन और वाणी"
+  },
+  {
+   "id": "9-ihsh1-1.q4",
+   "q": "संस्कृत किसकी प्रतिष्ठा करती है?",
+   "options": [
+    "पञ्चशीलस्य",
+    "युद्धस्य",
+    "लोभस्य",
+    "क्रोधस्य"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पंचशील।",
+   "topic": "विश्वबंधुत्व"
+  },
+  {
+   "id": "9-ihsh1-1.q5",
+   "q": "‘धर्मकामार्थमोक्षप्रदं’ में कितने पुरुषार्थ हैं?",
+   "options": [
+    "चार",
+    "दो",
+    "तीन",
+    "पाँच"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चार।",
+   "topic": "पुरुषार्थ"
+  }
+ ],
+ "9-ihsh1-2": [
+  {
+   "id": "9-ihsh1-2.q1",
+   "q": "‘सुखस्य मूलं धर्मः’ किस ग्रंथ का वाक्य है?",
+   "options": [
+    "कौटिल्यस्य अर्थशास्त्रम्",
+    "रामायणम्",
+    "पञ्चतन्त्रम्",
+    "मेघदूतम्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अर्थशास्त्र।",
+   "topic": "कौटिल्य का सूत्र"
+  },
+  {
+   "id": "9-ihsh1-2.q2",
+   "q": "धर्म का मूल क्या बताया गया है?",
+   "options": [
+    "अर्थः",
+    "कामः",
+    "क्रोधः",
+    "निद्रा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अर्थ।",
+   "topic": "कौटिल्य का सूत्र"
+  },
+  {
+   "id": "9-ihsh1-2.q3",
+   "q": "‘अर्थः’ का अर्थ है:",
+   "options": [
+    "धन",
+    "शब्द",
+    "युद्ध",
+    "गीत"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "धन।",
+   "topic": "धन की आवश्यकता"
+  },
+  {
+   "id": "9-ihsh1-2.q4",
+   "q": "मनु के अनुसार सबसे श्रेष्ठ शुद्धि कौन-सी है?",
+   "options": [
+    "अर्थशौचम्",
+    "जलशौचम्",
+    "मृत्शौचम्",
+    "वस्त्रशौचम्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अर्थशौच।",
+   "topic": "अर्थशौच"
+  },
+  {
+   "id": "9-ihsh1-2.q5",
+   "q": "‘मा गृधः कस्यस्विद्धनम्’ का अर्थ:",
+   "options": [
+    "किसी के धन का लोभ मत करो",
+    "धन फेंक दो",
+    "धन छिपाओ",
+    "धन उधार लो"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "लोभ मत करो।",
+   "topic": "न्यायपूर्ण कमाई"
+  }
+ ],
+ "9-ihsh1-3": [
+  {
+   "id": "9-ihsh1-3.q1",
+   "q": "कपिल और माधवी अवकाश में कहाँ गए?",
+   "options": [
+    "मातुलगृहम्",
+    "विद्यालयम्",
+    "वनम्",
+    "नगरम्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मामा के घर।",
+   "topic": "नामदेव"
+  },
+  {
+   "id": "9-ihsh1-3.q2",
+   "q": "नामदेव किसके भक्त थे?",
+   "options": [
+    "पाण्डुरङ्गस्य",
+    "शिवस्य",
+    "गणेशस्य",
+    "इन्द्रस्य"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाण्डुरङ्ग।",
+   "topic": "नामदेव"
+  },
+  {
+   "id": "9-ihsh1-3.q3",
+   "q": "कुत्ता नामदेव की क्या लेकर भागा?",
+   "options": [
+    "रोटिकाम्",
+    "पुस्तकम्",
+    "वस्त्रम्",
+    "घटम्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "रोटी।",
+   "topic": "घी का पात्र"
+  },
+  {
+   "id": "9-ihsh1-3.q4",
+   "q": "नामदेव क्या लेकर कुत्ते के पीछे दौड़े?",
+   "options": [
+    "घृतपात्रम्",
+    "लगुडम्",
+    "पाषाणखण्डम्",
+    "रज्जुम्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "घी।",
+   "topic": "घी का पात्र"
+  },
+  {
+   "id": "9-ihsh1-3.q5",
+   "q": "नामदेव क्यों दौड़े?",
+   "options": [
+    "करुणया",
+    "कोपेन",
+    "भयेन",
+    "लोभेन"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "करुणा से।",
+   "topic": "जीवन-मूल्य"
+  }
+ ],
+ "9-ihsh1-4": [
+  {
+   "id": "9-ihsh1-4.q1",
+   "q": "खुदीराम का जन्म किस वर्ष हुआ?",
+   "options": [
+    "१८८९",
+    "१९०५",
+    "१९४७",
+    "१८५७"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1889।",
+   "topic": "जन्म"
+  },
+  {
+   "id": "9-ihsh1-4.q2",
+   "q": "खुदीराम का पालन किसने किया?",
+   "options": [
+    "अग्रजा अपरूपादेवी",
+    "मातामही",
+    "राजा",
+    "शिक्षकः"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बड़ी बहन।",
+   "topic": "बचपन"
+  },
+  {
+   "id": "9-ihsh1-4.q3",
+   "q": "बंगाल का विभाजन किसने किया?",
+   "options": [
+    "कर्जनः",
+    "किङ्ग्ज़फोर्ड्",
+    "गान्धिः",
+    "नेहरुः"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कर्ज़न।",
+   "topic": "बंग-विभाजन"
+  },
+  {
+   "id": "9-ihsh1-4.q4",
+   "q": "बंग-विभाजन किस वर्ष हुआ?",
+   "options": [
+    "१९०५",
+    "१९०८",
+    "१८८९",
+    "१९५०"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1905।",
+   "topic": "बंग-विभाजन"
+  },
+  {
+   "id": "9-ihsh1-4.q5",
+   "q": "‘न खलु वयस्तेजसो हेतुः’ का अर्थ:",
+   "options": [
+    "आयु तेज का कारण नहीं",
+    "आयु ही तेज है",
+    "तेज बुरा है",
+    "बच्चे कमज़ोर हैं"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अर्थ।",
+   "topic": "साहस"
+  }
+ ],
+ "9-ihsh1-5": [
+  {
+   "id": "9-ihsh1-5.q1",
+   "q": "‘कृतकबुद्धिः’ का अर्थ:",
+   "options": [
+    "कृत्रिम बुद्धि",
+    "पुरानी बुद्धि",
+    "मूर्खता",
+    "स्मृति"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "AI।",
+   "topic": "कृतकबुद्धि"
+  },
+  {
+   "id": "9-ihsh1-5.q2",
+   "q": "पाठ किस रूप में है?",
+   "options": [
+    "वार्तालापः",
+    "कविता",
+    "कथा",
+    "पत्रम्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "संवाद।",
+   "topic": "कृतकबुद्धि"
+  },
+  {
+   "id": "9-ihsh1-5.q3",
+   "q": "यशिका ने क्या देखा?",
+   "options": [
+    "चालकरहितं कारयानम्",
+    "विमानम्",
+    "हस्तिनम्",
+    "नौकाम्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चालक-रहित कार।",
+   "topic": "उदाहरण"
+  },
+  {
+   "id": "9-ihsh1-5.q4",
+   "q": "AI को मानव बुद्धि की क्या कहा गया?",
+   "options": [
+    "सहकरी",
+    "शत्रुः",
+    "स्वामिनी",
+    "विनाशिनी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सहायक।",
+   "topic": "उपयोग"
+  },
+  {
+   "id": "9-ihsh1-5.q5",
+   "q": "पाठ विद्यार्थियों में क्या जगाता है?",
+   "options": [
+    "चिन्तनशक्तिं विवेकं च",
+    "भयम्",
+    "आलस्यम्",
+    "क्रोधम्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "विवेक।",
+   "topic": "सीमा और विवेक"
+  }
+ ],
+ "9-ihsh1-6": [
+  {
+   "id": "9-ihsh1-6.q1",
+   "q": "‘वस्त्रपूतं …’ क्या पीना चाहिए?",
+   "options": [
+    "जलम्",
+    "दुग्धम्",
+    "रसम्",
+    "विषम्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "जल।",
+   "topic": "चार पवित्र आचरण"
+  },
+  {
+   "id": "9-ihsh1-6.q2",
+   "q": "‘सत्यपूतां वदेत् …’",
+   "options": [
+    "वाचम्",
+    "पादम्",
+    "जलम्",
+    "मनः"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "वाणी।",
+   "topic": "चार पवित्र आचरण"
+  },
+  {
+   "id": "9-ihsh1-6.q3",
+   "q": "धर्म के कितने लक्षण बताए गए हैं?",
+   "options": [
+    "दश",
+    "पञ्च",
+    "सप्त",
+    "अष्ट"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दस।",
+   "topic": "धर्म के दस लक्षण"
+  },
+  {
+   "id": "9-ihsh1-6.q4",
+   "q": "‘अस्तेय’ का अर्थ:",
+   "options": [
+    "चोरी न करना",
+    "क्रोध",
+    "आलस्य",
+    "झूठ"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चोरी न करना।",
+   "topic": "धर्म के दस लक्षण"
+  },
+  {
+   "id": "9-ihsh1-6.q5",
+   "q": "ये श्लोक किस ग्रंथ से हैं?",
+   "options": [
+    "मनुस्मृतिः",
+    "मेघदूतम्",
+    "हितोपदेशः",
+    "रघुवंशम्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मनुस्मृति।",
+   "topic": "मन की पवित्रता"
+  }
+ ],
+ "9-ihsh1-7": [
+  {
+   "id": "9-ihsh1-7.q1",
+   "q": "यह कथा किस ग्रंथ से है?",
+   "options": [
+    "पञ्चतन्त्रम्",
+    "रामायणम्",
+    "महाभारतम्",
+    "उपनिषद्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पंचतंत्र।",
+   "topic": "पराया धन"
+  },
+  {
+   "id": "9-ihsh1-7.q2",
+   "q": "दोनों मित्रों के नाम क्या हैं?",
+   "options": [
+    "धर्मबुद्धिः पापबुद्धिश्च",
+    "कपिलः माधवी च",
+    "भृगुः वरुणश्च",
+    "भीमः कुन्ती च"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "नाम।",
+   "topic": "दो मित्र"
+  },
+  {
+   "id": "9-ihsh1-7.q3",
+   "q": "पापबुद्धि का पिता कहाँ छिपा?",
+   "options": [
+    "शमीवृक्षस्य कोटरे",
+    "गृहे",
+    "नद्याम्",
+    "मन्दिरे"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "शमी का कोटर।",
+   "topic": "झूठी गवाही"
+  },
+  {
+   "id": "9-ihsh1-7.q4",
+   "q": "माँ के अनुसार पराया धन कैसा है?",
+   "options": [
+    "तृणम् इव",
+    "सुवर्णम् इव",
+    "अमृतम् इव",
+    "रत्नम् इव"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "तिनके जैसा।",
+   "topic": "दो मित्र"
+  },
+  {
+   "id": "9-ihsh1-7.q5",
+   "q": "अंत में दंड किसे मिला?",
+   "options": [
+    "पापबुद्धिः",
+    "धर्मबुद्धिः",
+    "धर्माधिकारी",
+    "बालकः"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पापबुद्धि।",
+   "topic": "उपाय-अपाय"
+  }
+ ],
+ "9-ihsh1-8": [
+  {
+   "id": "9-ihsh1-8.q1",
+   "q": "भृगु के पिता कौन हैं?",
+   "options": [
+    "वरुणः",
+    "इन्द्रः",
+    "सूर्यः",
+    "अग्निः"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "वरुण।",
+   "topic": "संवाद"
+  },
+  {
+   "id": "9-ihsh1-8.q2",
+   "q": "यह संवाद किस उपनिषद् से है?",
+   "options": [
+    "तैत्तिरीयोपनिषद्",
+    "कठोपनिषद्",
+    "ईशोपनिषद्",
+    "मुण्डकोपनिषद्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "तैत्तिरीय।",
+   "topic": "संवाद"
+  },
+  {
+   "id": "9-ihsh1-8.q3",
+   "q": "भृगु ने पहले किसे ब्रह्म जाना?",
+   "options": [
+    "अन्नम्",
+    "आनन्दम्",
+    "मनः",
+    "प्राणम्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अन्न।",
+   "topic": "अन्नं ब्रह्म"
+  },
+  {
+   "id": "9-ihsh1-8.q4",
+   "q": "वरुण के अनुसार ज्ञान किससे मिलता है?",
+   "options": [
+    "तपसा",
+    "धनेन",
+    "निद्रया",
+    "क्रीडया"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "तप से।",
+   "topic": "तप"
+  },
+  {
+   "id": "9-ihsh1-8.q5",
+   "q": "अंतिम कोष कौन-सा है?",
+   "options": [
+    "आनन्दमयः",
+    "अन्नमयः",
+    "प्राणमयः",
+    "मनोमयः"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "आनंदमय।",
+   "topic": "पंचकोष"
+  }
+ ],
+ "9-ihsh1-9": [
+  {
+   "id": "9-ihsh1-9.q1",
+   "q": "‘एकचक्रम्’ रूपक किसने रचा?",
+   "options": [
+    "श्रीरङ्गनाथशर्मा",
+    "कालिदासः",
+    "भासः",
+    "व्यासः"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "श्रीरङ्गनाथ शर्मा।",
+   "topic": "रूपक"
+  },
+  {
+   "id": "9-ihsh1-9.q2",
+   "q": "पाठ की कथा किस ग्रंथ पर आधारित है?",
+   "options": [
+    "महाभारतम्",
+    "रामायणम्",
+    "पञ्चतन्त्रम्",
+    "हितोपदेशः"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "महाभारत।",
+   "topic": "रूपक"
+  },
+  {
+   "id": "9-ihsh1-9.q3",
+   "q": "पांडव किस नगर में रहते थे?",
+   "options": [
+    "एकचक्रनगरे",
+    "अयोध्यायाम्",
+    "द्वारकायाम्",
+    "हस्तिनापुरे"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "एकचक्र।",
+   "topic": "बकासुर"
+  },
+  {
+   "id": "9-ihsh1-9.q4",
+   "q": "बकासुर के पास कौन गया?",
+   "options": [
+    "भीमः",
+    "अर्जुनः",
+    "युधिष्ठिरः",
+    "नकुलः"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "भीम।",
+   "topic": "कुंती की प्रतिज्ञा"
+  },
+  {
+   "id": "9-ihsh1-9.q5",
+   "q": "पाठ का मुख्य संदेश:",
+   "options": [
+    "उपकार का बदला उपकार",
+    "बदला लेना",
+    "भाग जाना",
+    "लोभ"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "प्रत्युपकार।",
+   "topic": "प्रत्युपकार"
+  }
+ ],
+ "9-ihsh1-10": [
+  {
+   "id": "9-ihsh1-10.q1",
+   "q": "ऋषभ के पिता कौन थे?",
+   "options": [
+    "नाभिः",
+    "भरतः",
+    "वरुणः",
+    "जनकः"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "नाभि।",
+   "topic": "ऋषभ"
+  },
+  {
+   "id": "9-ihsh1-10.q2",
+   "q": "ऋषभ की माता कौन थीं?",
+   "options": [
+    "मरुदेवी",
+    "कुन्ती",
+    "सीता",
+    "लक्ष्मीप्रिया"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मरुदेवी।",
+   "topic": "ऋषभ"
+  },
+  {
+   "id": "9-ihsh1-10.q3",
+   "q": "ऋषभ ने समस्या का एक मूल कारण क्या पाया?",
+   "options": [
+    "आलस्यम्",
+    "वर्षा अधिक",
+    "युद्धम्",
+    "धनम्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "आलस्य।",
+   "topic": "समस्या-समाधान"
+  },
+  {
+   "id": "9-ihsh1-10.q4",
+   "q": "किस पुत्री से ब्राह्मी लिपि का विकास जोड़ा जाता है?",
+   "options": [
+    "ब्राह्मी",
+    "सुन्दरी",
+    "माधवी",
+    "यशिका"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "ब्राह्मी।",
+   "topic": "संतान"
+  },
+  {
+   "id": "9-ihsh1-10.q5",
+   "q": "ऋषभदेव जैन परंपरा में क्या कहलाते हैं?",
+   "options": [
+    "आदिनाथः, प्रथमतीर्थङ्करः",
+    "अन्तिमतीर्थङ्करः",
+    "राजा केवलम्",
+    "ऋषिः केवलम्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "आदिनाथ।",
+   "topic": "आदिनाथ"
+  }
+ ],
+ "9-ihsh1-11": [
+  {
+   "id": "9-ihsh1-11.q1",
+   "q": "वर्ण उत्पत्ति के लिए कितने तत्त्व आवश्यक हैं?",
+   "options": [
+    "त्रीणि",
+    "द्वे",
+    "चत्वारि",
+    "पञ्च"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "तीन।",
+   "topic": "तीन तत्त्व"
+  },
+  {
+   "id": "9-ihsh1-11.q2",
+   "q": "‘क’ का स्थान क्या है?",
+   "options": [
+    "कण्ठः",
+    "तालु",
+    "ओष्ठौ",
+    "दन्ताः"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कण्ठ।",
+   "topic": "स्थान"
+  },
+  {
+   "id": "9-ihsh1-11.q3",
+   "q": "‘प’ का स्थान क्या है?",
+   "options": [
+    "ओष्ठौ",
+    "कण्ठः",
+    "मूर्धा",
+    "नासिका"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "ओष्ठ।",
+   "topic": "स्थान"
+  },
+  {
+   "id": "9-ihsh1-11.q4",
+   "q": "इस पाठ का मुख्य विषय क्या है?",
+   "options": [
+    "आभ्यन्तर-प्रयत्नः",
+    "शब्दरूपाणि",
+    "समासः",
+    "कथा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "प्रयत्न।",
+   "topic": "आभ्यन्तर-प्रयत्न"
+  },
+  {
+   "id": "9-ihsh1-11.q5",
+   "q": "स्थानों की संख्या कितनी है?",
+   "options": [
+    "षट्",
+    "पञ्च",
+    "सप्त",
+    "अष्ट"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "छह।",
+   "topic": "स्थान"
+  }
+ ],
+ "9-ihsh1-12": [
+  {
+   "id": "9-ihsh1-12.q1",
+   "q": "‘अन्वयः’ का अर्थ:",
+   "options": [
+    "पदों का परस्पर संबंध",
+    "समास",
+    "धातु",
+    "छंद का नाम"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "संबंध।",
+   "topic": "अन्वय"
+  },
+  {
+   "id": "9-ihsh1-12.q2",
+   "q": "श्लोकान्वय की कितनी विधियाँ बताई गई हैं?",
+   "options": [
+    "द्वे",
+    "तिस्रः",
+    "चतस्रः",
+    "एका"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दो।",
+   "topic": "दण्डान्वय"
+  },
+  {
+   "id": "9-ihsh1-12.q3",
+   "q": "दण्डान्वय में पहले क्या रखते हैं?",
+   "options": [
+    "विशेषणम्",
+    "विशेष्यम्",
+    "क्रियापदम्",
+    "अव्ययम्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "विशेषण।",
+   "topic": "दण्डान्वय"
+  },
+  {
+   "id": "9-ihsh1-12.q4",
+   "q": "प्राथमिक वाक्य-क्रम है:",
+   "options": [
+    "कर्ता-कर्म-क्रिया",
+    "क्रिया-कर्ता-कर्म",
+    "कर्म-क्रिया-कर्ता",
+    "कोई नहीं"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "क्रम।",
+   "topic": "खण्डान्वय"
+  },
+  {
+   "id": "9-ihsh1-12.q5",
+   "q": "प्रश्नों द्वारा अंश-अंश अन्वय कहलाता है:",
+   "options": [
+    "खण्डान्वयः",
+    "दण्डान्वयः",
+    "समासः",
+    "सन्धिः"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "खण्डान्वय।",
+   "topic": "लाभ"
+  }
+ ],
+ "9-ihsh1-13": [
+  {
+   "id": "9-ihsh1-13.q1",
+   "q": "‘समास’ का अर्थ:",
+   "options": [
+    "संक्षेपण",
+    "विस्तार",
+    "विभक्ति",
+    "धातु"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "संक्षेप।",
+   "topic": "समास"
+  },
+  {
+   "id": "9-ihsh1-13.q2",
+   "q": "‘सीतायाः पतिः’ का समस्त पद:",
+   "options": [
+    "सीतापतिः",
+    "पतिसीता",
+    "सीतः",
+    "पतिः"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सीतापतिः।",
+   "topic": "उदाहरण"
+  },
+  {
+   "id": "9-ihsh1-13.q3",
+   "q": "‘हरिहरगुरवः’ किस समास का उदाहरण है?",
+   "options": [
+    "द्वन्द्वः",
+    "तत्पुरुषः",
+    "बहुव्रीहिः",
+    "अव्ययीभावः"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "द्वंद्व।",
+   "topic": "द्वन्द्व"
+  },
+  {
+   "id": "9-ihsh1-13.q4",
+   "q": "समास किन पदों में होता है?",
+   "options": [
+    "परस्परम् अन्वितयोः सुबन्तयोः",
+    "असम्बद्धयोः",
+    "केवलं क्रियासु",
+    "केवलम् अव्ययेषु"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "संबद्ध पद।",
+   "topic": "अन्वय की शर्त"
+  },
+  {
+   "id": "9-ihsh1-13.q5",
+   "q": "‘राजपुत्रः’ का विग्रह:",
+   "options": [
+    "राज्ञः पुत्रः",
+    "राजा च पुत्रः च",
+    "पुत्रस्य राजा",
+    "राजपुत्राय"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "विग्रह।",
+   "topic": "उदाहरण"
+  }
+ ],
+ "9-ihsh1-14": [
+  {
+   "id": "9-ihsh1-14.q1",
+   "q": "वाच्य कितने प्रकार के हैं?",
+   "options": [
+    "त्रयः",
+    "द्वौ",
+    "चत्वारः",
+    "पञ्च"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "तीन।",
+   "topic": "तीन वाच्य"
+  },
+  {
+   "id": "9-ihsh1-14.q2",
+   "q": "कर्तृवाच्य में कर्ता किस विभक्ति में होता है?",
+   "options": [
+    "प्रथमा",
+    "द्वितीया",
+    "तृतीया",
+    "षष्ठी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "प्रथमा।",
+   "topic": "कर्तृवाच्य"
+  },
+  {
+   "id": "9-ihsh1-14.q3",
+   "q": "कर्तृवाच्य में कर्म किस विभक्ति में होता है?",
+   "options": [
+    "द्वितीया",
+    "प्रथमा",
+    "चतुर्थी",
+    "सप्तमी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "द्वितीया।",
+   "topic": "कर्तृवाच्य"
+  },
+  {
+   "id": "9-ihsh1-14.q4",
+   "q": "‘बालाः चित्रं …’",
+   "options": [
+    "पश्यन्ति",
+    "पश्यति",
+    "पश्यतः",
+    "पश्यामि"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बहुवचन।",
+   "topic": "वचन-मेल"
+  },
+  {
+   "id": "9-ihsh1-14.q5",
+   "q": "कर्तृवाच्य में क्रिया किसके अनुसार होती है?",
+   "options": [
+    "कर्तुः",
+    "कर्मणः",
+    "अव्ययस्य",
+    "विशेषणस्य"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कर्ता।",
+   "topic": "वचन-मेल"
+  }
+ ],
+ "9-ihsh1-15": [
+  {
+   "id": "9-ihsh1-15.q1",
+   "q": "‘ब्रह्मन्’ प्रथमा एकवचन:",
+   "options": [
+    "ब्रह्मा",
+    "ब्रह्मणा",
+    "ब्रह्मणे",
+    "ब्रह्मणि"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "ब्रह्मा।",
+   "topic": "ब्रह्मन्"
+  },
+  {
+   "id": "9-ihsh1-15.q2",
+   "q": "‘ब्रह्मन्’ सप्तमी एकवचन:",
+   "options": [
+    "ब्रह्मणि",
+    "ब्रह्मसु",
+    "ब्रह्मणः",
+    "ब्रह्माणम्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "ब्रह्मणि।",
+   "topic": "ब्रह्मन्"
+  },
+  {
+   "id": "9-ihsh1-15.q3",
+   "q": "‘गुणिन्’ प्रथमा एकवचन:",
+   "options": [
+    "गुणी",
+    "गुणिना",
+    "गुणिनः",
+    "गुणिने"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "गुणी।",
+   "topic": "गुणिन्"
+  },
+  {
+   "id": "9-ihsh1-15.q4",
+   "q": "विभक्तियाँ कितनी हैं (संबोधन छोड़कर)?",
+   "options": [
+    "सप्त",
+    "अष्ट",
+    "षट्",
+    "पञ्च"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सात।",
+   "topic": "शब्दरूप"
+  },
+  {
+   "id": "9-ihsh1-15.q5",
+   "q": "‘ब्रह्मन्’ किस प्रकार का शब्द है?",
+   "options": [
+    "नकारान्तः पुंलिङ्गः",
+    "अकारान्तः स्त्रीलिङ्गः",
+    "इकारान्तः",
+    "नपुंसकलिङ्गः"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "नकारान्त पुंलिंग।",
+   "topic": "ब्रह्मन्"
+  }
+ ],
+ "9-ihsh1-16": [
+  {
+   "id": "9-ihsh1-16.q1",
+   "q": "‘पठ्’ लट् प्रथम पुरुष बहुवचन:",
+   "options": [
+    "पठन्ति",
+    "पठति",
+    "पठामः",
+    "पठथ"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पठन्ति।",
+   "topic": "लट् लकार"
+  },
+  {
+   "id": "9-ihsh1-16.q2",
+   "q": "‘पठ्’ लट् उत्तम पुरुष एकवचन:",
+   "options": [
+    "पठामि",
+    "पठसि",
+    "पठति",
+    "पठावः"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पठामि।",
+   "topic": "लट् लकार"
+  },
+  {
+   "id": "9-ihsh1-16.q3",
+   "q": "पठ् + णिच् का रूप:",
+   "options": [
+    "पाठयति",
+    "पठति",
+    "पठिष्यति",
+    "अपठत्"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पाठयति।",
+   "topic": "णिच्"
+  },
+  {
+   "id": "9-ihsh1-16.q4",
+   "q": "णिच् प्रत्यय किस अर्थ में होता है?",
+   "options": [
+    "प्रेरणार्थे",
+    "भूतकाले",
+    "प्रश्ने",
+    "निषेधे"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "प्रेरणा।",
+   "topic": "णिच्"
+  },
+  {
+   "id": "9-ihsh1-16.q5",
+   "q": "‘दर्शयति’ का अर्थ:",
+   "options": [
+    "दिखाता है",
+    "देखता है",
+    "डरता है",
+    "दौड़ता है"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "प्रेरणार्थक।",
+   "topic": "अन्य उदाहरण"
+  }
  ]
 }

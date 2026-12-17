@@ -22865,5 +22865,2830 @@
    "तरुण",
    "कटक"
   ]
+ },
+ "9-iemh1-1": {
+  "summary": "This chapter, Orienting Yourself: The Use of Coordinates, shows how two perpendicular lines locate any point in a plane. It introduces the Cartesian plane, the x- and y-axes, the origin, the four quadrants and coordinates (x, y), and uses them to find distances between points.",
+  "ideas": [
+   "A horizontal x-axis and a vertical y-axis meet at right angles at the origin (0, 0).",
+   "A point's distance from the y-axis is its x-coordinate, and from the x-axis its y-coordinate: (x, y).",
+   "The axes divide the plane into four quadrants.",
+   "Differences of coordinates give horizontal and vertical distances between points."
+  ],
+  "quiz": [
+   "Plot (2, 3), (−2, 3) and (−2, −3). What shape do they make with (2, −3)?",
+   "How is a city map like a coordinate plane?"
+  ],
+  "labels": [
+   "Coordinate axes",
+   "Coordinates",
+   "Quadrants",
+   "Distances on the grid"
+  ],
+  "visuals": [
+   "x-axis ⟂ y-axis",
+   "(3, −2)",
+   "I, II, III, IV",
+   "−3 − (−7) = 4"
+  ]
+ },
+ "9-iemh1-2": {
+  "summary": "This chapter introduces linear polynomials, expressions like ax + b, through real situations such as a square's perimeter 4x and a chess club charging ₹200 to join plus ₹50 a match (200 + 50m). It explores linear patterns in tables and visualises linear relationships as straight-line graphs.",
+  "ideas": [
+   "Expressions of the form ax + b, where the highest power of x is 1.",
+   "When a quantity rises by the same amount at each step, it follows a linear pattern.",
+   "A table of values can be turned into a rule like y = 50m + 200.",
+   "Plotting a linear relationship gives a straight line."
+  ],
+  "quiz": [
+   "A taxi charges ₹40 plus ₹15 per km. Write the rule and find the fare for 8 km.",
+   "Why does a linear pattern give a straight-line graph?"
+  ],
+  "labels": [
+   "Linear polynomials",
+   "Linear patterns",
+   "Tables to rules",
+   "Graphs"
+  ],
+  "visuals": [
+   "4x, 200 + 50m",
+   "250, 300, 350 …",
+   "amount = 200 + 50m",
+   "straight line"
+  ]
+ },
+ "9-iemh1-3": {
+  "summary": "This chapter, The World of Numbers, tells how numbers grew: natural numbers from the need to count, zero (śūnya) made a number by Brahmagupta (629 CE) along with negative numbers as 'debts', his rules for signed numbers, rational numbers and their density, and irrational numbers like √2 and π that fill gaps on the number line.",
+  "ideas": [
+   "Counting numbers came first; Brahmagupta turned zero into a number with rules for arithmetic.",
+   "Brahmagupta called negatives 'debts' (ṛiṇa) and positives 'fortunes' (dhana); a debt times a debt is a fortune.",
+   "Numbers p/q with p, q integers and q ≠ 0; between any two there is always another (density).",
+   "Numbers like √2 and π cannot be written as fractions; they fill gaps in the number line."
+  ],
+  "quiz": [
+   "Find three rational numbers between 1/3 and 1/2.",
+   "Explain Brahmagupta's rule 'the product of two debts is a fortune' with an example."
+  ],
+  "labels": [
+   "Natural numbers and zero",
+   "Integers",
+   "Rational numbers",
+   "Irrational numbers"
+  ],
+  "visuals": [
+   "śūnya",
+   "(−) × (−) = (+)",
+   "1/2 < 3/4",
+   "√2, π"
+  ]
+ },
+ "9-iemh1-4": {
+  "summary": "This chapter explores algebraic identities, starting from number patterns such as three consecutive squares. It visualises (a + b)² and (a − b)² with areas, extends to (a + b + c)², and uses identities to factorise and simplify expressions quickly.",
+  "ideas": [
+   "Adding the smallest and largest of three consecutive squares and subtracting twice the middle always gives 2.",
+   "(a + b)² = a² + 2ab + b² and (a − b)² = a² − 2ab + b², shown with squares and rectangles.",
+   "(a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca.",
+   "Identities help write expressions as products."
+  ],
+  "quiz": [
+   "Prove the consecutive-squares pattern using algebra.",
+   "Use an identity to find 102² without long multiplication."
+  ],
+  "labels": [
+   "Patterns lead to identities",
+   "Square identities",
+   "Three terms",
+   "Factorising"
+  ],
+  "visuals": [
+   "1 + 9 − 2×4 = 2",
+   "area model",
+   "nine pieces",
+   "x² + 6x + 9 = (x + 3)²"
+  ]
+ },
+ "9-iemh1-5": {
+  "summary": "This chapter, I'm Up and Down, and Round and Round, studies circles: the set of points at a fixed distance from a centre, their reflection and rotational symmetry, chords and diameters, circles through two points, and the unique circumcircle through three points not on a line.",
+  "ideas": [
+   "All points in a plane at a given distance (radius) from the centre.",
+   "A circle has reflection symmetry across any diameter and rotational symmetry through any angle.",
+   "A chord joins two points on a circle; a chord through the centre is a diameter.",
+   "Infinitely many circles pass through two points; exactly one passes through three non-collinear points, the circumcircle."
+  ],
+  "quiz": [
+   "How would you find the centre of a circle drawn on paper?",
+   "Why can't a circle pass through three points on a straight line?"
+  ],
+  "labels": [
+   "Circle",
+   "Symmetry",
+   "Chords",
+   "Circles through points"
+  ],
+  "visuals": [
+   "radius r",
+   "any diameter",
+   "diameter = longest chord",
+   "circumcentre"
+  ]
+ },
+ "9-iemh1-6": {
+  "summary": "This chapter, Measuring Space: Perimeter and Area, studies π as the ratio of circumference to diameter, circumference 2πr, arc length, area of circles and sectors, Heron's formula for a triangle from its sides, Brahmagupta's formula for a cyclic quadrilateral, and historical estimates of π by Archimedes, Zu Chongzhi, Āryabhaṭa (3.1416) and Mādhava's series.",
+  "ideas": [
+   "π is the same ratio of circumference to diameter for every circle, about 22/7 or 3.14, and is irrational.",
+   "C = 2πr, A = πr²; an arc of angle θ has length 2πr × θ/360.",
+   "Area = √(s(s − a)(s − b)(s − c)), where s = (a + b + c)/2.",
+   "Āryabhaṭa used 3.1416; Mādhava gave π = 4(1 − 1/3 + 1/5 − 1/7 + …)."
+  ],
+  "quiz": [
+   "Find the area of a triangle with sides 13, 14 and 15 using Heron's formula.",
+   "Why do athletes start at different places on a curved running track?"
+  ],
+  "labels": [
+   "π",
+   "Circle formulas",
+   "Heron's formula",
+   "History of π"
+  ],
+  "visuals": [
+   "C/d = π",
+   "sector area = πr² × θ/360",
+   "3, 4, 5 → 6",
+   "Mādhava series"
+  ]
+ },
+ "9-iemh1-7": {
+  "summary": "This chapter, The Mathematics of Maybe, introduces probability as a measure of how likely an event is, on a scale from 0 (impossible) to 1 (certain). It compares experimental probability from trials with theoretical probability from equally likely outcomes, and introduces sample spaces and events with coins and dice.",
+  "ideas": [
+   "P(E) lies between 0 and 1: 0 means impossible, 1 means certain.",
+   "Number of times the event happened ÷ total number of trials.",
+   "Favourable outcomes ÷ possible outcomes, when all are equally likely.",
+   "The sample space lists all outcomes; an event is a set of outcomes."
+  ],
+  "quiz": [
+   "Toss a coin 20 times and compare your experimental probability of heads with 1/2.",
+   "Why is a coin toss a fair way to decide who bats first?"
+  ],
+  "labels": [
+   "Probability scale",
+   "Experimental probability",
+   "Theoretical probability",
+   "Sample space and events"
+  ],
+  "visuals": [
+   "0 ≤ P(E) ≤ 1",
+   "7 heads in 10 tosses → 0.7",
+   "P(head) = 1/2",
+   "die: {1,2,3,4,5,6}"
+  ]
+ },
+ "9-iemh1-8": {
+  "summary": "This chapter, Predicting What Comes Next, explores sequences: ordered lists of numbers given by explicit or recursive rules. It covers triangular numbers with nth term n(n + 1)/2, the sum of the first n natural numbers, and arithmetic progressions with a common difference.",
+  "ideas": [
+   "An ordered list of numbers; each number is a term.",
+   "An explicit rule uses position n; a recursive rule uses earlier terms.",
+   "1, 3, 6, 10, 15 …; tₙ = n(n + 1)/2, also the sum 1 + 2 + … + n.",
+   "Each term is the previous plus a fixed common difference d."
+  ],
+  "quiz": [
+   "Find the 20th term of 4, 9, 14, 19 …",
+   "Show why 1 + 2 + … + 100 = 5050."
+  ],
+  "labels": [
+   "Sequences",
+   "Explicit and recursive rules",
+   "Triangular numbers",
+   "Arithmetic progression"
+  ],
+  "visuals": [
+   "2, 5, 8, 11 …",
+   "tₙ = 3n − 1 or tₙ = tₙ₋₁ + 3",
+   "t₁₀ = 55",
+   "d = 3"
+  ]
+ },
+ "9-iemh2-9": {
+  "summary": "This chapter, Propositions and their Converses, explains that a proposition is a statement that is either true or false, that the converse of 'if P then Q' is 'if Q then P', that a statement and its converse can differ in truth, and how a single counterexample disproves a claim.",
+  "ideas": [
+   "A statement that is either true or false.",
+   "The converse of 'if P then Q' is 'if Q then P'.",
+   "A proposition can be true while its converse is false, or both can be true.",
+   "One example where a claim fails is enough to show it is false."
+  ],
+  "quiz": [
+   "Write the converse of 'If a number ends in 0, it is divisible by 5.' Is it true?",
+   "Give a counterexample to 'All prime numbers are odd.'"
+  ],
+  "labels": [
+   "Propositions",
+   "Converse",
+   "Truth can differ",
+   "Counterexamples"
+  ],
+  "visuals": [
+   "'7 is prime' (true)",
+   "if square → rectangle",
+   "every square is a rectangle, not conversely",
+   "2 is an even prime"
+  ]
+ },
+ "9-iemh2-10": {
+  "summary": "This chapter, How Quantities Combine, introduces the weighted mean, which gives each part of the data a weight such as its size or importance. It uses weighted means to find an average of averages, update a mean when values are added or removed, and find the concentration of mixtures.",
+  "ideas": [
+   "(w₁x₁ + w₂x₂ + …) ÷ (w₁ + w₂ + …).",
+   "Combine class averages by weighting each with its number of students.",
+   "The concentration of a mixed solution is a weighted average of the parts.",
+   "Use it whenever parts have different sizes or importance."
+  ],
+  "quiz": [
+   "Class A (30 students) averages 70 and Class B (20) averages 80. Find the combined average.",
+   "Why is a simple average of two class averages often wrong?"
+  ],
+  "labels": [
+   "Weighted mean",
+   "Average of averages",
+   "Mixtures",
+   "When to use it"
+  ],
+  "visuals": [
+   "marks with credits",
+   "30 students avg 70, 20 avg 80 → 74",
+   "mixing juices",
+   "report cards"
+  ]
+ },
+ "9-iemh2-11": {
+  "summary": "This chapter, The World of Algorithms, explains an algorithm as a systematic procedure made of basic steps, which may repeat and may depend on conditions. It shows how to justify that an algorithm is correct and how to count its steps to judge its efficiency, using examples like listing divisors of a number.",
+  "ideas": [
+   "A step-by-step procedure to solve a problem.",
+   "A step may repeat, like checking each j from 1 to n as a divisor.",
+   "A step may happen only if a condition holds, like adding j only if it divides n.",
+   "We justify that an algorithm works and count its steps by input size."
+  ],
+  "quiz": [
+   "Write an algorithm to find the largest number in a list.",
+   "How could you list the divisors of 100 with fewer checks?"
+  ],
+  "labels": [
+   "Algorithm",
+   "Repetition",
+   "Conditions",
+   "Correctness and efficiency"
+  ],
+  "visuals": [
+   "recipe-like steps",
+   "for each j",
+   "if j divides n",
+   "fewer steps = faster"
+  ]
+ },
+ "9-iemh2-12": {
+  "summary": "This chapter defines quadrilaterals (4-gons) precisely, separates convex ones, whose diagonals meet, from others, and proves properties of parallelograms and their converses: equal opposite sides, equal opposite angles or bisecting diagonals each make a 4-gon a parallelogram.",
+  "ideas": [
+   "Four points, no three collinear, joined in order so the sides meet only at the corners.",
+   "All angles less than 180°, or equivalently the diagonals intersect.",
+   "Opposite sides and opposite angles are equal; diagonals bisect each other.",
+   "If opposite sides are equal, or opposite angles are equal, or diagonals bisect each other, it is a parallelogram."
+  ],
+  "quiz": [
+   "Show that a 4-gon whose diagonals bisect each other is a parallelogram.",
+   "Draw a 4-gon that is not convex."
+  ],
+  "labels": [
+   "Definition",
+   "Convex 4-gons",
+   "Parallelogram properties",
+   "Converses"
+  ],
+  "visuals": [
+   "ABCD",
+   "diagonals cross",
+   "AB = CD",
+   "test for parallelogram"
+  ]
+ },
+ "9-iemh2-13": {
+  "summary": "This chapter, Two Variables, One Line, studies linear equations ax + by + c = 0 with infinitely many solutions, the slope-intercept form y = mx + d, the link between solutions and points on the line, and pairs of linear equations.",
+  "ideas": [
+   "ax + by + c = 0 with a and b not both zero.",
+   "Each solution is a point (x, y) on its straight-line graph.",
+   "y = mx + d; m is the slope and the line cuts the y-axis at (0, d).",
+   "Two lines may meet at one point, be parallel, or coincide."
+  ],
+  "quiz": [
+   "Draw the graph of x + y = 5 and list three solutions.",
+   "What does the slope m tell you about a line?"
+  ],
+  "labels": [
+   "Linear equation in two variables",
+   "Infinitely many solutions",
+   "Slope-intercept form",
+   "Pairs of equations"
+  ],
+  "visuals": [
+   "2x + 3y = 12",
+   "(0, 4), (6, 0)",
+   "y = 2x + 1",
+   "common solution"
+  ]
+ },
+ "9-iemh2-14": {
+  "summary": "This chapter, Math of Space, finds surface areas and volumes of cuboids, right circular cylinders, cones, spheres and hemispheres, building on nets from earlier grades.",
+  "ideas": [
+   "Surface area 2(lw + wh + hl); volume lwh.",
+   "Curved surface 2πrh; total (both ends) 2πr(h + r); volume πr²h.",
+   "Curved surface πrl; total πr(l + r); volume ⅓πr²h.",
+   "Sphere: surface 4πr², volume (4/3)πr³. A hemisphere has half the volume."
+  ],
+  "quiz": [
+   "How many cones of the same base and height fill one cylinder?",
+   "Find the paint needed for a box 2 m × 1 m × 1 m."
+  ],
+  "labels": [
+   "Cuboid",
+   "Cylinder",
+   "Cone",
+   "Sphere and hemisphere"
+  ],
+  "visuals": [
+   "2 × 3 × 4 → 24",
+   "can",
+   "ice-cream cone",
+   "ball, bowl"
+  ]
+ },
+ "9-iesc1-1": {
+  "summary": "This opening chapter of Exploration welcomes students to secondary science. It explains that science is about how we know, not only what we know: observations lead to measurements, patterns are written as symbols and equations, models represent complex systems, and ideas are tested, revised and sometimes discarded. It shows how established laws and models let science make reliable predictions.",
+  "ideas": [
+   "Science moves from observation to measurement to patterns expressed in symbols and equations.",
+   "Models help us represent and understand complex systems.",
+   "Ideas are tested and revised when new evidence appears, which makes science reliable.",
+   "Well-established laws let us predict, like how far a kicked football will travel."
+  ],
+  "quiz": [
+   "Describe one scientific idea that was revised when new evidence appeared.",
+   "What could you predict using what you know about motion?"
+  ],
+  "labels": [
+   "How we know",
+   "Models",
+   "Testing and revising",
+   "Prediction"
+  ],
+  "visuals": [
+   "observe → measure → pattern",
+   "atom model",
+   "evidence",
+   "predict before testing"
+  ]
+ },
+ "9-iesc1-2": {
+  "summary": "This chapter, Cell: The Building Block of Life, explains prokaryotic and eukaryotic cells, the cell membrane and cell wall, the nucleus with chromosomes made of DNA, cytoplasm and organelles such as mitochondria, endoplasmic reticulum, Golgi apparatus, ribosomes, lysosomes and plastids, cell division by mitosis and meiosis, and how cancer cells divide out of control.",
+  "ideas": [
+   "Prokaryotic cells lack a well-defined nucleus; eukaryotic cells have a nucleus and membrane-bound organelles.",
+   "All cells have a cell membrane; plants, fungi and bacteria also have a cell wall.",
+   "The nucleus holds chromosomes (DNA + proteins); mitochondria, ER, Golgi, ribosomes, lysosomes and plastids each have jobs.",
+   "Mitosis makes two identical cells; meiosis makes four cells with half the chromosomes. Cancer cells divide uncontrollably."
+  ],
+  "quiz": [
+   "Compare a plant cell with an animal cell.",
+   "Why must meiosis halve the chromosome number?"
+  ],
+  "labels": [
+   "Cell types",
+   "Cell boundary",
+   "Organelles",
+   "Cell division"
+  ],
+  "visuals": [
+   "bacteria vs plant cell",
+   "membrane + wall",
+   "chloroplast",
+   "2 vs 4 cells"
+  ]
+ },
+ "9-iesc1-3": {
+  "summary": "This chapter, Tissues in Action, explains how groups of similar cells form tissues. It covers plant meristematic and permanent tissues (parenchyma, collenchyma, sclerenchyma, xylem and phloem), the four animal tissues (epithelial, connective, muscular and nervous), and how bones and muscles work together under the nervous system.",
+  "ideas": [
+   "Meristematic tissue divides; permanent tissue may be simple (parenchyma, collenchyma, sclerenchyma) or complex (xylem, phloem).",
+   "Epithelium covers and lines organs; connective tissue joins and supports them.",
+   "Muscles give voluntary and involuntary movement; neurons receive and send impulses.",
+   "The skeleton supports and protects; muscles and bones move together under nervous control."
+  ],
+  "quiz": [
+   "Why does a plant need both xylem and phloem?",
+   "Name the tissues that work together when you lift a bag."
+  ],
+  "labels": [
+   "Plant tissues",
+   "Epithelial and connective",
+   "Muscular and nervous",
+   "Musculoskeletal system"
+  ],
+  "visuals": [
+   "xylem: water, phloem: food",
+   "skin, bone",
+   "neuron",
+   "bones + muscles"
+  ]
+ },
+ "9-iesc1-4": {
+  "summary": "This chapter, Describing Motion Around Us, explains motion relative to a reference point, distance and displacement, average speed and velocity, acceleration, the three equations of motion for constant acceleration, and uniform circular motion.",
+  "ideas": [
+   "An object moves if its position changes with time relative to a reference point; displacement is net change in position.",
+   "Average speed = total distance ÷ time; average velocity = displacement ÷ time.",
+   "Change in velocity ÷ time taken.",
+   "v = u + at, s = ut + ½at², v² = u² + 2as; circular motion at constant speed is uniform circular motion."
+  ],
+  "quiz": [
+   "A person walks 250 m to a shop and returns home. Find distance and displacement.",
+   "Why is uniform circular motion accelerated?"
+  ],
+  "labels": [
+   "Motion and position",
+   "Speed and velocity",
+   "Acceleration",
+   "Equations of motion"
+  ],
+  "visuals": [
+   "250 m there and back → 0",
+   "100 m in 20 s → 5 m/s",
+   "0 → 20 m/s in 5 s = 4 m/s²",
+   "v = u + at"
+  ]
+ },
+ "9-iesc1-5": {
+  "summary": "This chapter, Exploring Mixtures and their Separation, classifies mixtures as homogeneous or heterogeneous and as solutions, suspensions or colloids, and explains separation methods: crystallisation, distillation, paper chromatography, separating funnels, sublimation, centrifugation and coagulation, plus the Tyndall effect.",
+  "ideas": [
+   "Homogeneous or heterogeneous; solutions, suspensions and colloids. Colloids and suspensions scatter light (Tyndall effect).",
+   "Crystallisation gives a pure solid from a saturated solution; distillation separates miscible liquids with boiling points at least 25 °C apart.",
+   "Chromatography separates by different rates on paper; a separating funnel splits immiscible liquids by density.",
+   "Sublimation turns solid to vapour directly; centrifugation spins out heavy particles; coagulants make particles clump."
+  ],
+  "quiz": [
+   "How would you separate a mixture of salt, sand and camphor?",
+   "Why does a torch beam show up in a dusty room?"
+  ],
+  "labels": [
+   "Kinds of mixtures",
+   "Crystallisation and distillation",
+   "Chromatography and funnels",
+   "Sublimation, centrifugation, coagulation"
+  ],
+  "visuals": [
+   "torch beam in fog",
+   "sugar crystals",
+   "ink colours, oil + water",
+   "camphor, cream separator, alum"
+  ]
+ },
+ "9-iesc1-6": {
+  "summary": "This chapter, How Forces Affect Motion, covers friction and Newton's three laws of motion: inertia and constant velocity without net force, acceleration proportional to net force and inversely proportional to mass, and equal and opposite action-reaction forces. It also shows how treating connected objects as one system simplifies problems.",
+  "ideas": [
+   "Friction acts opposite to the direction of motion.",
+   "An object stays at rest or moves at constant velocity unless a net force acts.",
+   "Acceleration is proportional to net force and inversely proportional to mass (F = ma).",
+   "Every force has an equal and opposite force on the other object."
+  ],
+  "quiz": [
+   "Why do passengers lurch forward when a bus brakes suddenly?",
+   "Explain how a rocket moves using the third law."
+  ],
+  "labels": [
+   "Friction",
+   "First law",
+   "Second law",
+   "Third law"
+  ],
+  "visuals": [
+   "rough road",
+   "passengers jerk forward",
+   "push an empty vs full trolley",
+   "rocket, recoil of a gun"
+  ]
+ },
+ "9-iesc1-7": {
+  "summary": "This chapter, Work, Energy, and Simple Machines, defines work as force moving an object in its direction, energy as the capacity to do work, the work-energy theorem, kinetic and potential energy, power as the rate of doing work, and simple machines that make work easier, with the traditional watermill (gharat or panchakki) as an example of energy conversion.",
+  "ideas": [
+   "Work is done when a force moves an object in the direction of the force (W = F × s).",
+   "Capacity to do work; work done equals the change in energy (work-energy theorem).",
+   "Kinetic energy comes from motion; potential energy from deformation or position.",
+   "Power = work ÷ time. Simple machines change the size or direction of force but do not reduce total work."
+  ],
+  "quiz": [
+   "How does a watermill (gharat) turn water's energy into grinding?",
+   "Why does a ramp make it easier to load a heavy box?"
+  ],
+  "labels": [
+   "Work",
+   "Energy",
+   "Kinetic and potential",
+   "Power and machines"
+  ],
+  "visuals": [
+   "10 N × 2 m = 20 J",
+   "joule",
+   "water in a dam",
+   "lever, pulley"
+  ]
+ },
+ "9-iesc1-8": {
+  "summary": "This chapter, Journey Inside the Atom, explains the subatomic particles (electrons, protons and neutrons, the last discovered by James Chadwick), electrons in shells K, L, M, N, stability of an octet, valency, atomic number and mass number, isotopes, isobars and average atomic mass.",
+  "ideas": [
+   "Electrons, protons and neutrons; James Chadwick discovered the neutron.",
+   "Electrons occupy energy levels named K, L, M, N; a full outer shell of 8 (or 2 for helium) is stable.",
+   "Atomic number = protons; mass number = protons + neutrons.",
+   "Valency is combining capacity; isotopes share atomic number, isobars share mass number."
+  ],
+  "quiz": [
+   "Draw the electron arrangement of sodium (atomic number 11).",
+   "Why are noble gases largely unreactive?"
+  ],
+  "labels": [
+   "Subatomic particles",
+   "Shells",
+   "Atomic and mass number",
+   "Valency, isotopes, isobars"
+  ],
+  "visuals": [
+   "p, n, e",
+   "octet",
+   "carbon: 6, 12",
+   "C-12, C-14"
+  ]
+ },
+ "9-iesc1-9": {
+  "summary": "This chapter, Atomic Foundations of Matter, explains that atoms join into molecules to become stable, held by chemical bonds: covalent bonds share electrons, ionic bonds transfer them to form cations and anions. It covers chemical formulae of covalent and ionic compounds, molecular mass and formula unit mass.",
+  "ideas": [
+   "Atoms combine into molecules of elements or compounds to become stable.",
+   "Formed by sharing electrons between atoms.",
+   "Formed by transfer of electrons, making cations and anions.",
+   "Molecular mass adds atomic masses in a molecule; formula unit mass does the same for an ionic compound's simplest ratio."
+  ],
+  "quiz": [
+   "Write the formula of aluminium oxide from the valencies of Al and O.",
+   "Why does NaCl conduct electricity when dissolved in water?"
+  ],
+  "labels": [
+   "Molecules",
+   "Covalent bonds",
+   "Ionic bonds",
+   "Formulae and masses"
+  ],
+  "visuals": [
+   "O₂, H₂O",
+   "H₂O",
+   "NaCl: Na⁺ Cl⁻",
+   "H₂O = 18 u"
+  ]
+ },
+ "9-iesc1-10": {
+  "summary": "This chapter, Sound Waves, explains sound as compressions and rarefactions travelling through a medium, and its characteristics: wavelength, frequency, time period, amplitude, intensity and speed. It covers echoes and reverberation from reflection, and infrasonic (below 20 Hz) and ultrasonic (above 20 kHz) waves.",
+  "ideas": [
+   "Sound travels as changes in density of the medium: compressions and rarefactions.",
+   "Wavelength, frequency (oscillations per second), time period, amplitude and intensity describe a sound.",
+   "Echoes and reverberation happen when sound reflects from surfaces.",
+   "Below 20 Hz is infrasonic; above 20 kHz is ultrasonic."
+  ],
+  "quiz": [
+   "Why does sound not travel in empty space?",
+   "Why do concert halls have soft materials on walls?"
+  ],
+  "labels": [
+   "Sound waves",
+   "Wave features",
+   "Reflection",
+   "Hearing range"
+  ],
+  "visuals": [
+   "needs a medium",
+   "Hz",
+   "echo in a valley",
+   "bats use ultrasound"
+  ]
+ },
+ "9-iesc1-11": {
+  "summary": "This chapter, Reproduction: How Life Continues, explains reproduction as making new individuals and passing on genetic information. It covers asexual reproduction by budding, spore formation and vegetative propagation, the flower as a plant's reproductive organ, pollination and fertilisation, how the ovule becomes a seed and the ovary a fruit, and the basics of human reproduction and care during pregnancy.",
+  "ideas": [
+   "Reproduction continues the species and passes on genetic information.",
+   "Budding, spore formation and vegetative propagation make new organisms from one parent.",
+   "The stamen is male and the pistil female; pollination moves pollen from anther to stigma by self- or cross-pollination.",
+   "The ovule becomes the seed and the ovary becomes the fruit; in humans, a zygote develops into an embryo."
+  ],
+  "quiz": [
+   "Name three plants grown by vegetative propagation.",
+   "Why is cross-pollination useful for plants?"
+  ],
+  "labels": [
+   "Why reproduce",
+   "Asexual reproduction",
+   "Flowers",
+   "After fertilisation"
+  ],
+  "visuals": [
+   "continuity of life",
+   "potato eyes, yeast buds",
+   "bee on a flower",
+   "seed and fruit"
+  ]
+ },
+ "9-iesc1-12": {
+  "summary": "This chapter, Patterns in Life: Diversity and Classification, shows how organisms are grouped to understand their relationships. It covers Whittaker's five kingdoms (Monera, Protista, Fungi, Plantae, Animalia), the plant groups from Thallophyta to Angiosperms, animal phyla from Porifera to Echinodermata, protochordates and the five vertebrate groups.",
+  "ideas": [
+   "Whittaker's system: Monera, Protista, Fungi, Plantae and Animalia.",
+   "Thallophyta, Bryophyta, Pteridophyta, Gymnosperms and Angiosperms.",
+   "Porifera, Cnidaria, Platyhelminthes, Nematoda, Annelida, Arthropoda, Mollusca and Echinodermata.",
+   "Protochordates have a notochord at some stage; vertebrates are fish, amphibians, reptiles, birds and mammals."
+  ],
+  "quiz": [
+   "Classify a frog, a crow, a snail and a mushroom into their groups.",
+   "Why is classification useful for conserving biodiversity?"
+  ],
+  "labels": [
+   "Five kingdoms",
+   "Plants",
+   "Invertebrates",
+   "Chordates"
+  ],
+  "visuals": [
+   "5 kingdoms",
+   "moss, fern, pine, mango",
+   "earthworm, insect, starfish",
+   "notochord"
+  ]
+ },
+ "9-iesc1-13": {
+  "summary": "This chapter, Earth as a System: Energy, Matter, and Life, explains that the Sun's radiation powers Earth, that uneven heating due to Earth's shape, latitude and axial tilt drives winds and ocean currents, that weather happens in the troposphere, and that water, carbon, nitrogen and oxygen cycle between air, oceans, land and living things.",
+  "ideas": [
+   "The Sun's electromagnetic radiation is the main source of energy on Earth.",
+   "Earth's shape, latitude and tilt cause uneven heating, which drives winds and ocean currents.",
+   "Evaporation, condensation and precipitation mostly happen in the troposphere.",
+   "Water, carbon, nitrogen and oxygen cycle between living and non-living parts; photosynthesis restores oxygen."
+  ],
+  "quiz": [
+   "Trace one carbon atom from the air through a plant and back.",
+   "Why are places near the poles colder than near the equator?"
+  ],
+  "labels": [
+   "Energy from the Sun",
+   "Uneven heating",
+   "Weather in the troposphere",
+   "Biogeochemical cycles"
+  ],
+  "visuals": [
+   "sunlight",
+   "equator vs poles",
+   "rain",
+   "carbon cycle"
+  ]
+ },
+ "9-iest1-1": {
+  "summary": "This chapter introduces Social Science as the systematic study of human society. It shows how daily life depends on governance, the economy, social cooperation and the environment, and explains the four core disciplines: Geography, History, Political Science and Economics, with Sociology, Philosophy, Anthropology and Psychology in the wider family. Social scientists answer questions through observation, evidence and logical reasoning.",
+  "ideas": [
+   "The systematic study of human society: what happens, where, and why.",
+   "Geography studies Earth and people; History the past; Political Science governance and rights; Economics production and use of resources.",
+   "Food, roads, schools and electricity all depend on many people and systems working together.",
+   "Social scientists use observation, sources and logical reasoning to build explanations."
+  ],
+  "quiz": [
+   "Pick one change in your locality over five years and explain its causes.",
+   "How do the four disciplines help explain a flood in a city?"
+  ],
+  "labels": [
+   "What Social Science is",
+   "Four core disciplines",
+   "Everyday connections",
+   "Evidence and reasoning"
+  ],
+  "visuals": [
+   "society as one connected story",
+   "4 lenses",
+   "your breakfast's journey",
+   "evidence → explanation"
+  ]
+ },
+ "9-iest1-2": {
+  "summary": "This chapter, Shaping of the Earth's Surface, explains Earth's layers (crust, mantle, core), plate tectonics and the internal forces of earthquakes, volcanoes, folding and faulting, and the external forces of weathering and erosion. It describes how running water, waves and tides, glaciers, wind and groundwater carve landforms, and the disasters linked to them, such as landslides, avalanches, glacial lake outbursts and sandstorms.",
+  "ideas": [
+   "The Earth is made of the crust, mantle and core.",
+   "Earthquakes, volcanoes, folding and faulting move the crust; colliding continental plates form fold mountains like the Himalaya.",
+   "Weathering and erosion by running water, waves, glaciers, wind and groundwater carve smaller landforms.",
+   "Landslides, avalanches, glacial lake outbursts and sandstorms are linked to particular landforms."
+  ],
+  "quiz": [
+   "How did the Himalaya form?",
+   "Name a landform near you and the force that shaped it."
+  ],
+  "labels": [
+   "Earth's layers",
+   "Internal forces",
+   "External forces",
+   "Landform disasters"
+  ],
+  "visuals": [
+   "3 layers",
+   "plates collide",
+   "river valley, sand dune",
+   "mountain slopes"
+  ]
+ },
+ "9-iest1-3": {
+  "summary": "This chapter, Atmosphere and Climate, describes the gases of the atmosphere (mainly nitrogen and oxygen), its layers (troposphere, stratosphere, mesosphere, thermosphere, exosphere), the difference between weather and climate, India's tropical monsoon climate with the four IMD seasons, and climate change caused by burning fuels and cutting trees, with ways to reduce our carbon footprint.",
+  "ideas": [
+   "Mainly nitrogen and oxygen, with water vapour and dust that help form clouds and rain.",
+   "Troposphere, stratosphere, mesosphere, thermosphere and exosphere, divided by temperature and air density.",
+   "Weather is daily conditions; climate is average weather over a long time. India has a tropical monsoon climate with four IMD seasons.",
+   "Human activities cause global warming; saving energy, renewables and trees reduce our carbon footprint."
+  ],
+  "quiz": [
+   "Explain the difference between weather and climate with an example.",
+   "List three ways your family could reduce its carbon footprint."
+  ],
+  "labels": [
+   "Composition",
+   "Layers",
+   "Weather and climate",
+   "Climate change"
+  ],
+  "visuals": [
+   "N₂ + O₂",
+   "5 layers",
+   "winter, summer, monsoon, post-monsoon",
+   "carbon footprint"
+  ]
+ },
+ "9-iest1-4": {
+  "summary": "This chapter, Early Humans and Beginning of Civilisation, traces human history before writing through tools, fossils and cave art. Humans evolved in Africa and spread worldwide. It moves through the Palaeolithic (hunter-gatherers with handaxes), Mesolithic (microliths), Neolithic (farming, villages, pottery) and Chalcolithic (copper with stone), to Bronze Age river-valley civilisations: Sindhu-Sarasvati, Mesopotamia, Egypt and China.",
+  "ideas": [
+   "Before writing, history is studied through archaeological evidence like tools, fossils and cave art.",
+   "Hunter-gatherers used handaxes, cleavers and scrapers; later microliths and temporary camps near water.",
+   "Farming and animal domestication brought villages, pottery and weaving; then copper came into use.",
+   "Sindhu-Sarasvati, Mesopotamia, Egypt and China grew in fertile valleys with cities, trade and writing."
+  ],
+  "quiz": [
+   "Why did farming change how people lived?",
+   "Compare the Sindhu-Sarasvati civilisation with one other early civilisation."
+  ],
+  "labels": [
+   "Studying early humans",
+   "Palaeolithic and Mesolithic",
+   "Neolithic and Chalcolithic",
+   "River-valley civilisations"
+  ],
+  "visuals": [
+   "cave painting",
+   "stone tools",
+   "first villages",
+   "4 civilisations"
+  ]
+ },
+ "9-iest1-5": {
+  "summary": "This chapter, State and Society up to 1000 CE, shows the continuity of Indian civilisation from the Vedic period. Political life grew from clans (janas) led by a raja to kingdoms and republics (ganas or samghas), and then to empires like the Mauryas, Guptas and Cholas, with administration, taxation and armies. Agriculture with irrigation, trade networks, ports and guilds built the economy, and knowledge traditions and Bhakti flourished.",
+  "ideas": [
+   "Indian cultural, social and political traditions show remarkable continuity from the Vedic period.",
+   "Clans led by a raja grew into kingdoms and republics (ganas), then empires like the Mauryas, Guptas and Cholas.",
+   "Agriculture with irrigation, trade networks, ports and guilds supported commerce and crafts.",
+   "Knowledge traditions, trade and devotional practices like Bhakti continued across regions."
+  ],
+  "quiz": [
+   "How did the administration of an empire differ from a clan's?",
+   "Why were guilds and ports important for the economy?"
+  ],
+  "labels": [
+   "Continuity",
+   "From janas to empires",
+   "Economy",
+   "Culture"
+  ],
+  "visuals": [
+   "long tradition",
+   "Magadha rises",
+   "guilds",
+   "Bhakti"
+  ]
+ },
+ "9-iest1-6": {
+  "summary": "This chapter on Democracy explains it as self-governance through institutions, rules and practices, not only elections. It covers principles like transparency, participation, inclusion, fairness, equality and accountability, ancient roots in the Vedic Sabha and Samiti, the Constitution's popular sovereignty, universal adult franchise, rights and duties, rule of law and separation of powers, and how citizens strengthen democracy.",
+  "ideas": [
+   "Democracy lets people take part in decisions at local, state and national levels; it is more than elections.",
+   "Transparency, participation, inclusion, fairness, equality, accountability and respect for different opinions.",
+   "The Vedic Sabha and Samiti stressed consultation and collective decision-making.",
+   "Popular sovereignty, adult franchise, rights, duties, rule of law and separation of powers; citizens help through awareness and participation."
+  ],
+  "quiz": [
+   "How can students practise democracy in school?",
+   "Why is India called the world's largest democracy?"
+  ],
+  "labels": [
+   "Meaning",
+   "Principles",
+   "Indian roots",
+   "Constitution and citizens"
+  ],
+  "visuals": [
+   "self-governance",
+   "values",
+   "Sabha and Samiti",
+   "largest democracy"
+  ]
+ },
+ "9-iest1-7": {
+  "summary": "This chapter on Elections explains voting as a constitutional right and duty, and elections as the soul of democracy. It covers the Representation of the People Acts of 1950 and 1951, the Delimitation Commission and the Election Commission of India (ECI), the role of political parties, and efforts like EVMs with Braille and home voting for senior citizens to leave no voter behind.",
+  "ideas": [
+   "Voting is a right and a duty; elections give every citizen an equal voice.",
+   "The RPA 1950 and 1951, the Delimitation Commission and the ECI keep elections free and fair.",
+   "Parties present programmes and policies so voters can make informed choices.",
+   "EVMs with Braille and home voting for senior citizens help leave no voter behind."
+  ],
+  "quiz": [
+   "Why is a free and fair election important?",
+   "List steps the ECI takes so every voter can vote."
+  ],
+  "labels": [
+   "Why vote",
+   "Laws and bodies",
+   "Political parties",
+   "Including every voter"
+  ],
+  "visuals": [
+   "one person, one vote",
+   "ECI",
+   "manifesto",
+   "EVM with Braille"
+  ]
+ },
+ "9-iest1-8": {
+  "summary": "This chapter, Building Blocks in Economics: The Problem of Choice, explains that limited resources must meet unlimited wants, so every choice has an opportunity cost. Every economy answers what, how and for whom to produce, and market, planned and mixed economies answer these differently.",
+  "ideas": [
+   "Resources are limited but wants are unlimited, so we must choose.",
+   "The value of the next best option given up.",
+   "What to produce, how to produce and for whom to produce.",
+   "Market economies rely on demand and supply; planned on government control; mixed combine both."
+  ],
+  "quiz": [
+   "What was the opportunity cost of your last purchase?",
+   "Why might a country choose a mixed economy?"
+  ],
+  "labels": [
+   "Scarcity",
+   "Opportunity cost",
+   "Central questions",
+   "Economic systems"
+  ],
+  "visuals": [
+   "limited pocket money",
+   "movie vs book",
+   "3 questions",
+   "India: mixed"
+  ]
+ },
+ "9-iest1-9": {
+  "summary": "This chapter, The Price Puzzle: What Drives the Market, explains demand and the Law of Demand (price falls, quantity demanded rises), supply and the Law of Supply (price rises, quantity supplied rises), what affects each, market equilibrium where demand equals supply, and why governments step in when markets fail, while too much regulation can also cause harm.",
+  "ideas": [
+   "Quantity buyers are willing and able to buy; it falls as price rises and depends on income, substitutes, tastes and more.",
+   "Quantity sellers offer; it rises with price and depends on costs, technology, sellers and weather.",
+   "Price settles where quantity demanded equals quantity supplied, and shifts as conditions change.",
+   "Governments intervene for essentials, public goods and monopolies, but over-regulation can hurt."
+  ],
+  "quiz": [
+   "Why do mango prices fall at the peak of the season?",
+   "Give one reason the government controls the price of an essential medicine."
+  ],
+  "labels": [
+   "Demand",
+   "Supply",
+   "Equilibrium",
+   "Government role"
+  ],
+  "visuals": [
+   "inverse relation",
+   "direct relation",
+   "curves cross",
+   "price support"
+  ]
+ },
+ "9-iest2-1": {
+  "summary": "This chapter, Oceans and Life, explains the importance of oceans for trade, travel, communication and climate, submarine relief such as the continental shelf, ridges, trenches and seamounts, ocean movements (waves, tides, currents), maritime zones (territorial waters, EEZ, high seas), UNCLOS, and the need for sustainable use of marine resources.",
+  "ideas": [
+   "Oceans support global trade, travel, communication and climate regulation.",
+   "Continental shelf, ridges, trenches and seamounts shape marine life and resources.",
+   "Waves, tides and currents affect ecosystems, climate, fishing and navigation.",
+   "Territorial waters, EEZs and high seas, defined by laws like UNCLOS."
+  ],
+  "quiz": [
+   "Why is the continental shelf important for fishing?",
+   "How do ocean currents affect climate on land?"
+  ],
+  "labels": [
+   "Why oceans matter",
+   "Submarine relief",
+   "Ocean movements",
+   "Maritime zones"
+  ],
+  "visuals": [
+   "shipping routes",
+   "ocean floor",
+   "tides",
+   "EEZ"
+  ]
+ },
+ "9-iest2-2": {
+  "summary": "This chapter, Life on Earth, explains biomes as large areas with particular vegetation and animals, classified by temperature, rainfall, flora and fauna. It shows how humans adapt to biomes, traditional and legal ways of conserving nature, occupations linked to forests from hunting to ecotourism, and pressures like human-wildlife conflict and forest fires.",
+  "ideas": [
+   "Large areas with specific plants and animals, classified by temperature, rainfall, flora and fauna.",
+   "Humans adapt their lifestyles to the conditions and resources around them.",
+   "Traditional practices like sacred groves, and today a legal framework, protect nature.",
+   "Growing population brings human-wildlife conflict, resource loss and forest fires."
+  ],
+  "quiz": [
+   "Why does India have so many biomes?",
+   "Plan two ways to prevent forest fires."
+  ],
+  "labels": [
+   "Biomes",
+   "Living with biomes",
+   "Conservation",
+   "Pressure on forests"
+  ],
+  "visuals": [
+   "tropical forest",
+   "desert homes",
+   "national parks",
+   "lungs of the Earth"
+  ]
+ },
+ "9-iest2-3": {
+  "summary": "This chapter, Resistance and Resilience (1000-1700 CE), shows that this period was not only invasions and battles. Resilience meant communities enduring and adapting through traditions, shared beliefs, knowledge and economic strength; resistance meant opposing threats through war, alliances, diplomacy and negotiation. The Bhakti tradition used local languages and community participation, and agriculture, markets and trade helped communities withstand instability.",
+  "ideas": [
+   "The ability of people and societies to endure, adapt and keep their way of life.",
+   "Actively opposing a threat through warfare, alliances, diplomacy or negotiation.",
+   "Devotional practice in local languages, with community participation, preserved traditions.",
+   "Agriculture, irrigation, markets, merchants and trade gave resources to withstand hard times."
+  ],
+  "quiz": [
+   "Give one example of resilience from this period and explain it.",
+   "How did using local languages help the Bhakti tradition?"
+  ],
+  "labels": [
+   "Resilience",
+   "Resistance",
+   "Bhakti",
+   "Economic strength"
+  ],
+  "visuals": [
+   "endure and adapt",
+   "protecting territory",
+   "Bhakti saints",
+   "merchant networks"
+  ]
+ },
+ "9-iest2-4": {
+  "summary": "This chapter, Governance and Public Policy, distinguishes governance (making, implementing and monitoring decisions for people's welfare) from government (the institutions that exercise authority). It covers good governance principles, Indian ideas from Sabha and Samiti, Ram Rajya and Rajadharma to the Constitution, the public policy process, the roles of government, civil society, private sector, media and citizens, and coordination between departments.",
+  "ideas": [
+   "Governance is the process of deciding and acting for welfare; government is the institutions with authority.",
+   "Participation, transparency, accountability, rule of law, responsiveness and efficiency.",
+   "Government decisions to solve public problems, developed, implemented, monitored and improved.",
+   "Government, institutions, civil society, private sector, media and citizens all play roles; coordination is essential."
+  ],
+  "quiz": [
+   "Choose a local problem and describe the steps of a policy to solve it.",
+   "How can citizens hold public authorities accountable?"
+  ],
+  "labels": [
+   "Governance vs government",
+   "Good governance",
+   "Public policy",
+   "Many actors"
+  ],
+  "visuals": [
+   "process vs institution",
+   "6 principles",
+   "policy cycle",
+   "teamwork"
+  ]
+ },
+ "9-iest2-5": {
+  "summary": "This chapter, Managing Your Personal Finances, explains why informed money decisions from a young age build security and independence. It covers the five pillars of personal finance (income, budgeting, saving, investing, protection), budgeting to control spending, saving and investing against inflation, matching investments to goals and risk, insurance for emergencies, and why paying income tax honestly helps the nation.",
+  "ideas": [
+   "Income, budgeting, saving, investing and protection.",
+   "Plan expenses, cut unnecessary spending and save for future needs.",
+   "Build wealth and beat inflation; different options carry different risk and return.",
+   "Insurance shields against losses; honest taxes fund public services."
+  ],
+  "quiz": [
+   "Make a simple monthly budget for your pocket money.",
+   "Why does keeping all savings as cash lose value over time?"
+  ],
+  "labels": [
+   "Five pillars",
+   "Budgeting",
+   "Saving and investing",
+   "Protection and tax"
+  ],
+  "visuals": [
+   "5 pillars",
+   "needs vs wants",
+   "risk vs return",
+   "insurance"
+  ]
+ },
+ "9-iest2-6": {
+  "summary": "This chapter, From Ideas to Startups, explains entrepreneurship as turning ideas into action by spotting opportunities, taking risks and creating value. It covers the business plan as a roadmap, the functional areas (management and operations, finance and accounting, human resources, marketing and sales), revenue, expenses, profit and cash flow, learning from failure, and how startups create jobs and support Viksit Bharat 2047.",
+  "ideas": [
+   "Turning ideas into action: spotting opportunities, taking risks and creating value.",
+   "A roadmap to set goals, organise resources and make decisions.",
+   "Management and operations, finance and accounting, human resources, marketing and sales.",
+   "Revenue minus expenses is profit; cash flow keeps a business alive; failures teach lessons."
+  ],
+  "quiz": [
+   "Describe a small business idea that solves a problem in your school.",
+   "Why is cash flow as important as profit?"
+  ],
+  "labels": [
+   "Entrepreneurship",
+   "Business plan",
+   "Functional areas",
+   "Money and learning"
+  ],
+  "visuals": [
+   "idea → action",
+   "roadmap",
+   "4 areas",
+   "profit = revenue − expenses"
+  ]
+ },
+ "9-iebe1-1": {
+  "summary": "In this unit of Kaveri, Sudha Murty remembers being twelve in a north Karnataka village, reading the Kannada serial Kashi Yatre by Triveni aloud to her grandmother Krishtakka, who never went to school. When the narrator went away for a week, her grandmother could not follow the story and felt helpless. At sixty-two she decided to learn the Kannada alphabet, set Saraswati Puja during Dassara as her deadline, and studied hard. On that day she touched her granddaughter's feet as her teacher and read Kashi Yatre on her own. The unit also has the poem Bharat Our Land by Subramania Bharati.",
+  "ideas": [
+   "Krishtakka listened to every episode of Kashi Yatre, and felt dependent when no one could read it to her.",
+   "'For learning there is no age bar.' She studied, repeated and wrote every day.",
+   "On Dassara she touched the narrator's feet: she was honouring a teacher, not a granddaughter.",
+   "Reading the novel herself made her independent; the narrator later became a computer science teacher."
+  ],
+  "quiz": [
+   "Why did the grandmother cry when the narrator returned from the wedding?",
+   "What does the grandmother's story teach you about learning?"
+  ],
+  "labels": [
+   "Grandmother's longing",
+   "Determination",
+   "Respect for a teacher",
+   "Independence"
+  ],
+  "visuals": [
+   "weekly serial",
+   "age 62",
+   "namaskara",
+   "Kashi Yatre gift"
+  ]
+ },
+ "9-iebe1-2": {
+  "summary": "This unit's main story, The Pot Maker by Temsula Ao, tells of Sentila, a Naga girl who longs to make pots like her mother Arenla. Arenla wants her to weave, because pot making is hard work for little money. The village council tells her father Mesoba that such skills belong to the community and must be passed on. Sentila struggles for a year, then, helped by the kind dormitory aunty Onula, practises in secret until she makes pots as good as her mother's. The unit also has John Galsworthy's Quality, about the bootmaker Gessler who would not compromise on his craft, and a poem honouring vocations.",
+  "ideas": [
+   "Sentila watches the potters for hours and wants to learn their craft.",
+   "Arenla says pot making is tiring and earns only a pittance; weaving pays better.",
+   "The village elders say traditional skills must be passed on to anyone who wishes to learn.",
+   "With Onula's help and practice, Sentila's pots stand beside her mother's in perfect symmetry. Gessler in Quality shows the same devotion to craft."
+  ],
+  "quiz": [
+   "Why did the village council summon Mesoba?",
+   "Compare Sentila's dedication with Gessler's in Quality."
+  ],
+  "labels": [
+   "Sentila's dream",
+   "Arenla's worry",
+   "Skills belong to all",
+   "A new pot maker"
+  ],
+  "visuals": [
+   "tap of the spatula",
+   "sixteen km to the clay",
+   "village council",
+   "two batches of pots"
+  ]
+ },
+ "9-iebe1-3": {
+  "summary": "This unit's main text, Winds of Change, traces the Indian hand fan, the pankha, from the word pankh (feather) and the pankhi seen in the Ajanta wall paintings, to fans used in temples and royal courts, made of bamboo, cane, palm leaf, silk, brass, leather and silver. Each region crafts its own kind, like Rajasthan's applique and zardozi fans, and today pankhas are craft items that support livelihoods. The unit also has O. Henry's The Last Leaf, where the old painter Behrman paints a leaf that saves Johnsy's will to live, and the poem Canvas of Soil.",
+  "ideas": [
+   "The word comes from pankh, a feather; pankhis appear in the Ajanta paintings of the 2nd century CE.",
+   "Pankhas fanned deities and kings and were made of bamboo, cane, palm leaf, silk, brass, leather and silver.",
+   "Each region shapes fans in its own style, like Rajasthan's applique and zardozi fans.",
+   "Behrman paints an ivy leaf on the wall the night the last leaf falls, giving Johnsy hope."
+  ],
+  "quiz": [
+   "How does a craft like the pankha reflect the culture of a region?",
+   "Why is Behrman's painting called his masterpiece?"
+  ],
+  "labels": [
+   "Origin of the pankha",
+   "Uses and materials",
+   "Regional crafts",
+   "The Last Leaf"
+  ],
+  "visuals": [
+   "Ajanta",
+   "royal courts",
+   "zardozi",
+   "Behrman's masterpiece"
+  ]
+ },
+ "9-iebe1-4": {
+  "summary": "This unit's main story, Vitamin-M by Asha Nehemiah, is about Ravi's seventy-five-year-old Grandpa, a former lawyer who has moved in with the family. Ravi's mother wishes for a memory vitamin for old people, but on Grandpa's birthday, which she has forgotten, Grandpa gives a gift to everyone and jokes that his daughter needs Vitamin-M for her memory. The unit also has Mulk Raj Anand's The Lost Child and Tagore's poem I Cannot Remember My Mother, about caring for and remembering family.",
+  "ideas": [
+   "Grandpa came to live with Ravi's family after a hard month of a medicine mix-up and getting lost.",
+   "Grandpa insists he has looked after himself for most of his seventy-five years.",
+   "Ravi's mother forgets Grandpa's birthday, and he says she needs Vitamin-M.",
+   "The Lost Child and Tagore's poem show how much we need those who care for us."
+  ],
+  "quiz": [
+   "How should we treat elderly people at home?",
+   "Was Grandpa's twinkle innocent or mischievous? Give reasons."
+  ],
+  "labels": [
+   "Grandpa moves in",
+   "Dignity of elders",
+   "The twist",
+   "Caring for family"
+  ],
+  "visuals": [
+   "rocking chair",
+   "former lawyer",
+   "circled date",
+   "love and memory"
+  ]
+ },
+ "9-iebe1-5": {
+  "summary": "This unit, The World of Limitless Possibilities, introduces the Paralympic Games for athletes with locomotor, sensory or intellectual disabilities. India first took part in 1968 and won its first medal in swimming in 1972. In an interview, Dr Deepa Malik tells how a spine tumour left her paralysed waist down at 29, how she chose para-athletics, and how she won silver in shot put at the 2016 Rio Paralympics, becoming India's first female Paralympic medallist. The unit also has the poem Nine Gold Medals about kindness in a race.",
+  "ideas": [
+   "Games for athletes with locomotor, sensory or intellectual disabilities that break stereotypes.",
+   "India's debut was in 1968; its first medal came in swimming in 1972.",
+   "Paralysed at 29, she chose a world of possibilities and won silver in shot put at Rio 2016.",
+   "A poem in which athletes stop to help a fallen runner, showing that kindness wins."
+  ],
+  "quiz": [
+   "What does 'ability beyond disability' mean to you?",
+   "How did Deepa Malik turn a tragedy into an opportunity?"
+  ],
+  "labels": [
+   "Paralympics",
+   "India's journey",
+   "Deepa Malik",
+   "Nine Gold Medals"
+  ],
+  "visuals": [
+   "ability beyond disability",
+   "1968, 1972",
+   "first female Paralympic medallist",
+   "helping hand"
+  ]
+ },
+ "9-iebe1-6": {
+  "summary": "This unit's main text, Twin Melodies by Mitra Phukan, is a play about Shruti, a young violinist whose father, Guru Nabin Sharma, is a master violinist. Shruti plays in an Indo-Western fusion group with Iqbal, Avinash and Peter and fears her father will disapprove. Her mother Leela reminds Nabin that he too went against his family of vocalists to take up the violin, and he comes to support her. The unit also has the poem A Friend Found in Music.",
+  "ideas": [
+   "Shruti loves her fusion group but fears her traditional father will object.",
+   "Nabin worries she will be lost to their musical tradition.",
+   "Nabin himself chose the violin over his family's vocal tradition.",
+   "Nabin says he trusts Shruti and will cheer for her group; the poem calls music a friend."
+  ],
+  "quiz": [
+   "Why did Nabin change his mind about the fusion group?",
+   "Can tradition and new ideas go together in music? Explain."
+  ],
+  "labels": [
+   "Shruti's worry",
+   "Father's fear",
+   "Leela's reminder",
+   "Support and trust"
+  ],
+  "visuals": [
+   "violin, flute, tabla, keyboard",
+   "Sangeetika Music School",
+   "history repeats",
+   "curtain down"
+  ]
+ },
+ "9-iebe1-7": {
+  "summary": "This unit's main text, Carrier of Words, is about Khetaram, a Gramin Dak Sewak and the only postman of the Somarad branch post office in the Thar desert near the border. For over fifteen years he has walked the sand to remote hamlets, read letters aloud and written replies, and brought money orders that families depend on. He says, 'Main tayyar hoon' (I'm ready). The text explains how Gramin Dak Sewaks reach the most remote parts of India. The unit also has a poem called Words.",
+  "ideas": [
+   "The sole postman of Somarad, he carries the mailbag across the Thar to dhaanis near the border.",
+   "Villagers ask him to read letters and write replies; he brings news of births and weddings.",
+   "GDS serve deserts, islands and hills where there is often no way in except on foot.",
+   "The poem Words reflects on how words comfort or fail the heart."
+  ],
+  "quiz": [
+   "Why is the money order so important to families in remote villages?",
+   "What qualities make Khetaram a trusted man?"
+  ],
+  "labels": [
+   "Khetaram",
+   "Trusted link",
+   "Gramin Dak Sewaks",
+   "Power of words"
+  ],
+  "visuals": [
+   "Gramin Dak Sewak",
+   "jaggery and tea",
+   "more than 1.5 lakh post offices",
+   "like summer birds"
+  ]
+ },
+ "9-iebe1-8": {
+  "summary": "This unit's main text, Follow That Dream, is a letter from Irene Chua to her teenage daughter Ming, from the book My Daughter, My Friend. She tells Ming that great people pursue their dream with effort and sacrifice, that world-class standard needs about ten years of focused work, and that she should count the cost before she plunges in. The road is often uphill, but doing what you love keeps you going. The unit also has the poem Believe in Yourself by Robert Langley about taking the hardest first step.",
+  "ideas": [
+   "Greatness comes from the effort and sacrifice people invest in a dream.",
+   "Weigh years, money and sacrifice; if the conviction still burns, commit.",
+   "The journey is often hard, but loving what you do keeps you going.",
+   "The poem says comfort keeps the status quo; growth needs the first brave step."
+  ],
+  "quiz": [
+   "What is your dream, and what would it cost you to reach it?",
+   "Why does the poet say the first step is the hardest?"
+  ],
+  "labels": [
+   "Dreams need effort",
+   "Count the cost",
+   "Uphill road",
+   "Believe in yourself"
+  ],
+  "visuals": [
+   "10 years of practice",
+   "then plunge",
+   "buoyed up",
+   "first step is hardest"
+  ]
+ },
+ "9-iehp1-1": {
+  "summary": "This chapter of Khel Praveen explains that NCF-SE 2023 calls the subject Physical Education and Well-being because it builds fitness and also happiness, confidence, emotional balance and calm. Physical education is learning through the body, training body and mind together through drills, games, yoga and sport. It quotes definitions from Sri Aurobindo, the Central Advisory Board (1959), J.P. Thomas, UNESCO's 1978 charter and Charles Bucher, and the Charaka-samhita verse on the benefits of exercise.",
+  "ideas": [
+   "NCF-SE 2023 calls it Physical Education and Well-being because it nurtures body, mind and values.",
+   "Every sprint builds speed, every yoga pose balance, every game teamwork and discipline.",
+   "Sri Aurobindo, CABE 1959, J.P. Thomas, UNESCO 1978 and Bucher all describe development of the whole person.",
+   "Charaka-samhita says exercise brings lightness, work capacity, stability and immunity."
+  ],
+  "quiz": [
+   "Which game has taught you a value you use in daily life?",
+   "Why is physical education called education 'through' the body?"
+  ],
+  "labels": [
+   "Why the new name",
+   "Learning through the body",
+   "Definitions",
+   "Benefits of exercise"
+  ],
+  "visuals": [
+   "fitness + happiness",
+   "body and mind together",
+   "total personality",
+   "vyayama"
+  ]
+ },
+ "9-iehp1-2": {
+  "summary": "This chapter traces physical education in Indian culture, from gurukulas where students did archery, wrestling and yoga before lessons, to the Vedas (chariot races, wrestling, Dhanurveda), the epics' martial training, the Charaka-samhita and Sushruta-samhita on exercise, the Arthashastra's military training, the Manasollasa's mention of Mallakhamb, and later the Hunter Commission and the Hanuman Vyayam Prasarak Mandal in Amravati.",
+  "ideas": [
+   "Students practised archery, wrestling, farm work and yoga before studying.",
+   "The Rigveda mentions chariot races, the Yajurveda wrestling; Dhanurveda covers archery; the epics show martial training.",
+   "Charaka and Sushruta advise balanced, moderate exercise; the Arthashastra describes military training.",
+   "The Manasollasa (12th century) mentions Mallakhamb; the Hunter Commission urged native games; HVPM in Amravati trained instructors."
+  ],
+  "quiz": [
+   "Which traditional Indian game or practice would you bring back to your school?",
+   "Why was education in ancient India called holistic?"
+  ],
+  "labels": [
+   "Gurukula life",
+   "Ancient texts",
+   "Ayurveda and statecraft",
+   "Later history"
+  ],
+  "visuals": [
+   "sunrise training",
+   "Dhanurveda",
+   "vyayama",
+   "Mallakhamb"
+  ]
+ },
+ "9-iehp1-3": {
+  "summary": "This chapter shows that sports is a team effort beyond players and lists careers in physical education: therapeutic roles (physiotherapist, sports nutritionist, sports psychologist, biomechanist, exercise physiologist), teaching and coaching (PE teacher, coach), fitness and wellness (trainer, yoga teacher, aerobics instructor), emerging careers (esports fitness, adventure guide, sports technologist, para-sports trainer), and sports management and media.",
+  "ideas": [
+   "Coaches, doctors, announcers and camera people all make a sports day happen.",
+   "Physiotherapists, nutritionists, psychologists, biomechanists and exercise physiologists.",
+   "PE teachers, coaches, fitness trainers, yoga and aerobics instructors.",
+   "Esports fitness, adventure guides, sports technologists, para-sports trainers, and sports management and media."
+  ],
+  "quiz": [
+   "Which sports career interests you, and what would you need to study?",
+   "How does a sports psychologist help an athlete?"
+  ],
+  "labels": [
+   "Sports is teamwork",
+   "Therapy and science",
+   "Teaching and fitness",
+   "New paths"
+  ],
+  "visuals": [
+   "sports day",
+   "BPT, B.Sc. Nutrition",
+   "B.P.Ed",
+   "wearables"
+  ]
+ },
+ "9-iehp1-4": {
+  "summary": "This chapter defines fitness as the body's ability to work efficiently, stay healthy and do daily tasks without tiring, and explains its two types. Health-related components are cardiovascular endurance, muscular strength, muscular endurance, flexibility and body composition. Skill-related components include speed, agility, balance and coordination, useful in sport and in daily life.",
+  "ideas": [
+   "Some are fast, some steady, some well balanced: fitness differs from person to person.",
+   "Cardiovascular endurance, muscular strength and endurance, flexibility and body composition.",
+   "Speed, agility, balance and coordination help in sports and daily life.",
+   "Pushing against a wall is overcoming isometrics; holding a weight still is yielding isometrics."
+  ],
+  "quiz": [
+   "Which fitness component is your strongest and which needs work?",
+   "How does agility help you in a crowded market?"
+  ],
+  "labels": [
+   "Fit in different ways",
+   "Health-related fitness",
+   "Skill-related fitness",
+   "Isometric strength"
+  ],
+  "visuals": [
+   "Ravi, Aisha, Anurag",
+   "5 components",
+   "dodging in Kho-Kho",
+   "PIMA, HIMA"
+  ]
+ },
+ "9-iehp1-5": {
+  "summary": "This chapter explains anatomy (what and where body parts are) and physiology (how and why they work). It honours Maharshi Sushruta, the Father of Surgery. It covers bone as strong living connective tissue among 206 bones, joints that work as hinges, pivots and sliding mechanisms, and the three muscle types: skeletal for voluntary movement, smooth for organs like the gut, and cardiac for the heart.",
+  "ideas": [
+   "Anatomy studies structure (what, where); physiology studies function (how, why).",
+   "The Father of Surgery, whose techniques like rhinoplasty are still used in modified forms.",
+   "206 bones give structure and keep repairing; joints act as hinges, pivots and sliding parts.",
+   "Skeletal (voluntary), smooth (involuntary, like digestion) and cardiac (heart)."
+  ],
+  "quiz": [
+   "Why is warming up important for your joints?",
+   "Name one movement and the joint and muscle it uses."
+  ],
+  "labels": [
+   "Anatomy and physiology",
+   "Sushruta",
+   "Bones and joints",
+   "Muscles"
+  ],
+  "visuals": [
+   "structure vs function",
+   "Ayurveda",
+   "knee hinge",
+   "3 muscle types"
+  ]
+ },
+ "9-iehp1-6": {
+  "summary": "This chapter explains how breathing and pulse change during exercise. Breathing is inhaling oxygen and exhaling carbon dioxide using the lungs, chest muscles and diaphragm; respiration is the cellular process that releases energy from food. It describes the diaphragm's role, the heart's atria and ventricles, and blood vessels: arteries, veins and capillaries where exchange happens.",
+  "ideas": [
+   "Breathing moves air in and out; respiration in cells releases energy and makes carbon dioxide and water.",
+   "On inhaling, the diaphragm contracts and moves down, enlarging the chest cavity.",
+   "Atria fill the ventricles; ventricles squeeze to push blood around the body.",
+   "Arteries, veins and capillaries; capillaries exchange gases and nutrients with cells."
+  ],
+  "quiz": [
+   "Record your pulse at rest, after jumping jacks and after rest. What changed and why?",
+   "Why does breathing get faster and deeper when you run?"
+  ],
+  "labels": [
+   "Breathing vs respiration",
+   "Mechanism",
+   "The heart",
+   "Blood vessels"
+  ],
+  "visuals": [
+   "lungs vs cells",
+   "diaphragm",
+   "4 chambers",
+   "capillaries"
+  ]
+ },
+ "9-iekv1-1": {
+  "summary": "This chapter of Kaushal Vikas introduces agricultural practices. A crop calendar shows rabi (winter), kharif (monsoon) and zaid (summer) crops. India is one of the oldest farming civilisations and leads in vegetables, fruits, milk, eggs and fish; the Krishi-parashara describes traditional methods. The agro-climatic relationship decides what grows where, and the IMD gives weather advisories to farmers. Students set up a weather observatory, test soil and treat seeds.",
+  "ideas": [
+   "Rabi crops like wheat and mustard, kharif like rice and cotton, zaid like watermelon and cucumber.",
+   "The Krishi-parashara covers soil, crops, irrigation, seasons and pest control.",
+   "Climate decides cropping patterns; IMD advisories help farmers plan each season.",
+   "Set up an observatory, test and improve soil, and treat seeds before sowing."
+  ],
+  "quiz": [
+   "Make a crop calendar for your region.",
+   "How do IMD weather advisories help a farmer?"
+  ],
+  "labels": [
+   "Crop calendar",
+   "India's farming heritage",
+   "Agro-climatic relationship",
+   "Hands-on skills"
+  ],
+  "visuals": [
+   "3 seasons",
+   "old and new",
+   "IMD",
+   "soil test"
+  ]
+ },
+ "9-iekv1-2": {
+  "summary": "This chapter teaches rooftop gardening: growing vegetables, fruits, herbs and flowers in pots, grow bags or beds on roofs. Rooftop gardens cool buildings, cut air pollution, create calm green spaces and give homes for small animals; even 1 square metre can give about 10 kg of vegetables a year. Students scope the work, visit sites, design a layout, choose materials and tools, prepare potting mix, run a germination test, sow, maintain and harvest.",
+  "ideas": [
+   "They cool buildings, reduce pollution and connect people with nature.",
+   "About 10 kg of vegetables a year from 1 square metre.",
+   "Choose plants with a 2 to 3 month life cycle and little water, and plan sunlight, pot weight and layout.",
+   "Prepare potting mix, test germination, sow, water, protect, record growth and harvest."
+  ],
+  "quiz": [
+   "Design a rooftop garden for your school with five plants.",
+   "Why must heavy pots be placed near the edge of a roof?"
+  ],
+  "labels": [
+   "Why rooftop gardens",
+   "Small space, real yield",
+   "Planning",
+   "Growing"
+  ],
+  "visuals": [
+   "green roof",
+   "1 m² → 10 kg",
+   "layout",
+   "germination test"
+  ]
+ },
+ "9-iekv1-3": {
+  "summary": "This chapter introduces precision farming: giving plants exactly the right water, nutrients and care at the right time, using science and technology. It compares traditional and precision farming, shows satellite and drone 'health maps', and uses drip irrigation, sensors, greenhouses and shade nets. Students set up a humidity chamber for seedlings, build a low tunnel, estimate compost and prepare a lactic acid bacteria bio-fertiliser.",
+  "ideas": [
+   "Exactly what plants need, consistently, saving water, fertiliser and pesticide.",
+   "Remote sensing health maps, drip irrigation, sensors and data-based decisions.",
+   "Greenhouses, shade nets and low tunnels control temperature, humidity and light.",
+   "Estimate compost and prepare a LAB culture bio-fertiliser."
+  ],
+  "quiz": [
+   "How does a health map help a farmer decide where to irrigate?",
+   "Compare traditional and precision sowing."
+  ],
+  "labels": [
+   "Meaning of precision",
+   "Technology",
+   "Protected cultivation",
+   "Organic inputs"
+  ],
+  "visuals": [
+   "right amount, right time",
+   "drone imagery",
+   "low tunnel",
+   "bio-fertiliser"
+  ]
+ },
+ "9-iekv1-4": {
+  "summary": "This chapter adds more vocations in working with life forms. Mushroom cultivation grows mushrooms from spawn on sterilised substrate in moist, dark, cool conditions (25-30 °C, 80-90 per cent humidity), harvesting firm white caps. Poultry can be kept in small spaces with good housing, feed, clean water and dry bedding. Aquaponics combines fish and soil-less plant growing in one system with a pump and aerator.",
+  "ideas": [
+   "Grow from spores through mycelium; spawn is added to sterilised substrate and incubated.",
+   "25-30 °C, 80-90 per cent humidity, hygiene and only known edible varieties.",
+   "Good housing, balanced feed, clean water and dry bedding keep birds healthy; brooders warm chicks.",
+   "Fish waste feeds plants and plants clean the water; a pump circulates and an aerator adds oxygen."
+  ],
+  "quiz": [
+   "List the safety steps for growing mushrooms.",
+   "How do fish and plants help each other in aquaponics?"
+  ],
+  "labels": [
+   "Mushrooms",
+   "Mushroom conditions",
+   "Poultry",
+   "Aquaponics"
+  ],
+  "visuals": [
+   "spawn → mycelium",
+   "damp, not soggy",
+   "coop and brooder",
+   "fish + plants"
+  ]
+ },
+ "9-iekv1-5": {
+  "summary": "This chapter introduces shaping materials into products. It recalls India's skills: standard Harappan bricks, the cast Dancing Girl, the rust-resistant iron pillar at the Qutub complex, and temples at Ellora, Konark and Thanjavur. Students explore materials and their properties, common processes like measuring, cutting, joining and finishing, measuring tools, technical drawings, safety and quality, and related vocations.",
+  "ideas": [
+   "Harappans mass-produced standard bricks; the Dancing Girl was cast; the iron pillar has not rusted.",
+   "Choose materials by their properties for each product.",
+   "Measuring, marking, cutting, joining and finishing, with the right measuring tools.",
+   "Read and make simple technical drawings; follow safety and quality rules."
+  ],
+  "quiz": [
+   "Pick an object at home and list the materials and processes used to make it.",
+   "Why is a technical drawing useful before making something?"
+  ],
+  "labels": [
+   "Heritage of making",
+   "Materials",
+   "Processes and tools",
+   "Drawings and safety"
+  ],
+  "visuals": [
+   "Delhi iron pillar",
+   "wood, metal, clay",
+   "measure twice",
+   "technical drawing"
+  ]
+ },
+ "9-iekv1-6": {
+  "summary": "This chapter is about construction, the building of structures we use daily, from cave shelters and mud homes to multi-storey buildings, roads, bridges and dams like the 261 m Tehri dam on the Bhagirathi. Students learn the basic elements of a building, prepare a technical drawing and bill of materials, mark the layout, prepare a foundation, lay bricks, and finish with curing, plastering and painting.",
+  "ideas": [
+   "Construction gives safe homes, schools, hospitals, roads and bridges and supports national progress.",
+   "India built over 6,138 dams since Independence; Tehri dam is 261 m high.",
+   "A technical drawing and a bill of materials come before building.",
+   "Mark the layout, prepare the foundation, lay bricks, then cure, plaster and paint."
+  ],
+  "quiz": [
+   "Prepare a bill of materials for a small brick planter.",
+   "Why is curing important for cement work?"
+  ],
+  "labels": [
+   "Why we build",
+   "Dams",
+   "Planning",
+   "Building steps"
+  ],
+  "visuals": [
+   "shelter",
+   "Tehri dam",
+   "bill of materials",
+   "brick laying"
+  ]
+ },
+ "9-iekv1-7": {
+  "summary": "This chapter is about apparel. Clothing began with skins and natural materials and goes back in India to the Sindhu-Sarasvati civilisation; today it reflects personality, culture and fashion. It explains links between the textile, apparel and fashion industries, and teaches technical drawing of a garment, choosing fabric and tools, a bill of materials, marking and cutting, hand and machine stitches, finishing, packaging and labelling.",
+  "ideas": [
+   "Clothes protect us and show personality, culture and trends; traditional embroidery now reaches global fashion.",
+   "Textile makes fibre, yarn and fabric; apparel makes clothes; fashion creates branded, occasion-specific styles.",
+   "Technical drawing, fabric choice by properties, tools and a bill of materials.",
+   "Mark and cut fabric, practise stitches, stitch by hand or machine, then finish, package and label."
+  ],
+  "quiz": [
+   "Sketch a simple bag and list what you need to make it.",
+   "How did traditional weaving get revived?"
+  ],
+  "labels": [
+   "Clothing and culture",
+   "Three linked industries",
+   "Planning a garment",
+   "Making"
+  ],
+  "visuals": [
+   "embroidered jacket",
+   "textile → apparel → fashion",
+   "pattern",
+   "running stitch"
+  ]
+ },
+ "9-iekv1-8": {
+  "summary": "This chapter adds more vocations in working with machines and materials, each with materials, quality and safety rules and key steps: sheet metal work (cutting, bending, riveting thin steel or aluminium sheets into items like dustpans), plumbing (installing and repairing pipe systems), food processing (cleaning, drying, cooking and packing food safely), furniture making, and pottery.",
+  "ideas": [
+   "Make a cardboard prototype, mark with a scriber, cut with tin snips, rivet and remove burrs.",
+   "Plan pipe routes, choose fittings, fix leaks and check flow.",
+   "Turn raw food into safe, longer-lasting products by cleaning, drying, cooking and packing.",
+   "Design stools or shelves and finish with polish; shape, dry and fire clay pots."
+  ],
+  "quiz": [
+   "Why make a cardboard prototype before cutting metal?",
+   "List hygiene rules for food processing."
+  ],
+  "labels": [
+   "Sheet metal",
+   "Plumbing",
+   "Food processing",
+   "Furniture and pottery"
+  ],
+  "visuals": [
+   "dustpan",
+   "pipes",
+   "pickles, chips",
+   "stool, pot"
+  ]
+ },
+ "9-iekv1-9": {
+  "summary": "This chapter introduces personal and lifestyle services, work oriented to the well-being of self and others. Services can be informal, voluntary or professional, and all deserve equal dignity. It links service to the Indian ideas of seva (selfless service) and sahabhagita (working together), notes the service sector gives about 55 per cent of GVA, and covers the value chain, service orientation, service environments, consent and quality criteria.",
+  "ideas": [
+   "Personal services for well-being, like a parent cooking or a vendor feeding people.",
+   "Informal, voluntary and professional service share the value of meeting others' needs.",
+   "About 55 per cent of GVA and 30 per cent of the workforce (Economic Survey 2024-25).",
+   "Plan the value chain, create a welcoming environment, take consent and check quality."
+  ],
+  "quiz": [
+   "Describe a service someone gives you daily and how you could thank them.",
+   "Why is consent important before giving a service?"
+  ],
+  "labels": [
+   "What human services are",
+   "Dignity of all work",
+   "Service sector",
+   "Doing it well"
+  ],
+  "visuals": [
+   "nourishment",
+   "seva, sahabhagita",
+   "55% GVA",
+   "consent form"
+  ]
+ },
+ "9-iekv1-10": {
+  "summary": "This chapter is about healthcare services close to where people live. Health depends daily on clean surroundings, safe water, nutrition, activity, mental well-being and timely care. ANMs and ASHA workers link villages with formal medical care and were honoured as Corona Warriors. The Charaka-samhita set out principles of healthy living. Students plan a health service such as a camp, with safety, hygiene, consent, promotion and feedback.",
+  "ideas": [
+   "Clean surroundings, safe water, good food, activity and mental well-being shape health.",
+   "ANMs focus on mothers, children and immunisation; ASHA workers spread awareness and give first aid.",
+   "The Charaka-samhita described healthy living, prevention and diagnosis.",
+   "Plan, take consent, follow hygiene, provide the service and collect feedback."
+  ],
+  "quiz": [
+   "Plan a simple health awareness camp for your school.",
+   "Why are ASHA workers important in villages?"
+  ],
+  "labels": [
+   "Health every day",
+   "ANMs and ASHAs",
+   "Indian tradition",
+   "Running a health service"
+  ],
+  "visuals": [
+   "prevention",
+   "Corona Warriors",
+   "Ayurveda",
+   "health camp"
+  ]
+ },
+ "9-iekv1-11": {
+  "summary": "This chapter is about tourism. India's land, language, food and stories change every few kilometres, and the 'Incredible India' campaign began in 2002. Travel helps people rest, learn and spread equality and compassion, and many workers like guides, drivers and artisans make it possible, in the spirit of Atithi Devo Bhava. Students plan a local tourism service with consent, safety, hygiene, promotion and feedback.",
+  "ideas": [
+   "Culture, monuments, landscapes, food, festivals and museums attract visitors.",
+   "The Ministry of Tourism launched the campaign in 2002.",
+   "Guides, storytellers, drivers, artisans, photographers and hospitality staff.",
+   "Identify a local attraction, prepare, take consent, deliver and collect feedback."
+  ],
+  "quiz": [
+   "Plan a heritage walk in your town.",
+   "How can tourism help local artisans?"
+  ],
+  "labels": [
+   "India's variety",
+   "Incredible India",
+   "People behind travel",
+   "Planning a service"
+  ],
+  "visuals": [
+   "every few km",
+   "2002",
+   "Atithi Devo Bhava",
+   "heritage walk"
+  ]
+ },
+ "9-iekv1-12": {
+  "summary": "This chapter adds more human-service vocations, each with materials, quality and safety rules and steps: hospitality (welcoming and caring for visitors with etiquette and inclusion), event management (planning and running events), data-based services (collecting and analysing information responsibly), interior design (planning comfortable indoor spaces), and helping citizens access services and fill forms, which supports transparency and inclusion.",
+  "ideas": [
+   "Greet guests politely, keep spaces clean and safe, include elders and persons with disabilities.",
+   "Plan the purpose, venue, schedule, safety and crowd flow, then reflect.",
+   "Collect, organise and analyse data carefully to support decisions.",
+   "Plan comfortable indoor spaces; help people find information and fill forms."
+  ],
+  "quiz": [
+   "Plan the hospitality desk for your school's annual day.",
+   "Why must guests' phone numbers and photos not be shared without consent?"
+  ],
+  "labels": [
+   "Hospitality",
+   "Event management",
+   "Data-based services",
+   "Interior design and citizen help"
+  ],
+  "visuals": [
+   "guest experience",
+   "school event",
+   "survey",
+   "access to benefits"
+  ]
+ },
+ "9-iemr1-1": {
+  "summary": "This opening section of Madhurima traces the history of the arts through four broad time periods: prehistoric rock art like Bhimbetka and Lakhudiyar; the Sindhu-Sarasvati civilisation's pottery, seals and bronze figurines; 500 BCE to 600 CE with the Sarnath lion capital, stupas, Ajanta murals and texts like the Natyashastra; and 600 to 1200 CE with temples, Chola bronzes and Bhakti traditions. It compares these with art in Mesopotamia, Egypt, China, Greece and Rome.",
+  "ideas": [
+   "Rock paintings at Bhimbetka and Lakhudiyar tell us about life before writing.",
+   "Painted pottery, seals with script, jewellery and bronze figurines show great skill.",
+   "The Sarnath lion capital, stupas, Ajanta and Sittannavasal murals, and the Natyashastra.",
+   "Rock-cut and structural temples, Chola bronzes and Bhakti poetry shaped music and dance."
+  ],
+  "quiz": [
+   "Make a timeline card of one artwork from each period.",
+   "How did Bhakti poetry influence music and dance?"
+  ],
+  "labels": [
+   "Prehistoric art",
+   "Sindhu-Sarasvati",
+   "500 BCE to 600 CE",
+   "600 to 1200 CE"
+  ],
+  "visuals": [
+   "rock shelters",
+   "unicorn seal",
+   "Ajanta",
+   "Chola bronze"
+  ]
+ },
+ "9-iemr1-2": {
+  "summary": "This chapter, Introduction to the History of Arts, explains India's 5,000-year heritage seen in artefacts, monuments, manuscripts, instruments, masks and performances. Ancient texts list 64 kalas, from painting and music to cooking and even waking someone with music. UNESCO divides heritage into tangible (objects, monuments) and intangible (living traditions). Oral traditions passed on through the guru-shishya parampara link to the ideas of shruti (what is heard) and smriti (what is remembered and written).",
+  "ideas": [
+   "Arts and skills for holistic development: painting, music, crafts, drama, medicine, cuisine and more.",
+   "Texts, inscriptions, artworks and artefacts help us rebuild the history of performing arts.",
+   "Objects and monuments are tangible heritage; living traditions are intangible.",
+   "Learning by careful listening in the guru-shishya tradition; epics and Puranas belong to smriti."
+  ],
+  "quiz": [
+   "List two tangible and two intangible heritage examples from your region.",
+   "Which of the 64 kalas would you like to learn and why?"
+  ],
+  "labels": [
+   "64 kalas",
+   "Evidence",
+   "Tangible and intangible",
+   "Shruti and smriti"
+  ],
+  "visuals": [
+   "64 arts",
+   "read captions",
+   "Chhau mask",
+   "oral tradition"
+  ]
+ },
+ "9-iemr1-3": {
+  "summary": "This opening section on Theatre quotes Kalidasa's Malavikagnimitram: drama is a visual offering that portrays the many emotions of people and pleases all tastes. It says theatre is about exploring and interpreting rather than right answers, can be made in any empty space, and helps students express ideas, reflect on society, build empathy and become responsible citizens. Everyone has a role: acting, writing, designing or organising.",
+  "ideas": [
+   "Drama shows the world's emotions and caters to the diverse tastes of all people.",
+   "Theatre grows through experiment, interpretation and imagination.",
+   "A classroom, corridor or playground can become a forest or a courtroom.",
+   "Acting, writing, designing, organising and observing all contribute."
+  ],
+  "quiz": [
+   "Turn your classroom into a setting for a scene. What would you change?",
+   "How can theatre help people think about social issues?"
+  ],
+  "labels": [
+   "Kalidasa's view",
+   "No single right answer",
+   "Any space is a stage",
+   "Every role matters"
+  ],
+  "visuals": [
+   "Malavikagnimitram",
+   "try, fail, improvise",
+   "empty space",
+   "collaboration"
+  ]
+ },
+ "9-iemr1-4": {
+  "summary": "This chapter, The Stage Is Yours (Hasya rasa), revisits basics with the witty Vidushaka: body language, expression and voice, improvisation and story building with a beginning, middle and end. It recalls the navarasa from the Natyashastra and guides students to form an inclusive theatre team of six to eight, name it, design a logo, define a purpose and create a short performance.",
+  "ideas": [
+   "A theatre artist can be an actor, storyteller, creator and team player.",
+   "Body language, voice and expression, improvisation and story structure.",
+   "Nine emotions: shringara, vira, karuna, raudra, bhayanaka, bibhatsa, hasya, adbhuta and shanta.",
+   "Form a team, choose a name and logo, set a purpose and perform."
+  ],
+  "quiz": [
+   "Choose a name and purpose for your theatre team.",
+   "Show one rasa using only body language."
+  ],
+  "labels": [
+   "Many roles",
+   "Basics with Vidushaka",
+   "Navarasa",
+   "Your team"
+  ],
+  "visuals": [
+   "collaboration",
+   "Vidushaka",
+   "9 rasas",
+   "team identity"
+  ]
+ },
+ "9-iemr1-5": {
+  "summary": "This chapter, Symbols and Metaphors on Stage (Shringara rasa), explains that everything on stage communicates: lights, props, sets, music and costumes. Symbolism is when an object, action, colour, sound or movement stands for a deeper meaning, like a lamp for hope or a closed door for fear or opportunity. Metaphors compare one thing to another to express abstract ideas, and students learn to use both carefully in their own scenes.",
+  "ideas": [
+   "Props, lights, set levels and even a red scarf tell the audience something.",
+   "An object, colour or sound represents a deeper idea: a lamp for hope.",
+   "Comparisons that let the stage express abstract ideas.",
+   "Every element must be considered before it goes on stage."
+  ],
+  "quiz": [
+   "Design a stage set for 'hope' using three objects.",
+   "What could a closed door symbolise in a play?"
+  ],
+  "labels": [
+   "Everything speaks",
+   "Symbolism",
+   "Metaphor",
+   "Choose with care"
+  ],
+  "visuals": [
+   "stage set",
+   "single lamp",
+   "door as opportunity",
+   "intentional design"
+  ]
+ },
+ "9-iemr1-6": {
+  "summary": "This chapter, Creativity in Light and Sound (Adbhuta rasa), shows how stage lighting shapes colour, mood and worlds. Light on stage moved from sunlight and fire to candles, lamps, tungsten bulbs and now LEDs, which give designers great control. We see objects because light reflects from them. Sound design captures speech, instruments and recorded audio through microphones such as dynamic and lapel mics, and mixes them for the audience.",
+  "ideas": [
+   "Designers use colour and light to build moods and fantasy settings.",
+   "Sunlight, fire, candles and lamps, then tungsten bulbs, and now LED lighting.",
+   "Objects are visible when light reflects off them into our eyes.",
+   "Inputs like dynamic and lapel microphones capture voices and music for mixing and output."
+  ],
+  "quiz": [
+   "Plan the lighting for a scary scene and a happy scene.",
+   "Why might an actor wear a lapel mic?"
+  ],
+  "labels": [
+   "Light creates worlds",
+   "History of stage light",
+   "How we see",
+   "Sound design"
+  ],
+  "visuals": [
+   "Adbhuta rasa",
+   "LED",
+   "reflection",
+   "lapel mic"
+  ]
+ },
+ "9-iemr1-7": {
+  "summary": "This chapter, From Vision to Performance: Direction and Acting (Vira rasa), shows the director as the guiding vision who plans actors, dialogues, movements, entries and exits, props, costumes, light and sound. It explains blocking, deciding actors' positions and movements. Acting draws on the Natyashastra's four abhinayas (angika, vachika, aharya, sattvika) and on methods of Stanislavsky and Strasberg like emotional truth, the 'magic if' and inner monologue.",
+  "ideas": [
+   "Shapes how the story looks and feels, arranging people, props, light and sound.",
+   "Deciding where actors stand and move, which props they use, and why.",
+   "Angika (body), vachika (speech), aharya (costume and make-up) and sattvika (inner feeling).",
+   "Emotional truth, the 'magic if' and inner monologue make a character real."
+  ],
+  "quiz": [
+   "Direct a two-minute scene: plan entries, exits and blocking.",
+   "Use the 'magic if' to describe how your character feels."
+  ],
+  "labels": [
+   "The director",
+   "Blocking",
+   "Chaturvidha abhinaya",
+   "Acting methods"
+  ],
+  "visuals": [
+   "'Alright, pause!'",
+   "stage left, stage right",
+   "4 abhinayas",
+   "what if?"
+  ]
+ },
+ "9-iemr1-8": {
+  "summary": "This opening section on Music begins with a verse from the Sangitaratnakara: nada (musical sound) produces letters, letters form words, words form sentences, so the whole world rests on nada. It invites students to go deeper into music in Grade 9, exploring how communities, regions and people have contributed to India's vast ocean of genres, and how music expresses devotion, patriotism, stories, work and the environment.",
+  "ideas": [
+   "The Sangitaratnakara says the world is based on nada, musical sound.",
+   "Music expresses chanting, patriotism, devotion, stories and daily life.",
+   "Different regions and people add to India's ocean of musical genres.",
+   "Music is learned closely from a teacher, as in bansuri lessons."
+  ],
+  "quiz": [
+   "Which songs are sung at important moments in your family?",
+   "How does music express the work people do?"
+  ],
+  "labels": [
+   "Nada",
+   "Many expressions",
+   "Genres from communities",
+   "Guru-shishya"
+  ],
+  "visuals": [
+   "nada → words",
+   "themes",
+   "vidha",
+   "bansuri"
+  ]
+ },
+ "9-iemr1-9": {
+  "summary": "This chapter, Music and Us, shows how music is part of lullabies, weddings and daily life, and connects us to emotions and roots. It explains genre (vidha) as a category defined by instruments, singing style, rhythm and origin, and shaili as a style within it, with examples from Kala Utsav. The story of Kumar Gandharva, who lost his voice to illness and found new music by listening to folk songs, bells and birds, shows the power of active listening.",
+  "ideas": [
+   "Lullabies, wedding songs and humming show music in everyday life.",
+   "A genre is a category with typical features; shaili is a style within it.",
+   "Kala Utsav shows flute and bhortal from Assam and pena from Manipur.",
+   "Kumar Gandharva found deeper music by listening to folk songs, bells and birds."
+  ],
+  "quiz": [
+   "Listen to a song and note its instruments, rhythm and singing style.",
+   "What can Kumar Gandharva's story teach a learner?"
+  ],
+  "labels": [
+   "Music in life",
+   "Genre and shaili",
+   "India's diversity",
+   "Active listening"
+  ],
+  "visuals": [
+   "lullaby",
+   "vidha",
+   "Kala Utsav",
+   "listen deeply"
+  ]
+ },
+ "9-iemr1-10": {
+  "summary": "This chapter, The Science of Music, shows music as both art and science, linked to physics, biology and maths. Instruments fall into categories like string (tata), wind (sushira) and others. C.V. Raman found that the mridangam and tabla give rich, tunable sounds because of the black karanai or syahi patch. A rubber-band model shows that tightening a string raises pitch, a hollow box makes it louder, and thickness or material changes the sound.",
+  "ideas": [
+   "Music can be enjoyed and also studied through physics, biology and maths.",
+   "He showed the karanai or syahi patch makes mridangam and tabla sound rich and tunable.",
+   "Tightening a string raises the pitch; loosening lowers it.",
+   "A hollow box makes sound louder; string thickness and material change the tone."
+  ],
+  "quiz": [
+   "Build a rubber-band instrument and record how pitch changes.",
+   "Why does a guitar have a hollow body?"
+  ],
+  "labels": [
+   "Art and science",
+   "C.V. Raman",
+   "Pitch",
+   "Loudness and tone"
+  ],
+  "visuals": [
+   "sound waves",
+   "Nobel laureate",
+   "tight = higher",
+   "resonance"
+  ]
+ },
+ "9-iemr1-11": {
+  "summary": "This chapter, Raga and Tala, revises nada, shruti, svara and the three saptaks (mandra, madhya, tara). There are 7 svaras; S and P are fixed (achala), while R, G, M, D and N have variants, giving 12 note positions shared by Hindustani and Carnatic music under different names. Ragas are classified by notes and have arohana and avarohana. Tala terms include theka, matra, vibhag and tali, with compositions to learn.",
+  "ideas": [
+   "Nada, shruti, svara and saptak (mandra, madhya, tara).",
+   "S and P are fixed; R G M D N each have two variants.",
+   "Ragas are grouped by their notes and move in arohana and avarohana.",
+   "Theka is the basic pattern, matra a beat, vibhag a section, tali a stressed beat."
+  ],
+  "quiz": [
+   "Sing the arohana and avarohana of a raga you know.",
+   "Clap a tala and mark the tali beats."
+  ],
+  "labels": [
+   "Building blocks",
+   "12 note positions",
+   "Raga",
+   "Tala"
+  ],
+  "visuals": [
+   "SRGMPDN",
+   "achala and chala",
+   "ascend, descend",
+   "rhythm cycle"
+  ]
+ },
+ "9-iemr1-12": {
+  "summary": "This chapter, Music Travels Around the World, shows how migration carries music. When people settle in a new country they form a diaspora, and their music keeps links with home, bonds communities and blends with local sounds into new hybrid genres. Examples include Chutney music, born from Bhojpuri songs and the dholak meeting Caribbean soca and calypso, and Bhangra, taken by Punjabi migrants to the UK between the 1950s and 1980s.",
+  "ideas": [
+   "People carry their music when they move, and it blends with local sounds.",
+   "It links them to home, bonds communities and expresses their feelings.",
+   "Bhojpuri folk and dholak blended with Caribbean soca and calypso.",
+   "Punjabi migrants brought dhol-based Bhangra to the UK."
+  ],
+  "quiz": [
+   "Find a song that mixes Indian and foreign styles. What is blended?",
+   "Why do migrants hold on to their music?"
+  ],
+  "labels": [
+   "Music and migration",
+   "Why migrants keep music",
+   "Chutney music",
+   "Bhangra in the UK"
+  ],
+  "visuals": [
+   "diaspora",
+   "identity",
+   "Caribbean",
+   "1950s-1980s"
+  ]
+ },
+ "9-iemr1-13": {
+  "summary": "This opening section on Dance recalls the Natyashastra's four abhinayas: angika (body), vachika (speech), aharya (costume and make-up) and sattvika (mental states and emotions), with Tamil folk dances like Poikkal Kudirai, Oyilattam and Silambattam. In Grade 9, students revise posture, movement and rhythm and learn abhinaya, choreography and global dance forms.",
+  "ideas": [
+   "Angika, vachika, aharya and sattvika are the pillars of expression.",
+   "Tamil Nadu's Poikkal Kudirai, Oyilattam and Silambattam.",
+   "Posture, line, rhythm, abhinaya, choreography and global forms.",
+   "Activities can be adapted to students' own region."
+  ],
+  "quiz": [
+   "Name a folk dance from your state and its occasion.",
+   "Which abhinaya do you find easiest to show?"
+  ],
+  "labels": [
+   "Four abhinayas",
+   "Folk traditions",
+   "Grade 9 goals",
+   "Local context"
+  ],
+  "visuals": [
+   "chaturvidha abhinaya",
+   "folk dance",
+   "learning path",
+   "adapt"
+  ]
+ },
+ "9-iemr1-14": {
+  "summary": "This chapter, Components of Dance, describes dance as both ancient and ever new, like the Ganga's fresh waters. It teaches sausthava, the balanced aligned posture with ears, shoulders and waist in one line, and revises footwork, hand gestures, rhythm, tempo and mood. It links nritta, nritya, abhinaya, rasa and rhythm, and shows folk forms like the Koli dance of Maharashtra's fishing community, presented at the first Republic Day parade in 1950.",
+  "ideas": [
+   "Dance is 'nitya nutana aur puratana': ancient, yet fresh each time it is practised.",
+   "Stand poised with ears, shoulders and waist aligned and weight even on both feet.",
+   "Footwork, hastas, rhythm, tempo and mood combine in a sequence.",
+   "Koli dance mimes rowing boats and casting nets; it was at the first Republic Day parade."
+  ],
+  "quiz": [
+   "Practise sausthava and describe how your body feels.",
+   "Create a short sequence showing the work of a farmer or fisher."
+  ],
+  "labels": [
+   "Old yet new",
+   "Sausthava",
+   "Elements",
+   "Folk storytelling"
+  ],
+  "visuals": [
+   "like the Ganga",
+   "aligned posture",
+   "tempo",
+   "Koli"
+  ]
+ },
+ "9-iemr1-15": {
+  "summary": "This chapter, Dance as Visual Storytelling, describes Indian dance as drishya-kavya, visual poetry, telling stories from Kalidasa's Abhijnana-Shakuntalam to Romeo and Juliet in Kathak, the dice game from the Mahabharata in Kathakali, harvest cycles and daily life. Students creatively explore angika abhinaya through movements like sthana, chari, gati, bhramari and hastas, and also vachika and aharya abhinaya.",
+  "ideas": [
+   "Dance uses movement, gesture and expression to tell stories clearly.",
+   "From Shakuntalam and the Mahabharata to Shakespeare and harvest scenes.",
+   "Sthana, chari, gati, utplavana, bhramari and hastas form a dance's vocabulary.",
+   "Voice or narration and costumes add meaning to the story."
+  ],
+  "quiz": [
+   "Tell a short story from your life through dance gestures.",
+   "How does a costume help tell a story?"
+  ],
+  "labels": [
+   "Visual poetry",
+   "Many stories",
+   "Angika abhinaya",
+   "Vachika and aharya"
+  ],
+  "visuals": [
+   "drishya-kavya",
+   "Kathakali, Kathak",
+   "sculpturesque pose",
+   "costume"
+  ]
+ },
+ "9-iemr1-16": {
+  "summary": "This chapter, Cultural Connections Through Dance, shows how dance connects people across borders. Dandiya and Bhangra travelled with the diaspora and are now enjoyed worldwide. In India there are dances for every stage of life: Badhai and Sohar for birth, Khoriya and Chholiya for weddings, and Nata Sankirtana in Manipur's funeral rituals. Students create a sequence inspired by Indian and global forms.",
+  "ideas": [
+   "Dandiya and Bhangra are enjoyed worldwide, from Birmingham flashmobs to NBA games.",
+   "Badhai (MP) and Sohar (Bihar) for birth; Khoriya and Chholiya for weddings.",
+   "Nata Sankirtana is part of funeral rituals in Manipur.",
+   "Sharing dance builds understanding between cultures."
+  ],
+  "quiz": [
+   "Which dance is performed at weddings in your family or region?",
+   "Create a short sequence mixing an Indian and a global dance form."
+  ],
+  "labels": [
+   "Beyond borders",
+   "Dances for life events",
+   "Ritual dance",
+   "Mutual respect"
+  ],
+  "visuals": [
+   "global Bhangra",
+   "life cycle",
+   "Manipur",
+   "connection"
+  ]
+ },
+ "9-iemr1-17": {
+  "summary": "This chapter, Dance Choreography, explains choreography (nritya-samrachana) as creating and arranging movements into a visual pattern, like a river shaped by rocks. Sage Bharata described pindibandhas, group formations of clustering, weaving and linking, more than 2,000 years ago. Choreographers work with dancers to shape ideas, use space, directions and formations, and choose an instrumental, lyrical or other soundscape.",
+  "ideas": [
+   "Creating and arranging movements, placements, directions and pauses.",
+   "Bharata's group formations: clustering, weaving, linking and moving together.",
+   "The choreographer and dancers experiment and refine ideas together.",
+   "Formations, travelling patterns and the soundscape shape the piece."
+  ],
+  "quiz": [
+   "Plan a group dance with three formations.",
+   "How would you choreograph a river flowing around rocks?"
+  ],
+  "labels": [
+   "What choreography is",
+   "Pindibandhas",
+   "Collaboration",
+   "Space and sound"
+  ],
+  "visuals": [
+   "nritya-samrachana",
+   "Natyashastra",
+   "teamwork",
+   "circle formation"
+  ]
+ },
+ "9-ihga1-1": {
+  "summary": "प्रेमचंद (1880-1936) की कहानी ‘दो बैलों की कथा’ में झूरी के दो बैल हीरा और मोती आपस में गहरे मित्र हैं। झूरी का साला उन्हें अपने घर ले जाता है जहाँ उन्हें सूखा भूसा मिलता है; भैरो की छोटी लड़की उन्हें रोटियाँ खिलाती है। वे काँजीहौस में बंद होते हैं, वहाँ के जानवरों को छुड़ाते हैं, नीलामी में एक दढ़ियल को बेचे जाते हैं और अंत में अपने घर लौट आते हैं। कहानी किसानों और पशुओं के भावनात्मक संबंध और स्वतंत्रता के लिए बार-बार संघर्ष का संदेश देती है।",
+  "ideas": [
+   "प्रेमचंद का मूल नाम धनपत राय था; उनकी कहानियाँ मानसरोवर के आठ भागों में हैं।",
+   "दोनों बैल मूक भाषा में बात करते, एक-दूसरे को चाटकर प्रेम जताते और ज़्यादा बोझ खुद उठाना चाहते।",
+   "काँजीहौस और नीलामी से बचकर वे अपने घर लौटते हैं; आज़ादी संघर्ष से मिलती है।",
+   "कहानी पंचतंत्र और हितोपदेश की पशु-कथा परंपरा को आगे बढ़ाती है।"
+  ],
+  "quiz": [
+   "हीरा और मोती के स्वभाव में क्या अंतर था?",
+   "यह कहानी स्वतंत्रता आंदोलन से कैसे जुड़ती है?"
+  ],
+  "labels": [
+   "लेखक",
+   "हीरा-मोती",
+   "संघर्ष",
+   "परंपरा"
+  ],
+  "visuals": [
+   "प्रेमचंद",
+   "मित्रता",
+   "स्वतंत्रता",
+   "पशु-कथा"
+  ]
+ },
+ "9-ihga1-2": {
+  "summary": "पदुमलाल पुन्नालाल बख्शी (1894-1971) के निबंध ‘क्या लिखूँ?’ में लेखक निबंध की रचना प्रक्रिया समझाते हैं। वे ‘दूर के ढोल सुहावने’ और ‘समाज-सुधार’ दो विषयों पर निबंध लिखने की कठिनाइयों की चर्चा करते हैं और ए.जी. गार्डिनर जैसे विद्वानों के विचार रखते हैं। आत्मपरक शैली में लेखक सीधे पाठकों से संवाद करता है।",
+  "ideas": [
+   "बख्शी जी कुशल आलोचक, कवि और निबंधकार थे; उन्होंने सरस्वती पत्रिका का संपादन किया।",
+   "‘दूर के ढोल सुहावने’ और ‘समाज-सुधार’ पर लिखने की उलझन।",
+   "गार्डिनर के अनुसार लिखने की एक विशेष मानसिक स्थिति होती है।",
+   "लेखक पाठकों से बात करता है, जिससे निबंध जीवंत और आत्मीय बनता है।"
+  ],
+  "quiz": [
+   "‘दूर के ढोल सुहावने’ पर अपना छोटा निबंध लिखिए।",
+   "निबंध लिखने से पहले आप क्या तैयारी करते हैं?"
+  ],
+  "labels": [
+   "लेखक",
+   "दो विषय",
+   "रचना प्रक्रिया",
+   "आत्मपरक शैली"
+  ],
+  "visuals": [
+   "छत्तीसगढ़",
+   "विषय चयन",
+   "मनःस्थिति",
+   "संवाद"
+  ]
+ },
+ "9-ihga1-3": {
+  "summary": "शेखर जोशी (1932-2022) की कहानी ‘संवादहीन’ गाँव की एक बूढ़ी स्त्री ताई के अकेलेपन की कहानी है। बहू-बेटे शहरों में बस गए, बेटियाँ ब्याह कर चली गईं और बड़ा घर सूना खंडहर बन गया। अब ताई और पिंजड़े का तोता मिट्ठू ही एक-दूसरे का सहारा हैं; मिट्ठू ताई के लिए संवाद का माध्यम और ममता का केंद्र है। कहानी पलायन, अकेलेपन और आदर्श-यथार्थ के द्वंद्व को दिखाती है।",
+  "ideas": [
+   "शेखर जोशी ने मजदूरों और मध्यवर्गीय जीवन पर लिखा; पहला संग्रह कोसी का घटवार (1958)।",
+   "ताई कहतीं ‘कैसे नैया पार लगेगी?’ और मिट्ठू जवाब देता ‘राम-राम कहो’।",
+   "बहू-बेटे गाँव छोड़कर शहरों के हो गए, खेती-बाड़ी पराए हाथों में चली गई।",
+   "कहानी बुज़ुर्गों के अकेलेपन और संवाद की ज़रूरत को दिखाती है।"
+  ],
+  "quiz": [
+   "अपने आस-पास के बुज़ुर्गों का अकेलापन कैसे कम कर सकते हैं?",
+   "कहानी का शीर्षक ‘संवादहीन’ क्यों है?"
+  ],
+  "labels": [
+   "लेखक",
+   "ताई और मिट्ठू",
+   "पलायन",
+   "अकेलापन"
+  ],
+  "visuals": [
+   "अल्मोड़ा",
+   "तोता",
+   "सूना घर",
+   "संवाद"
+  ]
+ },
+ "9-ihga1-4": {
+  "summary": "‘ऐसी भी बातें होती हैं’ में यतींद्र मिश्र ‘भारत रत्न’ लता मंगेशकर से साक्षात्कार लेते हैं। इंदौर में जन्मी लता जी ने पाँच वर्ष की आयु में अपने पिता से संगीत की शिक्षा ली और जीवन भर संगीत को समर्पित रहीं। साक्षात्कार दिखाता है कि अनेक उतार-चढ़ाव और संघर्ष के बीच भी उन्होंने संगीत और परिवार दोनों के प्रति अपना दायित्व निभाया।",
+  "ideas": [
+   "प्रश्न-उत्तर के रूप में किसी व्यक्ति के जीवन और विचारों को जानना।",
+   "‘मेरी आवाज़ ही पहचान है’; उनकी आवाज़ विश्व भर में पहचानी जाती है।",
+   "पाँच वर्ष की उम्र में पिता से संगीत की प्रारंभिक शिक्षा।",
+   "संघर्षों के बीच संगीत और परिवार दोनों को सँभाला।"
+  ],
+  "quiz": [
+   "किसी प्रेरक व्यक्ति से साक्षात्कार के लिए पाँच प्रश्न बनाइए।",
+   "लता जी के जीवन से आप क्या सीखते हैं?"
+  ],
+  "labels": [
+   "साक्षात्कार विधा",
+   "लता मंगेशकर",
+   "आरंभ",
+   "दायित्व"
+  ],
+  "visuals": [
+   "प्रश्नोत्तर",
+   "भारत रत्न",
+   "इंदौर",
+   "समर्पण"
+  ]
+ },
+ "9-ihga1-5": {
+  "summary": "मोहन राकेश (1925-1972) का यात्रा-वृत्तांत ‘आखिरी चट्टान तक’ कन्याकुमारी की यात्रा का अनुभव है, जहाँ अरब सागर, हिंद महासागर और बंगाल की खाड़ी मिलते हैं। लेखक उस चट्टान को देखते हैं जिस पर स्वामी विवेकानंद ने समाधि लगाई थी, और सूर्योदय-सूर्यास्त, लहरों और तट-जीवन का सजीव वर्णन करते हैं। भाषा चित्रात्मक है और पाठक को लेखक के साथ यात्रा का अनुभव कराती है।",
+  "ideas": [
+   "मोहन राकेश ने आषाढ़ का एक दिन जैसे नाटक लिखे और सारिका का संपादन किया।",
+   "तीन समुद्रों का संगम; ‘सुनहले सूर्योदय और सूर्यास्त की भूमि’।",
+   "वह चट्टान जिस पर स्वामी विवेकानंद ने समाधि लगाई थी।",
+   "प्रकृति की भव्यता के साथ विस्मय, रोमांच और शांति का अनुभव।"
+  ],
+  "quiz": [
+   "अपनी किसी यात्रा का छोटा वृत्तांत लिखिए।",
+   "यात्रा-वृत्तांत को चित्रात्मक कैसे बनाया जाता है?"
+  ],
+  "labels": [
+   "लेखक",
+   "कन्याकुमारी",
+   "विवेकानंद शिला",
+   "मन की यात्रा"
+  ],
+  "visuals": [
+   "बहुमुखी",
+   "संगम",
+   "चट्टान",
+   "चित्रात्मक भाषा"
+  ]
+ },
+ "9-ihga1-6": {
+  "summary": "जगदीशचंद्र माथुर (1917-1978) का एकांकी ‘रीढ़ की हड्डी’ (1939) विवाह की परंपरागत व्यवस्था और स्त्री-शिक्षा पर रूढ़िगत सोच पर चोट करता है। रामस्वरूप अपनी पढ़ी-लिखी बेटी उमा की शिक्षा गोपालप्रसाद से छिपाते हैं, जो बेटे शंकर के लिए कम पढ़ी लड़की चाहते हैं। अंत में उमा साहस से बोलती है और कहती है कि जाकर पता लगाइए कि आपके बेटे के रीढ़ की हड्डी भी है या नहीं।",
+  "ideas": [
+   "एक अंक का नाटक; पात्र परिचय और मंच-निर्देश होते हैं।",
+   "उमा, रामस्वरूप, प्रेमा, शंकर, गोपालप्रसाद और रतन।",
+   "कम पढ़ी लड़की की माँग और विवाह में लेन-देन पर व्यंग्य।",
+   "पढ़ी-लिखी, सशक्त उमा आत्म-सम्मान के साथ सच कहती है।"
+  ],
+  "quiz": [
+   "शीर्षक ‘रीढ़ की हड्डी’ किसका प्रतीक है?",
+   "आज के समाज में यह एकांकी कितना प्रासंगिक है?"
+  ],
+  "labels": [
+   "एकांकी",
+   "पात्र",
+   "कुरीतियाँ",
+   "उमा का साहस"
+  ],
+  "visuals": [
+   "मंच",
+   "पात्र परिचय",
+   "व्यंग्य",
+   "रीढ़ = आत्म-सम्मान"
+  ]
+ },
+ "9-ihga1-7": {
+  "summary": "कन्हैयालाल मिश्र ‘प्रभाकर’ (1906-1995) का निबंध ‘मैं और मेरा देश’ व्यक्ति और राष्ट्र के अटूट संबंध को बताता है। व्यक्ति का हर कार्य उसके परिवार, क्षेत्र और देश की पहचान से जुड़ा होता है, इसलिए देश का सम्मान और नागरिक का सम्मान एक-दूसरे से जुड़े हैं। लेखक कहते हैं कि हर नागरिक देश के ‘शक्तिबोध’ और ‘सौंदर्यबोध’ को हानि न पहुँचाकर उसे सशक्त कर सकता है।",
+  "ideas": [
+   "पत्रकार और स्वतंत्रता सेनानी; पद्मश्री से सम्मानित।",
+   "व्यक्ति की पहचान परिवार, क्षेत्र और देश तक जुड़ी होती है।",
+   "नागरिक के अधिकार, कर्तव्य और कुशल नेतृत्व पर विचार।",
+   "हर नागरिक इन्हें मज़बूत कर देश की सेवा कर सकता है।"
+  ],
+  "quiz": [
+   "आप अपने देश का सम्मान बढ़ाने के लिए क्या कर सकते हैं?",
+   "‘शक्तिबोध’ को अपने शब्दों में समझाइए।"
+  ],
+  "labels": [
+   "लेखक",
+   "व्यक्ति और राष्ट्र",
+   "अधिकार और कर्तव्य",
+   "शक्तिबोध, सौंदर्यबोध"
+  ],
+  "visuals": [
+   "प्रभाकर",
+   "अटूट संबंध",
+   "नागरिकता",
+   "योगदान"
+  ]
+ },
+ "9-ihga1-8": {
+  "summary": "संत रैदास (रविदास) काशी के संत कवि थे जिन्होंने बाहरी आडंबर का खंडन कर मन की शुद्धता और आंतरिक भक्ति को सच्चा धर्म माना। उनके पद श्री गुरु ग्रंथ साहिब जी में भी शामिल हैं। पहले पद में भक्त और प्रभु का संबंध चंदन-पानी, घन-मोर, दीपक-बाती और मोती-धागे जैसा अटूट बताया गया है। दूसरे पद में भक्त तीर्थ-व्रत छोड़ सकता है पर प्रभु-चरणों की भक्ति नहीं।",
+  "ideas": [
+   "संत कवि; सरल ब्रजभाषा में भक्ति-रचनाएँ, रचनाएँ रैदास बानी में संकलित।",
+   "‘प्रभु जी तुम चंदन हम पानी’ — प्रभु और भक्त अलग नहीं।",
+   "घन-मोर, चंद-चकोर, दीपक-बाती, मोती-धागा, सोना-सुहागा।",
+   "तीर्थ-व्रत से बढ़कर मन की निष्ठा और विश्वास।"
+  ],
+  "quiz": [
+   "पहले पद की कोई दो उपमाएँ समझाइए।",
+   "रैदास बाहरी आडंबर का विरोध क्यों करते हैं?"
+  ],
+  "labels": [
+   "रैदास",
+   "अटूट संबंध",
+   "उपमाएँ",
+   "सच्ची भक्ति"
+  ],
+  "visuals": [
+   "काशी",
+   "चंदन-पानी",
+   "उपमा",
+   "आंतरिक भक्ति"
+  ]
+ },
+ "9-ihga1-9": {
+  "summary": "यह अंश तुलसीदास के ‘रामचरितमानस’ के बालकांड से है। सीता-स्वयंवर में श्रीराम द्वारा शिव-धनुष तोड़े जाने का समाचार सुनकर मुनि परशुराम क्रोधित होकर सभा में आते हैं; उनका कराल वेश देख सभी राजा भयभीत होकर प्रणाम करते हैं। तुलसीदास परशुराम के रोषपूर्ण, तेजस्वी रूप और राम-लक्ष्मण से उनके संवाद का वर्णन करते हैं। तुलसीदास ने रामचरितमानस अवधी में लिखा।",
+  "ideas": [
+   "रामचरितमानस, विनयपत्रिका, कवितावली के रचयिता; अवधी और ब्रज दोनों पर अधिकार।",
+   "सीता-स्वयंवर में शिव-धनुष टूटने पर परशुराम का आगमन।",
+   "‘देखत भृगुपति बेषु कराला’ — सभी राजा भय से व्याकुल।",
+   "विश्वामित्र राम-लक्ष्मण का परिचय कराते हैं, फिर संवाद आगे बढ़ता है।"
+  ],
+  "quiz": [
+   "परशुराम के स्वभाव की दो विशेषताएँ लिखिए।",
+   "लक्ष्मण और राम के उत्तरों में क्या अंतर है?"
+  ],
+  "labels": [
+   "तुलसीदास",
+   "प्रसंग",
+   "परशुराम का क्रोध",
+   "संवाद"
+  ],
+  "visuals": [
+   "1532-1623",
+   "बालकांड",
+   "रोष",
+   "चौपाई"
+  ]
+ },
+ "9-ihga1-10": {
+  "summary": "सूर्यकांत त्रिपाठी ‘निराला’ (1899-1961) की कविता ‘भारति, जय, विजय करे!’ देशप्रेम से भरी है। कवि भारत को ‘कनक-शस्य-कमलधरे’ कहकर उसकी कृषि-परंपरा और श्रम के सौंदर्य को दिखाता है। समुद्र भारत माता के चरण धोता है, लंका चरणों में कमल-सी है, और नदी, वन, फूल, हिमालय व गंगा उसके वस्त्र-आभूषण हैं। कवि भारत को चेतन सत्ता के रूप में देखता है जिसकी दिशाओं में ओंकार गूँजता है।",
+  "ideas": [
+   "छायावादी कवि जिन्होंने सबसे पहले मुक्त छंद का प्रयोग किया।",
+   "सुनहरी फसलों वाली धरती — कृषि और श्रम का सौंदर्य।",
+   "सागर चरण धोता है; वन, लता, फूल उसके वस्त्र।",
+   "दिशाओं में ओंकार की गूँज; अनेक स्वरों और विचारों से समृद्ध देश।"
+  ],
+  "quiz": [
+   "कविता में भारत के प्राकृतिक सौंदर्य के दो चित्र बताइए।",
+   "अपने राज्य की सुंदरता पर चार पंक्तियाँ लिखिए।"
+  ],
+  "labels": [
+   "निराला",
+   "कनक-शस्य",
+   "भारत माता",
+   "ओंकार"
+  ],
+  "visuals": [
+   "मुक्त छंद",
+   "फसल",
+   "देवी रूप",
+   "चेतना"
+  ]
+ },
+ "9-ihga1-11": {
+  "summary": "सुभद्रा कुमारी चौहान (1904-1948) की प्रसिद्ध कविता ‘झाँसी की रानी’ 1857 के स्वतंत्रता संग्राम की पृष्ठभूमि पर है। यह रानी लक्ष्मीबाई के जीवन, संघर्ष और विद्रोह से परिचय कराती है और वीरता, उत्साह और देशप्रेम जगाती है। कवयित्री स्वयं स्वतंत्रता सेनानी थीं और दो बार जेल गईं। कविता की कथात्मक शैली और गेयता उसे जीवंत बनाती है।",
+  "ideas": [
+   "स्वतंत्रता सेनानी; मुकुल, त्रिधारा, बिखरे मोती की रचनाकार।",
+   "‘चमक उठी सन् सत्तावन में वह तलवार पुरानी थी’।",
+   "रानी के साहस और देश के लिए बलिदान की कथा।",
+   "कथात्मक और गेय कविता जो जोश और साहस भरती है।"
+  ],
+  "quiz": [
+   "कविता की वे पंक्तियाँ लिखिए जो आपको सबसे प्रेरक लगीं।",
+   "रानी लक्ष्मीबाई से हम क्या सीखते हैं?"
+  ],
+  "labels": [
+   "कवयित्री",
+   "1857",
+   "लक्ष्मीबाई",
+   "शैली"
+  ],
+  "visuals": [
+   "प्रयागराज",
+   "स्वतंत्रता संग्राम",
+   "वीरता",
+   "गेयता"
+  ]
+ },
+ "9-ihga1-12": {
+  "summary": "भवानीप्रसाद मिश्र (1913-1985) ने 1942 के ‘भारत छोड़ो आंदोलन’ में भाग लिया और तीन वर्ष के कारावास के दौरान जेल में ‘घर की याद’ कविता लिखी। बरसात के दिन कवि को घर के एक-एक सदस्य — चार भाई, चार बहनें, माँ, पिता — याद आते हैं। कवि सावन के बादल से परिवार को संदेश भेजता है और आग्रह करता है कि वह जेल के कष्टों के बारे में न बताए, बल्कि उन्हें सांत्वना दे।",
+  "ideas": [
+   "स्वतंत्रता सेनानी; बुनी हुई रस्सी पर साहित्य अकादमी पुरस्कार।",
+   "1942 के आंदोलन में कारावास के समय लिखी गई कविता।",
+   "‘आज पानी गिर रहा है’ — वर्षा में घर का हर सदस्य याद आता है।",
+   "कवि बादल से कहता है कि घरवालों को दुखी न करे, सांत्वना दे।"
+  ],
+  "quiz": [
+   "कवि बादल से अपने कष्ट छिपाने को क्यों कहता है?",
+   "घर से दूर होने पर आपको सबसे ज़्यादा क्या याद आता है?"
+  ],
+  "labels": [
+   "कवि",
+   "जेल में रचना",
+   "परिवार की स्मृति",
+   "बादल संदेशवाहक"
+  ],
+  "visuals": [
+   "होशंगाबाद",
+   "भारत छोड़ो",
+   "चार भाई चार बहिनें",
+   "सावन"
+  ]
+ },
+ "9-ihsh1-1": {
+  "summary": "‘सत्यं शिवं सुन्दरं संस्कृतम्’ एक गीत है जो बताता है कि संस्कृत भारत की संपदा है और उसमें भारतीयों का ज्ञान-वैभव संचित है। गीत के अनुसार संस्कृत भारतीय एकता साधती है, मन का संस्कार करती है, वाणी को परिष्कृत करती है, सन्मार्ग की प्रेरणा देती है, विश्वबंधुत्व फैलाती है और धर्म, अर्थ, काम, मोक्ष — चारों पुरुषार्थ देती है।",
+  "ideas": [
+   "‘भारतीयैकतासाधकं संस्कृतम्’ — संस्कृत भारत की एकता साधती है।",
+   "‘सर्वमस्तिष्कसंस्कारकं, सर्ववाणीपरिष्कारकं’ — मन और वाणी को सुधारती है।",
+   "संस्कृत विश्वबंधुत्व, शांति और पंचशील की स्थापना करती है।",
+   "‘धर्मकामार्थमोक्षप्रदं’ — चारों पुरुषार्थ देने वाली।"
+  ],
+  "quiz": [
+   "गीत की कोई दो पंक्तियाँ गाकर उनका अर्थ बताइए।",
+   "भारतीय भाषाएँ सीखने में संस्कृत कैसे सहायक है?"
+  ],
+  "labels": [
+   "संस्कृत की महिमा",
+   "मन और वाणी",
+   "विश्वबंधुत्व",
+   "पुरुषार्थ"
+  ],
+  "visuals": [
+   "एकता",
+   "संस्कार",
+   "विश्व-कल्याण",
+   "सत्यं शिवं सुन्दरम्"
+  ]
+ },
+ "9-ihsh1-2": {
+  "summary": "‘सुखस्य मूलं धर्मः, धर्मस्य मूलम् अर्थः’ कौटिल्य के अर्थशास्त्र का सूत्र है। इसका आशय है कि सच्चे सुख का आधार धर्म है और धर्मपालन का आधार अर्थ (धन) है। अन्न, वस्त्र, आवास, शिक्षा और स्वास्थ्य के लिए धन आवश्यक है, पर धन न्याय से कमाना चाहिए। मनु कहते हैं कि सब शुद्धियों में अर्थ की शुद्धि श्रेष्ठ है, और उपनिषद् कहता है ‘मा गृधः कस्यस्विद्धनम्’ — किसी के धन का लोभ मत करो।",
+  "ideas": [
+   "सुख का मूल धर्म, धर्म का मूल अर्थ।",
+   "अन्न, वस्त्र, आवास, शिक्षा, स्वास्थ्य के लिए धन चाहिए; धर्मार्थकाममोक्ष में अर्थ एक स्तंभ है।",
+   "मनु: ‘योऽर्थे शुचिः स हि शुचिः’ — धन में ईमानदार ही सच्चा शुद्ध है।",
+   "सन्मार्ग से धन कमाना; ‘मा गृधः कस्यस्विद्धनम्’।"
+  ],
+  "quiz": [
+   "ईमानदारी से धन कमाने का एक उदाहरण दीजिए।",
+   "धन और सुख का संबंध अपने शब्दों में समझाइए।"
+  ],
+  "labels": [
+   "कौटिल्य का सूत्र",
+   "धन की आवश्यकता",
+   "अर्थशौच",
+   "न्यायपूर्ण कमाई"
+  ],
+  "visuals": [
+   "अर्थशास्त्र",
+   "चतुर्वर्ग",
+   "ईमानदारी",
+   "लोभ नहीं"
+  ]
+ },
+ "9-ihsh1-3": {
+  "summary": "‘आत्मवत्सर्वभूतेषु यः पश्यति सः पण्डितः’ पाठ में कपिल और माधवी एक कुत्ते को पत्थर मारकर हँसते हैं। नानी उन्हें महाराष्ट्र के संत नामदेव की कथा सुनाती हैं: एक भूखा कुत्ता नामदेव की रोटी लेकर भागा, तो वे क्रोध से नहीं, करुणा से घी का पात्र लेकर उसके पीछे दौड़े ताकि सूखी रोटी से उसका पेट न दुखे। नामदेव सभी जीवों में भगवान देखते थे। कथा भूतदया, करुणा और समता सिखाती है।",
+  "ideas": [
+   "खेल में कुत्ते को पत्थर मारकर भगाते और हँसते हैं।",
+   "पाण्डुरङ्ग के प्रिय भक्त और मित्र; सब जीवों में भगवान देखते थे।",
+   "कुत्ता सूखी रोटी ले गया तो नामदेव घी लेकर करुणा से दौड़े।",
+   "भूतदया, समता, क्षमा, अहिंसा, करुणा और बंधुता।"
+  ],
+  "quiz": [
+   "जानवरों के प्रति दया का कोई अनुभव लिखिए।",
+   "‘आत्मवत्सर्वभूतेषु’ का अर्थ समझाइए।"
+  ],
+  "labels": [
+   "कपिल-माधवी",
+   "नामदेव",
+   "घी का पात्र",
+   "जीवन-मूल्य"
+  ],
+  "visuals": [
+   "घटना",
+   "महाराष्ट्र",
+   "करुणा",
+   "आत्मवत्"
+  ]
+ },
+ "9-ihsh1-4": {
+  "summary": "‘न खलु वयस्तेजसो हेतुः’ (आयु तेज का कारण नहीं) पाठ बाल क्रांतिवीर खुदीराम बोस का जीवन बताता है। उनका जन्म 3 दिसंबर 1889 को बंगाल के मेदिनीपुर जिले के मोहोबनी गाँव में हुआ; माता-पिता के देहांत के बाद बड़ी बहन अपरूपा देवी ने उन्हें पाला। 1905 में कर्ज़न के बंग-विभाजन के बाद वे आंदोलन से जुड़े। 28 अप्रैल 1908 को प्रफुल्ल और खुदीराम ने किंग्सफोर्ड के रथ पर विस्फोटक फेंका। अमृत महोत्सव में हम ऐसे वीरों को कृतज्ञता से नमन करते हैं।",
+  "ideas": [
+   "3-12-1889, मोहोबनी, मेदिनीपुर; पिता त्रैलोक्यनाथ, माता लक्ष्मीप्रिया देवी।",
+   "बहन अपरूपा देवी ने पाला; देशवासियों पर अत्याचार देखकर व्यथित होते थे।",
+   "1905 में वायसराय कर्ज़न ने बंगाल को दो भागों में बाँटा।",
+   "28-04-1908 को किंग्सफोर्ड के रथ पर विस्फोट; कम आयु में बलिदान।"
+  ],
+  "quiz": [
+   "‘न खलु वयस्तेजसो हेतुः’ का अर्थ उदाहरण सहित समझाइए।",
+   "किसी और बाल स्वतंत्रता सेनानी के बारे में लिखिए।"
+  ],
+  "labels": [
+   "जन्म",
+   "बचपन",
+   "बंग-विभाजन",
+   "साहस"
+  ],
+  "visuals": [
+   "बंगाल",
+   "असाधारण बालक",
+   "1905",
+   "तेज"
+  ]
+ },
+ "9-ihsh1-5": {
+  "summary": "‘एषा सा कृतकबुद्धिः मानवबुद्धेः सहकरी’ एक कक्षा-संवाद है जिसमें अध्यापक और छात्र कृत्रिम बुद्धि (AI) के स्वरूप, उपयोग-क्षेत्रों, लाभों और सीमाओं पर चर्चा करते हैं। यशिका ने चालक-रहित कार देखी है; अध्यापक बताते हैं कि यह कृतकबुद्धि से संभव है, जहाँ यंत्र मनुष्य की तरह सोचते और निर्णय लेते हैं। पाठ विवेक जगाता है कि AI मानव-हित में कैसे उपयोगी हो।",
+  "ideas": [
+   "कृत्रिम बुद्धि: यंत्र मनुष्य जैसे सोचते और निर्णय करते हैं।",
+   "यशिका ने ‘चालकरहितं कारयानम्’ देखा।",
+   "विविध क्षेत्रों में AI मानव बुद्धि की सहायक (सहकरी) है।",
+   "AI के लाभ और सीमाएँ समझकर मानव-हित में प्रयोग करना।"
+  ],
+  "quiz": [
+   "AI का एक उपयोग और एक सीमा लिखिए।",
+   "‘सहकरी’ शब्द AI के लिए उपयुक्त क्यों है?"
+  ],
+  "labels": [
+   "कृतकबुद्धि",
+   "उदाहरण",
+   "उपयोग",
+   "सीमा और विवेक"
+  ],
+  "visuals": [
+   "AI",
+   "driverless car",
+   "सहकरी",
+   "विवेक"
+  ]
+ },
+ "9-ihsh1-6": {
+  "summary": "‘मनःपूतं समाचरेत्’ पाठ में विविध ग्रंथों से सुभाषित संकलित हैं जो पढ़ने के साथ जीवन में आचरण के लिए हैं। मनुस्मृति कहती है: दृष्टि से पवित्र करके पैर रखो, वस्त्र से छानकर जल पियो, सत्य से पवित्र वाणी बोलो और मन से पवित्र आचरण करो। धृति, क्षमा, दम, अस्तेय, शौच, इंद्रिय-निग्रह, धी, विद्या, सत्य और अक्रोध — ये धर्म के दस लक्षण हैं।",
+  "ideas": [
+   "यदि मन मलिन हो तो कार्य का फल भी दूषित होता है।",
+   "दृष्टिपूतं पादं, वस्त्रपूतं जलं, सत्यपूतां वाचं, मनःपूतं आचरण।",
+   "धृति, क्षमा, दम, अस्तेय, शौच, इंद्रिय-निग्रह, धी, विद्या, सत्य, अक्रोध।",
+   "सुभाषित केवल पढ़ने नहीं, जीवन में अपनाने के लिए हैं।"
+  ],
+  "quiz": [
+   "धर्म के दस लक्षणों में से तीन को अपने जीवन से जोड़िए।",
+   "‘वस्त्रपूतं जलं पिबेत्’ आज भी उपयोगी क्यों है?"
+  ],
+  "labels": [
+   "मन की पवित्रता",
+   "चार पवित्र आचरण",
+   "धर्म के दस लक्षण",
+   "आचरण"
+  ],
+  "visuals": [
+   "मनःपूत",
+   "मनुस्मृति ६.४६",
+   "दशकम्",
+   "व्यवहार"
+  ]
+ },
+ "9-ihsh1-7": {
+  "summary": "‘उपायं चिन्तयेत् प्राज्ञस्तथापायं च चिन्तयेत्’ पाठ में बच्चे को रास्ते में पड़ा धन मिलता है; माँ कहती हैं कि पराया धन तिनके जैसा है और पंचतंत्र की कथा सुनाती हैं। धर्मबुद्धि और पापबुद्धि दो मित्र विदेश से धन कमाकर लौटते हैं। पापबुद्धि धन चुराकर धर्मबुद्धि पर आरोप लगाता है और अपने पिता को शमी वृक्ष के कोटर में छिपाकर झूठी गवाही दिलवाता है। धर्मबुद्धि कोटर में आग लगाता है, सच खुल जाता है और पापबुद्धि को दंड मिलता है।",
+  "ideas": [
+   "माँ: ‘अन्यस्य धनं तृणम् इव गणनीयम्’ — लौटा देना चाहिए।",
+   "धर्मबुद्धि सच्चा, पापबुद्धि छल से धन हड़पना चाहता है।",
+   "पापबुद्धि का पिता महाशमी वृक्ष के कोटर से ‘वनदेवता’ बनकर बोलता है।",
+   "बुद्धिमान उपाय के साथ उसके दुष्परिणाम भी सोचे; छल का अंत दंड है।"
+  ],
+  "quiz": [
+   "पापबुद्धि की योजना में क्या चूक थी?",
+   "पराया धन मिलने पर आप क्या करेंगे?"
+  ],
+  "labels": [
+   "पराया धन",
+   "दो मित्र",
+   "झूठी गवाही",
+   "उपाय-अपाय"
+  ],
+  "visuals": [
+   "ईमानदारी",
+   "पञ्चतन्त्र",
+   "शमीकोटर",
+   "शिक्षा"
+  ]
+ },
+ "9-ihsh1-8": {
+  "summary": "‘अन्नाद् आनन्दं प्रति’ तैत्तिरीयोपनिषद् के भृगु-वरुण संवाद पर आधारित है। भृगु अपने पिता वरुण से ब्रह्म के बारे में पूछते हैं; वरुण कहते हैं कि तप और अभ्यास से स्वयं खोजो। भृगु तप करके क्रमशः जानते हैं कि अन्न ब्रह्म है, फिर प्राण, मन, विज्ञान और अंत में आनंद। यह पंचकोषों — अन्नमय, प्राणमय, मनोमय, विज्ञानमय, आनंदमय — द्वारा समग्र विकास का मार्ग दिखाता है।",
+  "ideas": [
+   "भृगु (पुत्र) और वरुण (पिता) का ज्ञान-संवाद।",
+   "‘तपसैव ज्ञायते’ — ज्ञान स्वयं के प्रयास और तप से मिलता है।",
+   "पहला उत्तर: अन्न से आयु, बल, ओज मिलते हैं।",
+   "अन्न से प्राण, मन, विज्ञान होते हुए आनंद तक की यात्रा।"
+  ],
+  "quiz": [
+   "पंचकोषों के नाम क्रम से लिखिए।",
+   "वरुण ने भृगु को सीधा उत्तर क्यों नहीं दिया?"
+  ],
+  "labels": [
+   "संवाद",
+   "तप",
+   "अन्नं ब्रह्म",
+   "पंचकोष"
+  ],
+  "visuals": [
+   "तैत्तिरीय",
+   "स्व-अन्वेषण",
+   "अन्न",
+   "आनन्द"
+  ]
+ },
+ "9-ihsh1-9": {
+  "summary": "‘कृतं प्रतिकृतं भूयादेष धर्मः सनातनः’ पाठ महामहोपाध्याय श्रीरङ्गनाथ शर्मा के लघु रूपक ‘एकचक्रम्’ के तीसरे-चौथे अंक से है, जिसकी कथा महाभारत का बकासुर-वध है। पांडव एकचक्र नगर में एक ब्राह्मण के घर रहते हैं; उस दिन बकासुर का भोजन बनने की बारी उसी परिवार की थी। कुंती अपने एक पुत्र को भेजने की प्रतिज्ञा करती हैं, और भीम उपकार का बदला चुकाने अन्न के पात्रों के साथ बकासुर के पास जाते हैं।",
+  "ideas": [
+   "श्रीरङ्गनाथ शर्मा का ‘एकचक्रम्’; कथा महाभारत से।",
+   "नगरवासियों को प्रतिदिन एक व्यक्ति उसका भक्ष्य बनकर भेजना पड़ता था।",
+   "ब्राह्मण परिवार की जगह अपने एक पुत्र को भेजना।",
+   "भीम उपकार का बदला चुकाने जाते हैं — ‘कृतं प्रतिकृतं भूयात्’।"
+  ],
+  "quiz": [
+   "उपकार का बदला चुकाने का कोई उदाहरण दीजिए।",
+   "कुंती के निर्णय पर अपने विचार लिखिए।"
+  ],
+  "labels": [
+   "रूपक",
+   "बकासुर",
+   "कुंती की प्रतिज्ञा",
+   "प्रत्युपकार"
+  ],
+  "visuals": [
+   "नाटक",
+   "एकचक्र नगर",
+   "उपकार",
+   "भीम"
+  ]
+ },
+ "9-ihsh1-10": {
+  "summary": "‘णमो अरिहन्ताणम्’ पाठ राजा नाभि और मरुदेवी के पुत्र ऋषभ की कथा है। अकाल और विद्वेष के समय राजा बनकर ऋषभ ने समस्याओं के मूल — आलस्य, कृषि की कमी, उत्पादन-क्षमता का अभाव — पहचाने और कृषि, भोजन-निर्माण, वस्त्र-निर्माण और पशुपालन की योजनाएँ बनाईं। उनके पुत्र भरत और बाहुबलि तथा पुत्रियाँ ब्राह्मी और सुंदरी प्रसिद्ध थीं; ब्राह्मी लिपि का विकास ब्राह्मी से जोड़ा जाता है। ऋषभदेव जैन परंपरा के प्रथम तीर्थंकर ‘आदिनाथ’ हैं।",
+  "ideas": [
+   "नाभि और मरुदेवी के पुत्र; सर्वगुणसंपन्न राजनीतिज्ञ।",
+   "अकाल का मूल कारण खोजकर कृषि, वस्त्र, पशुपालन की योजनाएँ।",
+   "भरत, बाहुबलि; ब्राह्मी और सुंदरी गणित आदि में प्रवीण।",
+   "प्रयागराज में केवलज्ञान; जैन परंपरा के प्रथम तीर्थंकर; जैन संघ की रचना।"
+  ],
+  "quiz": [
+   "ऋषभ ने समस्याओं का हल कैसे खोजा? आज के लिए सीख लिखिए।",
+   "ब्राह्मी लिपि के बारे में और जानकारी खोजिए।"
+  ],
+  "labels": [
+   "ऋषभ",
+   "समस्या-समाधान",
+   "संतान",
+   "आदिनाथ"
+  ],
+  "visuals": [
+   "राजकुमार",
+   "सुशासन",
+   "ब्राह्मी लिपि",
+   "तीर्थंकर"
+  ]
+ },
+ "9-ihsh1-11": {
+  "summary": "‘वर्णोच्चारण-शिक्षा २’ पिछली कक्षा का क्रम आगे बढ़ाता है। मुख के भीतर वर्णों की उत्पत्ति के लिए तीन तत्त्व चाहिए: स्थान, करण और आभ्यन्तर-प्रयत्न। छह स्थान (कण्ठ, तालु, मूर्धा, दन्त, ओष्ठ, नासिका) और छह करण पिछली कक्षा में पढ़े थे। इस पाठ में आभ्यन्तर-प्रयत्न — मुख के भीतर करण द्वारा स्थान को स्पर्श करने के प्रयत्न — का विस्तार से अध्ययन है।",
+  "ideas": [
+   "स्थान, करण और आभ्यन्तर-प्रयत्न से वर्ण बनते हैं।",
+   "कण्ठ, तालु, मूर्धा, दन्त, ओष्ठ, नासिका — छह स्थान।",
+   "जिह्वा आदि अंग जो स्थान तक पहुँचते हैं।",
+   "करण कितना स्पर्श करता है, उससे वर्ण का प्रकार तय होता है।"
+  ],
+  "quiz": [
+   "क, च, ट, त, प बोलकर स्थान पहचानिए।",
+   "आभ्यन्तर-प्रयत्न को अपने शब्दों में समझाइए।"
+  ],
+  "labels": [
+   "तीन तत्त्व",
+   "स्थान",
+   "करण",
+   "आभ्यन्तर-प्रयत्न"
+  ],
+  "visuals": [
+   "उच्चारण",
+   "मुख",
+   "जिह्वा",
+   "स्पृष्ट आदि"
+  ]
+ },
+ "9-ihsh1-12": {
+  "summary": "परिशिष्ट १ ‘अन्वयः’ बताता है कि श्लोकों में छंद के कारण पदों का क्रम बदल जाता है, इसलिए पदों का परस्पर संबंध (अन्वय) समझना कठिन होता है। श्लोक के अर्थ के लिए दो विधियाँ हैं: दण्डान्वय (पदों को सीधे गद्य-क्रम में लगाना — पहले विशेषण, फिर विशेष्य; क्त्वा, ल्यप् आदि पद पहले) और खण्डान्वय (प्रश्नों द्वारा अंश-अंश करके संबंध जोड़ना)। मूल वाक्य-क्रम है: कर्ता, कर्म, क्रिया।",
+  "ideas": [
+   "श्लोक के पदों का परस्पर संबंध जानना।",
+   "दण्ड की तरह सीधा क्रम: विशेषण फिर विशेष्य, कर्ता-कर्म-क्रिया।",
+   "प्रश्नों के सहारे अंश-अंश में अर्थ जोड़ना।",
+   "अन्वय से श्लोक का अर्थ और भाव आसानी से समझ आता है।"
+  ],
+  "quiz": [
+   "‘धृतिः क्षमा…’ श्लोक का दण्डान्वय कीजिए।",
+   "दण्डान्वय और खण्डान्वय में अंतर लिखिए।"
+  ],
+  "labels": [
+   "अन्वय",
+   "दण्डान्वय",
+   "खण्डान्वय",
+   "लाभ"
+  ],
+  "visuals": [
+   "क्रम",
+   "सीधा क्रम",
+   "खण्ड",
+   "अर्थबोध"
+  ]
+ },
+ "9-ihsh1-13": {
+  "summary": "परिशिष्ट २ ‘समासः’ बताता है कि समसन यानी संक्षेपण ही समास है: अर्थयुक्त दो या अधिक पद मिलकर एक पद बनते हैं, जैसे महा + पुरुष = महापुरुषः, सीतायाः पतिः = सीतापतिः। समास केवल परस्पर संबंधित (अन्वित) सुबन्त पदों में होता है; संबंध न हो तो समास नहीं होता। द्वंद्व समास में अनेक पद एक साथ मिलते हैं, जैसे हरिश्च हरश्च गुरुश्च = हरिहरगुरवः।",
+  "ideas": [
+   "समसनं = संक्षेपण; कई पद मिलकर एक पद।",
+   "सीतायाः पतिः = सीतापतिः; राज्ञः पुत्रः = राजपुत्रः।",
+   "केवल परस्पर संबंधित सुबन्तों में समास होता है।",
+   "अनेक पद एक साथ: हरिहरगुरवः।"
+  ],
+  "quiz": [
+   "पाँच समस्त पद लिखकर उनका विग्रह कीजिए।",
+   "समास भाषा को छोटा कैसे बनाता है?"
+  ],
+  "labels": [
+   "समास",
+   "उदाहरण",
+   "अन्वय की शर्त",
+   "द्वन्द्व"
+  ],
+  "visuals": [
+   "महापुरुषः",
+   "विग्रह",
+   "सम्बन्ध",
+   "द्वन्द्व"
+  ]
+ },
+ "9-ihsh1-14": {
+  "summary": "परिशिष्ट ३ ‘वाच्यम्’ में तीन प्रयोग हैं: कर्तरि (कर्तृवाच्य), कर्मणि (कर्मवाच्य) और भावे (भाववाच्य)। कर्तृवाच्य में कर्ता प्रथमा विभक्ति में, कर्म द्वितीया में होता है और क्रिया कर्ता के वचन के अनुसार चलती है — जैसे बालः चित्रं पश्यति, बालौ चित्रं पश्यतः, बालाः चित्रं पश्यन्ति। कर्म बदलने से क्रिया नहीं बदलती: बालः फलानि खादति। कर्मवाच्य में क्रिया कर्म के अनुसार और भाववाच्य में क्रिया सदा एकवचन होती है।",
+  "ideas": [
+   "कर्तरि, कर्मणि और भावे प्रयोग।",
+   "कर्ता प्रथमा, कर्म द्वितीया, क्रिया कर्ता के अनुसार।",
+   "बालौ पश्यतः, बालाः पश्यन्ति — क्रिया कर्ता के वचन से।",
+   "कर्मवाच्य में क्रिया कर्म के अनुसार; भाववाच्य में कर्म नहीं होता।"
+  ],
+  "quiz": [
+   "‘छात्रः पुस्तकं पठति’ को कर्मवाच्य में बदलिए।",
+   "कर्तृवाच्य में क्रिया किसके अनुसार चलती है?"
+  ],
+  "labels": [
+   "तीन वाच्य",
+   "कर्तृवाच्य",
+   "वचन-मेल",
+   "अन्य वाच्य"
+  ],
+  "visuals": [
+   "प्रयोग",
+   "बालः पश्यति",
+   "वचन",
+   "कर्मणि, भावे"
+  ]
+ },
+ "9-ihsh1-15": {
+  "summary": "परिशिष्ट ४ ‘शब्दरूपाणि’ में संज्ञा शब्दों के सातों विभक्तियों और संबोधन के तीनों वचनों के रूप दिए गए हैं। उदाहरण: नकारान्त पुंलिंग ‘ब्रह्मन्’ — ब्रह्मा, ब्रह्माणौ, ब्रह्माणः; ‘गुणिन्’ — गुणी, गुणिनौ, गुणिनः। इन तालिकाओं से विभक्ति पहचानना और शुद्ध वाक्य बनाना आसान होता है।",
+  "ideas": [
+   "एक शब्द के सात विभक्तियों और तीन वचनों में रूप।",
+   "प्रथमा: ब्रह्मा, ब्रह्माणौ, ब्रह्माणः; सप्तमी: ब्रह्मणि।",
+   "प्रथमा: गुणी, गुणिनौ, गुणिनः; तृतीया: गुणिना।",
+   "हे ब्रह्मन्, हे ब्रह्माणौ, हे ब्रह्माणः।"
+  ],
+  "quiz": [
+   "‘गुणिन्’ के तृतीया और चतुर्थी रूप लिखिए।",
+   "शब्दरूप याद करने की एक युक्ति बताइए।"
+  ],
+  "labels": [
+   "शब्दरूप",
+   "ब्रह्मन्",
+   "गुणिन्",
+   "संबोधन"
+  ],
+  "visuals": [
+   "तालिका",
+   "नकारान्त",
+   "इन्-अन्त",
+   "सम्बोधनम्"
+  ]
+ },
+ "9-ihsh1-16": {
+  "summary": "परिशिष्ट ५ ‘धातुरूपाणि’ में परस्मैपदी धातुओं के पाँच लकारों के रूप और णिच् (प्रेरणार्थक) प्रयोग दिए गए हैं। ‘पठ्’ लट् लकार: पठति, पठतः, पठन्ति; पठसि; पठामि। पठ् + णिच् = पाठयति (पढ़वाता है)। इसी प्रकार लेखयति, खादयति, हासयति, दर्शयति, गमयति, भोजयति, श्रावयति आदि बनते हैं।",
+  "ideas": [
+   "धातु के पुरुष और वचन के अनुसार रूप।",
+   "पठति-पठतः-पठन्ति; पठसि-पठथः-पठथ; पठामि-पठावः-पठामः।",
+   "प्रेरणार्थक: पठ् + णिच् = पाठयति।",
+   "लेखयति, खादयति, दर्शयति, गमयति, श्रावयति, ज्ञापयति।"
+  ],
+  "quiz": [
+   "‘लिख्’ धातु के लट् लकार के रूप लिखिए।",
+   "‘खादति’ और ‘खादयति’ का अंतर उदाहरण से बताइए।"
+  ],
+  "labels": [
+   "धातुरूप",
+   "लट् लकार",
+   "णिच्",
+   "अन्य उदाहरण"
+  ],
+  "visuals": [
+   "पठ्",
+   "वर्तमान",
+   "प्रेरणा",
+   "णिजन्त"
+  ]
  }
 }
