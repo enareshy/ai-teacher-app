@@ -34340,5 +34340,930 @@
    "वृक्षारोपण",
    "श्रीकृष्ण-युधिष्ठिर"
   ]
+ },
+ "7-kaushal-bodh-1": {
+  "summary": "This project is about setting up a plant nursery in school. Plants propagate, or reproduce themselves, in different ways: from seeds, from stem cuttings or from tubers like potatoes. Besides air, sunlight, nutrients and water, young plants need the right humidity, an optimal temperature and moist soil, which is why more plants grow near streams and ponds. Nurseries matter because they preserve plant species, create new varieties, grow plants on a large scale and protect seedlings from pests, heavy rain and heat. The Thimmamma Marimanu banyan tree in Ananthapuramu, Andhra Pradesh, spreads over 5 acres from a single seed. You visit a nursery, plan a layout, clear the land and fix a 50% or 75% green shade-net on poles to prevent heat stress, with a fence against animals. You test the germination rate by rolling 100 seeds in wet paper and counting how many sprout. You make raised beds so extra water drains and roots get air, sow seeds, and raise plants from 10–15 cm stem cuttings cut at 45°, dipped in rooting hormone. Softwood, semi-hardwood and hardwood cuttings suit different plants (duranta, croton, rose, grape, fig). Finally you keep growth records and work out the cost.",
+  "ideas": [
+   "Air, light, water, nutrients, plus humidity and the right temperature.",
+   "50% or 75% shade-net on poles, with a fence.",
+   "100 seeds in wet paper; count sprouts.",
+   "10–15 cm, 45° cut, rooting hormone; soft, semi-hard, hardwood."
+  ],
+  "quiz": [
+   "If 72 of 100 seeds sprout, what is the germination percentage?",
+   "Name one plant you would grow from a cutting and one from seed."
+  ],
+  "labels": [
+   "Plant needs",
+   "Shade-net nursery",
+   "Germination rate",
+   "Cuttings"
+  ],
+  "visuals": [
+   "Seedling in sun",
+   "Nursery layout",
+   "Rolled paper test",
+   "Stem cutting"
+  ]
+ },
+ "7-kaushal-bodh-2": {
+  "summary": "This project is about making a habitat garden in school that gives animals what they need. Every animal's habitat rests on four essentials: space, shelter, food and water, though needs differ. Carpenter ants live in a few square centimetres, while spiders spin large webs; butterflies sip dew, birds drink from puddles; squirrels shelter in trees and lizards on walls. Pigeons like ledges because their natural home is cliffs, while house sparrows need dense bushes, so sparrows decline as green spaces shrink. Birds also enjoy comfort, such as bulbuls, doves and munias bathing in shallow water. You list animals around school, talk to an expert such as a gardener or farmer, observe natural habitats and note each animal's needs. Then you design the garden: a quiet spot, how many hours of sunlight it gets, flowering plants for nectar, rocks in the sun, water containers, and trees or a wall as a windbreak. You avoid attracting unwanted animals, for example by leaving no stagnant water for mosquitoes. After planting, the garden becomes a self-sustaining environment; you observe its visitors, maintain it and label it for visitors.",
+  "ideas": [
+   "Space, shelter, food, water.",
+   "Ants, spiders, butterflies, squirrels, lizards each differ.",
+   "Sunlight, flowers, water, rocks, windbreak, quiet spot.",
+   "No stagnant water; observe, maintain, label."
+  ],
+  "quiz": [
+   "Pick one bird near your school and list how your garden would give it the four essentials.",
+   "Why would a sparrow disappear from a city with few bushes?"
+  ],
+  "labels": [
+   "Four essentials",
+   "Different needs",
+   "Designing",
+   "Care"
+  ],
+  "visuals": [
+   "Four boxes",
+   "Animal cards",
+   "Garden plan",
+   "Butterfly on flower"
+  ]
+ },
+ "7-kaushal-bodh-3": {
+  "summary": "This project teaches tie and dye, a resist dye technique in which parts of the fabric are tied so the dye cannot reach them and they keep their original colour. Bandhani, meaning ‘to bind or tie’, is practised in Rajasthan and Gujarat on cotton, silk and wool, traditionally with natural dyes from plants and spices; artisans tie tiny points, sometimes with a metal ring called the nakhli. Leheriya, from leher meaning ‘wave’, is made by pleating and tying fabric to give wave patterns. Communities who migrated from Gujarat to Madurai created Madurai Sungudi saris, and batik is another resist method using wax. You visit a shop and a workshop, then follow the process: prepare the fabric, prepare natural dye, tie, add a fixer, dye, dry and untie. For Bandhani you pinch fabric over a mustard seed and wind thread; for Leheriya you fold it like an accordion and tie at intervals. Natural dyes are eco-friendly: turmeric or marigold for yellow, beetroot for pink, spinach for green, tea or coffee for brown. Beetroot is boiled in 1 L of water for an hour, strained, and salt is added as a fixer; vinegar or baking powder can also fix colour. Finally you make a product and work out its cost.",
+  "ideas": [
+   "Tied parts keep their colour.",
+   "Dots by tying; waves by pleating.",
+   "Turmeric, beetroot, spinach, tea or coffee.",
+   "Tie, add fixer, dye, dry, untie."
+  ],
+  "quiz": [
+   "Which plant would you use for a green dye, and which for yellow?",
+   "Draw a Leheriya pattern and explain how the pleats make waves."
+  ],
+  "labels": [
+   "Resist dyeing",
+   "Bandhani and Leheriya",
+   "Natural dyes",
+   "Process"
+  ],
+  "visuals": [
+   "Tied cloth",
+   "Two patterns",
+   "Dye bowls",
+   "Flow chart"
+  ]
+ },
+ "7-kaushal-bodh-4": {
+  "summary": "This project explains Artificial Intelligence and asks you to build a simple AI Assistant. Intelligence is the ability to learn and use what you learnt in new situations. Just as you slowly learn new classmates' names, a machine learns to recognise a banyan tree only after seeing many images of it in shade and light, from different angles and at different stages, each labelled with its name. This is called machine learning. AI can help people see, listen and speak, for example in hearing aids that cut unwanted noise. AI can automate repetitive tasks, but it cannot think, observe and feel like humans; it will never write your story the way you do. An AI prompt is a detailed set of instructions or questions, more than search words, and a better prompt gives a better reply. You plan an assistant for a family new to a locality, collect and organise images, and train an image model in Teachable Machine. In the book's example, Aisha labels mango types such as Mango_Alphonso, Mango_Langra and Mango_Kesar, clicks Train Model, then tests with new images and a real mango in front of the webcam. When the model makes mistakes, she adds more images and retrains. You can then add characters in Scratch and share the project for feedback.",
+  "ideas": [
+   "Learning and using it in new situations.",
+   "Many labelled examples teach the machine.",
+   "Detailed instructions give better replies.",
+   "Label, train, test, add data, retrain."
+  ],
+  "quiz": [
+   "What images would you collect to teach a machine to recognise a neem tree?",
+   "Write a detailed prompt asking an AI to help plan a visit to a new town."
+  ],
+  "labels": [
+   "Intelligence",
+   "Machine learning",
+   "Prompts",
+   "Train and test"
+  ],
+  "visuals": [
+   "Brain",
+   "Banyan photos",
+   "Speech bubble",
+   "Mango classifier"
+  ]
+ },
+ "7-kaushal-bodh-5": {
+  "summary": "This project is about telling stories with puppets. Storytelling is ancient: the Ajanta cave paintings (2nd century BCE to 5th century CE) show Jataka tales, and oral forms include Baul songs, Dastangoi, Katha, Kavad of Rajasthan (a wooden shrine that opens as the story unfolds), Yakshagana and Ram Leela. A puppet is a human or animal figure moved by a puppeteer by hand, rods or strings; a clockwork doll is not a puppet, but a sock with a face is. Puppet shows need only one or two people, travel easily, and can share sensitive social messages, such as against addiction or superstition, because the audience listens to a puppet without getting upset. At Karanpura in Rajasthan, archaeologists found a Sindhu–Sarasvati bull figure with grooves for a string to move a head. You study what makes stories work, watch a puppet show, choose a story, write a script with dialogues, scenes, music and actions, and write character sketches. You make puppets from everyday things: sock puppets, spoon and fork puppets, slipper puppets, and more. Then you rehearse, share roles for puppeteers, lights and sound, check a pre-show checklist and put up the show.",
+  "ideas": [
+   "Ajanta paintings, Kavad, Katha, Ram Leela.",
+   "A figure moved by a puppeteer.",
+   "Few people, portable, gentle social messages.",
+   "Story, script, characters, puppets, rehearsal."
+  ],
+  "quiz": [
+   "Write a character sketch for one puppet in your show.",
+   "Which everyday object at home could become a puppet? How would you move it?"
+  ],
+  "labels": [
+   "Story traditions",
+   "What a puppet is",
+   "Why puppets",
+   "Making the show"
+  ],
+  "visuals": [
+   "Kavad shrine",
+   "Hand puppet",
+   "Small stage",
+   "Sock puppet"
+  ]
+ },
+ "7-kaushal-bodh-6": {
+  "summary": "This project helps you understand and improve your family's health and make a family health handbook. Family health is the physical, mental and emotional well-being of all members, and each person's health affects the others. Good health comes from a balanced, nutritious diet, physical fitness, enough sleep for your age, a positive attitude and mental well-being, and a clean environment. Yoga keeps you flexible, calm and focused, and the body repairs itself during sleep. Prevention includes timely vaccination, avoiding the spread of infection, keeping surroundings clean and leaving no stagnant water where mosquitoes breed, and knowing when to see a doctor. You list factors that affect health, frame questions about your family, and visit a hospital, Primary Health Centre or Community Health Centre. In a first-aid workshop you learn to clean a wound, cover it with gauze and tie a bandage; to wash a minor burn under running water, apply ointment and cover it loosely; and to make ORS with 1 litre of water, half a teaspoon of salt and 8 teaspoons of sugar. First aid is only emergency care before seeing a doctor. You survey family members of different ages, analyse the data and make a plan to improve health and prevent illness.",
+  "ideas": [
+   "Diet, fitness, sleep, attitude, environment.",
+   "Vaccination, cleanliness, no stagnant water.",
+   "Bandage, minor burn care, ORS.",
+   "Survey ages, analyse, plan actions."
+  ],
+  "quiz": [
+   "List three things your family can do this week to stay healthier.",
+   "Explain how to give first aid for a minor burn."
+  ],
+  "labels": [
+   "Factors of health",
+   "Prevention",
+   "First aid",
+   "Family plan"
+  ],
+  "visuals": [
+   "Wheel of health",
+   "Clean home",
+   "First-aid kit",
+   "Family chart"
+  ]
+ },
+ "7-kaushal-bodh-7": {
+  "summary": "This chapter helps you plan the Kaushal Mela, where you show your projects to family, teachers and guests. Planning helps you decide how to reach your goal, what needs to be done and when, and it prevents wasting time and resources. For example, a puppet show needs a time and place where most people can watch, and a tie and dye demonstration needs all materials in one place in the right amounts. You note the basic details: date and time, venue, who will attend, what you will present and any support needed, such as electricity, tables or open space. Then you list each part of the plan with a deadline and a person in charge: presenting your work, setting up and decorating stalls, seating, displays and labels, signboards, inviting guests, safety, cleanliness and waste management, a first-aid station, anchoring, the stage and sound, a schedule, information pamphlets, registering guests, collecting feedback, and cleaning up afterwards. Responsibilities are shared and the team works together.",
+  "ideas": [
+   "Reach the goal, save time and resources.",
+   "Date, venue, guests, what to present, support.",
+   "Each task gets a deadline and an in-charge.",
+   "Safety, first aid, feedback, clean-up."
+  ],
+  "quiz": [
+   "Make a plan table for one stall with three tasks, deadlines and who is in charge.",
+   "Write two feedback questions you would ask guests."
+  ],
+  "labels": [
+   "Why plan",
+   "Basic details",
+   "Roles",
+   "Before and after"
+  ],
+  "visuals": [
+   "Calendar",
+   "Checklist",
+   "Team chart",
+   "Stall"
+  ]
+ },
+ "7-kriti-1": {
+  "summary": "This theatre chapter is about emotions. It opens with a line from the Tamil epic Silappadikaram by Ilango Adigal: when an actor expresses a character's emotion, it causes matching changes in the actor's body and mind. Bhava is the inner attitude or state of mind, and rasa is the feeling experienced in a situation. Bharata Muni's Natyashastra, written more than 2500 years ago, named eight main emotional experiences, and a ninth was added later to make the Navarasa. Each emotion has levels of intensity, for example anger moves from mild anger to very angry to rage, and games like Emotional Corners let you show levels L1, L2 and L3. Bharata Muni described two styles of acting: Natya Dharmi, which is stylised with big gestures, loud voices and elaborate costume and make-up, and Loka Dharmi, which is natural and close to real life. Emotions are also carved in stone: Veera rasa in a Hoysala sculpture at the Chennakeshava Temple, Belur (the name Hoysala comes from ‘kill the lion, Sala!’), Bhayanaka rasa in a Dvarapalaka at the Chola-built Brihadeeshwara temple, Thanjavur, and three emotions in one in the Trimurti of the Elephanta Caves. Theatre builds empathy, because there is no one ‘correct’ way to feel.",
+  "ideas": [
+   "Inner state of mind; the feeling experienced.",
+   "Eight emotions, with a ninth added later.",
+   "Natya Dharmi stylised; Loka Dharmi natural.",
+   "Belur, Thanjavur, Elephanta."
+  ],
+  "quiz": [
+   "Show one emotion at three levels of intensity.",
+   "Act ‘eating your favourite chocolate’ first in Loka Dharmi, then in Natya Dharmi."
+  ],
+  "labels": [
+   "Bhava and rasa",
+   "Navarasa",
+   "Two styles",
+   "Emotions in stone"
+  ],
+  "visuals": [
+   "Two masks",
+   "Nine faces",
+   "Stage vs street",
+   "Temple sculpture"
+  ]
+ },
+ "7-kriti-2": {
+  "summary": "Mime is acting without words or sound; in India it is called Mukaabhinaya. The chapter opens with Marcel Marceau, the French mime artist, who said mime speaks the universal language of silence and can make the invisible visible. You first try asking a friend, in silence, to fetch an umbrella left outside. Key terms: mime (acting with no words, possibly part of a bigger play), pantomime (a show with many actors and music, often comedy), facial expression, body language, interactive (involving the audience) and energy (the intensity and focus behind each action). To make imaginary objects believable you must establish their size, shape and weight; a pencil box full of iron is held differently from an empty one, and a cricket ball differently from a balloon. The first rule of mime is to use the object, not become it: show how you hold scissors rather than turning your fingers into scissors. In a circle game an imaginary object is passed around without sound, each person adding an action. Mime works across languages, so it suits themes like inclusivity, and you finally prepare a group mime show with music and humour.",
+  "ideas": [
+   "Acting without words; Mukaabhinaya.",
+   "Pantomime, body language, interactive, energy.",
+   "An empty box vs a box full of iron.",
+   "Use the object; do not become it."
+  ],
+  "quiz": [
+   "Mime holding a balloon, then a heavy bucket. What changes in your body?",
+   "Pass an imaginary object around your group without naming it."
+  ],
+  "labels": [
+   "What is mime",
+   "Terms",
+   "Size and weight",
+   "First rule"
+  ],
+  "visuals": [
+   "Mime artist",
+   "Word cards",
+   "Two boxes",
+   "Hands holding scissors"
+  ]
+ },
+ "7-kriti-3": {
+  "summary": "Backstage work is the invisible pillar of theatre, like the roots of a tree or the foundation of a temple. Backstage is not just the space behind the stage but the work and people that keep a show running smoothly. It has four main parts. Set and properties: changing sets between scenes, keeping hand props ready and the stage clear. Costume and make-up: getting actors ready and helping with quick changes. Music: sound cues, effects and covering glitches. Lighting: planning lights and knowing the cues. Work happens before the show (making sets, renting props, marking positions, costume rehearsal, checking mics, rigging lights) and after it (dismantling and storing sets, returning borrowed items, washing costumes, packing equipment). A play with 8–10 actors needs at least 15–18 people backstage. Theatre builds life skills: planning, teamwork, leadership, communication, resource and time management, discipline and commitment. The Natyashastra describes Poorvaranga Vidhi (preliminaries), the Natya Gruha (theatre building) and Nepathya (backstage). In Greek theatre, actors prepared behind the stage among vineyards and bushes, which is why we say ‘green room’. V Rama Murthy was a well-known backstage professional in lighting, sound and stage design.",
+  "ideas": [
+   "Like roots and foundations.",
+   "Sets and props, costume, music, lights.",
+   "Prepare, then dismantle, return, store.",
+   "Nepathya; the green room."
+  ],
+  "quiz": [
+   "Make a checklist of what the props team does before and after a show.",
+   "Why is communication between backstage teams important?"
+  ],
+  "labels": [
+   "Invisible pillar",
+   "Four departments",
+   "Before and after",
+   "Old ideas"
+  ],
+  "visuals": [
+   "Tree roots",
+   "Four boxes",
+   "Timeline",
+   "Greek theatre"
+  ]
+ },
+ "7-kriti-4": {
+  "summary": "Kathanjali, a storyteller who has lived for thousands of years, tells how India's storytelling traditions grew. She first created storytellers who remembered and narrated stories, and around the 2nd century BCE added pictures, music, dance and puppets. Harikathe began in the south around the 12th century, inspired by Narada Muni; the Bhagavatar community told stories of Lord Hari through song and dance, and it spread across Andhra Pradesh, Telangana, Maharashtra, Karnataka and Tamil Nadu. Gururajulu Naidu (born 1931), called Karnataka Harikathe Pitamaha, shortened all-night performances to 90 minutes. Kaavad Katha is over 500 years old: the Bhaats, a craftspeople community of Rajasthan, made picture boxes of mango wood with 8 to 16 parts so people who could not read the epics could follow them; today they also share messages such as educating girls and hygiene. Khojaram ji of Kumar Dhani near Jodhpur has practised it for over 40 years. Other forms include Phad paintings of Rajasthan (stories of Pabuji and Devnarayan) and Thangka from Ladakh, Sikkim, Jammu, Kashmir and Arunachal Pradesh. Many forms are now rare because young people are not learning them and audiences watch screens. You then create your own story from pictures and narrate it in an interesting way.",
+  "ideas": [
+   "Storytellers, then pictures, music and dance.",
+   "Stories of Hari in song; Gururajulu Naidu.",
+   "Mango-wood picture box from Rajasthan.",
+   "Phad, Thangka; forms becoming rare."
+  ],
+  "quiz": [
+   "Pick a lesson from another subject and narrate it with pictures.",
+   "List two things you would do to save a dying storytelling form."
+  ],
+  "labels": [
+   "Kathanjali",
+   "Harikathe",
+   "Kaavad Katha",
+   "Keeping traditions alive"
+  ],
+  "visuals": [
+   "Storyteller",
+   "Singer with cymbals",
+   "Opening shrine",
+   "Scroll painting"
+  ]
+ },
+ "7-kriti-5": {
+  "summary": "This music chapter is about how music is made. It begins with a verse from Sharangdeva's Sangita Ratnakara: nada, musical sound, comes from ‘na’ (prana, life force) and ‘da’ (agni, fire). Common terms are revised: aadhar swar (base note), swara (note; there are seven, Sa Re Ga Ma Pa Dha Ni), raga (notes combined by rules into a melody), tala (a rhythm cycle of beats), laya (tempo), aroh (ascending scale), avroh (descending scale) and sargam (a pattern of notes). You explore three songs of different styles by noting theme, artists, voice, instruments, pitch, tempo, mood (rasa) and how many layers you can hear. You record yourself singing and compare pitch and rhythm with the original to improve. Singing together creates harmony, and an easy way to start is a canon, where groups sing the same melody starting at different times, for example ‘Hum honge kaamyaab’. Music has always been teamwork: in the Vedic Shrauta-Yajna, a team of four Sama Veda priests led by the Udgata sang the Sama-gana together, each with a role, and the singing was divided into five sections called bhaktis.",
+  "ideas": [
+   "Na (prana) + da (agni).",
+   "Swara, raga, tala, laya, aroh, avroh.",
+   "Voice, instruments, pitch, tempo, mood, layers.",
+   "Harmony and canon; the Sama-gana team."
+  ],
+  "quiz": [
+   "Sing ‘Hum honge kaamyaab’ as a canon in two groups.",
+   "Record yourself singing and note one thing to improve."
+  ],
+  "labels": [
+   "Nada",
+   "Key terms",
+   "Exploring songs",
+   "Singing together"
+  ],
+  "visuals": [
+   "Sound waves",
+   "Seven notes",
+   "Headphones",
+   "Choir"
+  ]
+ },
+ "7-kriti-6": {
+  "summary": "Music expresses emotions (rasas), felt by artists and audience together, which is what connects them. Nandikeshvara's Abhinaya Darpana says ‘sabha kalpataru bhaati’: the audience is like a wish-fulfilling tree. Devotional music lets people express devotion in groups, in many words, tunes and rhythms. Shabads are musical prayers of the Sikh religion sung in the Gurudwara; the shabad in the book, ‘koi boley raam raam koi khudaye’, says people pray with different names such as Rama, Guru and Allah, all thanking the almighty for this world. ‘Lab pe aati hai dua’ is a devotional and patriotic Urdu song wishing that one's life shines like a light and helps the less fortunate. Music also tells stories. You look at a Phad painting and write rhythmic lines for each part, then sing them. You choose a topic from history, such as Chandragupta Maurya and Kautilya or Prithviraj Chauhan, write a paragraph, draw a picture and sing your lines to create a musical narrative. India has many forms of musical storytelling, including Powada, Kaavad Katha and Alha-Udal.",
+  "ideas": [
+   "Emotion connects artist and audience.",
+   "Shabad; an Urdu prayer song.",
+   "Rhythmic lines for a Phad painting.",
+   "Turn a history story into song."
+  ],
+  "quiz": [
+   "Write two singable lines describing a painting from your region.",
+   "Name the emotion in a devotional song you know and explain why."
+  ],
+  "labels": [
+   "Music and rasa",
+   "Devotional songs",
+   "Painting into song",
+   "Musical narrative"
+  ],
+  "visuals": [
+   "Singer and listeners",
+   "Gurudwara",
+   "Phad scroll",
+   "Storybook with notes"
+  ]
+ },
+ "7-kriti-7": {
+  "summary": "This chapter goes deeper into ragas and talas in both Carnatic and Hindustani music. The Natyashastra names seven notes: Shadja, Rishabha, Gandhara, Madhyama, Panchama, Dhaivata and Nishada. Indian classical notes grew out of Sama Veda chanting, which first used three tones: udatta (medium), anudatta (lower) and svarita (raised). Carnatic music has seven main talas: Dhruva, Matya, Rupaka, Jhampa, Triputa, Ata and Eka. A tala is made of angas: laghu (a clap and finger counts), drutam (clap and wave) and anudrutam (a single beat). The sapta tala alankaras are vocal exercises built on patterns. A swarajati is an old Carnatic form with pallavi, anupallavi and charanam; the book teaches ‘Ra Ra Venu’ in raga Bilahari, Adi tala (8 beats). Hindustani music uses 12 notes: seven shuddha, four komal (Re, Ga, Dha, Ni) and one teevra (Ma). Basic talas include Jhaptaal (10 matras), Rupak (7) and Ektaal (12), each with bols such as Dhee Naa. By the samay chakra (time theory), ragas are sung at certain times; Bhairav, for example, is a morning raga. Compositions in Teentaal include a chota khayal.",
+  "ideas": [
+   "Shadja to Nishada; from Sama Veda tones.",
+   "Seven talas; laghu, drutam, anudrutam.",
+   "12 notes; Jhaptaal 10, Rupak 7, Ektaal 12.",
+   "Samay chakra; Bhairav in the morning."
+  ],
+  "quiz": [
+   "Count Jhaptaal on your hands while reciting its bols.",
+   "Name the seven Carnatic talas from memory."
+  ],
+  "labels": [
+   "Seven notes",
+   "Carnatic talas",
+   "Hindustani notes and talas",
+   "Time of ragas"
+  ],
+  "visuals": [
+   "Seven steps",
+   "Hand counting",
+   "Tabla",
+   "Clock"
+  ]
+ },
+ "7-kriti-8": {
+  "summary": "India's music is as diverse as its people, and each region's songs reflect its culture. Lok means the people, so lok sangeet is music of and by the people. Folk songs express different rasas and tell about festivals, rituals, traditions, occupations, beliefs and faith through their lyrics. Instruments shown include the vilavel, sarangi and damru, desi saxophone, ektara and gopi jantra, chenda and the nagada of Jharkhand. A form in music is the style of singing or playing. The chapter teaches an Assamese Bihu song by Bhupen Hazarika, ‘Bihu bihu lagise gaat’, which captures the joy of Bohag Bihu and a deep connection to nature and rhythm; you clap along and can dance in Bihu style. You then learn a folk song from your own region, find out its background, purpose and instruments, sing it in assembly, record it and compare it with a song from another region. Another kind of song is the lullaby, or lori, sung to babies; you ask parents or grandparents which lullaby was your favourite.",
+  "ideas": [
+   "Music of and by the people.",
+   "Ektara, gopi jantra, chenda, nagada.",
+   "Bhupen Hazarika's song for Bohag Bihu.",
+   "Lori sung to babies."
+  ],
+  "quiz": [
+   "Learn a folk song from your region and find out what it is about.",
+   "Ask an elder for a lullaby and write its first line."
+  ],
+  "labels": [
+   "Lok sangeet",
+   "Folk instruments",
+   "Bihu",
+   "Lullabies"
+  ],
+  "visuals": [
+   "Village singers",
+   "Instrument cards",
+   "Bihu dancers",
+   "Cradle"
+  ]
+ },
+ "7-kriti-9": {
+  "summary": "A successful music performance needs more than singing and playing, and people off stage contribute too. The chapter has three parts: Plan, Prepare and Perform. In Plan, you visualise the performance: where, when, how long, the audience, a theme and title, and the occasion. You make a song list with your teacher. ‘Swagatham Shubha Swagatham’, composed by sitar maestro Pandit Ravi Shankar, was sung at the opening of the 1982 Asian Games in New Delhi and can be used as a welcome song. You also include folk music from a tradition other than yours, such as a tribal song from Koraput, Odisha, sung at Chaita Parba about coming together to celebrate. In Prepare, you practise, perform for a teacher or friend, take feedback, try singing in parts or in canon, and think about the emotion and story in the lyrics. In Perform, you design the stage for your theme, arrange lights, sound and seating, engage the audience, collect feedback and discuss it with your team. You keep a journal throughout.",
+  "ideas": [
+   "Where, when, audience, theme, song list.",
+   "Swagatham Shubha Swagatham, 1982 Asian Games.",
+   "Rehearse, take feedback, improve.",
+   "Stage, lights, sound, audience feedback."
+  ],
+  "quiz": [
+   "Plan a 10-minute class concert: theme, title and three songs.",
+   "Write two questions to ask the audience after your show."
+  ],
+  "labels": [
+   "Plan",
+   "Welcome song",
+   "Prepare",
+   "Perform"
+  ],
+  "visuals": [
+   "Planner",
+   "Opening ceremony",
+   "Rehearsal",
+   "Stage"
+  ]
+ },
+ "7-kriti-10": {
+  "summary": "The Vishnudharmottara Purana, from around 400–600 CE at the end of the Gupta period (the golden age of Indian arts), shows how the arts depend on each other. Sage Markandeya tells King Vajra that one who does not know painting cannot understand image-making, and painting is hard to understand without knowing dance. So dance and sculpture share precise geometric shapes. The body makes lines, triangles and circles. Upper-torso postures (bhangas) include Samabhang, Dwibhang, Abhang, Tribhang and Atibhang; arms make angles; the lower torso uses knee bends from standing on toes to a full sitting position, and different distances between the feet, as in Bharatanatyam, Kathak and Kathakali. Temples rich in dance sculptures include Chidambaram in Tamil Nadu, the Konark Sun Temple in Odisha, the Dilwara Temple in Rajasthan, the Elephanta Caves in Maharashtra and the Hoysaleshwara Temple at Halebidu, Karnataka. You recall asamyuta (single-hand) and samyuta (double-hand) hastas, find them in sculptures, and match the nine emotions of the Navarasa to everyday chores.",
+  "ideas": [
+   "Painting, sculpture and dance, Vishnudharmottara.",
+   "Bhangas, arm angles, knee bends.",
+   "Chidambaram, Konark, Dilwara, Halebidu.",
+   "Single and double hand gestures; Navarasa."
+  ],
+  "quiz": [
+   "Make a triangle and a square with your body and let friends guess.",
+   "Copy a pose from a temple sculpture and name the bhanga."
+  ],
+  "labels": [
+   "Arts are linked",
+   "Shapes in the body",
+   "Dancing sculptures",
+   "Hastas and rasas"
+  ],
+  "visuals": [
+   "Three circles",
+   "Stick figures",
+   "Temple carving",
+   "Hand gestures"
+  ]
+ },
+ "7-kriti-11": {
+  "summary": "The Abhinaya Darpana defines three units of dance. Nritta is pure movement with no emotive content or story. Nritya joins dance with the telling of stories or situations through rasa and bhava. Natya is dance drama in which all parts of a performance tell a full story. Basic steps form the dance vocabulary and are strung together into a dance. The feet can be used together, heel or toe in front, crossed in front or behind, and in jumps on one or both legs. You build rhythms of 5, 6 and 7 beats; 5 beats are a combination of 2 and 3, for example right–left–right–left–right with stamps and a heel. You explore uses of samyuta hastas, such as Anjali for namaskar and Pushpaputa for offering flowers, and hold a class conversation using hastas, like ‘Do not be angry and fight’. Jumps (utplavana), pirouettes and spins (bhramari) enhance a dance, in rhythm for pure dance or freely in storytelling, and you can learn from how rabbits, kangaroos, monkeys and peacocks move. You watch forms such as Aji Lamu from Arunachal Pradesh and Cherchera from Chhattisgarh, then create your own story sequence.",
+  "ideas": [
+   "Pure dance, expressive dance, dance drama.",
+   "Heel, toe, cross, jumps; 5, 6, 7 beats.",
+   "Anjali, Pushpaputa and more.",
+   "Utplavana and bhramari."
+  ],
+  "quiz": [
+   "Create a 5-beat step pattern using 2 + 3.",
+   "Make a sentence with hastas and perform it for your class."
+  ],
+  "labels": [
+   "Nritta, Nritya, Natya",
+   "Foot work",
+   "Talking hands",
+   "Jumps and spins"
+  ],
+  "visuals": [
+   "Three steps",
+   "Footprints",
+   "Hand gestures",
+   "Spinning dancer"
+  ]
+ },
+ "7-kriti-12": {
+  "summary": "After the torso, arms and legs, this chapter looks at hip (kati) movements, mentioned in the Natyashastra. Hips can twist, as in the turning of Garba; move side to side, as in Kalbelia; move back and forth, as in Bihu and Chhau; or rotate in circles, as with a hula hoop or in the Sapera dance of Rajasthan. You create a dance with characters and animals using suitable hip movements. The chapter also looks at traditions and change. In solo traditions a dancer plays many roles, and men sometimes played women's roles. Bhagavata Mela Natakam of Melattur, Tamil Nadu, was started by bhagavatars who moved from Kuchipudi in Andhra Pradesh after the Vijayanagara Empire declined; the Kuchipudi dancer Vedantam Satyanarayana Sarma was famous for female roles, and both traditions now welcome women. Ankiya Bhaona of Assam, from the 15th century, was performed by male monks in namghars and sattras, with masks and songs in Brajaboli; the Kamalabari Sattra in Majuli is the most important namghar. In the nationalist period, Uday Shankar, who began by dancing with Anna Pavlova, created a new style and the film Kalpana (1948), and Rabindranath Tagore founded Vishwabharati at Shantiniketan in 1921 and developed Rabindra Nritya.",
+  "ideas": [
+   "Twist, side to side, back and front, circular.",
+   "Men in women's roles; now open to all.",
+   "Bhagavata Mela, Ankiya Bhaona.",
+   "Uday Shankar, Rabindra Nritya."
+  ],
+  "quiz": [
+   "Create a short animal dance using one kind of hip movement.",
+   "Find out one fact about Rabindra Nritya and share it."
+  ],
+  "labels": [
+   "Hip movements",
+   "Roles across gender",
+   "Dance dramas",
+   "New styles"
+  ],
+  "visuals": [
+   "Hula hoop",
+   "Two masks",
+   "Mask of Sita",
+   "Film reel"
+  ]
+ },
+ "7-kriti-13": {
+  "summary": "This chapter introduces two dance personalities. Shambhu Maharaj was a scion of the Lucknow Gharana of Kathak; his forefathers danced at the court of Nawab Wajid Ali Shah of Awadh, his father was Kalka Prasad and his uncle Binda Deen, who trained him. He debuted in Lucknow in 1926 at the All India Music Conference and performed with his brothers Acchan and Lacchu Maharaj. In 1955 he moved to Delhi and taught at the Shriram Bharatiya Kala Kendra, bringing the Lucknow Gharana there. He was famous for abhinaya and bhav batana, taught his nephew Birju Maharaj, and received the Padma Shri in 1958 and the Sangeet Natak Akademi Award in 1967. Kedar Nath Sahu was a leading exponent of Seraikella Chhau, a masked dance. He came from a family who also made household utensils and learnt from his father and grandfather through the guru-shishya parampara. He later formed his own troupe, trained dancers such as Shashadhar Acharya, Gopal Prasad Dubey and Sharon Lowen, and received the Sangeet Natak Akademi Award in 1981 and the Padma Shri in 2005. You research another personality, such as Balasaraswati, Pandit Hazarilal, Keremane Shivarama Hegde or Gulabo Sapera.",
+  "ideas": [
+   "Lucknow Gharana of Kathak; abhinaya.",
+   "Taught Birju Maharaj; Delhi from 1955.",
+   "Seraikella Chhau; guru-shishya tradition.",
+   "Pick another dancer to study."
+  ],
+  "quiz": [
+   "Research one dance personality and make a one-page profile.",
+   "What is the guru-shishya parampara? Explain in two lines."
+  ],
+  "labels": [
+   "Shambhu Maharaj",
+   "Teaching",
+   "Kedar Nath Sahu",
+   "Your research"
+  ],
+  "visuals": [
+   "Kathak dancer",
+   "Guru and student",
+   "Chhau mask",
+   "Notebook"
+  ]
+ },
+ "7-kriti-14": {
+  "summary": "Natya is storytelling through performance, combining dance and choreography, dialogue, music with songs and instruments, and costumes and make-up. Grandma tells the children the story of Krishna and the serpent Kaliya, who lived in the river Kalindi and frightened everyone, so that birds would not fly over and children could not play. Krishna climbed the tallest tree and played his flute so sweetly that Kaliya rose, swaying with his eyes shut in joy. Krishna then leapt onto Kaliya's hood and danced, the birds sang again, and Kaliya calmed down and slipped away, never to trouble anyone again. Grandma explains that natya teaches, heals and brings peace, not only entertainment. Every traditional performance begins with a salutation seeking blessings and ends with a benediction of gratitude, just as a school day begins with a prayer; the book gives a Kannada salutation to Ganesha, son of Gowri, protector of good people. You then plan the performance as a team, dividing roles for choreography, music, enactment, costume and stage design, practise, and present it.",
+  "ideas": [
+   "Dance, dialogue, music, costume together.",
+   "Music and dance calm a fierce serpent.",
+   "Begin with blessings, end with thanks.",
+   "Roles for choreography, music, costume, stage."
+  ],
+  "quiz": [
+   "Plan the roles your group needs to stage the Kaliya story.",
+   "Choose a salutation in your own language for your natya."
+  ],
+  "labels": [
+   "What natya is",
+   "Krishna and Kaliya",
+   "Salutation and benediction",
+   "Planning"
+  ],
+  "visuals": [
+   "Stage",
+   "Flute and serpent",
+   "Folded hands",
+   "Team chart"
+  ]
+ },
+ "7-kriti-15": {
+  "summary": "The visual arts section opens with the Chitrasutra of the Vishnudharmottara Purana: painting is foremost among the arts and brings auspiciousness wherever it is kept. This chapter shows how objects become icons and symbols. An icon is a simple visual of an object, place or idea without too many details, as on a phone screen, in logos, signs and emojis. In icons, the positive space shows the object and the negative space is the blank area; icons have a lot of negative space so they stay clear even when tiny. You make stencils by cutting objects out of old magazines. One object can be drawn in different ways: a contour (an outline that looks transparent), a silhouette (a flat, opaque shape), a shaded drawing using cross-hatching or stippling that looks three-dimensional, and an icon with only the essential details. You use your pencil to measure proportions while drawing a contour. You then design icons for signs in your school, such as the library or play area. Objects can also be symbols with deeper meaning: the round spectacles in the Swachh Bharat logo stand for Mahatma Gandhi, with the tricolour on the bridge, and the Dharma Chakra is at the centre of our national flag.",
+  "ideas": [
+   "Simple visuals for objects or ideas.",
+   "The object and the blank space.",
+   "Contour, silhouette, shading, icon.",
+   "Gandhi's spectacles; the Dharma Chakra."
+  ],
+  "quiz": [
+   "Draw one object as a contour, a silhouette and an icon.",
+   "Design an icon for your school library sign."
+  ],
+  "labels": [
+   "Icons",
+   "Positive and negative space",
+   "Four ways to draw",
+   "Symbols"
+  ],
+  "visuals": [
+   "Phone icons",
+   "Fork and spoon",
+   "Same object four times",
+   "Swachh Bharat logo"
+  ]
+ },
+ "7-kriti-16": {
+  "summary": "Colours are visible because of light, and when light changes, colours look different: a red tomato looks dull in dim light, too much light makes everything look white and no light makes everything black. A rainbow shows the full range of colours the human eye can see. Not everyone sees colour the same way; people with colour vision impairment may see red as brown or confuse blue and green, and many artists with such impairments have excelled. On the colour wheel, the primary colours are yellow, red and blue, which cannot be made by mixing. Mixing two primaries gives a secondary colour: yellow + red = orange, red + blue = purple (violet), blue + yellow = green. A tertiary colour is made by mixing a secondary colour with one of its primaries, such as green + yellow = yellow-green and green + blue = blue-green. You paint a colour wheel using only red, blue and yellow. Adding white makes tints, adding black makes shades, and adding grey (black + white) makes tones; rinse your brush between colours. You also make colour studies of plants through the seasons and study the greens in an 18th-century Rajasthani miniature showing Tansen, his guru Swami Haridas and Emperor Akbar.",
+  "ideas": [
+   "Colour changes with light.",
+   "Primary, secondary, tertiary.",
+   "Add white, black or grey.",
+   "Colour vision differs; nature and miniatures."
+  ],
+  "quiz": [
+   "Make tints and shades of one colour in four steps each.",
+   "Mix two tertiary colours and write which colours you used."
+  ],
+  "labels": [
+   "Light and colour",
+   "Colour wheel",
+   "Tints, shades, tones",
+   "Seeing colour"
+  ],
+  "visuals": [
+   "Rainbow",
+   "Colour wheel",
+   "Colour strips",
+   "Leaf study"
+  ]
+ },
+ "7-kriti-17": {
+  "summary": "This chapter studies the human body and facial expressions. In an Act and Guess game based on the Navarasa, teams act out prompts like getting a hug, meeting a dear friend, being spoken to harshly or seeing an insect suddenly, and others guess from body movements and facial expressions. Proportion is what makes a baby's face differ from an adult's. You can measure your face with your index finger; for example, the space between two eyes is about one eye wide, and the ears sit between the level of the eyebrows and the tip of the nose. You write facial proportions as fractions or ratios. You draw friends' expressions by observing how the eyes, eyebrows, mouth and jawline change, and create your own emojis. A time machine takes you to the 8th century at Mahabalipuram, Tamil Nadu, where sculptors carve the great rock relief called the ‘Descent of Ganga’, also called ‘Arjuna's Penance’. A relief is a sculpture that stays connected to its base. You make clay reliefs of faces. Finally you look at stereotypes about body types and skin colour spread by magazines, films and social media, and make art showing that everybody has a beautiful story.",
+  "ideas": [
+   "Act and guess using the Navarasa.",
+   "The gap between eyes is one eye wide.",
+   "Descent of Ganga, Mahabalipuram; clay reliefs.",
+   "Every body type has a story."
+  ],
+  "quiz": [
+   "Draw a face using the proportion guidelines, then change it to show surprise.",
+   "Find one body stereotype in an advertisement and say why it is unfair."
+  ],
+  "labels": [
+   "Expressions",
+   "Proportions",
+   "Relief",
+   "Stereotypes"
+  ],
+  "visuals": [
+   "Faces",
+   "Face grid",
+   "Rock carving",
+   "Diverse people"
+  ]
+ },
+ "7-kriti-18": {
+  "summary": "Artists create with cloth, thread and needle just as others use pencil and paper. Indian textiles use motifs, decorative images that repeat to form patterns, each with symbolic meaning: dots and circles for wholeness and energy, lines for movement and progress, the mango (paisley) for fertility, life and eternity, the parrot for truth, knowledge and love, and the peacock for royalty and immortality. In the story of Dhaaga (thread) and Soodi (needle), a patchwork curtain made from Aaji's old clothes tells its story: a piece of her knitted sweater, embroidery over a tea stain, a crochet window, tassels at the edge and the warp and weft of the weave, and the two decide to repair its tear together. You make a fabric journal of samples and their stories, sorted by material such as cotton, silk, wool and jute. India has many embroidery traditions: Chikankari (Uttar Pradesh), Chamba Rumal (Himachal Pradesh), Kasuti (Karnataka), Toda (Tamil Nadu), Ahir (Gujarat), Kantha (West Bengal), Khneng (Meghalaya), Gota (Rajasthan) and Kashida (Kashmir). You learn basic stitches on card using a 50 cm thread, knotting at the back, and then make a textile artwork, which can even be three-dimensional; some museums have textile art that visually impaired visitors can touch.",
+  "ideas": [
+   "Paisley, parrot, peacock, dots, lines.",
+   "A patchwork of family stories.",
+   "Chikankari, Kantha, Kasuti and more.",
+   "Basic stitches; your own textile art."
+  ],
+  "quiz": [
+   "Start a fabric journal with three samples and their stories.",
+   "Name the embroidery tradition of one state and describe it."
+  ],
+  "labels": [
+   "Motifs",
+   "Dhaaga and Soodi",
+   "Embroidery traditions",
+   "Stitch and make"
+  ],
+  "visuals": [
+   "Motif chart",
+   "Patchwork curtain",
+   "Map of India",
+   "Needle and thread"
+  ]
+ },
+ "7-kriti-19": {
+  "summary": "Scripts record people's languages and expressions. India's writing goes back to the Indus-Sarasvati civilisation about 5000 years ago, and the earliest decoded inscriptions are in Brahmi script in the Ashokan edicts, about 2300 years old. The original Constitution of India was handwritten by two calligraphers: Prem Behari Narain Raizada wrote the English version and Vasant Krishan Vaidya the Hindi version; it was signed on 26 January 1950, and today 22 languages are officially recognised. Calligraphy is more than writing letters: artists put emotion into each letter. Letters began as drawings, became pictograms and then organised writing systems. Tools include quills, brushes, nibs, inks and paints on palm leaf, cloth and paper. The Indian rupee symbol comes from the Devanagari letter र; its top line, the shiro-rekha, gives it an Indian identity, and with the second line it suggests the three bands of the tricolour. Logos like ‘Incredible India’ play with letters. You hunt for letter styles in print (decorative, bold, italic, thin), write one letter in many ways by changing angle and line thickness, make letters show how we speak, and design calligraphy posters.",
+  "ideas": [
+   "Indus-Sarasvati; Brahmi in Ashokan edicts.",
+   "Raizada (English), Vaidya (Hindi).",
+   "Rupee symbol from र; logos.",
+   "Letter hunt, one letter many ways, posters."
+  ],
+  "quiz": [
+   "Write one letter of your script in five different styles.",
+   "Collect three printed words and say why their letter styles were chosen."
+  ],
+  "labels": [
+   "History of scripts",
+   "Handwritten Constitution",
+   "Letters in design",
+   "Your calligraphy"
+  ],
+  "visuals": [
+   "Inscription",
+   "Old manuscript",
+   "Rupee sign",
+   "Nib pen"
+  ]
+ },
+ "7-kriti-20": {
+  "summary": "The last chapter brings together everything learnt in theatre, music, dance and visual arts to make ancient sculptures come alive. In groups of 4–6, you look at pictures of sculptures and carvings from the book and from places such as the 7th-century temples of Pattadakal (a UNESCO World Heritage Site), Halebidu, Mahabalipuram, Hampi, the Chola temples of Darasuram, Gangaikonda Cholapuram and Thanjavur, and the Sanchi stupa. You imagine the lives, emotions and actions of the figures and create a story that connects them, such as a warrior's adventure, a festival with dancers and musicians, a divine tale or a story of ordinary people, arranging the pictures like a comic strip. You add movement using hastas and postures from the sculptures, dialogues inspired by their expressions, music by clapping, humming or using instruments, and your own drawings for missing parts, inspired by Phad or Patachitra. You may also include a folk storytelling style. Each group then performs its story and reflects on how the art forms worked together.",
+  "ideas": [
+   "All four art forms in one performance.",
+   "Sculptures from Pattadakal to Sanchi.",
+   "Arrange pictures like a comic strip.",
+   "Movement, dialogue, music, drawings."
+  ],
+  "quiz": [
+   "Pick three sculptures and link them into one story.",
+   "Assign each art form to a group member for your performance."
+  ],
+  "labels": [
+   "Integration",
+   "Stories in stone",
+   "Building the story",
+   "Performing"
+  ],
+  "visuals": [
+   "Four icons joined",
+   "Temple carving",
+   "Storyboard",
+   "Group on stage"
+  ]
+ },
+ "7-gsde1-1": {
+  "summary": "यह पाठ ‘वन्दे मातरम्’ से आरंभ होता है, जिसे बङ्किमचन्द्र चट्टोपाध्याय ने अपने उपन्यास ‘आनन्दमठ’ (1882) में लिखा। यह गीत संस्कृत और बाङ्ला में है और इसका अर्थ है ‘मैं माता को नमन करता हूँ’। पाठ में भारतमाता का चित्र है: हिमालय उनका मुकुट है और सागर उनके चरण धोता है। भारत के पर्वत (महेन्द्र, मलय, सह्य, रैवतक, विन्ध्य, अरावली), नदियाँ (गङ्गा, यमुना, सरस्वती, सिन्धु आदि) और तीर्थ (अयोध्या, मथुरा, काशी आदि) गिनाए गए हैं। राष्ट्रध्वज के रंगों का अर्थ भी बताया गया है: केसरिया त्याग और साहस का (जयतु सैनिकः), हरा किसानों की समृद्धि का (जयतु कृषकः), श्वेत शान्ति, सत्य और वैज्ञानिकों के यश का (जयतु वैज्ञानिकः)। नीले धर्मचक्र में 24 तीलियाँ हैं, जो ‘सततं चल’ अर्थात् बिना आलस्य के निरन्तर चलने का संदेश देती हैं। पाठ का गीत ‘वयं बालका भारतभक्ताः’ है।",
+  "ideas": [
+   "बङ्किमचन्द्र, आनन्दमठ (1882); अर्थ — माता को नमन।",
+   "हिमालय मुकुट, सागर चरण धोता है; पर्वत, नदियाँ, तीर्थ।",
+   "केसरिया — सैनिक; हरा — कृषक; श्वेत — वैज्ञानिक।",
+   "24 तीलियाँ — सततं चल।"
+  ],
+  "quiz": [
+   "अपनी पुस्तक के तीन पर्वतों और तीन नदियों के नाम संस्कृत में लिखिए।",
+   "ध्वज के तीनों रंगों के लिए एक-एक ‘जयतु’ वाक्य बोलिए।"
+  ],
+  "labels": [
+   "वन्दे मातरम्",
+   "भारत का भूगोल",
+   "ध्वज के रंग",
+   "धर्मचक्र"
+  ],
+  "visuals": [
+   "भारतमाता का चित्र",
+   "भारत का मानचित्र",
+   "तिरंगा",
+   "चक्र"
+  ]
+ },
+ "7-gsde1-2": {
+  "summary": "इस पाठ में सुभाषित (सुन्दर वचन) हैं, जिन्हें रोज़ अमृत की तरह पीने को कहा गया है। ‘अयोग्यः पुरुषो नास्ति योजकस्तत्र दुर्लभः’ — कोई व्यक्ति अयोग्य नहीं, बस उसे सही काम में लगाने वाला दुर्लभ है। पाँच ‘व’ — वस्त्र, वपु (शरीर), वाणी, विद्या और विनय — व्यक्ति को आदर दिलाते हैं। निद्रा, तन्द्रा, भय, क्रोध, आलस्य और दीर्घसूत्रता (काम टालना) — ये छह दोष उन्नति चाहने वाले को छोड़ने चाहिए। ‘अद्भिर्गात्राणि शुध्यन्ति मनः सत्येन शुध्यति’ — जल से शरीर, सत्य से मन, विद्या और तप से आत्मा, और ज्ञान से बुद्धि शुद्ध होती है। ‘उत्तरं यत् समुद्रस्य हिमाद्रेश्चैव दक्षिणम्’ भारतवर्ष की सीमा बताता है। ‘जलबिन्दुनिपातेन क्रमशः पूर्यते घटः’ — बूँद-बूँद से घड़ा भरता है, वैसे ही विद्या, धर्म और धन। जो पढ़ता, लिखता, देखता और पूछता है, उसकी बुद्धि सूर्य की किरणों से कमल की तरह खिलती है। मीठे वचन सबको प्रसन्न करते हैं, इसलिए मीठा ही बोलना चाहिए।",
+  "ideas": [
+   "अयोग्यः पुरुषो नास्ति — योजक दुर्लभ है।",
+   "वस्त्र, वपु, वाणी, विद्या, विनय; निद्रा से दीर्घसूत्रता तक।",
+   "जल — शरीर, सत्य — मन, ज्ञान — बुद्धि।",
+   "बूँद-बूँद से घड़ा; पढ़ो, लिखो, पूछो।"
+  ],
+  "quiz": [
+   "एक सुभाषित कण्ठस्थ करके उसका अर्थ अपनी भाषा में बताइए।",
+   "अपने किसी एक दोष को पहचानिए और उसे छोड़ने का उपाय लिखिए।"
+  ],
+  "labels": [
+   "योग्यता",
+   "पाँच व और छह दोष",
+   "शुद्धि",
+   "निरन्तर अभ्यास"
+  ],
+  "visuals": [
+   "पहेली के टुकड़े",
+   "दो सूचियाँ",
+   "जल की बूँद",
+   "घड़ा"
+  ]
+ },
+ "7-gsde1-3": {
+  "summary": "योगिता योग-शिक्षक से सूर्यनमस्कार सीखती है। सूर्यनमस्कार बारह आसनों का क्रम है और हर आसन के साथ एक मन्त्र बोला जाता है: ॐ मित्राय नमः, रवये, सूर्याय, भानवे, खगाय, पूष्णे, हिरण्यगर्भाय, मरीचये, आदित्याय, सवित्रे, अर्काय और भास्कराय नमः। अन्त में ‘सवितृसूर्यनारायणाय नमः’ बोला जाता है। श्लोक ‘आदित्यस्य नमस्कारान् ये कुर्वन्ति दिने दिने… आयुः प्रज्ञा बलं वीर्यं तेजस्तेषां च जायते’ बताता है कि प्रतिदिन सूर्यनमस्कार करने वालों की आयु, बुद्धि, बल, वीर्य और तेज बढ़ते हैं। शिक्षक बताते हैं कि सूर्यनमस्कार योगाभ्यासों में श्रेष्ठ है और शारीरिक, मानसिक तथा आध्यात्मिक बल देता है। संदेश है ‘स्वस्थं शरीरं स्वस्थं मनः’ — स्वस्थ शरीर में स्वस्थ मन रहता है।",
+  "ideas": [
+   "बारह आसनों का क्रम, हर आसन के साथ मन्त्र।",
+   "मित्र, रवि, सूर्य, भानु, खग, पूषन्, हिरण्यगर्भ, मरीचि, आदित्य, सविता, अर्क, भास्कर।",
+   "आयुः प्रज्ञा बलं वीर्यं तेजः।",
+   "स्वस्थं शरीरं स्वस्थं मनः।"
+  ],
+  "quiz": [
+   "सूर्य के बारह नाम क्रम से बोलिए।",
+   "किसी बड़े की देखरेख में सूर्यनमस्कार के दो आसन कीजिए और उनके मन्त्र बोलिए।"
+  ],
+  "labels": [
+   "सूर्यनमस्कार",
+   "बारह नाम",
+   "लाभ",
+   "संदेश"
+  ],
+  "visuals": [
+   "आसनों का चक्र",
+   "सूर्य",
+   "बढ़ते तीर",
+   "योग करता बालक"
+  ]
+ },
+ "7-gsde1-4": {
+  "summary": "बच्चे चित्र में लोमड़ी (शृगालः), पेड़ और अंगूर देखते हैं और आचार्य से यह कथा संस्कृत में गीत के रूप में सीखते हैं। गीत में एक भूखा-प्यासा शृगाल वन में जाता है। उसे कुछ नहीं मिलता, वह थक जाता है और दुखी होता है। वह बाएँ, दाएँ, आगे, पीछे (वामतः, दक्षिणतः, अग्रतः, पृष्ठतः) देखता है। उसे ऊपर लता पर अंगूर दिखते हैं और उसके मुँह में पानी आ जाता है। वह एक बार, दो बार, तीन बार, बार-बार उछलता है, पर अंगूर नहीं मिलते। पसीना आता है और थकान होती है। तब वह कहता है ‘आम्लं द्राक्षाफलम्’ — अंगूर खट्टे हैं — और भाग जाता है। कथा सिखाती है कि जो चीज़ न मिले, उसे बुरा कहना अपनी हार छिपाना है। पाठ में बुभुक्षा (भूख), पिपासा (प्यास), श्रान्तः (थका), स्वेदः (पसीना) जैसे शब्द सिखाए गए हैं।",
+  "ideas": [
+   "भूखा शृगाल, ऊँचे अंगूर, बार-बार उछलना।",
+   "वामतः, दक्षिणतः, अग्रतः, पृष्ठतः।",
+   "एकवारम्, द्विवारम्, त्रिवारम्, पुनः पुनः।",
+   "आम्लं द्राक्षाफलम् — न मिलने पर बहाना।"
+  ],
+  "quiz": [
+   "गीत को अभिनय के साथ गाइए।",
+   "‘बुभुक्षा’, ‘पिपासा’, ‘श्रान्तः’ और ‘स्वेदः’ का हिन्दी अर्थ लिखिए।"
+  ],
+  "labels": [
+   "कथा",
+   "दिशा-शब्द",
+   "संख्या-वार",
+   "सीख"
+  ],
+  "visuals": [
+   "लोमड़ी और अंगूर",
+   "चार दिशाओं के तीर",
+   "उछलती लोमड़ी",
+   "खट्टे अंगूर"
+  ]
+ },
+ "7-gsde1-5": {
+  "summary": "आचार्या बताती हैं कि जीवन में सफलता के लिए विद्या, उपाधि, पद और धन के साथ मानवीय गुण भी चाहिए: सत्य, करुणा, उदारता, सेवा, परोपकार और अक्रोध। सिद्धार्थ के पास सब कुछ था, पर मानवीय गुणों से ही वे महात्मा बुद्ध बने। फिर कथा आती है: प्रसिद्ध रसायनशास्त्री और चिकित्सक नागार्जुन को एक सहायक चाहिए था। राजा ने दो योग्य युवक भेजे। नागार्जुन ने दोनों को दो दिन में एक विशेष रसायन बनाकर लाने को कहा और राजमार्ग से जाने का निर्देश दिया। पहला युवक दवा बनाकर लाया और बोला कि घर में पिता को पेट-दर्द और माता को ज्वर होने पर भी उसने सब छोड़कर दवा बनाई। दूसरा युवक दवा नहीं बना सका, क्योंकि रास्ते में उसे एक रोगी मिला, जिसे वह घर ले गया और दो दिन उसकी सेवा की। नागार्जुन ने दूसरे को चुना। राजा के पूछने पर उन्होंने बताया कि रोगी को उन्होंने ही रास्ते में देखा था; पहला युवक रोगी को देखकर भी आगे बढ़ गया और यन्त्र की तरह काम करता है। सेवाभाव के बिना कोई चिकित्सक कैसे बने? इसलिए ‘सेवा हि परमो धर्मः’।",
+  "ideas": [
+   "सत्य, करुणा, उदारता, सेवा, परोपकार, अक्रोध।",
+   "दो युवक, दो दिन, एक रसायन, राजमार्ग से जाना।",
+   "पहला — दवा लाया; दूसरा — रोगी की सेवा की।",
+   "यन्त्रवत् काम नहीं, सेवाभाव चाहिए।"
+  ],
+  "quiz": [
+   "आपने कब किसी की सेवा की थी? दो वाक्य लिखिए।",
+   "नागार्जुन ने दूसरे युवक को क्यों चुना, अपने शब्दों में बताइए।"
+  ],
+  "labels": [
+   "मानवीय गुण",
+   "नागार्जुन की परीक्षा",
+   "दो उत्तर",
+   "चुनाव"
+  ],
+  "visuals": [
+   "गुणों का फूल",
+   "प्रयोगशाला",
+   "दो रास्ते",
+   "हाथ थामे हाथ"
+  ]
+ },
+ "7-gsde1-6": {
+  "summary": "वर्षा के कारण भारती और दीपिका बाहर नहीं खेल पातीं, इसलिए कक्षा में श्लोक-अन्त्याक्षरी खेली जाती है। दो गण बनते हैं — ‘ज्ञानमाला’ और ‘रत्नमाला’। एक गण का सदस्य श्लोक गाता है, और उसके अन्तिम व्यञ्जन से दूसरा गण नया श्लोक गाता है। सभी श्लोक विद्या की महिमा बताते हैं: विद्याहीन लोग रूप, यौवन और ऊँचे कुल के होकर भी गन्धहीन पलाश के फूल की तरह शोभा नहीं पाते। बुद्धिमानों का समय काव्य-शास्त्र में और मूर्खों का व्यसन, नींद या कलह में बीतता है। दुष्ट की विद्या विवाद के लिए, धन घमण्ड के लिए और शक्ति दूसरों को सताने के लिए होती है; सज्जन की ज्ञान, दान और रक्षा के लिए। ‘शनैः पन्थाः शनैः कन्था…’ — मार्ग, विद्या और धन धीरे-धीरे मिलते हैं। ‘विद्या सर्वस्य भूषणम्’ और ‘न चोरहार्यं न च राजहार्यं…’ — विद्याधन न चोर चुरा सकता है, न राजा ले सकता है, और ख़र्च करने पर बढ़ता है।",
+  "ideas": [
+   "दो गण; अन्तिम व्यञ्जन से अगला श्लोक।",
+   "निर्गन्धा इव किंशुकाः — गन्धहीन पलाश।",
+   "विद्या, धन, शक्ति — विवाद या ज्ञान के लिए।",
+   "चोर न चुराए, राजा न ले, बाँटने से बढ़े।"
+  ],
+  "quiz": [
+   "कक्षा में दो गण बनाकर श्लोक-अन्त्याक्षरी खेलिए।",
+   "‘विद्याधनं सर्वधनप्रधानम्’ का अर्थ अपने शब्दों में लिखिए।"
+  ],
+  "labels": [
+   "खेल के नियम",
+   "विद्याहीन",
+   "दुष्ट और सज्जन",
+   "विद्याधन"
+  ],
+  "visuals": [
+   "दो टीमें",
+   "पलाश का फूल",
+   "तराजू",
+   "खज़ाने की पेटी"
+  ]
+ },
+ "7-gsde1-7": {
+  "summary": "आचार्या बताती हैं कि ईश्वर केवल मन्दिर में नहीं, सर्वत्र है — ‘ईशावास्यमिदं सर्वम्’। इसे दिखाने के लिए प्रह्लाद की कथा नाटक के रूप में है। दैत्यराज हिरण्यकशिपु स्वयं को सर्वशक्तिमान और अमर मानता है, पर उसका पुत्र प्रह्लाद दिन-रात हरि का गुणगान करता है। हाथी के पैरों तले कुचलने, ऊँचे शिखर से गिराने और रस्सी से बाँधकर समुद्र में फेंकने पर भी प्रह्लाद नहीं मरता। तब बहन होलिका, जिसे ब्रह्मा के वर से अग्नि नहीं जलाती, खेल के बहाने प्रह्लाद को गोद में लेकर आग में बैठती है। प्रह्लाद ‘ॐ नमो नारायणाय’ जपता है और बच जाता है, पर वर के दुरुपयोग के कारण होलिका जल जाती है। क्रोधित हिरण्यकशिपु पूछता है कि हरि कहाँ है; प्रह्लाद कहता है ‘इस खम्भे में भी’। हिरण्यकशिपु खम्भे पर प्रहार करता है और नृसिंह प्रकट होते हैं। सन्ध्या के समय, देहली पर, न मनुष्य न पशु, बिना अस्त्र-शस्त्र के, अपने नखों से वे ब्रह्मा के वर को तोड़े बिना हिरण्यकशिपु का वध करते हैं।",
+  "ideas": [
+   "ईश्वर सर्वत्र है — मन्दिर, पेड़, कक्षा में भी।",
+   "स्वयं को अमर मानने वाला दैत्यराज।",
+   "वर का दुरुपयोग; प्रह्लाद बचता है।",
+   "सन्ध्या, देहली, नख — वर टूटे बिना।"
+  ],
+  "quiz": [
+   "इस नाटक के एक दृश्य का कक्षा में अभिनय कीजिए।",
+   "होलिका क्यों जल गई, दो वाक्यों में लिखिए।"
+  ],
+  "labels": [
+   "ईशावास्यम्",
+   "हिरण्यकशिपु",
+   "होलिका",
+   "नृसिंह"
+  ],
+  "visuals": [
+   "चारों ओर प्रकाश",
+   "सिंहासन",
+   "अग्नि",
+   "खम्भा"
+  ]
+ },
+ "7-gsde1-8": {
+  "summary": "एक छात्रा बताती है कि उसकी माँ ने उसे सूक्ति ‘सत्यं वद, धर्मं चर’ सिखाई। आचार्य समझाते हैं कि सूक्ति सुन्दर वचन है, जिसमें जीवन-मूल्य छिपे होते हैं, और संस्कृत साहित्य सूक्तियों का भण्डार है; इन्हें पढ़ना, याद रखना और आचरण में लाना चाहिए। पाठ की सूक्तियाँ: ‘माता भूमिः पुत्रोऽहं पृथिव्याः’ — धरती माता है, हम उसकी सन्तान हैं। ‘न रत्नमन्विष्यति मृग्यते हि तत्’ — रत्न किसी को नहीं ढूँढता, लोग उसे ढूँढते हैं; गुण हों तो गुणी लोग स्वयं आते हैं। ‘शरीरमाद्यं खलु धर्मसाधनम्’ — कर्तव्य के लिए पहला साधन स्वस्थ शरीर है। ‘क्षणशः कणशश्चैव विद्यामर्थं च साधयेत्’ — क्षण-क्षण से विद्या और कण-कण से धन। ‘सुखार्थिनः कुतो विद्या’ — आराम चाहने वाले को विद्या कहाँ। ‘गुणाः पूजास्थानं गुणिषु न च लिङ्गं न च वयः’ — आदर गुणों का होता है, लिंग या आयु का नहीं। ‘मा ब्रूहि दीनं वचः’, ‘यस्तु क्रियावान् पुरुषः स विद्वान्’, ‘शीलं परं भूषणम्’ और ‘हितं मनोहारि च दुर्लभं वचः’ — ऐसा वचन जो हितकारी भी हो और मनोहर भी, दुर्लभ है।",
+  "ideas": [
+   "सुन्दर वचन जिसमें जीवन-मूल्य हों।",
+   "माता भूमिः; शरीरमाद्यं धर्मसाधनम्।",
+   "क्षणशः कणशः; सुखार्थिनः कुतो विद्या।",
+   "गुण पूजनीय; क्रियावान् ही विद्वान्; शील परम भूषण।"
+  ],
+  "quiz": [
+   "पाठ की दो सूक्तियाँ चार्ट पर लिखकर कक्षा में लगाइए।",
+   "‘यस्तु क्रियावान् पुरुषः स विद्वान्’ का उदाहरण अपने जीवन से दीजिए।"
+  ],
+  "labels": [
+   "सूक्ति",
+   "धरती और शरीर",
+   "परिश्रम",
+   "गुण और आचरण"
+  ],
+  "visuals": [
+   "ग्रन्थ",
+   "पृथ्वी",
+   "घड़ी और सिक्के",
+   "गहना"
+  ]
+ },
+ "7-gsde1-9": {
+  "summary": "पाठ बताता है कि भारत की दो प्रतिष्ठाएँ हैं — संस्कृत और संस्कृति। हमारे ऋषि, गणितज्ञ, खगोलविद्, वैद्य, वास्तुविद् आदि ने भारत का यश चारों दिशाओं में फैलाया, और आज भी वैज्ञानिक संस्कृत ग्रन्थों पर शोध करते हैं। फिर माँ और बेटी का संवाद है। बेटी पूछती है कि मनुष्य, प्राणी और कीट पृथ्वी पर कैसे आए। माँ सृष्टि का क्रम बताती है: पहले ब्रह्म (सर्वत्र व्याप्त चेतना-शक्ति या ऊर्जा) से आकाश, आकाश से वायु, वायु से अग्नि, अग्नि से जल, जल से पृथ्वी, पृथ्वी से ओषधियाँ, फसलें और वृक्ष, फसलों से अन्न (आहार), और अन्न से कीट, प्राणी और मनुष्य उत्पन्न हुए। इसीलिए ‘अन्नाद् भवन्ति भूतानि’ — अन्न से सभी प्राणी होते हैं। माँ बताती हैं कि उन्होंने यह आधुनिक रसायनशास्त्र और उपनिषद दोनों पढ़कर जाना, और उपनिषद पढ़ने चाहिए, क्योंकि उनमें भारत का मौलिक ज्ञान है।",
+  "ideas": [
+   "संस्कृत और संस्कृति।",
+   "ब्रह्म → आकाश → वायु → अग्नि → जल → पृथ्वी।",
+   "पृथ्वी → ओषधि, फसल → अन्न → प्राणी।",
+   "रसायनशास्त्र और उपनिषद।"
+  ],
+  "quiz": [
+   "सृष्टि-क्रम को तीरों से एक चार्ट में बनाइए।",
+   "‘भूतानि’ शब्द का अर्थ और पाठ का शीर्षक समझाइए।"
+  ],
+  "labels": [
+   "दो प्रतिष्ठाएँ",
+   "सृष्टि-क्रम",
+   "अन्न से जीवन",
+   "ज्ञान के स्रोत"
+  ],
+  "visuals": [
+   "दो दीपक",
+   "सीढ़ी",
+   "अनाज की बाली",
+   "पुस्तकें"
+  ]
+ },
+ "7-gsde1-10": {
+  "summary": "कक्षा में संस्कृत ओलम्पियाड के परिणाम पर बात होती है: विद्याधर प्रथम, प्रीति द्वितीय, हेमलता तृतीय। कोई चौथा, कोई पाँचवाँ, कोई नौवाँ है। तब आचार्य ‘दसवें’ के बारे में एक कथा सुनाते हैं। एक बार दस बालक नदी में नहाने गए और तैरकर पार पहुँचे। नायक ने पूछा कि सब पार हुए या नहीं। एक बालक ने सबको पंक्ति में खड़ा करके गिना — एक से नौ तक, पर स्वयं को नहीं गिना। दूसरे बालक ने भी स्वयं को छोड़कर गिना और नौ ही पाए। उन्होंने मान लिया कि दसवाँ नदी में डूब गया और वे दुखी होकर चुप बैठ गए। एक पथिक आया, उसने कारण पूछा और गिनकर दस बालक पाए। उसने नायक से गिनने को कहा; नायक ने फिर नौ गिने। तब पथिक बोला — ‘दशमः त्वम् असि’, दसवें तुम हो। सब प्रसन्न होकर घर लौटे। कथा सिखाती है कि दूसरों को गिनते हुए हम स्वयं को भूल जाते हैं। पाठ में क्रमवाचक संख्याएँ (प्रथमः, द्वितीयः … दशमः) भी सिखाई गई हैं।",
+  "ideas": [
+   "विद्याधर प्रथम, प्रीति द्वितीय, हेमलता तृतीय।",
+   "नदी पार करना और गिनती।",
+   "गिनने वाला स्वयं को नहीं गिनता।",
+   "पथिक भूल पकड़ता है।"
+  ],
+  "quiz": [
+   "प्रथमः से दशमः तक क्रमवाचक संख्याएँ लिखिए।",
+   "कक्षा के दस साथियों के साथ इस कथा का अभिनय कीजिए।"
+  ],
+  "labels": [
+   "ओलम्पियाड",
+   "दस बालक",
+   "भूल",
+   "दशमः त्वम् असि"
+  ],
+  "visuals": [
+   "पदक",
+   "नदी पर बालक",
+   "एक खाली घेरा",
+   "पथिक"
+  ]
  }
 }
