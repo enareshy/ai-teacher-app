@@ -12815,5 +12815,655 @@
    "Analyse",
    "Present"
   ]
+ },
+ "11-kefa1-1": {
+  "summary": "The earliest Indian paintings are prehistoric rock paintings, found at sites like Bhimbetka. They show animals, hunting and daily life, painted with natural colours.",
+  "ideas": [
+   "Bhimbetka in Madhya Pradesh is the richest site; others in Uttarakhand, Karnataka.",
+   "Upper Palaeolithic, Mesolithic and Chalcolithic paintings.",
+   "Animals, hunting scenes, dancing, music and daily life.",
+   "Red and white from minerals like haematite and lime."
+  ],
+  "quiz": [
+   "What do Bhimbetka paintings show?",
+   "How did early people make colours?"
+  ],
+  "labels": [
+   "Sites",
+   "Periods",
+   "Subjects",
+   "Colours"
+  ],
+  "visuals": [
+   "Bhimbetka",
+   "Periods",
+   "Hunting scenes",
+   "Natural colours"
+  ]
+ },
+ "11-kefa1-2": {
+  "summary": "The Indus Valley Civilisation produced fine art: stone and bronze sculptures, terracotta figures, seals, pottery and beads.",
+  "ideas": [
+   "Bearded priest (steatite) and the bronze Dancing Girl from Mohenjodaro.",
+   "Lost-wax technique used.",
+   "Square steatite seals with animals like the unicorn bull and Pashupati seal.",
+   "Painted red pottery; beads of carnelian and other stones."
+  ],
+  "quiz": [
+   "Describe the Dancing Girl of Mohenjodaro.",
+   "What were Indus seals used for?"
+  ],
+  "labels": [
+   "Sculpture",
+   "Bronze casting",
+   "Seals",
+   "Pottery and beads"
+  ],
+  "visuals": [
+   "Priest-king",
+   "Lost wax",
+   "Seals",
+   "Pottery"
+  ]
+ },
+ "11-kefa1-3": {
+  "summary": "Mauryan art includes polished stone pillars with animal capitals, stupas, rock-cut caves and yaksha figures, much of it linked to Ashoka.",
+  "ideas": [
+   "Polished sandstone pillars with capitals; Lion Capital at Sarnath.",
+   "Mounds holding relics of the Buddha.",
+   "Barabar caves with polished interiors.",
+   "Large free-standing figures like the Didarganj Yakshi."
+  ],
+  "quiz": [
+   "Describe the Lion Capital of Sarnath.",
+   "What is a stupa?"
+  ],
+  "labels": [
+   "Pillars",
+   "Stupas",
+   "Caves",
+   "Yakshas"
+  ],
+  "visuals": [
+   "Sarnath lion",
+   "Stupa",
+   "Barabar",
+   "Yakshi"
+  ]
+ },
+ "11-kefa1-4": {
+  "summary": "After the Mauryas, art flourished at Sanchi, Bharhut and Amaravati, and in the Gandhara and Mathura schools, with rock-cut chaityas and viharas.",
+  "ideas": [
+   "Carved gateways (toranas) at Sanchi; railings at Bharhut.",
+   "Greco-Roman influence, grey schist Buddha images.",
+   "Red sandstone, Indian style, fuller figures.",
+   "Chaityas and viharas like Karla and Ajanta."
+  ],
+  "quiz": [
+   "Compare Gandhara and Mathura schools.",
+   "What is a chaitya?"
+  ],
+  "labels": [
+   "Stupa art",
+   "Gandhara",
+   "Mathura",
+   "Rock-cut architecture"
+  ],
+  "visuals": [
+   "Sanchi",
+   "Gandhara",
+   "Mathura",
+   "Chaitya"
+  ]
+ },
+ "11-kefa1-5": {
+  "summary": "After Ajanta, mural painting continued in caves and temples like Ellora, Badami, Bagh, Sittanavasal, Brihadeswara at Thanjavur, Lepakshi and Kerala temples.",
+  "ideas": [
+   "Buddhist murals of Jataka stories; peak in Gupta times.",
+   "Continuation of mural traditions in caves.",
+   "Sittanavasal (Jain), Chola murals at Thanjavur, Vijayanagara at Lepakshi.",
+   "Bright colours and stories from epics in temples and palaces."
+  ],
+  "quiz": [
+   "What stories are shown in Ajanta murals?",
+   "Describe Kerala mural paintings."
+  ],
+  "labels": [
+   "Ajanta",
+   "Bagh and Badami",
+   "Southern murals",
+   "Kerala murals"
+  ],
+  "visuals": [
+   "Ajanta",
+   "Badami",
+   "Thanjavur",
+   "Kerala"
+  ]
+ },
+ "11-kefa1-6": {
+  "summary": "Hindu temple architecture developed into Nagara (north) and Dravida (south) styles, with sculptures of gods and stories. Buddhist and Jain sites also flourished.",
+  "ideas": [
+   "Garbhagriha, mandapa, shikhara or vimana.",
+   "Curved shikhara in north India; e.g. Khajuraho, Konark.",
+   "Pyramidal vimana and gopurams; e.g. Brihadeswara.",
+   "Mixed styles in Deccan; Hoysala temples."
+  ],
+  "quiz": [
+   "Distinguish Nagara and Dravida styles.",
+   "What is a garbhagriha?"
+  ],
+  "labels": [
+   "Temple parts",
+   "Nagara",
+   "Dravida",
+   "Vesara and others"
+  ],
+  "visuals": [
+   "Parts",
+   "Nagara",
+   "Dravida",
+   "Vesara"
+  ]
+ },
+ "11-kefa1-7": {
+  "summary": "Indian bronze sculpture reached great heights, especially Chola bronzes like Nataraja, made using the lost-wax process.",
+  "ideas": [
+   "Wax model coated in clay, melted out and replaced by metal.",
+   "From Indus times to Buddhist images.",
+   "South Indian bronzes of Shiva, Parvati and saints.",
+   "Shiva as cosmic dancer, symbol of creation and destruction."
+  ],
+  "quiz": [
+   "Explain the lost-wax technique.",
+   "What does the Nataraja image symbolise?"
+  ],
+  "labels": [
+   "Lost-wax",
+   "Early bronzes",
+   "Chola bronzes",
+   "Nataraja"
+  ],
+  "visuals": [
+   "Lost wax",
+   "Early",
+   "Chola",
+   "Nataraja"
+  ]
+ },
+ "11-kefa1-8": {
+  "summary": "Indo-Islamic architecture blended Islamic and Indian styles: arches, domes, minarets, and gardens, seen in Delhi Sultanate, provincial and Mughal buildings.",
+  "ideas": [
+   "True arch, dome, minaret, calligraphy, jaali work.",
+   "Qutub Minar, Alai Darwaza.",
+   "Gol Gumbaz (Bijapur), Gujarat and Bengal styles.",
+   "Humayun's Tomb, Fatehpur Sikri, Taj Mahal; charbagh gardens."
+  ],
+  "quiz": [
+   "What are the main features of Indo-Islamic architecture?",
+   "Describe the charbagh garden."
+  ],
+  "labels": [
+   "Features",
+   "Sultanate",
+   "Provincial styles",
+   "Mughal"
+  ],
+  "visuals": [
+   "Arch and dome",
+   "Qutub Minar",
+   "Gol Gumbaz",
+   "Taj Mahal"
+  ]
+ },
+ "12-lefa1-1": {
+  "summary": "Indian manuscript painting began with palm-leaf manuscripts of Buddhist and Jain texts in eastern and western India, before paper came into use.",
+  "ideas": [
+   "Eastern India; Buddhist palm-leaf manuscripts.",
+   "Jain manuscripts like Kalpasutra; angular faces, protruding eye.",
+   "Palm leaf, later paper; mineral colours.",
+   "Flat colours, red backgrounds, stylised figures."
+  ],
+  "quiz": [
+   "What are the features of Jain manuscript paintings?",
+   "Why were manuscripts illustrated?"
+  ],
+  "labels": [
+   "Pala school",
+   "Western Indian school",
+   "Materials",
+   "Style"
+  ],
+  "visuals": [
+   "Pala",
+   "Jain manuscripts",
+   "Palm leaf",
+   "Style"
+  ]
+ },
+ "12-lefa1-2": {
+  "summary": "Rajasthani schools of painting developed in courts like Mewar, Bundi, Kota, Kishangarh, Bikaner and Marwar, showing Krishna stories, ragamala and court life.",
+  "ideas": [
+   "Mewar, Bundi, Kota, Kishangarh, Bikaner, Jaipur, Marwar.",
+   "Krishna lila, ragamala, barahmasa, court and hunting scenes.",
+   "Bani Thani by Nihal Chand; elongated features.",
+   "Bright colours, strong lines, poetic themes."
+  ],
+  "quiz": [
+   "Describe Bani Thani.",
+   "What is a ragamala painting?"
+  ],
+  "labels": [
+   "Schools",
+   "Themes",
+   "Kishangarh",
+   "Style"
+  ],
+  "visuals": [
+   "Schools",
+   "Themes",
+   "Bani Thani",
+   "Colours"
+  ]
+ },
+ "12-lefa1-3": {
+  "summary": "Mughal miniature painting blended Persian and Indian styles. It developed under Akbar, Jahangir and Shah Jahan, showing court life, portraits, nature and history.",
+  "ideas": [
+   "Hamzanama and Akbarnama; large workshops.",
+   "Naturalistic portraits, birds and animals; Ustad Mansur.",
+   "Formal court scenes, Padshahnama.",
+   "Fine detail, realism, naturalism and portraits."
+  ],
+  "quiz": [
+   "How did painting develop under Jahangir?",
+   "What is the Hamzanama?"
+  ],
+  "labels": [
+   "Akbar",
+   "Jahangir",
+   "Shah Jahan",
+   "Style"
+  ],
+  "visuals": [
+   "Hamzanama",
+   "Jahangir",
+   "Padshahnama",
+   "Detail"
+  ]
+ },
+ "12-lefa1-4": {
+  "summary": "Deccani painting developed in the sultanates of Ahmadnagar, Bijapur, Golconda and later Hyderabad, blending Persian, Turkish and local styles.",
+  "ideas": [
+   "Ahmadnagar, Bijapur, Golconda, Hyderabad.",
+   "Ibrahim Adil Shah II patronised art; Nujum-ul-Ulum.",
+   "Rich colours, gold, court scenes.",
+   "Lush colours, flowers, ornaments, mystical mood."
+  ],
+  "quiz": [
+   "Name centres of Deccani painting.",
+   "What are the features of Deccani painting?"
+  ],
+  "labels": [
+   "Centres",
+   "Bijapur",
+   "Golconda",
+   "Style"
+  ],
+  "visuals": [
+   "Centres",
+   "Bijapur",
+   "Golconda",
+   "Lush"
+  ]
+ },
+ "12-lefa1-5": {
+  "summary": "Pahari painting developed in the hill states of the Himalayas such as Basohli, Guler, Kangra and Chamba, famous for lyrical Krishna themes.",
+  "ideas": [
+   "Bold colours, strong lines, beetle-wing decoration.",
+   "Delicate lines, soft colours, natural landscapes; Nainsukh.",
+   "Gita Govinda, Bhagavata Purana, Nala-Damayanti.",
+   "Lyrical, romantic and devotional."
+  ],
+  "quiz": [
+   "Compare Basohli and Kangra styles.",
+   "Who was Nainsukh?"
+  ],
+  "labels": [
+   "Basohli",
+   "Guler and Kangra",
+   "Themes",
+   "Style"
+  ],
+  "visuals": [
+   "Basohli",
+   "Kangra",
+   "Krishna",
+   "Lyrical"
+  ]
+ },
+ "12-lefa1-6": {
+  "summary": "The Bengal School led by Abanindranath Tagore rejected western academic art and promoted Indian themes and styles as part of cultural nationalism.",
+  "ideas": [
+   "Colonial art schools taught western realism.",
+   "Founder; painted Bharat Mata in wash technique.",
+   "Drew from Ajanta, Mughal and Japanese art.",
+   "Nandalal Bose, Raja Ravi Varma (academic), Amrita Sher-Gil."
+  ],
+  "quiz": [
+   "What was the aim of the Bengal School?",
+   "Describe 'Bharat Mata' by Abanindranath."
+  ],
+  "labels": [
+   "Background",
+   "Abanindranath Tagore",
+   "Revival",
+   "Others"
+  ],
+  "visuals": [
+   "Colonial",
+   "Bharat Mata",
+   "Revival",
+   "Nandalal Bose"
+  ]
+ },
+ "12-lefa1-7": {
+  "summary": "Modern Indian art includes artists like Amrita Sher-Gil, Jamini Roy, the Progressive Artists' Group (Souza, Husain, Raza) and later movements in painting, sculpture and printmaking.",
+  "ideas": [
+   "Amrita Sher-Gil, Jamini Roy, Rabindranath Tagore.",
+   "Founded 1947 in Bombay: Souza, Raza, Husain, Ara, Bakre, Gade.",
+   "Ramkinkar Baij; printmaking traditions.",
+   "Abstraction, Neo-Tantra, contemporary art."
+  ],
+  "quiz": [
+   "What was the Progressive Artists' Group?",
+   "How did Jamini Roy use folk art?"
+  ],
+  "labels": [
+   "Pioneers",
+   "Progressive Artists' Group",
+   "Sculpture and print",
+   "Later trends"
+  ],
+  "visuals": [
+   "Pioneers",
+   "PAG",
+   "Sculpture",
+   "Contemporary"
+  ]
+ },
+ "12-lefa1-8": {
+  "summary": "Living art traditions include folk and tribal arts like Madhubani, Warli, Pattachitra, Gond, Phad and Kalamkari, passed down in communities.",
+  "ideas": [
+   "Bihar; women paint walls and paper with bright patterns.",
+   "Maharashtra; white stick figures on mud walls.",
+   "Odisha cloth paintings; Rajasthan scroll paintings.",
+   "Gond, Kalamkari, Pithora, Kalighat."
+  ],
+  "quiz": [
+   "Describe Warli painting.",
+   "Why are living art traditions important?"
+  ],
+  "labels": [
+   "Madhubani",
+   "Warli",
+   "Pattachitra and Phad",
+   "Others"
+  ],
+  "visuals": [
+   "Madhubani",
+   "Warli",
+   "Scrolls",
+   "Gond"
+  ]
+ },
+ "11-kegy3-1": {
+  "summary": "A map is a reduced representation of the earth on a flat surface. The chapter covers essentials of maps, types by scale and purpose, and the history of map making.",
+  "ideas": [
+   "Scale, direction, symbols, title, legend.",
+   "Large-scale (cadastral, topographic) and small-scale (wall maps, atlas).",
+   "Physical and cultural maps.",
+   "Map making from ancient times to modern surveys."
+  ],
+  "quiz": [
+   "What are the essentials of a map?",
+   "Distinguish large-scale and small-scale maps."
+  ],
+  "labels": [
+   "Map essentials",
+   "Types by scale",
+   "Types by function",
+   "History"
+  ],
+  "visuals": [
+   "Elements",
+   "Scale types",
+   "Purpose",
+   "History"
+  ]
+ },
+ "11-kegy3-2": {
+  "summary": "Map scale shows the ratio between distance on a map and on the ground. It can be expressed by statement, representative fraction or graphical scale.",
+  "ideas": [
+   "Statement, RF (1:50,000), graphical/bar scale.",
+   "Representative fraction has no units.",
+   "Change statement to RF and RF to statement.",
+   "Remains correct when map is enlarged or reduced."
+  ],
+  "quiz": [
+   "Convert 1 cm = 5 km to RF.",
+   "Why is graphical scale useful?"
+  ],
+  "labels": [
+   "Methods",
+   "RF",
+   "Conversion",
+   "Graphical scale"
+  ],
+  "visuals": [
+   "3 methods",
+   "RF",
+   "Convert",
+   "Bar scale"
+  ]
+ },
+ "11-kegy3-3": {
+  "summary": "Latitudes and longitudes form a grid to locate places. Longitudes also decide time: the earth turns 15° per hour, giving local and standard time.",
+  "ideas": [
+   "Parallels from 0° (equator) to 90° N/S.",
+   "Meridians from 0° (Greenwich) to 180° E/W.",
+   "15° = 1 hour; 1° = 4 minutes.",
+   "Standard meridian; International Date Line at about 180°."
+  ],
+  "quiz": [
+   "Calculate time difference for 30° longitude.",
+   "Why is the International Date Line zig-zag?"
+  ],
+  "labels": [
+   "Latitudes",
+   "Longitudes",
+   "Time",
+   "Standard time and IDL"
+  ],
+  "visuals": [
+   "Parallels",
+   "Meridians",
+   "Time",
+   "Date line"
+  ]
+ },
+ "11-kegy3-4": {
+  "summary": "Map projections transfer the earth's curved surface onto a flat map. They are classified by method, surface and properties, with some distortion always present.",
+  "ideas": [
+   "A globe cannot be flattened without distortion.",
+   "Cylindrical, conical, zenithal.",
+   "Equal area, true shape (orthomorphic), true direction, true distance.",
+   "Mercator's projection preserves shape and direction for navigation."
+  ],
+  "quiz": [
+   "Why is Mercator's projection used by sailors?",
+   "Classify projections by developable surface."
+  ],
+  "labels": [
+   "Need",
+   "Types by surface",
+   "Properties",
+   "Examples"
+  ],
+  "visuals": [
+   "Distortion",
+   "Surfaces",
+   "Properties",
+   "Mercator"
+  ]
+ },
+ "11-kegy3-5": {
+  "summary": "Topographical maps show natural and man-made features of small areas in detail, using contours and conventional signs. Survey of India prepares them.",
+  "ideas": [
+   "Large-scale maps by Survey of India; numbering system.",
+   "Lines joining equal height; show slopes and landforms.",
+   "Conical hill, plateau, valley, spur, cliff, waterfall from contour patterns.",
+   "Colours and symbols for roads, rivers, settlements."
+  ],
+  "quiz": [
+   "How do contours show a gentle and steep slope?",
+   "Name some conventional signs."
+  ],
+  "labels": [
+   "Topographic maps",
+   "Contours",
+   "Landforms",
+   "Conventional signs"
+  ],
+  "visuals": [
+   "Toposheet",
+   "Contours",
+   "Landforms",
+   "Signs"
+  ]
+ },
+ "11-kegy3-6": {
+  "summary": "Remote sensing collects information about the earth without contact using sensors on satellites and aircraft, through electromagnetic radiation.",
+  "ideas": [
+   "Energy source, interaction with surface, sensor, data processing.",
+   "Visible, infrared, microwave bands used.",
+   "Sun-synchronous and geostationary; IRS and INSAT series.",
+   "Land use, crops, disasters, weather."
+  ],
+  "quiz": [
+   "What are the stages of remote sensing?",
+   "Distinguish sun-synchronous and geostationary satellites."
+  ],
+  "labels": [
+   "Process",
+   "Electromagnetic spectrum",
+   "Sensors and satellites",
+   "Uses"
+  ],
+  "visuals": [
+   "Stages",
+   "EMR",
+   "Satellites",
+   "Uses"
+  ]
+ },
+ "12-legy3-1": {
+  "summary": "Geographical data comes from primary and secondary sources. The chapter covers sources, collection, tabulation and grouping of data into frequency tables.",
+  "ideas": [
+   "Numbers describing facts.",
+   "Observation, interviews, questionnaires.",
+   "Census, government reports, publications.",
+   "Frequency distribution and grouping into classes."
+  ],
+  "quiz": [
+   "Distinguish primary and secondary data.",
+   "How is data grouped into classes?"
+  ],
+  "labels": [
+   "Data",
+   "Primary sources",
+   "Secondary sources",
+   "Tabulation"
+  ],
+  "visuals": [
+   "Data",
+   "Primary",
+   "Secondary",
+   "Frequency"
+  ]
+ },
+ "12-legy3-2": {
+  "summary": "Data processing uses measures of central tendency, dispersion and correlation to summarise geographical data.",
+  "ideas": [
+   "Mean, median, mode.",
+   "Range, mean deviation, standard deviation.",
+   "Relationship between two variables; Spearman's rank method.",
+   "Comparing regions and trends."
+  ],
+  "quiz": [
+   "Calculate mean of 10, 20, 30.",
+   "What does a negative correlation mean?"
+  ],
+  "labels": [
+   "Central tendency",
+   "Dispersion",
+   "Correlation",
+   "Use"
+  ],
+  "visuals": [
+   "Averages",
+   "Spread",
+   "Correlation",
+   "Analysis"
+  ]
+ },
+ "12-legy3-3": {
+  "summary": "Graphs, diagrams and maps represent geographical data visually: line graphs, bar diagrams, pie diagrams, thematic maps like dot, choropleth and isopleth maps.",
+  "ideas": [
+   "Line graph and polygraph for trends.",
+   "Bar diagrams, pie diagrams, climographs.",
+   "Dot maps, choropleth, isopleth.",
+   "Title, scale, legend and suitable choice."
+  ],
+  "quiz": [
+   "When is a choropleth map used?",
+   "Draw a pie diagram for land use data."
+  ],
+  "labels": [
+   "Graphs",
+   "Diagrams",
+   "Thematic maps",
+   "Rules"
+  ],
+  "visuals": [
+   "Line graph",
+   "Bar and pie",
+   "Choropleth",
+   "Rules"
+  ]
+ },
+ "12-legy3-4": {
+  "summary": "Spatial information technology includes GIS, GPS and remote sensing. GIS stores, analyses and displays location-based data in layers.",
+  "ideas": [
+   "Computer system for spatial data: capture, store, analyse, display.",
+   "Hardware, software, data, people, methods.",
+   "Raster and vector data.",
+   "Overlay and buffer analysis."
+  ],
+  "quiz": [
+   "Distinguish raster and vector data.",
+   "What is overlay analysis?"
+  ],
+  "labels": [
+   "GIS",
+   "Components",
+   "Data types",
+   "Analysis"
+  ],
+  "visuals": [
+   "GIS",
+   "Components",
+   "Raster/vector",
+   "Overlay"
+  ]
  }
 }

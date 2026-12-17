@@ -36790,5 +36790,1877 @@
    "explain": "Teamwork.",
    "topic": "Problem"
   }
+ ],
+ "11-kefa1-1": [
+  {
+   "id": "11-kefa1-1.q1",
+   "q": "The richest prehistoric painting site in India:",
+   "options": [
+    "Bhimbetka",
+    "Ajanta",
+    "Ellora",
+    "Lothal"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "MP.",
+   "topic": "Sites"
+  },
+  {
+   "id": "11-kefa1-1.q2",
+   "q": "Bhimbetka is in:",
+   "options": [
+    "Madhya Pradesh",
+    "Rajasthan",
+    "Gujarat",
+    "Bihar"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Raisen.",
+   "topic": "Sites"
+  },
+  {
+   "id": "11-kefa1-1.q3",
+   "q": "The most used colour in rock paintings:",
+   "options": [
+    "Red",
+    "Blue",
+    "Green",
+    "Purple"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Haematite.",
+   "topic": "Colours"
+  },
+  {
+   "id": "11-kefa1-1.q4",
+   "q": "Bhimbetka was discovered by:",
+   "options": [
+    "V.S. Wakankar",
+    "John Marshall",
+    "Alexander Cunningham",
+    "R.D. Banerji"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1957.",
+   "topic": "Sites"
+  },
+  {
+   "id": "11-kefa1-1.q5",
+   "q": "Most paintings show:",
+   "options": [
+    "Hunting and animals",
+    "Temples",
+    "Kings' courts",
+    "Machines"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Life.",
+   "topic": "Subjects"
+  }
+ ],
+ "11-kefa1-2": [
+  {
+   "id": "11-kefa1-2.q1",
+   "q": "The Dancing Girl is made of:",
+   "options": [
+    "Bronze",
+    "Stone",
+    "Clay",
+    "Wood"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Metal.",
+   "topic": "Bronze casting"
+  },
+  {
+   "id": "11-kefa1-2.q2",
+   "q": "The 'priest-king' is made of:",
+   "options": [
+    "Steatite",
+    "Bronze",
+    "Gold",
+    "Ivory"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Soft stone.",
+   "topic": "Sculpture"
+  },
+  {
+   "id": "11-kefa1-2.q3",
+   "q": "Bronze figures were cast by the:",
+   "options": [
+    "Lost-wax technique",
+    "Carving",
+    "Moulding in sand only",
+    "Painting"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Wax.",
+   "topic": "Bronze casting"
+  },
+  {
+   "id": "11-kefa1-2.q4",
+   "q": "The 'Pashupati' seal shows a figure surrounded by:",
+   "options": [
+    "Animals",
+    "Ships",
+    "Kings",
+    "Temples"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Proto-Shiva.",
+   "topic": "Seals"
+  },
+  {
+   "id": "11-kefa1-2.q5",
+   "q": "Indus seals were mostly made of:",
+   "options": [
+    "Steatite",
+    "Iron",
+    "Silver",
+    "Glass"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Material.",
+   "topic": "Seals"
+  }
+ ],
+ "11-kefa1-3": [
+  {
+   "id": "11-kefa1-3.q1",
+   "q": "India's national emblem is from the:",
+   "options": [
+    "Sarnath Lion Capital",
+    "Bull Capital",
+    "Sanchi gate",
+    "Ajanta"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ashoka.",
+   "topic": "Pillars"
+  },
+  {
+   "id": "11-kefa1-3.q2",
+   "q": "Mauryan pillars are famous for their:",
+   "options": [
+    "High polish",
+    "Paint",
+    "Gold covering",
+    "Bricks"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mauryan polish.",
+   "topic": "Pillars"
+  },
+  {
+   "id": "11-kefa1-3.q3",
+   "q": "Didarganj Yakshi was found near:",
+   "options": [
+    "Patna",
+    "Delhi",
+    "Mumbai",
+    "Chennai"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bihar.",
+   "topic": "Yakshas"
+  },
+  {
+   "id": "11-kefa1-3.q4",
+   "q": "Barabar caves are in:",
+   "options": [
+    "Bihar",
+    "Maharashtra",
+    "Odisha",
+    "Karnataka"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ajivikas.",
+   "topic": "Caves"
+  },
+  {
+   "id": "11-kefa1-3.q5",
+   "q": "A stupa contains:",
+   "options": [
+    "Relics",
+    "Paintings only",
+    "Weapons",
+    "Coins only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Remains.",
+   "topic": "Stupas"
+  }
+ ],
+ "11-kefa1-4": [
+  {
+   "id": "11-kefa1-4.q1",
+   "q": "Gandhara art shows influence from:",
+   "options": [
+    "Greece and Rome",
+    "China",
+    "Egypt",
+    "Persia only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Hellenistic.",
+   "topic": "Gandhara"
+  },
+  {
+   "id": "11-kefa1-4.q2",
+   "q": "Mathura images used:",
+   "options": [
+    "Red sandstone",
+    "Grey schist",
+    "Marble",
+    "Bronze"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Local stone.",
+   "topic": "Mathura"
+  },
+  {
+   "id": "11-kefa1-4.q3",
+   "q": "Sanchi stupa gateways are called:",
+   "options": [
+    "Toranas",
+    "Gopurams",
+    "Shikharas",
+    "Minarets"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Gates.",
+   "topic": "Stupa art"
+  },
+  {
+   "id": "11-kefa1-4.q4",
+   "q": "A Buddhist prayer hall is a:",
+   "options": [
+    "Chaitya",
+    "Vihara",
+    "Stupa",
+    "Mandapa"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Hall.",
+   "topic": "Rock-cut architecture"
+  },
+  {
+   "id": "11-kefa1-4.q5",
+   "q": "Monks' residence:",
+   "options": [
+    "Vihara",
+    "Chaitya",
+    "Stupa",
+    "Torana"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Monastery.",
+   "topic": "Rock-cut architecture"
+  }
+ ],
+ "11-kefa1-5": [
+  {
+   "id": "11-kefa1-5.q1",
+   "q": "Ajanta murals mostly show:",
+   "options": [
+    "Jataka stories",
+    "Mughal courts",
+    "Battles",
+    "Western scenes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Buddha's lives.",
+   "topic": "Ajanta"
+  },
+  {
+   "id": "11-kefa1-5.q2",
+   "q": "Sittanavasal paintings are linked to:",
+   "options": [
+    "Jainism",
+    "Islam",
+    "Christianity",
+    "Sikhism"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tamil Nadu.",
+   "topic": "Southern murals"
+  },
+  {
+   "id": "11-kefa1-5.q3",
+   "q": "Chola murals are found in the:",
+   "options": [
+    "Brihadeswara temple",
+    "Taj Mahal",
+    "Konark temple",
+    "Qutub Minar"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Thanjavur.",
+   "topic": "Southern murals"
+  },
+  {
+   "id": "11-kefa1-5.q4",
+   "q": "Lepakshi paintings belong to:",
+   "options": [
+    "Vijayanagara period",
+    "Mughal period",
+    "Maurya period",
+    "Harappan"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Andhra.",
+   "topic": "Southern murals"
+  },
+  {
+   "id": "11-kefa1-5.q5",
+   "q": "Ajanta caves are in:",
+   "options": [
+    "Maharashtra",
+    "Gujarat",
+    "Karnataka",
+    "Odisha"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Aurangabad.",
+   "topic": "Ajanta"
+  }
+ ],
+ "11-kefa1-6": [
+  {
+   "id": "11-kefa1-6.q1",
+   "q": "Sanctum of a temple:",
+   "options": [
+    "Garbhagriha",
+    "Mandapa",
+    "Gopuram",
+    "Torana"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Deity.",
+   "topic": "Temple parts"
+  },
+  {
+   "id": "11-kefa1-6.q2",
+   "q": "Tall gateway of a south Indian temple:",
+   "options": [
+    "Gopuram",
+    "Shikhara",
+    "Stupa",
+    "Minaret"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dravida.",
+   "topic": "Dravida"
+  },
+  {
+   "id": "11-kefa1-6.q3",
+   "q": "Khajuraho temples are in the:",
+   "options": [
+    "Nagara style",
+    "Dravida style",
+    "Indo-Islamic style",
+    "Gothic style"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "North.",
+   "topic": "Nagara"
+  },
+  {
+   "id": "11-kefa1-6.q4",
+   "q": "Konark Sun Temple is in:",
+   "options": [
+    "Odisha",
+    "Tamil Nadu",
+    "Kerala",
+    "Punjab"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Chariot.",
+   "topic": "Nagara"
+  },
+  {
+   "id": "11-kefa1-6.q5",
+   "q": "The mixed Deccan style is:",
+   "options": [
+    "Vesara",
+    "Nagara",
+    "Dravida",
+    "Rajput"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Hybrid.",
+   "topic": "Vesara and others"
+  }
+ ],
+ "11-kefa1-7": [
+  {
+   "id": "11-kefa1-7.q1",
+   "q": "Nataraja represents Shiva as the:",
+   "options": [
+    "Cosmic dancer",
+    "Hunter",
+    "Teacher",
+    "Warrior"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dance.",
+   "topic": "Nataraja"
+  },
+  {
+   "id": "11-kefa1-7.q2",
+   "q": "Chola bronzes come from:",
+   "options": [
+    "Tamil Nadu",
+    "Bengal",
+    "Punjab",
+    "Gujarat"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "South.",
+   "topic": "Chola bronzes"
+  },
+  {
+   "id": "11-kefa1-7.q3",
+   "q": "Bronze is an alloy of copper and:",
+   "options": [
+    "Tin",
+    "Iron",
+    "Gold",
+    "Lead only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Alloy.",
+   "topic": "Lost-wax"
+  },
+  {
+   "id": "11-kefa1-7.q4",
+   "q": "Sculpture method using wax models:",
+   "options": [
+    "Lost-wax",
+    "Carving",
+    "Weaving",
+    "Frescoes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Cire perdue.",
+   "topic": "Lost-wax"
+  },
+  {
+   "id": "11-kefa1-7.q5",
+   "q": "Nataraja stands on a dwarf representing:",
+   "options": [
+    "Ignorance",
+    "Wealth",
+    "Power",
+    "Rain"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Apasmara.",
+   "topic": "Nataraja"
+  }
+ ],
+ "11-kefa1-8": [
+  {
+   "id": "11-kefa1-8.q1",
+   "q": "Qutub Minar was begun by:",
+   "options": [
+    "Qutbuddin Aibak",
+    "Akbar",
+    "Shah Jahan",
+    "Babur"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Delhi.",
+   "topic": "Sultanate"
+  },
+  {
+   "id": "11-kefa1-8.q2",
+   "q": "Taj Mahal was built by:",
+   "options": [
+    "Shah Jahan",
+    "Akbar",
+    "Jahangir",
+    "Aurangzeb"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Agra.",
+   "topic": "Mughal"
+  },
+  {
+   "id": "11-kefa1-8.q3",
+   "q": "Gol Gumbaz is in:",
+   "options": [
+    "Bijapur",
+    "Delhi",
+    "Agra",
+    "Lahore"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dome.",
+   "topic": "Provincial styles"
+  },
+  {
+   "id": "11-kefa1-8.q4",
+   "q": "Fourfold garden layout:",
+   "options": [
+    "Charbagh",
+    "Mandapa",
+    "Torana",
+    "Stupa"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Persian.",
+   "topic": "Mughal"
+  },
+  {
+   "id": "11-kefa1-8.q5",
+   "q": "Pietra dura means:",
+   "options": [
+    "Stone inlay work",
+    "Wood carving",
+    "Painting",
+    "Weaving"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Taj.",
+   "topic": "Features"
+  }
+ ],
+ "12-lefa1-1": [
+  {
+   "id": "12-lefa1-1.q1",
+   "q": "Pala manuscripts were mainly:",
+   "options": [
+    "Buddhist",
+    "Jain",
+    "Mughal",
+    "Sikh"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Eastern India.",
+   "topic": "Pala school"
+  },
+  {
+   "id": "12-lefa1-1.q2",
+   "q": "Kalpasutra is a:",
+   "options": [
+    "Jain text",
+    "Buddhist text",
+    "Mughal book",
+    "Rajput epic"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Western school.",
+   "topic": "Western Indian school"
+  },
+  {
+   "id": "12-lefa1-1.q3",
+   "q": "Early manuscripts were written on:",
+   "options": [
+    "Palm leaves",
+    "Canvas",
+    "Glass",
+    "Metal sheets"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Material.",
+   "topic": "Materials"
+  },
+  {
+   "id": "12-lefa1-1.q4",
+   "q": "A typical feature of Western Indian style:",
+   "options": [
+    "Protruding further eye",
+    "Perspective",
+    "Oil colours",
+    "Shading"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Stylised.",
+   "topic": "Style"
+  },
+  {
+   "id": "12-lefa1-1.q5",
+   "q": "Pala school flourished in:",
+   "options": [
+    "Bengal and Bihar",
+    "Gujarat",
+    "Punjab",
+    "Kerala"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "East.",
+   "topic": "Pala school"
+  }
+ ],
+ "12-lefa1-2": [
+  {
+   "id": "12-lefa1-2.q1",
+   "q": "Bani Thani belongs to the:",
+   "options": [
+    "Kishangarh school",
+    "Mughal school",
+    "Pahari school",
+    "Bengal school"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nihal Chand.",
+   "topic": "Kishangarh"
+  },
+  {
+   "id": "12-lefa1-2.q2",
+   "q": "Paintings of musical modes:",
+   "options": [
+    "Ragamala",
+    "Barahmasa",
+    "Kalpasutra",
+    "Jataka"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ragas.",
+   "topic": "Themes"
+  },
+  {
+   "id": "12-lefa1-2.q3",
+   "q": "Kota school is famous for:",
+   "options": [
+    "Hunting scenes",
+    "Mughal portraits",
+    "Jain texts",
+    "Modern art"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Jungle.",
+   "topic": "Schools"
+  },
+  {
+   "id": "12-lefa1-2.q4",
+   "q": "Rajasthani paintings often show:",
+   "options": [
+    "Krishna stories",
+    "Western cities",
+    "Machines",
+    "Snow scenes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bhakti.",
+   "topic": "Themes"
+  },
+  {
+   "id": "12-lefa1-2.q5",
+   "q": "Paintings of twelve months:",
+   "options": [
+    "Barahmasa",
+    "Ragamala",
+    "Gita Govinda",
+    "Rasikapriya"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Seasons.",
+   "topic": "Themes"
+  }
+ ],
+ "12-lefa1-3": [
+  {
+   "id": "12-lefa1-3.q1",
+   "q": "Hamzanama was painted under:",
+   "options": [
+    "Akbar",
+    "Babur",
+    "Aurangzeb",
+    "Humayun only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Large book.",
+   "topic": "Akbar"
+  },
+  {
+   "id": "12-lefa1-3.q2",
+   "q": "Ustad Mansur was famous for painting:",
+   "options": [
+    "Birds and animals",
+    "Temples",
+    "Gods",
+    "Landscapes only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nature.",
+   "topic": "Jahangir"
+  },
+  {
+   "id": "12-lefa1-3.q3",
+   "q": "Mughal painting blended Indian and:",
+   "options": [
+    "Persian styles",
+    "Chinese styles",
+    "Greek styles",
+    "Roman styles"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Origin.",
+   "topic": "Style"
+  },
+  {
+   "id": "12-lefa1-3.q4",
+   "q": "Padshahnama was the chronicle of:",
+   "options": [
+    "Shah Jahan",
+    "Akbar",
+    "Babur",
+    "Jahangir"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Court.",
+   "topic": "Shah Jahan"
+  },
+  {
+   "id": "12-lefa1-3.q5",
+   "q": "Jahangir's era is known for:",
+   "options": [
+    "Naturalistic portraits",
+    "Abstract art",
+    "Cave painting",
+    "Modern art"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Realism.",
+   "topic": "Jahangir"
+  }
+ ],
+ "12-lefa1-4": [
+  {
+   "id": "12-lefa1-4.q1",
+   "q": "Ibrahim Adil Shah II ruled:",
+   "options": [
+    "Bijapur",
+    "Golconda",
+    "Delhi",
+    "Agra"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Patron.",
+   "topic": "Bijapur"
+  },
+  {
+   "id": "12-lefa1-4.q2",
+   "q": "Deccani painting developed in the:",
+   "options": [
+    "Deccan sultanates",
+    "Mughal court",
+    "Rajput courts",
+    "Bengal"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "South.",
+   "topic": "Centres"
+  },
+  {
+   "id": "12-lefa1-4.q3",
+   "q": "Deccani paintings use rich colours and:",
+   "options": [
+    "Gold",
+    "Only black",
+    "Only grey",
+    "No colour"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ornate.",
+   "topic": "Style"
+  },
+  {
+   "id": "12-lefa1-4.q4",
+   "q": "Golconda is near:",
+   "options": [
+    "Hyderabad",
+    "Delhi",
+    "Mumbai",
+    "Kolkata"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Telangana.",
+   "topic": "Golconda"
+  },
+  {
+   "id": "12-lefa1-4.q5",
+   "q": "Deccani painting blended local and:",
+   "options": [
+    "Persian-Turkish styles",
+    "Chinese styles",
+    "Greek styles",
+    "Japanese styles"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mix.",
+   "topic": "Style"
+  }
+ ],
+ "12-lefa1-5": [
+  {
+   "id": "12-lefa1-5.q1",
+   "q": "Pahari paintings come from the:",
+   "options": [
+    "Himalayan hill states",
+    "Deccan",
+    "Bengal",
+    "Gujarat"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Hills.",
+   "topic": "Basohli"
+  },
+  {
+   "id": "12-lefa1-5.q2",
+   "q": "Nainsukh is associated with:",
+   "options": [
+    "Guler",
+    "Mughal court",
+    "Bijapur",
+    "Mewar"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Artist.",
+   "topic": "Guler and Kangra"
+  },
+  {
+   "id": "12-lefa1-5.q3",
+   "q": "Basohli style uses:",
+   "options": [
+    "Bold colours",
+    "Only pencil",
+    "Photographs",
+    "Oil on canvas"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Strong.",
+   "topic": "Basohli"
+  },
+  {
+   "id": "12-lefa1-5.q4",
+   "q": "A favourite theme of Pahari art:",
+   "options": [
+    "Krishna and Radha",
+    "Battles of Napoleon",
+    "Factories",
+    "Ships"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Love.",
+   "topic": "Themes"
+  },
+  {
+   "id": "12-lefa1-5.q5",
+   "q": "Kangra painting is known for:",
+   "options": [
+    "Delicacy and soft colours",
+    "Harsh lines",
+    "Abstract shapes",
+    "Black and white"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Lyrical.",
+   "topic": "Guler and Kangra"
+  }
+ ],
+ "12-lefa1-6": [
+  {
+   "id": "12-lefa1-6.q1",
+   "q": "Bengal School was led by:",
+   "options": [
+    "Abanindranath Tagore",
+    "Raja Ravi Varma",
+    "M.F. Husain",
+    "Jamini Roy"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Founder.",
+   "topic": "Abanindranath Tagore"
+  },
+  {
+   "id": "12-lefa1-6.q2",
+   "q": "'Bharat Mata' was painted by:",
+   "options": [
+    "Abanindranath Tagore",
+    "Nandalal Bose",
+    "Amrita Sher-Gil",
+    "Ravi Varma"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nationalism.",
+   "topic": "Abanindranath Tagore"
+  },
+  {
+   "id": "12-lefa1-6.q3",
+   "q": "Raja Ravi Varma used:",
+   "options": [
+    "Oil painting and realism",
+    "Palm leaf",
+    "Cave walls",
+    "Bronze"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Western technique.",
+   "topic": "Others"
+  },
+  {
+   "id": "12-lefa1-6.q4",
+   "q": "Nandalal Bose illustrated the original:",
+   "options": [
+    "Constitution of India",
+    "Mahabharata scroll only",
+    "Koran",
+    "Bible"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Calligraphy pages.",
+   "topic": "Others"
+  },
+  {
+   "id": "12-lefa1-6.q5",
+   "q": "The Bengal School wanted an:",
+   "options": [
+    "Indian style of art",
+    "English style only",
+    "No art",
+    "Chinese style only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Identity.",
+   "topic": "Background"
+  }
+ ],
+ "12-lefa1-7": [
+  {
+   "id": "12-lefa1-7.q1",
+   "q": "The Progressive Artists' Group was formed in:",
+   "options": [
+    "1947",
+    "1857",
+    "1920",
+    "1990"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bombay.",
+   "topic": "Progressive Artists' Group"
+  },
+  {
+   "id": "12-lefa1-7.q2",
+   "q": "A founder of PAG:",
+   "options": [
+    "F.N. Souza",
+    "Abanindranath",
+    "Ravi Varma",
+    "Nainsukh"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Member.",
+   "topic": "Progressive Artists' Group"
+  },
+  {
+   "id": "12-lefa1-7.q3",
+   "q": "Jamini Roy drew inspiration from:",
+   "options": [
+    "Bengal folk art",
+    "Mughal painting",
+    "Greek art",
+    "Pop art"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Kalighat.",
+   "topic": "Pioneers"
+  },
+  {
+   "id": "12-lefa1-7.q4",
+   "q": "Ramkinkar Baij was a:",
+   "options": [
+    "Sculptor",
+    "Singer",
+    "Politician",
+    "Scientist"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Santiniketan.",
+   "topic": "Sculpture and print"
+  },
+  {
+   "id": "12-lefa1-7.q5",
+   "q": "S.H. Raza is known for the:",
+   "options": [
+    "Bindu",
+    "Bani Thani",
+    "Nataraja",
+    "Bharat Mata"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dot.",
+   "topic": "Later trends"
+  }
+ ],
+ "12-lefa1-8": [
+  {
+   "id": "12-lefa1-8.q1",
+   "q": "Madhubani painting is from:",
+   "options": [
+    "Bihar",
+    "Maharashtra",
+    "Odisha",
+    "Rajasthan"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mithila.",
+   "topic": "Madhubani"
+  },
+  {
+   "id": "12-lefa1-8.q2",
+   "q": "Warli art uses mainly:",
+   "options": [
+    "White on mud background",
+    "Gold leaf",
+    "Oil colours",
+    "Blue only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rice paste.",
+   "topic": "Warli"
+  },
+  {
+   "id": "12-lefa1-8.q3",
+   "q": "Pattachitra is from:",
+   "options": [
+    "Odisha",
+    "Punjab",
+    "Kerala",
+    "Assam"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Cloth.",
+   "topic": "Pattachitra and Phad"
+  },
+  {
+   "id": "12-lefa1-8.q4",
+   "q": "Phad scroll paintings are from:",
+   "options": [
+    "Rajasthan",
+    "Bihar",
+    "Bengal",
+    "Tamil Nadu"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pabuji.",
+   "topic": "Pattachitra and Phad"
+  },
+  {
+   "id": "12-lefa1-8.q5",
+   "q": "Gond art is a tradition of:",
+   "options": [
+    "Madhya Pradesh tribes",
+    "Kashmir",
+    "Goa",
+    "Sikkim"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tribal.",
+   "topic": "Others"
+  }
+ ],
+ "11-kegy3-1": [
+  {
+   "id": "11-kegy3-1.q1",
+   "q": "Maps showing land ownership boundaries:",
+   "options": [
+    "Cadastral maps",
+    "Atlas maps",
+    "Wall maps",
+    "Weather maps"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Plots.",
+   "topic": "Types by scale"
+  },
+  {
+   "id": "11-kegy3-1.q2",
+   "q": "Signs used to represent features:",
+   "options": [
+    "Symbols",
+    "Scales",
+    "Grids",
+    "Projections"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Legend.",
+   "topic": "Map essentials"
+  },
+  {
+   "id": "11-kegy3-1.q3",
+   "q": "A collection of maps is an:",
+   "options": [
+    "Atlas",
+    "Globe",
+    "Chart",
+    "Plan"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Book.",
+   "topic": "Types by scale"
+  },
+  {
+   "id": "11-kegy3-1.q4",
+   "q": "Relief maps are:",
+   "options": [
+    "Physical maps",
+    "Cultural maps",
+    "Political maps",
+    "Road maps"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nature.",
+   "topic": "Types by function"
+  },
+  {
+   "id": "11-kegy3-1.q5",
+   "q": "Survey of India was set up in:",
+   "options": [
+    "1767",
+    "1947",
+    "1857",
+    "1905"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "History.",
+   "topic": "History"
+  }
+ ],
+ "11-kegy3-2": [
+  {
+   "id": "11-kegy3-2.q1",
+   "q": "1:100,000 means 1 cm represents:",
+   "options": [
+    "1 km",
+    "10 km",
+    "100 m",
+    "100 km"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Convert.",
+   "topic": "RF"
+  },
+  {
+   "id": "11-kegy3-2.q2",
+   "q": "Scale with no units:",
+   "options": [
+    "Representative fraction",
+    "Statement",
+    "Graphical",
+    "Linear"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ratio.",
+   "topic": "RF"
+  },
+  {
+   "id": "11-kegy3-2.q3",
+   "q": "1 cm = 5 km as RF is:",
+   "options": [
+    "1:500,000",
+    "1:5,000",
+    "1:50,000",
+    "1:5"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Multiply.",
+   "topic": "Conversion"
+  },
+  {
+   "id": "11-kegy3-2.q4",
+   "q": "Scale that stays correct after photocopy reduction:",
+   "options": [
+    "Graphical scale",
+    "RF",
+    "Statement",
+    "None"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bar.",
+   "topic": "Graphical scale"
+  },
+  {
+   "id": "11-kegy3-2.q5",
+   "q": "Large-scale maps show:",
+   "options": [
+    "Small areas in detail",
+    "Whole world",
+    "No detail",
+    "Oceans only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Detail.",
+   "topic": "Methods"
+  }
+ ],
+ "11-kegy3-3": [
+  {
+   "id": "11-kegy3-3.q1",
+   "q": "The earth rotates 1° in:",
+   "options": [
+    "4 minutes",
+    "15 minutes",
+    "1 hour",
+    "1 minute"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "360° in 24 h.",
+   "topic": "Time"
+  },
+  {
+   "id": "11-kegy3-3.q2",
+   "q": "Prime meridian passes through:",
+   "options": [
+    "Greenwich",
+    "Paris",
+    "Delhi",
+    "New York"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "0°.",
+   "topic": "Longitudes"
+  },
+  {
+   "id": "11-kegy3-3.q3",
+   "q": "Places east of Greenwich are:",
+   "options": [
+    "Ahead in time",
+    "Behind in time",
+    "Same time",
+    "No time"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sunrise.",
+   "topic": "Time"
+  },
+  {
+   "id": "11-kegy3-3.q4",
+   "q": "International Date Line is near:",
+   "options": [
+    "180°",
+    "0°",
+    "90°E",
+    "45°W"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Date change.",
+   "topic": "Standard time and IDL"
+  },
+  {
+   "id": "11-kegy3-3.q5",
+   "q": "Equator is the:",
+   "options": [
+    "0° latitude",
+    "0° longitude",
+    "90° latitude",
+    "180°"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Central.",
+   "topic": "Latitudes"
+  }
+ ],
+ "11-kegy3-4": [
+  {
+   "id": "11-kegy3-4.q1",
+   "q": "Mercator is a:",
+   "options": [
+    "Cylindrical projection",
+    "Conical projection",
+    "Zenithal projection",
+    "Globe"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Cylinder.",
+   "topic": "Examples"
+  },
+  {
+   "id": "11-kegy3-4.q2",
+   "q": "Projection preserving true shapes:",
+   "options": [
+    "Orthomorphic",
+    "Equal area",
+    "Azimuthal only",
+    "Random"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shape.",
+   "topic": "Properties"
+  },
+  {
+   "id": "11-kegy3-4.q3",
+   "q": "Projection suitable for polar areas:",
+   "options": [
+    "Zenithal",
+    "Cylindrical",
+    "Mercator",
+    "Gall's"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Plane.",
+   "topic": "Types by surface"
+  },
+  {
+   "id": "11-kegy3-4.q4",
+   "q": "Mercator exaggerates the size of:",
+   "options": [
+    "High-latitude areas",
+    "Equatorial areas",
+    "Oceans only",
+    "Nothing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Greenland.",
+   "topic": "Examples"
+  },
+  {
+   "id": "11-kegy3-4.q5",
+   "q": "A projection is needed because the earth is:",
+   "options": [
+    "Spherical",
+    "Flat",
+    "Square",
+    "Small"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Curve.",
+   "topic": "Need"
+  }
+ ],
+ "11-kegy3-5": [
+  {
+   "id": "11-kegy3-5.q1",
+   "q": "Lines joining places of equal height:",
+   "options": [
+    "Contours",
+    "Isobars",
+    "Isohyets",
+    "Meridians"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Elevation.",
+   "topic": "Contours"
+  },
+  {
+   "id": "11-kegy3-5.q2",
+   "q": "Closely spaced contours show a:",
+   "options": [
+    "Steep slope",
+    "Gentle slope",
+    "Flat land",
+    "River"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Spacing.",
+   "topic": "Contours"
+  },
+  {
+   "id": "11-kegy3-5.q3",
+   "q": "Topographical maps in India are made by:",
+   "options": [
+    "Survey of India",
+    "ISRO",
+    "IMD",
+    "NCERT"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Agency.",
+   "topic": "Topographic maps"
+  },
+  {
+   "id": "11-kegy3-5.q4",
+   "q": "Blue colour on toposheet shows:",
+   "options": [
+    "Water bodies",
+    "Roads",
+    "Forests",
+    "Settlements"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Signs.",
+   "topic": "Conventional signs"
+  },
+  {
+   "id": "11-kegy3-5.q5",
+   "q": "Vertical distance between contours:",
+   "options": [
+    "Contour interval",
+    "Scale",
+    "Gradient",
+    "Grid"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Interval.",
+   "topic": "Contours"
+  }
+ ],
+ "11-kegy3-6": [
+  {
+   "id": "11-kegy3-6.q1",
+   "q": "Sensing without physical contact:",
+   "options": [
+    "Remote sensing",
+    "Surveying with chain",
+    "Leveling",
+    "Plane table"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Definition.",
+   "topic": "Process"
+  },
+  {
+   "id": "11-kegy3-6.q2",
+   "q": "A satellite that appears fixed over one place:",
+   "options": [
+    "Geostationary",
+    "Sun-synchronous",
+    "Polar",
+    "Lunar"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "36,000 km.",
+   "topic": "Sensors and satellites"
+  },
+  {
+   "id": "11-kegy3-6.q3",
+   "q": "India's resource satellite series:",
+   "options": [
+    "IRS",
+    "GPS",
+    "NASA",
+    "ISS"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "ISRO.",
+   "topic": "Sensors and satellites"
+  },
+  {
+   "id": "11-kegy3-6.q4",
+   "q": "Smallest unit of a digital image:",
+   "options": [
+    "Pixel",
+    "Scale",
+    "Contour",
+    "Grid"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Picture element.",
+   "topic": "Uses"
+  },
+  {
+   "id": "11-kegy3-6.q5",
+   "q": "Remote sensing uses:",
+   "options": [
+    "Electromagnetic radiation",
+    "Sound only",
+    "Magnets only",
+    "Gravity"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Energy.",
+   "topic": "Electromagnetic spectrum"
+  }
+ ],
+ "12-legy3-1": [
+  {
+   "id": "12-legy3-1.q1",
+   "q": "Data collected first-hand:",
+   "options": [
+    "Primary data",
+    "Secondary data",
+    "Census only",
+    "Published"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Direct.",
+   "topic": "Primary sources"
+  },
+  {
+   "id": "12-legy3-1.q2",
+   "q": "Census of India is a source of:",
+   "options": [
+    "Secondary data",
+    "Primary data for students",
+    "No data",
+    "Weather"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Published.",
+   "topic": "Secondary sources"
+  },
+  {
+   "id": "12-legy3-1.q3",
+   "q": "Number of times a value occurs:",
+   "options": [
+    "Frequency",
+    "Range",
+    "Class",
+    "Mean"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Count.",
+   "topic": "Tabulation"
+  },
+  {
+   "id": "12-legy3-1.q4",
+   "q": "Arranging data in rows and columns:",
+   "options": [
+    "Tabulation",
+    "Projection",
+    "Remote sensing",
+    "Contouring"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tables.",
+   "topic": "Tabulation"
+  },
+  {
+   "id": "12-legy3-1.q5",
+   "q": "Questionnaires give:",
+   "options": [
+    "Primary data",
+    "Secondary data",
+    "Maps",
+    "Projections"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Survey.",
+   "topic": "Primary sources"
+  }
+ ],
+ "12-legy3-2": [
+  {
+   "id": "12-legy3-2.q1",
+   "q": "Middle value in ordered data:",
+   "options": [
+    "Median",
+    "Mean",
+    "Mode",
+    "Range"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Centre.",
+   "topic": "Central tendency"
+  },
+  {
+   "id": "12-legy3-2.q2",
+   "q": "Difference between highest and lowest:",
+   "options": [
+    "Range",
+    "Mean",
+    "Mode",
+    "SD"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Spread.",
+   "topic": "Dispersion"
+  },
+  {
+   "id": "12-legy3-2.q3",
+   "q": "As one variable rises, the other falls:",
+   "options": [
+    "Negative correlation",
+    "Positive",
+    "No correlation",
+    "Perfect positive"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Inverse.",
+   "topic": "Correlation"
+  },
+  {
+   "id": "12-legy3-2.q4",
+   "q": "Spearman's method uses:",
+   "options": [
+    "Ranks",
+    "Maps",
+    "Contours",
+    "Scales"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rank.",
+   "topic": "Correlation"
+  },
+  {
+   "id": "12-legy3-2.q5",
+   "q": "Most frequent value:",
+   "options": [
+    "Mode",
+    "Median",
+    "Mean",
+    "Range"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Repeat.",
+   "topic": "Central tendency"
+  }
+ ],
+ "12-legy3-3": [
+  {
+   "id": "12-legy3-3.q1",
+   "q": "Map using shades for data by area:",
+   "options": [
+    "Choropleth",
+    "Dot map",
+    "Isopleth",
+    "Flow map"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shading.",
+   "topic": "Thematic maps"
+  },
+  {
+   "id": "12-legy3-3.q2",
+   "q": "Map using dots for distribution:",
+   "options": [
+    "Dot map",
+    "Choropleth",
+    "Isopleth",
+    "Pie"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Points.",
+   "topic": "Thematic maps"
+  },
+  {
+   "id": "12-legy3-3.q3",
+   "q": "Lines joining equal values:",
+   "options": [
+    "Isopleths",
+    "Bars",
+    "Pies",
+    "Dots"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Iso.",
+   "topic": "Thematic maps"
+  },
+  {
+   "id": "12-legy3-3.q4",
+   "q": "Pie diagram total angle:",
+   "options": [
+    "360°",
+    "180°",
+    "90°",
+    "100°"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Circle.",
+   "topic": "Diagrams"
+  },
+  {
+   "id": "12-legy3-3.q5",
+   "q": "Rainfall and temperature together are shown by:",
+   "options": [
+    "Climograph",
+    "Pie",
+    "Dot map",
+    "Flow chart"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Climate.",
+   "topic": "Diagrams"
+  }
+ ],
+ "12-legy3-4": [
+  {
+   "id": "12-legy3-4.q1",
+   "q": "GIS stands for:",
+   "options": [
+    "Geographic Information System",
+    "Global Internet Service",
+    "General Index Software",
+    "Grid Image Scan"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Spatial.",
+   "topic": "GIS"
+  },
+  {
+   "id": "12-legy3-4.q2",
+   "q": "Data stored as grid cells:",
+   "options": [
+    "Raster",
+    "Vector",
+    "Text",
+    "Table only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pixels.",
+   "topic": "Data types"
+  },
+  {
+   "id": "12-legy3-4.q3",
+   "q": "Points, lines and polygons are:",
+   "options": [
+    "Vector data",
+    "Raster data",
+    "Images",
+    "Sound"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Features.",
+   "topic": "Data types"
+  },
+  {
+   "id": "12-legy3-4.q4",
+   "q": "Zone around a feature in GIS:",
+   "options": [
+    "Buffer",
+    "Overlay",
+    "Pixel",
+    "Scale"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Distance.",
+   "topic": "Analysis"
+  },
+  {
+   "id": "12-legy3-4.q5",
+   "q": "Combining map layers:",
+   "options": [
+    "Overlay",
+    "Buffer",
+    "Scale",
+    "Projection"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Layers.",
+   "topic": "Analysis"
+  }
  ]
 }
