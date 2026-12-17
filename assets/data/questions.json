@@ -11662,5 +11662,3893 @@
    "explain": "Insulators have a large gap.",
    "topic": "Energy bands"
   }
+ ],
+ "10-jeff1-1": [
+  {
+   "id": "10-jeff1-1.q1",
+   "q": "What destroyed Lencho's crops?",
+   "options": [
+    "a flood",
+    "a hailstorm",
+    "locusts",
+    "a fire"
+   ],
+   "answer": 1,
+   "hint": "Rain turned into ice.",
+   "explain": "A hailstorm destroyed them.",
+   "topic": "The hailstorm"
+  },
+  {
+   "id": "10-jeff1-1.q2",
+   "q": "How much money did Lencho ask God for?",
+   "options": [
+    "50 pesos",
+    "70 pesos",
+    "100 pesos",
+    "1,000 pesos"
+   ],
+   "answer": 2,
+   "hint": "He needed it to sow again.",
+   "explain": "100 pesos.",
+   "topic": "Faith in God"
+  },
+  {
+   "id": "10-jeff1-1.q3",
+   "q": "Who collected money for Lencho?",
+   "options": [
+    "his family",
+    "the postmaster and his staff",
+    "the village priest",
+    "the government"
+   ],
+   "answer": 1,
+   "hint": "At the post office.",
+   "explain": "The postmaster and his staff.",
+   "topic": "The postmaster's kindness"
+  },
+  {
+   "id": "10-jeff1-1.q4",
+   "q": "How much did Lencho actually receive?",
+   "options": [
+    "100 pesos",
+    "70 pesos",
+    "a little more than 70",
+    "nothing"
+   ],
+   "answer": 2,
+   "hint": "They could not collect it all.",
+   "explain": "A little more than 70 pesos.",
+   "topic": "The postmaster's kindness"
+  },
+  {
+   "id": "10-jeff1-1.q5",
+   "q": "Lencho called the post office employees:",
+   "options": [
+    "angels",
+    "a bunch of crooks",
+    "his friends",
+    "messengers of God"
+   ],
+   "answer": 1,
+   "hint": "He thought they stole the rest.",
+   "explain": "A bunch of crooks, which is ironic.",
+   "topic": "The irony"
+  }
+ ],
+ "10-jeff1-2": [
+  {
+   "id": "10-jeff1-2.q1",
+   "q": "When was Mandela sworn in as President?",
+   "options": [
+    "1990",
+    "10 May 1994",
+    "1999",
+    "1964"
+   ],
+   "answer": 1,
+   "hint": "First democratic election.",
+   "explain": "10 May 1994.",
+   "topic": "The inauguration"
+  },
+  {
+   "id": "10-jeff1-2.q2",
+   "q": "Apartheid was a policy of:",
+   "options": [
+    "equality",
+    "racial discrimination",
+    "free trade",
+    "religion"
+   ],
+   "answer": 1,
+   "hint": "Separation by race.",
+   "explain": "Racial discrimination.",
+   "topic": "End of apartheid"
+  },
+  {
+   "id": "10-jeff1-2.q3",
+   "q": "According to Mandela, a brave man is one who:",
+   "options": [
+    "feels no fear",
+    "conquers fear",
+    "avoids danger",
+    "never fights"
+   ],
+   "answer": 1,
+   "hint": "Triumph over fear.",
+   "explain": "One who conquers fear.",
+   "topic": "Courage"
+  },
+  {
+   "id": "10-jeff1-2.q4",
+   "q": "Mandela spoke of 'twin obligations' to:",
+   "options": [
+    "family and people",
+    "God and country",
+    "school and work",
+    "friends and enemies"
+   ],
+   "answer": 0,
+   "hint": "Personal and public.",
+   "explain": "His family and his people.",
+   "topic": "Twin obligations and freedom"
+  },
+  {
+   "id": "10-jeff1-2.q5",
+   "q": "Mandela believed the oppressor is:",
+   "options": [
+    "free",
+    "also a prisoner of hatred",
+    "always right",
+    "happy"
+   ],
+   "answer": 1,
+   "hint": "Both lose freedom.",
+   "explain": "Also not free.",
+   "topic": "Twin obligations and freedom"
+  }
+ ],
+ "10-jeff1-3": [
+  {
+   "id": "10-jeff1-3.q1",
+   "q": "Why didn't the young seagull fly?",
+   "options": [
+    "he was injured",
+    "he was afraid",
+    "he was too old",
+    "he had no wings"
+   ],
+   "answer": 1,
+   "hint": "Fear of falling.",
+   "explain": "He was afraid.",
+   "topic": "His First Flight"
+  },
+  {
+   "id": "10-jeff1-3.q2",
+   "q": "What did his mother use to tempt him?",
+   "options": [
+    "a worm",
+    "a piece of fish",
+    "bread",
+    "a crab"
+   ],
+   "answer": 1,
+   "hint": "He was starving.",
+   "explain": "A piece of fish.",
+   "topic": "The mother's trick"
+  },
+  {
+   "id": "10-jeff1-3.q3",
+   "q": "The pilot in 'The Black Aeroplane' was flying from:",
+   "options": [
+    "London to Paris",
+    "Paris to England",
+    "Delhi to Mumbai",
+    "Rome to Paris"
+   ],
+   "answer": 1,
+   "hint": "Going home.",
+   "explain": "Paris to England.",
+   "topic": "The Black Aeroplane"
+  },
+  {
+   "id": "10-jeff1-3.q4",
+   "q": "When the pilot asked who helped him, the tower said:",
+   "options": [
+    "a black plane",
+    "no other plane was flying",
+    "a jet fighter",
+    "a helicopter"
+   ],
+   "answer": 1,
+   "hint": "The mystery.",
+   "explain": "No other aeroplane was up that night.",
+   "topic": "The mystery"
+  },
+  {
+   "id": "10-jeff1-3.q5",
+   "q": "Both stories are about:",
+   "options": [
+    "fishing",
+    "overcoming difficulty in flight",
+    "war",
+    "schools"
+   ],
+   "answer": 1,
+   "hint": "Flying with fear.",
+   "explain": "Facing fear and difficulty while flying.",
+   "topic": "His First Flight"
+  }
+ ],
+ "10-jeff1-4": [
+  {
+   "id": "10-jeff1-4.q1",
+   "q": "Anne named her diary:",
+   "options": [
+    "Margot",
+    "Kitty",
+    "Lies",
+    "Jacque"
+   ],
+   "answer": 1,
+   "hint": "Her friend.",
+   "explain": "Kitty.",
+   "topic": "Why a diary"
+  },
+  {
+   "id": "10-jeff1-4.q2",
+   "q": "Why did Anne write a diary?",
+   "options": [
+    "for school",
+    "she had no true friend",
+    "to sell it",
+    "for her father"
+   ],
+   "answer": 1,
+   "hint": "Someone to confide in.",
+   "explain": "She felt she had no real friend.",
+   "topic": "Why a diary"
+  },
+  {
+   "id": "10-jeff1-4.q3",
+   "q": "Mr Keesing punished Anne for:",
+   "options": [
+    "being late",
+    "talking in class",
+    "cheating",
+    "fighting"
+   ],
+   "answer": 1,
+   "hint": "Chatterbox.",
+   "explain": "Talking too much.",
+   "topic": "Mr Keesing's punishments"
+  },
+  {
+   "id": "10-jeff1-4.q4",
+   "q": "Anne's third essay was written as a:",
+   "options": [
+    "letter",
+    "poem",
+    "play",
+    "speech"
+   ],
+   "answer": 1,
+   "hint": "Mistress Chatterback.",
+   "explain": "A poem.",
+   "topic": "Winning him over"
+  },
+  {
+   "id": "10-jeff1-4.q5",
+   "q": "Anne's family moved to the Netherlands from:",
+   "options": [
+    "France",
+    "Germany",
+    "Poland",
+    "England"
+   ],
+   "answer": 1,
+   "hint": "Escape the Nazis.",
+   "explain": "Germany.",
+   "topic": "Her background"
+  }
+ ],
+ "10-jeff1-5": [
+  {
+   "id": "10-jeff1-5.q1",
+   "q": "In Goa, the traditional baker is called a:",
+   "options": [
+    "pader",
+    "kodava",
+    "chaiwala",
+    "mali"
+   ],
+   "answer": 0,
+   "hint": "With a jingling staff.",
+   "explain": "Pader.",
+   "topic": "A Baker from Goa"
+  },
+  {
+   "id": "10-jeff1-5.q2",
+   "q": "Coorg is famous for:",
+   "options": [
+    "tea",
+    "coffee",
+    "rubber",
+    "spices only"
+   ],
+   "answer": 1,
+   "hint": "Karnataka hills.",
+   "explain": "Coffee.",
+   "topic": "Coorg"
+  },
+  {
+   "id": "10-jeff1-5.q3",
+   "q": "Rajvir travelled to Assam with:",
+   "options": [
+    "Pranjol",
+    "Lencho",
+    "Mijbil",
+    "Anne"
+   ],
+   "answer": 0,
+   "hint": "Classmate.",
+   "explain": "Pranjol.",
+   "topic": "Tea from Assam"
+  },
+  {
+   "id": "10-jeff1-5.q4",
+   "q": "One legend says tea leaves grew from:",
+   "options": [
+    "Buddha's hair",
+    "Bodhidharma's eyelids",
+    "a dragon",
+    "a river"
+   ],
+   "answer": 1,
+   "hint": "Indian legend.",
+   "explain": "Bodhidharma's cut eyelids.",
+   "topic": "Tea from Assam"
+  },
+  {
+   "id": "10-jeff1-5.q5",
+   "q": "The people of Coorg are known for their:",
+   "options": [
+    "music",
+    "bravery",
+    "weaving",
+    "pottery"
+   ],
+   "answer": 1,
+   "hint": "Martial tradition.",
+   "explain": "Bravery.",
+   "topic": "Coorg"
+  }
+ ],
+ "10-jeff1-6": [
+  {
+   "id": "10-jeff1-6.q1",
+   "q": "Mijbil was a:",
+   "options": [
+    "dog",
+    "otter",
+    "cat",
+    "seal"
+   ],
+   "answer": 1,
+   "hint": "Loves water.",
+   "explain": "An otter.",
+   "topic": "Getting Mijbil"
+  },
+  {
+   "id": "10-jeff1-6.q2",
+   "q": "Maxwell got Mijbil in:",
+   "options": [
+    "India",
+    "Iraq",
+    "England",
+    "Egypt"
+   ],
+   "answer": 1,
+   "hint": "Near Basra.",
+   "explain": "Iraq.",
+   "topic": "Getting Mijbil"
+  },
+  {
+   "id": "10-jeff1-6.q3",
+   "q": "Mij loved most to play with:",
+   "options": [
+    "fire",
+    "water",
+    "sand",
+    "snow"
+   ],
+   "answer": 1,
+   "hint": "In the bath.",
+   "explain": "Water.",
+   "topic": "Love of water"
+  },
+  {
+   "id": "10-jeff1-6.q4",
+   "q": "On the plane, Mij:",
+   "options": [
+    "slept",
+    "escaped from the box",
+    "ate food",
+    "sang"
+   ],
+   "answer": 1,
+   "hint": "Chaos.",
+   "explain": "Escaped from his box.",
+   "topic": "The flight"
+  },
+  {
+   "id": "10-jeff1-6.q5",
+   "q": "Mij's race was later named:",
+   "options": [
+    "Mij's otter",
+    "Maxwell's otter",
+    "Basra otter",
+    "London otter"
+   ],
+   "answer": 1,
+   "hint": "After the author.",
+   "explain": "Maxwell's otter.",
+   "topic": "A new species"
+  }
+ ],
+ "10-jeff1-7": [
+  {
+   "id": "10-jeff1-7.q1",
+   "q": "How much did Valli save for her ride?",
+   "options": [
+    "30 paise",
+    "60 paise",
+    "1 rupee",
+    "50 paise"
+   ],
+   "answer": 1,
+   "hint": "Round trip fare.",
+   "explain": "Sixty paise.",
+   "topic": "Valli's dream"
+  },
+  {
+   "id": "10-jeff1-7.q2",
+   "q": "Valli was about:",
+   "options": [
+    "five",
+    "eight",
+    "twelve",
+    "fifteen"
+   ],
+   "answer": 1,
+   "hint": "Young girl.",
+   "explain": "Eight years old.",
+   "topic": "Independence"
+  },
+  {
+   "id": "10-jeff1-7.q3",
+   "q": "Valli did not want to be treated as a:",
+   "options": [
+    "guest",
+    "child",
+    "queen",
+    "stranger"
+   ],
+   "answer": 1,
+   "hint": "Grown-up attitude.",
+   "explain": "A child.",
+   "topic": "Independence"
+  },
+  {
+   "id": "10-jeff1-7.q4",
+   "q": "On the way back Valli saw:",
+   "options": [
+    "a temple fair",
+    "a dead cow",
+    "her mother",
+    "a new bus"
+   ],
+   "answer": 1,
+   "hint": "The same animal.",
+   "explain": "The cow lying dead.",
+   "topic": "Meeting death"
+  },
+  {
+   "id": "10-jeff1-7.q5",
+   "q": "The story shows Valli's first experience of:",
+   "options": [
+    "school",
+    "death",
+    "money",
+    "travel abroad"
+   ],
+   "answer": 1,
+   "hint": "Shock on return.",
+   "explain": "Death.",
+   "topic": "Meeting death"
+  }
+ ],
+ "10-jeff1-8": [
+  {
+   "id": "10-jeff1-8.q1",
+   "q": "The Buddha's first sermon in this lesson was at:",
+   "options": [
+    "Bodh Gaya",
+    "Benares",
+    "Lumbini",
+    "Kushinagar"
+   ],
+   "answer": 1,
+   "hint": "Title of the chapter.",
+   "explain": "Benares.",
+   "topic": "Gautama's path"
+  },
+  {
+   "id": "10-jeff1-8.q2",
+   "q": "Kisa Gotami asked for:",
+   "options": [
+    "food",
+    "medicine for her son",
+    "money",
+    "a house"
+   ],
+   "answer": 1,
+   "hint": "Bring him back.",
+   "explain": "Medicine.",
+   "topic": "Kisa Gotami's grief"
+  },
+  {
+   "id": "10-jeff1-8.q3",
+   "q": "The Buddha asked her to bring:",
+   "options": [
+    "water",
+    "mustard seeds",
+    "rice",
+    "flowers"
+   ],
+   "answer": 1,
+   "hint": "From a special house.",
+   "explain": "A handful of mustard seed.",
+   "topic": "Mustard seeds"
+  },
+  {
+   "id": "10-jeff1-8.q4",
+   "q": "The house had to be one where:",
+   "options": [
+    "the family was rich",
+    "no one had died",
+    "the Buddha lived",
+    "children played"
+   ],
+   "answer": 1,
+   "hint": "Impossible to find.",
+   "explain": "No one had ever died.",
+   "topic": "Mustard seeds"
+  },
+  {
+   "id": "10-jeff1-8.q5",
+   "q": "Kisa Gotami learnt that:",
+   "options": [
+    "medicine is magic",
+    "death is common to all",
+    "only she suffers",
+    "the Buddha was wrong"
+   ],
+   "answer": 1,
+   "hint": "Universal truth.",
+   "explain": "Death comes to everyone.",
+   "topic": "The lesson"
+  }
+ ],
+ "10-jeff1-9": [
+  {
+   "id": "10-jeff1-9.q1",
+   "q": "The Proposal was written by:",
+   "options": [
+    "Shakespeare",
+    "Anton Chekhov",
+    "Tolstoy",
+    "Shaw"
+   ],
+   "answer": 1,
+   "hint": "Russian writer.",
+   "explain": "Anton Chekhov.",
+   "topic": "Comic ending"
+  },
+  {
+   "id": "10-jeff1-9.q2",
+   "q": "Lomov came to propose to:",
+   "options": [
+    "Anne",
+    "Natalya",
+    "Valli",
+    "Margot"
+   ],
+   "answer": 1,
+   "hint": "Chubukov's daughter.",
+   "explain": "Natalya.",
+   "topic": "The visit"
+  },
+  {
+   "id": "10-jeff1-9.q3",
+   "q": "The first quarrel was about:",
+   "options": [
+    "dogs",
+    "Oxen Meadows",
+    "money",
+    "horses"
+   ],
+   "answer": 1,
+   "hint": "Land.",
+   "explain": "The Oxen Meadows.",
+   "topic": "Quarrel over meadows"
+  },
+  {
+   "id": "10-jeff1-9.q4",
+   "q": "Lomov's dog is named:",
+   "options": [
+    "Squeezer",
+    "Guess",
+    "Tommy",
+    "Rover"
+   ],
+   "answer": 1,
+   "hint": "Argued with Natalya.",
+   "explain": "Guess.",
+   "topic": "Quarrel over dogs"
+  },
+  {
+   "id": "10-jeff1-9.q5",
+   "q": "At the end, Lomov and Natalya:",
+   "options": [
+    "break up",
+    "get engaged while still arguing",
+    "go to court",
+    "stop speaking"
+   ],
+   "answer": 1,
+   "hint": "Comic end.",
+   "explain": "They get engaged but keep quarrelling.",
+   "topic": "Comic ending"
+  }
+ ],
+ "10-jefp1-1": [
+  {
+   "id": "10-jefp1-1.q1",
+   "q": "Tricki was ill because of:",
+   "options": [
+    "a virus",
+    "overfeeding and no exercise",
+    "an accident",
+    "old age"
+   ],
+   "answer": 1,
+   "hint": "Too much love.",
+   "explain": "Overfeeding and no exercise.",
+   "topic": "Tricki's problem"
+  },
+  {
+   "id": "10-jefp1-1.q2",
+   "q": "Dr Herriot treated Tricki by:",
+   "options": [
+    "surgery",
+    "diet and exercise",
+    "injections",
+    "sending him abroad"
+   ],
+   "answer": 1,
+   "hint": "Simple cure.",
+   "explain": "Diet and exercise.",
+   "topic": "Dr Herriot's plan"
+  },
+  {
+   "id": "10-jefp1-1.q3",
+   "q": "Mrs Pumphrey sent eggs and wine:",
+   "options": [
+    "for the doctor",
+    "for Tricki",
+    "to the hospital",
+    "for herself"
+   ],
+   "answer": 1,
+   "hint": "Enjoyed by the vets.",
+   "explain": "Meant for Tricki.",
+   "topic": "The vet's household"
+  },
+  {
+   "id": "10-jefp1-1.q4",
+   "q": "The title is ironic because:",
+   "options": [
+    "no surgery was done",
+    "the dog died",
+    "the vet was a surgeon",
+    "it was a big operation"
+   ],
+   "answer": 0,
+   "hint": "Just care.",
+   "explain": "No surgery was needed.",
+   "topic": "The cure"
+  },
+  {
+   "id": "10-jefp1-1.q5",
+   "q": "Tricki was kept at the surgery for about:",
+   "options": [
+    "two days",
+    "two weeks",
+    "two months",
+    "a year"
+   ],
+   "answer": 1,
+   "hint": "Fortnight.",
+   "explain": "Two weeks.",
+   "topic": "Dr Herriot's plan"
+  }
+ ],
+ "10-jefp1-2": [
+  {
+   "id": "10-jefp1-2.q1",
+   "q": "Hari Singh was about:",
+   "options": [
+    "10",
+    "15",
+    "25",
+    "40"
+   ],
+   "answer": 1,
+   "hint": "Young.",
+   "explain": "Fifteen years old.",
+   "topic": "Hari Singh"
+  },
+  {
+   "id": "10-jefp1-2.q2",
+   "q": "Hari stole from Anil:",
+   "options": [
+    "100 rupees",
+    "600 rupees",
+    "a watch",
+    "a book"
+   ],
+   "answer": 1,
+   "hint": "Notes in a mattress.",
+   "explain": "600 rupees.",
+   "topic": "The theft"
+  },
+  {
+   "id": "10-jefp1-2.q3",
+   "q": "Anil promised to teach Hari to:",
+   "options": [
+    "cook",
+    "write full sentences",
+    "drive",
+    "sing"
+   ],
+   "answer": 1,
+   "hint": "Education.",
+   "explain": "Write whole sentences.",
+   "topic": "The change"
+  },
+  {
+   "id": "10-jefp1-2.q4",
+   "q": "Why did Hari not catch the train?",
+   "options": [
+    "he was late",
+    "he realised he would lose a chance to learn",
+    "police stopped him",
+    "no ticket"
+   ],
+   "answer": 1,
+   "hint": "Value of learning.",
+   "explain": "He saw education was worth more than money.",
+   "topic": "The change"
+  },
+  {
+   "id": "10-jefp1-2.q5",
+   "q": "Anil was a:",
+   "options": [
+    "policeman",
+    "writer",
+    "shopkeeper",
+    "teacher at school"
+   ],
+   "answer": 1,
+   "hint": "Earned by writing.",
+   "explain": "Writer.",
+   "topic": "Anil's trust"
+  }
+ ],
+ "10-jefp1-3": [
+  {
+   "id": "10-jefp1-3.q1",
+   "q": "Ausable was a:",
+   "options": [
+    "thief",
+    "secret agent",
+    "writer",
+    "waiter"
+   ],
+   "answer": 1,
+   "hint": "Spy.",
+   "explain": "Secret agent.",
+   "topic": "Ausable"
+  },
+  {
+   "id": "10-jefp1-3.q2",
+   "q": "Max wanted:",
+   "options": [
+    "money",
+    "an important paper",
+    "Ausable's room",
+    "a pistol"
+   ],
+   "answer": 1,
+   "hint": "Missile papers.",
+   "explain": "A secret paper.",
+   "topic": "Max's threat"
+  },
+  {
+   "id": "10-jefp1-3.q3",
+   "q": "Ausable invented a story about a:",
+   "options": [
+    "tunnel",
+    "balcony",
+    "window lock",
+    "guard dog"
+   ],
+   "answer": 1,
+   "hint": "Below the window.",
+   "explain": "Balcony.",
+   "topic": "Quick thinking"
+  },
+  {
+   "id": "10-jefp1-3.q4",
+   "q": "The person who knocked was:",
+   "options": [
+    "the police",
+    "a waiter",
+    "Fowler",
+    "Max's friend"
+   ],
+   "answer": 1,
+   "hint": "Bringing drinks.",
+   "explain": "A waiter.",
+   "topic": "The trick works"
+  },
+  {
+   "id": "10-jefp1-3.q5",
+   "q": "Ausable won because of his:",
+   "options": [
+    "strength",
+    "presence of mind",
+    "gun",
+    "speed"
+   ],
+   "answer": 1,
+   "hint": "Quick wit.",
+   "explain": "Presence of mind.",
+   "topic": "The trick works"
+  }
+ ],
+ "10-jefp1-4": [
+  {
+   "id": "10-jefp1-4.q1",
+   "q": "Horace robbed to buy:",
+   "options": [
+    "food",
+    "rare books",
+    "jewellery",
+    "a house"
+   ],
+   "answer": 1,
+   "hint": "His passion.",
+   "explain": "Rare books.",
+   "topic": "Horace Danby"
+  },
+  {
+   "id": "10-jefp1-4.q2",
+   "q": "Horace was a:",
+   "options": [
+    "locksmith",
+    "policeman",
+    "doctor",
+    "teacher"
+   ],
+   "answer": 0,
+   "hint": "Made locks.",
+   "explain": "Locksmith.",
+   "topic": "Horace Danby"
+  },
+  {
+   "id": "10-jefp1-4.q3",
+   "q": "The house was called:",
+   "options": [
+    "Danby Hall",
+    "Shotover Grange",
+    "Green Gables",
+    "Rose Villa"
+   ],
+   "answer": 1,
+   "hint": "Big house.",
+   "explain": "Shotover Grange.",
+   "topic": "The plan"
+  },
+  {
+   "id": "10-jefp1-4.q4",
+   "q": "The woman who tricked him was:",
+   "options": [
+    "the owner",
+    "a thief",
+    "a police officer",
+    "the maid"
+   ],
+   "answer": 1,
+   "hint": "Pretended.",
+   "explain": "Another thief.",
+   "topic": "Irony"
+  },
+  {
+   "id": "10-jefp1-4.q5",
+   "q": "Horace was caught because of:",
+   "options": [
+    "a dog",
+    "his fingerprints",
+    "a camera",
+    "the lady's call"
+   ],
+   "answer": 1,
+   "hint": "No gloves.",
+   "explain": "His fingerprints on the safe.",
+   "topic": "Irony"
+  }
+ ],
+ "10-jefp1-5": [
+  {
+   "id": "10-jefp1-5.q1",
+   "q": "Griffin was a:",
+   "options": [
+    "thief",
+    "scientist",
+    "doctor",
+    "landlord"
+   ],
+   "answer": 1,
+   "hint": "Brilliant.",
+   "explain": "Scientist.",
+   "topic": "Griffin's discovery"
+  },
+  {
+   "id": "10-jefp1-5.q2",
+   "q": "Griffin became invisible by:",
+   "options": [
+    "magic",
+    "swallowing rare drugs",
+    "a machine",
+    "a cloak"
+   ],
+   "answer": 1,
+   "hint": "Science.",
+   "explain": "Taking a rare drug.",
+   "topic": "Griffin's discovery"
+  },
+  {
+   "id": "10-jefp1-5.q3",
+   "q": "At Iping he stayed at a:",
+   "options": [
+    "hospital",
+    "inn",
+    "school",
+    "church"
+   ],
+   "answer": 1,
+   "hint": "Mrs Hall's.",
+   "explain": "Inn.",
+   "topic": "At Iping"
+  },
+  {
+   "id": "10-jefp1-5.q4",
+   "q": "To hide, Griffin wore:",
+   "options": [
+    "a mask only",
+    "bandages and dark glasses",
+    "nothing",
+    "a hat only"
+   ],
+   "answer": 1,
+   "hint": "Covered face.",
+   "explain": "Bandages and dark glasses.",
+   "topic": "At Iping"
+  },
+  {
+   "id": "10-jefp1-5.q5",
+   "q": "The story warns about:",
+   "options": [
+    "poverty",
+    "misuse of science",
+    "bad weather",
+    "travel"
+   ],
+   "answer": 1,
+   "hint": "Lawless genius.",
+   "explain": "Misuse of science.",
+   "topic": "Lawlessness"
+  }
+ ],
+ "10-jefp1-6": [
+  {
+   "id": "10-jefp1-6.q1",
+   "q": "Ebright started by collecting:",
+   "options": [
+    "stamps",
+    "butterflies",
+    "coins",
+    "rocks"
+   ],
+   "answer": 1,
+   "hint": "Insects.",
+   "explain": "Butterflies.",
+   "topic": "Early curiosity"
+  },
+  {
+   "id": "10-jefp1-6.q2",
+   "q": "The book that inspired him was:",
+   "options": [
+    "The Travels of Monarch X",
+    "Origin of Species",
+    "Gulliver's Travels",
+    "A Brief History"
+   ],
+   "answer": 0,
+   "hint": "Monarch migration.",
+   "explain": "The Travels of Monarch X.",
+   "topic": "The Travels of Monarch X"
+  },
+  {
+   "id": "10-jefp1-6.q3",
+   "q": "Who encouraged Ebright most?",
+   "options": [
+    "his teacher",
+    "his mother",
+    "his brother",
+    "a scientist"
+   ],
+   "answer": 1,
+   "hint": "Bought him tools.",
+   "explain": "His mother.",
+   "topic": "The Travels of Monarch X"
+  },
+  {
+   "id": "10-jefp1-6.q4",
+   "q": "He studied the gold spots on a:",
+   "options": [
+    "monarch pupa",
+    "viceroy egg",
+    "beetle",
+    "moth"
+   ],
+   "answer": 0,
+   "hint": "Chrysalis.",
+   "explain": "Monarch pupa.",
+   "topic": "Science fairs"
+  },
+  {
+   "id": "10-jefp1-6.q5",
+   "q": "A key quality of Ebright was:",
+   "options": [
+    "luck",
+    "curiosity",
+    "wealth",
+    "fame"
+   ],
+   "answer": 1,
+   "hint": "Asked why.",
+   "explain": "Curiosity.",
+   "topic": "Qualities"
+  }
+ ],
+ "10-jefp1-7": [
+  {
+   "id": "10-jefp1-7.q1",
+   "q": "Matilda borrowed the necklace from:",
+   "options": [
+    "her mother",
+    "Mme Forestier",
+    "a shop",
+    "her husband"
+   ],
+   "answer": 1,
+   "hint": "Her friend.",
+   "explain": "Mme Forestier.",
+   "topic": "The party"
+  },
+  {
+   "id": "10-jefp1-7.q2",
+   "q": "Matilda's husband was a:",
+   "options": [
+    "lord",
+    "clerk",
+    "doctor",
+    "soldier"
+   ],
+   "answer": 1,
+   "hint": "Ordinary job.",
+   "explain": "Clerk.",
+   "topic": "Matilda's discontent"
+  },
+  {
+   "id": "10-jefp1-7.q3",
+   "q": "The replacement necklace cost:",
+   "options": [
+    "500 francs",
+    "36,000 francs",
+    "1,000 francs",
+    "10,000 francs"
+   ],
+   "answer": 1,
+   "hint": "Huge debt.",
+   "explain": "36,000 francs.",
+   "topic": "The loss"
+  },
+  {
+   "id": "10-jefp1-7.q4",
+   "q": "They repaid their debt in:",
+   "options": [
+    "1 year",
+    "10 years",
+    "20 years",
+    "5 years"
+   ],
+   "answer": 1,
+   "hint": "Long hardship.",
+   "explain": "Ten years.",
+   "topic": "The twist"
+  },
+  {
+   "id": "10-jefp1-7.q5",
+   "q": "The original necklace was:",
+   "options": [
+    "real diamonds",
+    "fake",
+    "gold",
+    "stolen"
+   ],
+   "answer": 1,
+   "hint": "The twist.",
+   "explain": "Fake.",
+   "topic": "The twist"
+  }
+ ],
+ "10-jefp1-8": [
+  {
+   "id": "10-jefp1-8.q1",
+   "q": "Bholi's real name was:",
+   "options": [
+    "Radha",
+    "Sulekha",
+    "Champa",
+    "Kisa"
+   ],
+   "answer": 1,
+   "hint": "Bholi meant simpleton.",
+   "explain": "Sulekha.",
+   "topic": "Neglect"
+  },
+  {
+   "id": "10-jefp1-8.q2",
+   "q": "Who gave Bholi confidence?",
+   "options": [
+    "her mother",
+    "her teacher",
+    "Bishamber",
+    "her brother"
+   ],
+   "answer": 1,
+   "hint": "At school.",
+   "explain": "Her teacher.",
+   "topic": "The teacher"
+  },
+  {
+   "id": "10-jefp1-8.q3",
+   "q": "Bishamber demanded:",
+   "options": [
+    "land",
+    "5,000 rupees",
+    "a house",
+    "a cow"
+   ],
+   "answer": 1,
+   "hint": "Dowry.",
+   "explain": "5,000 rupees.",
+   "topic": "The marriage"
+  },
+  {
+   "id": "10-jefp1-8.q4",
+   "q": "Bholi refused to marry because Bishamber was:",
+   "options": [
+    "poor",
+    "greedy and mean",
+    "young",
+    "foreign"
+   ],
+   "answer": 1,
+   "hint": "Dowry.",
+   "explain": "Greedy.",
+   "topic": "Bholi's courage"
+  },
+  {
+   "id": "10-jefp1-8.q5",
+   "q": "At the end Bholi decided to:",
+   "options": [
+    "leave the village",
+    "teach in the school",
+    "marry someone else",
+    "stay silent"
+   ],
+   "answer": 1,
+   "hint": "Repay her teacher.",
+   "explain": "Teach in the school.",
+   "topic": "Bholi's courage"
+  }
+ ],
+ "10-jefp1-9": [
+  {
+   "id": "10-jefp1-9.q1",
+   "q": "The Martian leader is:",
+   "options": [
+    "Noodle",
+    "Think-Tank",
+    "Omega",
+    "Iota"
+   ],
+   "answer": 1,
+   "hint": "Vain brain.",
+   "explain": "Think-Tank.",
+   "topic": "The Martian team"
+  },
+  {
+   "id": "10-jefp1-9.q2",
+   "q": "The book that saved Earth was:",
+   "options": [
+    "a dictionary",
+    "Mother Goose rhymes",
+    "a science book",
+    "a history"
+   ],
+   "answer": 1,
+   "hint": "Nursery rhymes.",
+   "explain": "Mother Goose.",
+   "topic": "Mother Goose"
+  },
+  {
+   "id": "10-jefp1-9.q3",
+   "q": "Think-Tank was worried by the rhyme about:",
+   "options": [
+    "Jack and Jill",
+    "Humpty Dumpty",
+    "Twinkle Twinkle",
+    "Baa Baa Black Sheep"
+   ],
+   "answer": 1,
+   "hint": "He felt like an egg.",
+   "explain": "Humpty Dumpty.",
+   "topic": "Mother Goose"
+  },
+  {
+   "id": "10-jefp1-9.q4",
+   "q": "The story is narrated by a historian in:",
+   "options": [
+    "2000",
+    "2482",
+    "1999",
+    "3000"
+   ],
+   "answer": 1,
+   "hint": "Future.",
+   "explain": "2482.",
+   "topic": "The setting"
+  },
+  {
+   "id": "10-jefp1-9.q5",
+   "q": "The play mainly mocks:",
+   "options": [
+    "science",
+    "vanity and foolishness",
+    "books",
+    "Earth"
+   ],
+   "answer": 1,
+   "hint": "Think-Tank.",
+   "explain": "Vanity.",
+   "topic": "The retreat"
+  }
+ ],
+ "11-kehb1-1": [
+  {
+   "id": "11-kehb1-1.q1",
+   "q": "The author of 'The Portrait of a Lady' is:",
+   "options": [
+    "R.K. Narayan",
+    "Khushwant Singh",
+    "Ruskin Bond",
+    "Mulk Raj Anand"
+   ],
+   "answer": 1,
+   "hint": "Indian writer.",
+   "explain": "Khushwant Singh.",
+   "topic": "Village days"
+  },
+  {
+   "id": "11-kehb1-1.q2",
+   "q": "In the village, the grandmother fed:",
+   "options": [
+    "cats",
+    "stray dogs",
+    "cows",
+    "fish"
+   ],
+   "answer": 1,
+   "hint": "On the way to school.",
+   "explain": "Village dogs.",
+   "topic": "Village days"
+  },
+  {
+   "id": "11-kehb1-1.q3",
+   "q": "She was upset that the city school taught:",
+   "options": [
+    "maths",
+    "music and science",
+    "Sanskrit",
+    "religion"
+   ],
+   "answer": 1,
+   "hint": "No God or scriptures.",
+   "explain": "Music and science.",
+   "topic": "City life"
+  },
+  {
+   "id": "11-kehb1-1.q4",
+   "q": "In the city she fed:",
+   "options": [
+    "dogs",
+    "sparrows",
+    "pigeons",
+    "crows"
+   ],
+   "answer": 1,
+   "hint": "Courtyard.",
+   "explain": "Sparrows.",
+   "topic": "Separation"
+  },
+  {
+   "id": "11-kehb1-1.q5",
+   "q": "When she died, the sparrows:",
+   "options": [
+    "flew away",
+    "sat in silence",
+    "sang loudly",
+    "ate bread"
+   ],
+   "answer": 1,
+   "hint": "Mourning.",
+   "explain": "Sat silently, ignoring the bread.",
+   "topic": "Her death"
+  }
+ ],
+ "11-kehb1-2": [
+  {
+   "id": "11-kehb1-2.q1",
+   "q": "The family's ship was:",
+   "options": [
+    "Titanic",
+    "Wavewalker",
+    "Endeavour",
+    "Victoria"
+   ],
+   "answer": 1,
+   "hint": "Name.",
+   "explain": "Wavewalker.",
+   "topic": "The voyage"
+  },
+  {
+   "id": "11-kehb1-2.q2",
+   "q": "The voyage started from:",
+   "options": [
+    "London",
+    "Plymouth",
+    "Sydney",
+    "Cape Town"
+   ],
+   "answer": 1,
+   "hint": "England.",
+   "explain": "Plymouth.",
+   "topic": "The voyage"
+  },
+  {
+   "id": "11-kehb1-2.q3",
+   "q": "The danger came from:",
+   "options": [
+    "pirates",
+    "a giant wave",
+    "fire",
+    "a whale"
+   ],
+   "answer": 1,
+   "hint": "Storm.",
+   "explain": "A huge wave.",
+   "topic": "The storm"
+  },
+  {
+   "id": "11-kehb1-2.q4",
+   "q": "They found safety at:",
+   "options": [
+    "Île Amsterdam",
+    "Australia",
+    "Madagascar",
+    "Sri Lanka"
+   ],
+   "answer": 0,
+   "hint": "Tiny island.",
+   "explain": "Île Amsterdam.",
+   "topic": "Land"
+  },
+  {
+   "id": "11-kehb1-2.q5",
+   "q": "The story shows the value of:",
+   "options": [
+    "money",
+    "courage and teamwork",
+    "luck only",
+    "speed"
+   ],
+   "answer": 1,
+   "hint": "Survived together.",
+   "explain": "Courage and teamwork.",
+   "topic": "Teamwork"
+  }
+ ],
+ "11-kehb1-3": [
+  {
+   "id": "11-kehb1-3.q1",
+   "q": "Tutankhamun was a:",
+   "options": [
+    "Roman emperor",
+    "Egyptian pharaoh",
+    "Greek king",
+    "Indian prince"
+   ],
+   "answer": 1,
+   "hint": "Boy king.",
+   "explain": "Egyptian pharaoh.",
+   "topic": "The boy king"
+  },
+  {
+   "id": "11-kehb1-3.q2",
+   "q": "Tut's tomb was discovered by:",
+   "options": [
+    "Zahi Hawass",
+    "Howard Carter",
+    "Napoleon",
+    "Columbus"
+   ],
+   "answer": 1,
+   "hint": "1922.",
+   "explain": "Howard Carter.",
+   "topic": "Carter's discovery"
+  },
+  {
+   "id": "11-kehb1-3.q3",
+   "q": "The 2005 study used a:",
+   "options": [
+    "microscope",
+    "CT scanner",
+    "X-ray only",
+    "telescope"
+   ],
+   "answer": 1,
+   "hint": "3D images.",
+   "explain": "CT scanner.",
+   "topic": "CT scan"
+  },
+  {
+   "id": "11-kehb1-3.q4",
+   "q": "Tut died at around the age of:",
+   "options": [
+    "9",
+    "19",
+    "39",
+    "60"
+   ],
+   "answer": 1,
+   "hint": "Teen king.",
+   "explain": "About 19.",
+   "topic": "The boy king"
+  },
+  {
+   "id": "11-kehb1-3.q5",
+   "q": "Scientists wanted to know:",
+   "options": [
+    "his wealth",
+    "the cause of his death",
+    "his wives",
+    "his height only"
+   ],
+   "answer": 1,
+   "hint": "Mystery.",
+   "explain": "How he died.",
+   "topic": "Mystery"
+  }
+ ],
+ "11-kehb1-4": [
+  {
+   "id": "11-kehb1-4.q1",
+   "q": "The essay was written by:",
+   "options": [
+    "Nani Palkhivala",
+    "Khushwant Singh",
+    "Gandhi",
+    "A.R. Barton"
+   ],
+   "answer": 0,
+   "hint": "Jurist.",
+   "explain": "Nani Palkhivala.",
+   "topic": "Earth as a living organism"
+  },
+  {
+   "id": "11-kehb1-4.q2",
+   "q": "We should treat the Earth as:",
+   "options": [
+    "property",
+    "a trust for future generations",
+    "a market",
+    "a toy"
+   ],
+   "answer": 1,
+   "hint": "Tenants.",
+   "explain": "A trust.",
+   "topic": "Earth as a living organism"
+  },
+  {
+   "id": "11-kehb1-4.q3",
+   "q": "'Development is the best contraceptive' is about:",
+   "options": [
+    "medicine",
+    "population growth",
+    "forests",
+    "oceans"
+   ],
+   "answer": 1,
+   "hint": "Poverty.",
+   "explain": "Controlling population.",
+   "topic": "Population"
+  },
+  {
+   "id": "11-kehb1-4.q4",
+   "q": "Sustainable development means:",
+   "options": [
+    "using all resources now",
+    "meeting needs without harming the future",
+    "stopping all growth",
+    "only planting trees"
+   ],
+   "answer": 1,
+   "hint": "Brundtland.",
+   "explain": "Meeting today's needs without harming tomorrow's.",
+   "topic": "Green movement"
+  },
+  {
+   "id": "11-kehb1-4.q5",
+   "q": "The four principal biological systems include:",
+   "options": [
+    "deserts",
+    "fisheries",
+    "cities",
+    "rivers only"
+   ],
+   "answer": 1,
+   "hint": "Exhausted.",
+   "explain": "Fisheries, forests, grasslands, croplands.",
+   "topic": "Over-use of resources"
+  }
+ ],
+ "11-kehb1-5": [
+  {
+   "id": "11-kehb1-5.q1",
+   "q": "The story's main character is:",
+   "options": [
+    "Rajendra",
+    "Professor Gaitonde",
+    "Vishwasrao",
+    "Khushwant"
+   ],
+   "answer": 1,
+   "hint": "Historian.",
+   "explain": "Professor Gaitonde.",
+   "topic": "The other world"
+  },
+  {
+   "id": "11-kehb1-5.q2",
+   "q": "In the alternate world, the Marathas:",
+   "options": [
+    "lost at Panipat",
+    "won the Battle of Panipat",
+    "never fought",
+    "joined Britain"
+   ],
+   "answer": 1,
+   "hint": "Twist.",
+   "explain": "Won at Panipat.",
+   "topic": "Panipat"
+  },
+  {
+   "id": "11-kehb1-5.q3",
+   "q": "The Third Battle of Panipat was fought in:",
+   "options": [
+    "1526",
+    "1761",
+    "1857",
+    "1947"
+   ],
+   "answer": 1,
+   "hint": "Real history.",
+   "explain": "1761.",
+   "topic": "Panipat"
+  },
+  {
+   "id": "11-kehb1-5.q4",
+   "q": "Catastrophe theory explains:",
+   "options": [
+    "slow change",
+    "sudden big change from small causes",
+    "no change",
+    "only weather"
+   ],
+   "answer": 1,
+   "hint": "Mathematics.",
+   "explain": "Sudden change from small causes.",
+   "topic": "Catastrophe theory"
+  },
+  {
+   "id": "11-kehb1-5.q5",
+   "q": "The author is:",
+   "options": [
+    "Jayant Narlikar",
+    "R.K. Laxman",
+    "Tagore",
+    "Kalam"
+   ],
+   "answer": 0,
+   "hint": "Astrophysicist.",
+   "explain": "Jayant Narlikar.",
+   "topic": "Lobachevsky and quantum"
+  }
+ ],
+ "11-kehb1-6": [
+  {
+   "id": "11-kehb1-6.q1",
+   "q": "The destination was:",
+   "options": [
+    "Everest",
+    "Mount Kailash",
+    "K2",
+    "Lhasa"
+   ],
+   "answer": 1,
+   "hint": "Sacred mountain.",
+   "explain": "Mount Kailash.",
+   "topic": "Kailash"
+  },
+  {
+   "id": "11-kehb1-6.q2",
+   "q": "The pilgrimage around Kailash is called:",
+   "options": [
+    "yatra",
+    "kora",
+    "hajj",
+    "darshan"
+   ],
+   "answer": 1,
+   "hint": "Circumambulation.",
+   "explain": "Kora.",
+   "topic": "Kailash"
+  },
+  {
+   "id": "11-kehb1-6.q3",
+   "q": "The author suffered from:",
+   "options": [
+    "fever",
+    "altitude sickness",
+    "injury",
+    "hunger"
+   ],
+   "answer": 1,
+   "hint": "Height.",
+   "explain": "Altitude sickness.",
+   "topic": "Hardships"
+  },
+  {
+   "id": "11-kehb1-6.q4",
+   "q": "Nomads kept fierce:",
+   "options": [
+    "cats",
+    "mastiffs",
+    "horses",
+    "yaks only"
+   ],
+   "answer": 1,
+   "hint": "Guard dogs.",
+   "explain": "Mastiffs.",
+   "topic": "Tibetan life"
+  },
+  {
+   "id": "11-kehb1-6.q5",
+   "q": "The narrator travelled with:",
+   "options": [
+    "Tsetan and Lhakpa",
+    "Raja and Rani",
+    "Gaitonde",
+    "Cook"
+   ],
+   "answer": 0,
+   "hint": "Drivers and guides.",
+   "explain": "Tsetan and Lhakpa.",
+   "topic": "The journey"
+  }
+ ],
+ "11-kehb1-7": [
+  {
+   "id": "11-kehb1-7.q1",
+   "q": "Notes should be written in:",
+   "options": [
+    "full sentences",
+    "key words and phrases",
+    "paragraphs",
+    "dialogue"
+   ],
+   "answer": 1,
+   "hint": "Brief.",
+   "explain": "Key words and phrases.",
+   "topic": "Key words"
+  },
+  {
+   "id": "11-kehb1-7.q2",
+   "q": "Sub-points are shown using:",
+   "options": [
+    "colours",
+    "indentation",
+    "bold only",
+    "italics"
+   ],
+   "answer": 1,
+   "hint": "Layout.",
+   "explain": "Indentation.",
+   "topic": "Layout"
+  },
+  {
+   "id": "11-kehb1-7.q3",
+   "q": "Abbreviations should be listed in a:",
+   "options": [
+    "title",
+    "key",
+    "summary",
+    "heading"
+   ],
+   "answer": 1,
+   "hint": "At the end.",
+   "explain": "Key.",
+   "topic": "Abbreviations"
+  },
+  {
+   "id": "11-kehb1-7.q4",
+   "q": "Note-making helps mainly in:",
+   "options": [
+    "decoration",
+    "revision and memory",
+    "spelling",
+    "speaking"
+   ],
+   "answer": 1,
+   "hint": "Purpose.",
+   "explain": "Revision and remembering.",
+   "topic": "Purpose"
+  },
+  {
+   "id": "11-kehb1-7.q5",
+   "q": "A good set of notes starts with a:",
+   "options": [
+    "question",
+    "title",
+    "signature",
+    "date"
+   ],
+   "answer": 1,
+   "hint": "Name it.",
+   "explain": "Suitable title.",
+   "topic": "Layout"
+  }
+ ],
+ "11-kehb1-8": [
+  {
+   "id": "11-kehb1-8.q1",
+   "q": "A summary should be about:",
+   "options": [
+    "the same length",
+    "one-third of the original",
+    "double the original",
+    "one line always"
+   ],
+   "answer": 1,
+   "hint": "Shorter.",
+   "explain": "About one-third.",
+   "topic": "Length"
+  },
+  {
+   "id": "11-kehb1-8.q2",
+   "q": "A summary leaves out:",
+   "options": [
+    "main ideas",
+    "examples and details",
+    "topic sentences",
+    "the theme"
+   ],
+   "answer": 1,
+   "hint": "Keep it short.",
+   "explain": "Examples and details.",
+   "topic": "Pick main ideas"
+  },
+  {
+   "id": "11-kehb1-8.q3",
+   "q": "A summary is written in:",
+   "options": [
+    "the author's exact words",
+    "your own words",
+    "note form only",
+    "poetry"
+   ],
+   "answer": 1,
+   "hint": "Paraphrase.",
+   "explain": "Your own words.",
+   "topic": "Own words"
+  },
+  {
+   "id": "11-kehb1-8.q4",
+   "q": "The first step is to:",
+   "options": [
+    "write quickly",
+    "read and understand the passage",
+    "count words",
+    "copy"
+   ],
+   "answer": 1,
+   "hint": "Before writing.",
+   "explain": "Read carefully.",
+   "topic": "Read carefully"
+  },
+  {
+   "id": "11-kehb1-8.q5",
+   "q": "The topic sentence gives the:",
+   "options": [
+    "example",
+    "main idea",
+    "title",
+    "conclusion only"
+   ],
+   "answer": 1,
+   "hint": "Key point.",
+   "explain": "Main idea.",
+   "topic": "Pick main ideas"
+  }
+ ],
+ "11-kehb1-9": [
+  {
+   "id": "11-kehb1-9.q1",
+   "q": "A sub-title should be:",
+   "options": [
+    "long",
+    "short and clear",
+    "a full paragraph",
+    "a question always"
+   ],
+   "answer": 1,
+   "hint": "Brief.",
+   "explain": "Short and clear.",
+   "topic": "Writing them"
+  },
+  {
+   "id": "11-kehb1-9.q2",
+   "q": "Sub-titles help readers to:",
+   "options": [
+    "sleep",
+    "find information quickly",
+    "write faster",
+    "guess"
+   ],
+   "answer": 1,
+   "hint": "Guide.",
+   "explain": "Find information.",
+   "topic": "Purpose"
+  },
+  {
+   "id": "11-kehb1-9.q3",
+   "q": "To sub-title a paragraph, first find its:",
+   "options": [
+    "last word",
+    "main idea",
+    "longest sentence",
+    "author"
+   ],
+   "answer": 1,
+   "hint": "Theme.",
+   "explain": "Main idea.",
+   "topic": "Finding the idea"
+  },
+  {
+   "id": "11-kehb1-9.q4",
+   "q": "Sub-titles usually use:",
+   "options": [
+    "key words",
+    "full sentences",
+    "emojis",
+    "numbers only"
+   ],
+   "answer": 0,
+   "hint": "Phrases.",
+   "explain": "Key words.",
+   "topic": "Writing them"
+  },
+  {
+   "id": "11-kehb1-9.q5",
+   "q": "All sub-titles in a piece should follow:",
+   "options": [
+    "different styles",
+    "a consistent style",
+    "random fonts",
+    "no pattern"
+   ],
+   "answer": 1,
+   "hint": "Uniform.",
+   "explain": "A consistent style.",
+   "topic": "Consistency"
+  }
+ ],
+ "11-kehb1-10": [
+  {
+   "id": "11-kehb1-10.q1",
+   "q": "An essay begins with the:",
+   "options": [
+    "conclusion",
+    "introduction",
+    "body",
+    "references"
+   ],
+   "answer": 1,
+   "hint": "Start.",
+   "explain": "Introduction.",
+   "topic": "Introduction"
+  },
+  {
+   "id": "11-kehb1-10.q2",
+   "q": "Each body paragraph should have:",
+   "options": [
+    "many ideas",
+    "one main idea",
+    "no examples",
+    "a title"
+   ],
+   "answer": 1,
+   "hint": "Focus.",
+   "explain": "One main idea.",
+   "topic": "Body"
+  },
+  {
+   "id": "11-kehb1-10.q3",
+   "q": "The conclusion should:",
+   "options": [
+    "add new topics",
+    "sum up the main points",
+    "repeat the title",
+    "be very long"
+   ],
+   "answer": 1,
+   "hint": "Close.",
+   "explain": "Sum up.",
+   "topic": "Conclusion"
+  },
+  {
+   "id": "11-kehb1-10.q4",
+   "q": "Linking words help:",
+   "options": [
+    "confuse readers",
+    "connect ideas smoothly",
+    "make it longer",
+    "nothing"
+   ],
+   "answer": 1,
+   "hint": "Flow.",
+   "explain": "Connect ideas.",
+   "topic": "Style"
+  },
+  {
+   "id": "11-kehb1-10.q5",
+   "q": "A good essay must stay:",
+   "options": [
+    "off-topic",
+    "on the topic",
+    "short always",
+    "informal always"
+   ],
+   "answer": 1,
+   "hint": "Relevance.",
+   "explain": "On the topic.",
+   "topic": "Style"
+  }
+ ],
+ "11-kehb1-11": [
+  {
+   "id": "11-kehb1-11.q1",
+   "q": "A formal letter must have a:",
+   "options": [
+    "joke",
+    "subject line",
+    "emoji",
+    "nickname"
+   ],
+   "answer": 1,
+   "hint": "Purpose.",
+   "explain": "Subject line.",
+   "topic": "Format"
+  },
+  {
+   "id": "11-kehb1-11.q2",
+   "q": "The tone of a formal letter should be:",
+   "options": [
+    "casual",
+    "polite and formal",
+    "angry",
+    "funny"
+   ],
+   "answer": 1,
+   "hint": "Respectful.",
+   "explain": "Polite and formal.",
+   "topic": "Tone"
+  },
+  {
+   "id": "11-kehb1-11.q3",
+   "q": "A job application is sent with a:",
+   "options": [
+    "photo only",
+    "CV or résumé",
+    "recipe",
+    "story"
+   ],
+   "answer": 1,
+   "hint": "Details.",
+   "explain": "CV.",
+   "topic": "Job application"
+  },
+  {
+   "id": "11-kehb1-11.q4",
+   "q": "'Yours faithfully' is a:",
+   "options": [
+    "salutation",
+    "complimentary close",
+    "subject",
+    "address"
+   ],
+   "answer": 1,
+   "hint": "Ending.",
+   "explain": "Complimentary close.",
+   "topic": "Format"
+  },
+  {
+   "id": "11-kehb1-11.q5",
+   "q": "A letter complaining about a faulty product is a:",
+   "options": [
+    "personal letter",
+    "business letter",
+    "love letter",
+    "invitation"
+   ],
+   "answer": 1,
+   "hint": "To a company.",
+   "explain": "Business (complaint) letter.",
+   "topic": "Types"
+  }
+ ],
+ "11-kehb1-12": [
+  {
+   "id": "11-kehb1-12.q1",
+   "q": "Vivid description uses:",
+   "options": [
+    "the five senses",
+    "only facts",
+    "numbers",
+    "lists"
+   ],
+   "answer": 0,
+   "hint": "Sensory.",
+   "explain": "The five senses.",
+   "topic": "Description"
+  },
+  {
+   "id": "11-kehb1-12.q2",
+   "q": "A story's turning point is its:",
+   "options": [
+    "title",
+    "climax",
+    "author",
+    "setting"
+   ],
+   "answer": 1,
+   "hint": "Highest tension.",
+   "explain": "Climax.",
+   "topic": "Story structure"
+  },
+  {
+   "id": "11-kehb1-12.q3",
+   "q": "Creative writing values:",
+   "options": [
+    "copying",
+    "originality",
+    "grammar only",
+    "length"
+   ],
+   "answer": 1,
+   "hint": "Own ideas.",
+   "explain": "Originality.",
+   "topic": "Imagination"
+  },
+  {
+   "id": "11-kehb1-12.q4",
+   "q": "After writing a draft, you should:",
+   "options": [
+    "submit at once",
+    "revise and edit",
+    "delete it",
+    "copy it"
+   ],
+   "answer": 1,
+   "hint": "Improve.",
+   "explain": "Revise and edit.",
+   "topic": "Revision"
+  },
+  {
+   "id": "11-kehb1-12.q5",
+   "q": "A story usually begins by introducing:",
+   "options": [
+    "the end",
+    "characters and setting",
+    "the moral only",
+    "the climax"
+   ],
+   "answer": 1,
+   "hint": "Opening.",
+   "explain": "Characters and setting.",
+   "topic": "Story structure"
+  }
+ ],
+ "11-kesp1-1": [
+  {
+   "id": "11-kesp1-1.q1",
+   "q": "The horse was:",
+   "options": [
+    "black",
+    "white",
+    "brown",
+    "grey"
+   ],
+   "answer": 1,
+   "hint": "Title.",
+   "explain": "White.",
+   "topic": "The horse"
+  },
+  {
+   "id": "11-kesp1-1.q2",
+   "q": "Mourad loved:",
+   "options": [
+    "dogs",
+    "horses",
+    "music",
+    "farming"
+   ],
+   "answer": 1,
+   "hint": "Crazy cousin.",
+   "explain": "Horses.",
+   "topic": "The horse"
+  },
+  {
+   "id": "11-kesp1-1.q3",
+   "q": "The horse belonged to:",
+   "options": [
+    "Uncle Khosrove",
+    "John Byro",
+    "Aram's father",
+    "a stranger"
+   ],
+   "answer": 1,
+   "hint": "Farmer.",
+   "explain": "John Byro.",
+   "topic": "Hiding the horse"
+  },
+  {
+   "id": "11-kesp1-1.q4",
+   "q": "The Garoghlanian family was famous for:",
+   "options": [
+    "wealth",
+    "honesty",
+    "bravery",
+    "music"
+   ],
+   "answer": 1,
+   "hint": "Tribe.",
+   "explain": "Honesty.",
+   "topic": "Garoghlanian honesty"
+  },
+  {
+   "id": "11-kesp1-1.q5",
+   "q": "The story was written by:",
+   "options": [
+    "William Saroyan",
+    "Khushwant Singh",
+    "Ruskin Bond",
+    "O. Henry"
+   ],
+   "answer": 0,
+   "hint": "Armenian-American.",
+   "explain": "William Saroyan.",
+   "topic": "Returning it"
+  }
+ ],
+ "11-kesp1-2": [
+  {
+   "id": "11-kesp1-2.q1",
+   "q": "The narrator went to:",
+   "options": [
+    "46, Marconi Street",
+    "221B Baker Street",
+    "10 Downing Street",
+    "Park Avenue"
+   ],
+   "answer": 0,
+   "hint": "Address.",
+   "explain": "46, Marconi Street.",
+   "topic": "The visit"
+  },
+  {
+   "id": "11-kesp1-2.q2",
+   "q": "Mrs Dorling had kept:",
+   "options": [
+    "the narrator's money",
+    "the narrator's mother's belongings",
+    "a dog",
+    "letters"
+   ],
+   "answer": 1,
+   "hint": "Safekeeping.",
+   "explain": "Her mother's belongings.",
+   "topic": "Mrs Dorling"
+  },
+  {
+   "id": "11-kesp1-2.q3",
+   "q": "The story is set after:",
+   "options": [
+    "World War I",
+    "World War II",
+    "the French Revolution",
+    "the Partition"
+   ],
+   "answer": 1,
+   "hint": "Post-war.",
+   "explain": "World War II.",
+   "topic": "The visit"
+  },
+  {
+   "id": "11-kesp1-2.q4",
+   "q": "At the end, the narrator:",
+   "options": [
+    "takes the things back",
+    "decides to forget the address",
+    "sues Mrs Dorling",
+    "stays there"
+   ],
+   "answer": 1,
+   "hint": "Moves on.",
+   "explain": "Forgets the address.",
+   "topic": "Letting go"
+  },
+  {
+   "id": "11-kesp1-2.q5",
+   "q": "The author is:",
+   "options": [
+    "Marga Minco",
+    "Saroyan",
+    "Priestley",
+    "Cronin"
+   ],
+   "answer": 0,
+   "hint": "Dutch writer.",
+   "explain": "Marga Minco.",
+   "topic": "Belongings"
+  }
+ ],
+ "11-kesp1-3": [
+  {
+   "id": "11-kesp1-3.q1",
+   "q": "Mother's Day was written by:",
+   "options": [
+    "J.B. Priestley",
+    "Chekhov",
+    "Shaw",
+    "Saroyan"
+   ],
+   "answer": 0,
+   "hint": "English playwright.",
+   "explain": "J.B. Priestley.",
+   "topic": "Mother's Day"
+  },
+  {
+   "id": "11-kesp1-3.q2",
+   "q": "Mrs Pearson's family treated her like a:",
+   "options": [
+    "queen",
+    "servant",
+    "guest",
+    "teacher"
+   ],
+   "answer": 1,
+   "hint": "Unappreciated.",
+   "explain": "Servant.",
+   "topic": "The problem"
+  },
+  {
+   "id": "11-kesp1-3.q3",
+   "q": "Who swapped personalities with her?",
+   "options": [
+    "her daughter",
+    "Mrs Fitzgerald",
+    "Mr Pearson",
+    "Doris"
+   ],
+   "answer": 1,
+   "hint": "Neighbour.",
+   "explain": "Mrs Fitzgerald.",
+   "topic": "Personality swap"
+  },
+  {
+   "id": "11-kesp1-3.q4",
+   "q": "The swap was done using:",
+   "options": [
+    "a potion",
+    "an Oriental spell",
+    "hypnosis",
+    "a machine"
+   ],
+   "answer": 1,
+   "hint": "Magic.",
+   "explain": "A spell.",
+   "topic": "Personality swap"
+  },
+  {
+   "id": "11-kesp1-3.q5",
+   "q": "The play is a:",
+   "options": [
+    "tragedy",
+    "comedy",
+    "history",
+    "mystery"
+   ],
+   "answer": 1,
+   "hint": "Funny.",
+   "explain": "Comedy.",
+   "topic": "Mother's Day"
+  }
+ ],
+ "11-kesp1-4": [
+  {
+   "id": "11-kesp1-4.q1",
+   "q": "The doctor in 'Birth' is:",
+   "options": [
+    "Sadao",
+    "Andrew Manson",
+    "Herriot",
+    "Watson"
+   ],
+   "answer": 1,
+   "hint": "Young doctor.",
+   "explain": "Andrew Manson.",
+   "topic": "Low spirits"
+  },
+  {
+   "id": "11-kesp1-4.q2",
+   "q": "The baby was at first:",
+   "options": [
+    "crying",
+    "lifeless",
+    "laughing",
+    "sick with fever"
+   ],
+   "answer": 1,
+   "hint": "Stillborn.",
+   "explain": "Lifeless.",
+   "topic": "The delivery"
+  },
+  {
+   "id": "11-kesp1-4.q3",
+   "q": "He revived the baby using:",
+   "options": [
+    "medicine",
+    "hot and cold water",
+    "an oxygen tank",
+    "surgery"
+   ],
+   "answer": 1,
+   "hint": "Simple method.",
+   "explain": "Hot and cold water.",
+   "topic": "Reviving"
+  },
+  {
+   "id": "11-kesp1-4.q4",
+   "q": "The author is:",
+   "options": [
+    "A.J. Cronin",
+    "Priestley",
+    "Saroyan",
+    "Chekhov"
+   ],
+   "answer": 0,
+   "hint": "Doctor-writer.",
+   "explain": "A.J. Cronin.",
+   "topic": "Fulfilment"
+  },
+  {
+   "id": "11-kesp1-4.q5",
+   "q": "At the end Andrew felt:",
+   "options": [
+    "tired only",
+    "he had done something real",
+    "angry",
+    "bored"
+   ],
+   "answer": 1,
+   "hint": "Fulfilment.",
+   "explain": "He had done something real.",
+   "topic": "Fulfilment"
+  }
+ ],
+ "11-kesp1-5": [
+  {
+   "id": "11-kesp1-5.q1",
+   "q": "The Tale of Melon City is by:",
+   "options": [
+    "Vikram Seth",
+    "Kipling",
+    "Tagore",
+    "Dickens"
+   ],
+   "answer": 0,
+   "hint": "Indian poet.",
+   "explain": "Vikram Seth.",
+   "topic": "The arch"
+  },
+  {
+   "id": "11-kesp1-5.q2",
+   "q": "The king's crown fell because the arch was:",
+   "options": [
+    "too high",
+    "too low",
+    "broken",
+    "gold"
+   ],
+   "answer": 1,
+   "hint": "Banged head.",
+   "explain": "Too low.",
+   "topic": "The arch"
+  },
+  {
+   "id": "11-kesp1-5.q3",
+   "q": "Who was finally hanged?",
+   "options": [
+    "the architect",
+    "the king",
+    "the counsellor",
+    "the mason"
+   ],
+   "answer": 1,
+   "hint": "Noose fit.",
+   "explain": "The king.",
+   "topic": "Fool's hanging"
+  },
+  {
+   "id": "11-kesp1-5.q4",
+   "q": "The next king was chosen as:",
+   "options": [
+    "a wise man",
+    "a melon",
+    "the counsellor",
+    "a child"
+   ],
+   "answer": 1,
+   "hint": "Title.",
+   "explain": "A melon.",
+   "topic": "Melon king"
+  },
+  {
+   "id": "11-kesp1-5.q5",
+   "q": "The poem mainly mocks:",
+   "options": [
+    "farmers",
+    "foolish rulers",
+    "children",
+    "melons"
+   ],
+   "answer": 1,
+   "hint": "Satire.",
+   "explain": "Foolish rulers.",
+   "topic": "Chain of blame"
+  }
+ ],
+ "12-lefl1-1": [
+  {
+   "id": "12-lefl1-1.q1",
+   "q": "The last lesson was in:",
+   "options": [
+    "German",
+    "French",
+    "English",
+    "Latin"
+   ],
+   "answer": 1,
+   "hint": "M. Hamel's subject.",
+   "explain": "French.",
+   "topic": "The order from Berlin"
+  },
+  {
+   "id": "12-lefl1-1.q2",
+   "q": "Franz expected to be questioned on:",
+   "options": [
+    "poetry",
+    "participles",
+    "history",
+    "maths"
+   ],
+   "answer": 1,
+   "hint": "Grammar.",
+   "explain": "Participles.",
+   "topic": "Franz's change"
+  },
+  {
+   "id": "12-lefl1-1.q3",
+   "q": "The order came from:",
+   "options": [
+    "Paris",
+    "Berlin",
+    "Rome",
+    "London"
+   ],
+   "answer": 1,
+   "hint": "Prussian rule.",
+   "explain": "Berlin.",
+   "topic": "The order from Berlin"
+  },
+  {
+   "id": "12-lefl1-1.q4",
+   "q": "At the end M. Hamel wrote on the board:",
+   "options": [
+    "Goodbye",
+    "Vive La France!",
+    "Never forget",
+    "Learn German"
+   ],
+   "answer": 1,
+   "hint": "Long live France.",
+   "explain": "Vive La France!",
+   "topic": "Village elders"
+  },
+  {
+   "id": "12-lefl1-1.q5",
+   "q": "M. Hamel compared a people's language to:",
+   "options": [
+    "a crown",
+    "the key to their prison",
+    "a sword",
+    "a song"
+   ],
+   "answer": 1,
+   "hint": "Freedom.",
+   "explain": "The key to their prison.",
+   "topic": "Language and freedom"
+  }
+ ],
+ "12-lefl1-2": [
+  {
+   "id": "12-lefl1-2.q1",
+   "q": "Saheb lived in:",
+   "options": [
+    "Firozabad",
+    "Seemapuri",
+    "Mumbai",
+    "Dhaka"
+   ],
+   "answer": 1,
+   "hint": "Delhi slum.",
+   "explain": "Seemapuri.",
+   "topic": "Saheb's story"
+  },
+  {
+   "id": "12-lefl1-2.q2",
+   "q": "Firozabad is famous for:",
+   "options": [
+    "carpets",
+    "glass bangles",
+    "tea",
+    "silk"
+   ],
+   "answer": 1,
+   "hint": "Glass industry.",
+   "explain": "Glass bangles.",
+   "topic": "Firozabad"
+  },
+  {
+   "id": "12-lefl1-2.q3",
+   "q": "Mukesh wanted to become a:",
+   "options": [
+    "doctor",
+    "motor mechanic",
+    "teacher",
+    "bangle maker"
+   ],
+   "answer": 1,
+   "hint": "Breaks tradition.",
+   "explain": "Motor mechanic.",
+   "topic": "Mukesh's dream"
+  },
+  {
+   "id": "12-lefl1-2.q4",
+   "q": "Saheb lost his freedom when he:",
+   "options": [
+    "went to school",
+    "worked at a tea stall",
+    "moved to Bangladesh",
+    "picked rags"
+   ],
+   "answer": 1,
+   "hint": "A paid master.",
+   "explain": "He took a tea-stall job.",
+   "topic": "Saheb's story"
+  },
+  {
+   "id": "12-lefl1-2.q5",
+   "q": "Bangle makers often suffer from:",
+   "options": [
+    "poor eyesight",
+    "heart disease",
+    "malaria",
+    "deafness"
+   ],
+   "answer": 0,
+   "hint": "Dark furnaces.",
+   "explain": "Loss of eyesight.",
+   "topic": "Firozabad"
+  }
+ ],
+ "12-lefl1-3": [
+  {
+   "id": "12-lefl1-3.q1",
+   "q": "Douglas nearly drowned at the:",
+   "options": [
+    "sea",
+    "YMCA pool",
+    "river",
+    "lake"
+   ],
+   "answer": 1,
+   "hint": "Swimming pool.",
+   "explain": "YMCA pool.",
+   "topic": "Near-drowning"
+  },
+  {
+   "id": "12-lefl1-3.q2",
+   "q": "Who threw him into the water?",
+   "options": [
+    "his friend",
+    "a big boy",
+    "his instructor",
+    "his brother"
+   ],
+   "answer": 1,
+   "hint": "Bully.",
+   "explain": "A big bruiser of a boy.",
+   "topic": "Near-drowning"
+  },
+  {
+   "id": "12-lefl1-3.q3",
+   "q": "His instructor used a:",
+   "options": [
+    "boat",
+    "rope and pulley",
+    "life jacket",
+    "raft"
+   ],
+   "answer": 1,
+   "hint": "Gradual training.",
+   "explain": "Rope and pulley.",
+   "topic": "Training"
+  },
+  {
+   "id": "12-lefl1-3.q4",
+   "q": "The main theme is:",
+   "options": [
+    "sports",
+    "overcoming fear",
+    "friendship",
+    "travel"
+   ],
+   "answer": 1,
+   "hint": "Courage.",
+   "explain": "Overcoming fear.",
+   "topic": "Conquering fear"
+  },
+  {
+   "id": "12-lefl1-3.q5",
+   "q": "Douglas later became a:",
+   "options": [
+    "swimmer",
+    "judge",
+    "teacher",
+    "doctor"
+   ],
+   "answer": 1,
+   "hint": "US Supreme Court.",
+   "explain": "A judge of the US Supreme Court.",
+   "topic": "Early fear"
+  }
+ ],
+ "12-lefl1-4": [
+  {
+   "id": "12-lefl1-4.q1",
+   "q": "The peddler sold:",
+   "options": [
+    "bread",
+    "rattraps",
+    "cloth",
+    "iron"
+   ],
+   "answer": 1,
+   "hint": "Title.",
+   "explain": "Rattraps.",
+   "topic": "The rattrap idea"
+  },
+  {
+   "id": "12-lefl1-4.q2",
+   "q": "He stole from:",
+   "options": [
+    "the ironmaster",
+    "an old crofter",
+    "Edla",
+    "a church"
+   ],
+   "answer": 1,
+   "hint": "Kind host.",
+   "explain": "An old crofter.",
+   "topic": "The theft"
+  },
+  {
+   "id": "12-lefl1-4.q3",
+   "q": "Who treated him kindly though he was a thief?",
+   "options": [
+    "the ironmaster",
+    "Edla",
+    "the crofter's wife",
+    "the police"
+   ],
+   "answer": 1,
+   "hint": "The daughter.",
+   "explain": "Edla.",
+   "topic": "Edla's kindness"
+  },
+  {
+   "id": "12-lefl1-4.q4",
+   "q": "He returned the money with a:",
+   "options": [
+    "letter only",
+    "rattrap",
+    "ring",
+    "book"
+   ],
+   "answer": 1,
+   "hint": "Gift.",
+   "explain": "A rattrap.",
+   "topic": "Redemption"
+  },
+  {
+   "id": "12-lefl1-4.q5",
+   "q": "The story's author is:",
+   "options": [
+    "Selma Lagerlöf",
+    "Chekhov",
+    "Tolstoy",
+    "Dickens"
+   ],
+   "answer": 0,
+   "hint": "Swedish writer.",
+   "explain": "Selma Lagerlöf.",
+   "topic": "Redemption"
+  }
+ ],
+ "12-lefl1-5": [
+  {
+   "id": "12-lefl1-5.q1",
+   "q": "Who brought Gandhi to Champaran?",
+   "options": [
+    "Nehru",
+    "Rajkumar Shukla",
+    "Patel",
+    "Andrews"
+   ],
+   "answer": 1,
+   "hint": "A sharecropper.",
+   "explain": "Rajkumar Shukla.",
+   "topic": "Rajkumar Shukla"
+  },
+  {
+   "id": "12-lefl1-5.q2",
+   "q": "Farmers were forced to grow indigo on:",
+   "options": [
+    "5%",
+    "15%",
+    "50%",
+    "25%"
+   ],
+   "answer": 1,
+   "hint": "The rule.",
+   "explain": "15% of their land.",
+   "topic": "The injustice"
+  },
+  {
+   "id": "12-lefl1-5.q3",
+   "q": "Gandhi agreed to a refund of:",
+   "options": [
+    "50%",
+    "25%",
+    "100%",
+    "10%"
+   ],
+   "answer": 1,
+   "hint": "Principle mattered.",
+   "explain": "25%.",
+   "topic": "Self-reliance"
+  },
+  {
+   "id": "12-lefl1-5.q4",
+   "q": "Champaran was the first success of:",
+   "options": [
+    "violence",
+    "civil disobedience",
+    "elections",
+    "trade"
+   ],
+   "answer": 1,
+   "hint": "Refused to leave.",
+   "explain": "Civil disobedience.",
+   "topic": "Civil disobedience"
+  },
+  {
+   "id": "12-lefl1-5.q5",
+   "q": "Champaran is in:",
+   "options": [
+    "Gujarat",
+    "Bihar",
+    "Bengal",
+    "Punjab"
+   ],
+   "answer": 1,
+   "hint": "Near Himalayas.",
+   "explain": "Bihar.",
+   "topic": "Rajkumar Shukla"
+  }
+ ],
+ "12-lefl1-6": [
+  {
+   "id": "12-lefl1-6.q1",
+   "q": "'Pancake' was the brand of:",
+   "options": [
+    "food",
+    "make-up",
+    "film",
+    "camera"
+   ],
+   "answer": 1,
+   "hint": "Used in films.",
+   "explain": "Make-up.",
+   "topic": "Make-up department"
+  },
+  {
+   "id": "12-lefl1-6.q2",
+   "q": "Gemini Studios was in:",
+   "options": [
+    "Bombay",
+    "Madras",
+    "Calcutta",
+    "Delhi"
+   ],
+   "answer": 1,
+   "hint": "South India.",
+   "explain": "Madras.",
+   "topic": "Subbu"
+  },
+  {
+   "id": "12-lefl1-6.q3",
+   "q": "Kothamangalam Subbu was:",
+   "options": [
+    "the boss",
+    "the No. 2 at Gemini",
+    "an office boy",
+    "a poet"
+   ],
+   "answer": 1,
+   "hint": "Close to the boss.",
+   "explain": "The No. 2.",
+   "topic": "Subbu"
+  },
+  {
+   "id": "12-lefl1-6.q4",
+   "q": "The visiting English poet was:",
+   "options": [
+    "T.S. Eliot",
+    "Stephen Spender",
+    "W.H. Auden",
+    "Ted Hughes"
+   ],
+   "answer": 1,
+   "hint": "Moral Rearmament.",
+   "explain": "Stephen Spender.",
+   "topic": "Stephen Spender"
+  },
+  {
+   "id": "12-lefl1-6.q5",
+   "q": "The author worked at Gemini Studios as a:",
+   "options": [
+    "actor",
+    "clipping-cutter",
+    "director",
+    "singer"
+   ],
+   "answer": 1,
+   "hint": "Newspaper clippings.",
+   "explain": "Cutting newspaper clippings.",
+   "topic": "Office boy and others"
+  }
+ ],
+ "12-lefl1-7": [
+  {
+   "id": "12-lefl1-7.q1",
+   "q": "Umberto Eco's famous novel:",
+   "options": [
+    "War and Peace",
+    "The Name of the Rose",
+    "Ulysses",
+    "Hamlet"
+   ],
+   "answer": 1,
+   "hint": "Medieval mystery.",
+   "explain": "The Name of the Rose.",
+   "topic": "Umberto Eco"
+  },
+  {
+   "id": "12-lefl1-7.q2",
+   "q": "Eco called his free moments:",
+   "options": [
+    "holidays",
+    "interstices",
+    "breaks",
+    "gaps"
+   ],
+   "answer": 1,
+   "hint": "Empty spaces.",
+   "explain": "Interstices.",
+   "topic": "Interstices"
+  },
+  {
+   "id": "12-lefl1-7.q3",
+   "q": "Who interviewed Eco?",
+   "options": [
+    "Louis Fischer",
+    "Mukund Padmanabhan",
+    "Anees Jung",
+    "Ruskin Bond"
+   ],
+   "answer": 1,
+   "hint": "The Hindu.",
+   "explain": "Mukund Padmanabhan.",
+   "topic": "Views on interviews"
+  },
+  {
+   "id": "12-lefl1-7.q4",
+   "q": "Lewis Carroll disliked interviews because:",
+   "options": [
+    "of shyness",
+    "of fear of strangers",
+    "he valued privacy",
+    "he was busy"
+   ],
+   "answer": 2,
+   "hint": "Horror of the interviewer.",
+   "explain": "He disliked intrusion.",
+   "topic": "Views on interviews"
+  },
+  {
+   "id": "12-lefl1-7.q5",
+   "q": "Eco was mainly a:",
+   "options": [
+    "painter",
+    "professor and scholar",
+    "actor",
+    "singer"
+   ],
+   "answer": 1,
+   "hint": "Semiotics.",
+   "explain": "University professor.",
+   "topic": "Umberto Eco"
+  }
+ ],
+ "12-lefl1-8": [
+  {
+   "id": "12-lefl1-8.q1",
+   "q": "Sophie's hero was:",
+   "options": [
+    "a singer",
+    "Danny Casey, a footballer",
+    "an actor",
+    "her teacher"
+   ],
+   "answer": 1,
+   "hint": "Irish player.",
+   "explain": "Danny Casey.",
+   "topic": "Danny Casey"
+  },
+  {
+   "id": "12-lefl1-8.q2",
+   "q": "Sophie was likely to work in a:",
+   "options": [
+    "boutique",
+    "biscuit factory",
+    "hospital",
+    "theatre"
+   ],
+   "answer": 1,
+   "hint": "Reality.",
+   "explain": "Biscuit factory.",
+   "topic": "Sophie's dreams"
+  },
+  {
+   "id": "12-lefl1-8.q3",
+   "q": "Geoff was Sophie's:",
+   "options": [
+    "father",
+    "elder brother",
+    "friend",
+    "coach"
+   ],
+   "answer": 1,
+   "hint": "Family.",
+   "explain": "Elder brother.",
+   "topic": "Geoff"
+  },
+  {
+   "id": "12-lefl1-8.q4",
+   "q": "Danny Casey:",
+   "options": [
+    "met her daily",
+    "never came to meet her",
+    "married her",
+    "called her"
+   ],
+   "answer": 1,
+   "hint": "Imagination.",
+   "explain": "Never came.",
+   "topic": "Disappointment"
+  },
+  {
+   "id": "12-lefl1-8.q5",
+   "q": "The story contrasts:",
+   "options": [
+    "rich and poor countries",
+    "dreams and reality",
+    "school and home",
+    "sports and music"
+   ],
+   "answer": 1,
+   "hint": "Theme.",
+   "explain": "Dreams and reality.",
+   "topic": "Sophie's dreams"
+  }
+ ],
+ "12-lefl1-9": [
+  {
+   "id": "12-lefl1-9.q1",
+   "q": "The poet is:",
+   "options": [
+    "Pablo Neruda",
+    "Kamala Das",
+    "Keats",
+    "Adrienne Rich"
+   ],
+   "answer": 1,
+   "hint": "Indian poet.",
+   "explain": "Kamala Das.",
+   "topic": "The journey"
+  },
+  {
+   "id": "12-lefl1-9.q2",
+   "q": "The mother's face is compared to a:",
+   "options": [
+    "rose",
+    "late winter's moon",
+    "sun",
+    "star"
+   ],
+   "answer": 1,
+   "hint": "Pale.",
+   "explain": "A late winter's moon.",
+   "topic": "Contrast"
+  },
+  {
+   "id": "12-lefl1-9.q3",
+   "q": "The poet was driving to:",
+   "options": [
+    "Delhi",
+    "Cochin airport",
+    "school",
+    "hospital"
+   ],
+   "answer": 1,
+   "hint": "Seeing her off.",
+   "explain": "Cochin airport.",
+   "topic": "The journey"
+  },
+  {
+   "id": "12-lefl1-9.q4",
+   "q": "The young trees outside show:",
+   "options": [
+    "death",
+    "youth and life",
+    "danger",
+    "rain"
+   ],
+   "answer": 1,
+   "hint": "Contrast.",
+   "explain": "Youth and life.",
+   "topic": "Contrast"
+  },
+  {
+   "id": "12-lefl1-9.q5",
+   "q": "The poet's final words were:",
+   "options": [
+    "Goodbye forever",
+    "See you soon, Amma",
+    "Take care",
+    "I love you"
+   ],
+   "answer": 1,
+   "hint": "Hiding fear.",
+   "explain": "See you soon, Amma.",
+   "topic": "Smile"
+  }
+ ],
+ "12-lefl1-10": [
+  {
+   "id": "12-lefl1-10.q1",
+   "q": "The poet asks us to count to:",
+   "options": [
+    "ten",
+    "twelve",
+    "hundred",
+    "five"
+   ],
+   "answer": 1,
+   "hint": "Hours on a clock.",
+   "explain": "Twelve.",
+   "topic": "Count to twelve"
+  },
+  {
+   "id": "12-lefl1-10.q2",
+   "q": "Keeping Quiet was written by:",
+   "options": [
+    "Kamala Das",
+    "Pablo Neruda",
+    "Keats",
+    "Robert Frost"
+   ],
+   "answer": 1,
+   "hint": "Chilean poet.",
+   "explain": "Pablo Neruda.",
+   "topic": "Lesson from earth"
+  },
+  {
+   "id": "12-lefl1-10.q3",
+   "q": "The poet says this stillness is not:",
+   "options": [
+    "peace",
+    "total inactivity",
+    "silence",
+    "reflection"
+   ],
+   "answer": 1,
+   "hint": "Not death.",
+   "explain": "Total inactivity.",
+   "topic": "Not total inactivity"
+  },
+  {
+   "id": "12-lefl1-10.q4",
+   "q": "In the silence, fishermen would not:",
+   "options": [
+    "sleep",
+    "harm whales",
+    "sing",
+    "eat"
+   ],
+   "answer": 1,
+   "hint": "No harm to nature.",
+   "explain": "Harm whales.",
+   "topic": "Stop harming"
+  },
+  {
+   "id": "12-lefl1-10.q5",
+   "q": "The earth teaches us that:",
+   "options": [
+    "life ends in winter",
+    "life continues after seeming dead",
+    "we should fight",
+    "we must hurry"
+   ],
+   "answer": 1,
+   "hint": "Renewal.",
+   "explain": "Life goes on after apparent death.",
+   "topic": "Lesson from earth"
+  }
+ ],
+ "12-lefl1-11": [
+  {
+   "id": "12-lefl1-11.q1",
+   "q": "A Thing of Beauty was written by:",
+   "options": [
+    "Neruda",
+    "John Keats",
+    "Wordsworth",
+    "Frost"
+   ],
+   "answer": 1,
+   "hint": "Romantic poet.",
+   "explain": "John Keats.",
+   "topic": "Endless fountain"
+  },
+  {
+   "id": "12-lefl1-11.q2",
+   "q": "A thing of beauty is a joy:",
+   "options": [
+    "for a moment",
+    "forever",
+    "for a day",
+    "rarely"
+   ],
+   "answer": 1,
+   "hint": "First line.",
+   "explain": "For ever.",
+   "topic": "Joy forever"
+  },
+  {
+   "id": "12-lefl1-11.q3",
+   "q": "Beauty is compared to a:",
+   "options": [
+    "storm",
+    "bower",
+    "prison",
+    "sword"
+   ],
+   "answer": 1,
+   "hint": "Quiet shelter.",
+   "explain": "Bower.",
+   "topic": "Beauty heals"
+  },
+  {
+   "id": "12-lefl1-11.q4",
+   "q": "An example of beauty in the poem:",
+   "options": [
+    "daffodils",
+    "cars",
+    "factories",
+    "buildings"
+   ],
+   "answer": 0,
+   "hint": "Flowers.",
+   "explain": "Daffodils.",
+   "topic": "Examples"
+  },
+  {
+   "id": "12-lefl1-11.q5",
+   "q": "The 'endless fountain of immortal drink' refers to:",
+   "options": [
+    "water",
+    "beauty from heaven",
+    "wine",
+    "rain"
+   ],
+   "answer": 1,
+   "hint": "Metaphor.",
+   "explain": "Beauty.",
+   "topic": "Endless fountain"
+  }
+ ],
+ "12-lefl1-12": [
+  {
+   "id": "12-lefl1-12.q1",
+   "q": "A Roadside Stand was written by:",
+   "options": [
+    "Keats",
+    "Robert Frost",
+    "Neruda",
+    "Kamala Das"
+   ],
+   "answer": 1,
+   "hint": "American poet.",
+   "explain": "Robert Frost.",
+   "topic": "The stand"
+  },
+  {
+   "id": "12-lefl1-12.q2",
+   "q": "The stand sold:",
+   "options": [
+    "clothes",
+    "wild berries and squash",
+    "toys",
+    "books"
+   ],
+   "answer": 1,
+   "hint": "Country goods.",
+   "explain": "Berries and squash.",
+   "topic": "The stand"
+  },
+  {
+   "id": "12-lefl1-12.q3",
+   "q": "City travellers mostly:",
+   "options": [
+    "stopped and bought",
+    "drove past",
+    "helped",
+    "painted the stand"
+   ],
+   "answer": 1,
+   "hint": "Indifferent.",
+   "explain": "Drove past.",
+   "topic": "City people"
+  },
+  {
+   "id": "12-lefl1-12.q4",
+   "q": "The poem criticises:",
+   "options": [
+    "farmers",
+    "false promises to the poor",
+    "nature",
+    "children"
+   ],
+   "answer": 1,
+   "hint": "Greedy good-doers.",
+   "explain": "Hollow promises.",
+   "topic": "Hollow promises"
+  },
+  {
+   "id": "12-lefl1-12.q5",
+   "q": "The poet's feeling is:",
+   "options": [
+    "anger at farmers",
+    "sympathy for the poor",
+    "joy",
+    "boredom"
+   ],
+   "answer": 1,
+   "hint": "Pain.",
+   "explain": "Sympathy.",
+   "topic": "The poet's pain"
+  }
+ ],
+ "12-lefl1-13": [
+  {
+   "id": "12-lefl1-13.q1",
+   "q": "Aunt Jennifer's Tigers was written by:",
+   "options": [
+    "Adrienne Rich",
+    "Kamala Das",
+    "Keats",
+    "Frost"
+   ],
+   "answer": 0,
+   "hint": "Feminist poet.",
+   "explain": "Adrienne Rich.",
+   "topic": "Art endures"
+  },
+  {
+   "id": "12-lefl1-13.q2",
+   "q": "The tigers are:",
+   "options": [
+    "afraid",
+    "proud and fearless",
+    "sleeping",
+    "caged"
+   ],
+   "answer": 1,
+   "hint": "Opposite of Jennifer.",
+   "explain": "Proud and fearless.",
+   "topic": "The tigers"
+  },
+  {
+   "id": "12-lefl1-13.q3",
+   "q": "The wedding band is described as:",
+   "options": [
+    "light",
+    "heavy",
+    "golden only",
+    "broken"
+   ],
+   "answer": 1,
+   "hint": "Burden.",
+   "explain": "Massive and heavy.",
+   "topic": "The struggle"
+  },
+  {
+   "id": "12-lefl1-13.q4",
+   "q": "Aunt Jennifer's hands are:",
+   "options": [
+    "strong",
+    "terrified and fluttering",
+    "still",
+    "painting"
+   ],
+   "answer": 1,
+   "hint": "Fear.",
+   "explain": "Fluttering with fear.",
+   "topic": "Oppression"
+  },
+  {
+   "id": "12-lefl1-13.q5",
+   "q": "After her death, the tigers will:",
+   "options": [
+    "disappear",
+    "go on prancing",
+    "fade",
+    "fight"
+   ],
+   "answer": 1,
+   "hint": "Art lives on.",
+   "explain": "Keep prancing.",
+   "topic": "Art endures"
+  }
+ ],
+ "12-levt1-1": [
+  {
+   "id": "12-levt1-1.q1",
+   "q": "The Third Level is at:",
+   "options": [
+    "Times Square",
+    "Grand Central Station",
+    "Penn Station",
+    "Central Park"
+   ],
+   "answer": 1,
+   "hint": "New York.",
+   "explain": "Grand Central.",
+   "topic": "The third level"
+  },
+  {
+   "id": "12-levt1-1.q2",
+   "q": "Charley wanted to go to:",
+   "options": [
+    "Paris 1900",
+    "Galesburg in 1894",
+    "London",
+    "New York 2000"
+   ],
+   "answer": 1,
+   "hint": "Peaceful town.",
+   "explain": "Galesburg, 1894.",
+   "topic": "Escape"
+  },
+  {
+   "id": "12-levt1-1.q3",
+   "q": "The psychiatrist called it:",
+   "options": [
+    "a lie",
+    "wish fulfilment",
+    "madness",
+    "a joke"
+   ],
+   "answer": 1,
+   "hint": "Escape.",
+   "explain": "Waking-dream wish fulfilment.",
+   "topic": "Psychiatrist's view"
+  },
+  {
+   "id": "12-levt1-1.q4",
+   "q": "Who finally went to Galesburg?",
+   "options": [
+    "Charley",
+    "Louisa",
+    "Sam",
+    "the clerk"
+   ],
+   "answer": 2,
+   "hint": "Letter.",
+   "explain": "Sam, the psychiatrist.",
+   "topic": "Sam's letter"
+  },
+  {
+   "id": "12-levt1-1.q5",
+   "q": "Charley's wife was:",
+   "options": [
+    "Anne",
+    "Louisa",
+    "Sophie",
+    "Matilda"
+   ],
+   "answer": 1,
+   "hint": "Name.",
+   "explain": "Louisa.",
+   "topic": "Escape"
+  }
+ ],
+ "12-levt1-2": [
+  {
+   "id": "12-levt1-2.q1",
+   "q": "The Tiger King's kingdom was:",
+   "options": [
+    "Mysore",
+    "Pratibandapuram",
+    "Agra",
+    "Patiala"
+   ],
+   "answer": 1,
+   "hint": "Fictional.",
+   "explain": "Pratibandapuram.",
+   "topic": "The prophecy"
+  },
+  {
+   "id": "12-levt1-2.q2",
+   "q": "The astrologers said he would die from the:",
+   "options": [
+    "first tiger",
+    "hundredth tiger",
+    "a snake",
+    "a horse"
+   ],
+   "answer": 1,
+   "hint": "Prophecy.",
+   "explain": "Hundredth tiger.",
+   "topic": "The prophecy"
+  },
+  {
+   "id": "12-levt1-2.q3",
+   "q": "He married a princess to:",
+   "options": [
+    "get money",
+    "find more tigers",
+    "please the British",
+    "make peace"
+   ],
+   "answer": 1,
+   "hint": "Her state had many tigers.",
+   "explain": "Kill more tigers.",
+   "topic": "Tiger hunting"
+  },
+  {
+   "id": "12-levt1-2.q4",
+   "q": "He died from a splinter of a:",
+   "options": [
+    "real tiger",
+    "wooden toy tiger",
+    "sword",
+    "tree"
+   ],
+   "answer": 1,
+   "hint": "Irony.",
+   "explain": "A wooden toy tiger.",
+   "topic": "Irony"
+  },
+  {
+   "id": "12-levt1-2.q5",
+   "q": "The author of 'The Tiger King' is:",
+   "options": [
+    "R.K. Narayan",
+    "Kalki",
+    "Premchand",
+    "Tagore"
+   ],
+   "answer": 1,
+   "hint": "Tamil writer.",
+   "explain": "Kalki.",
+   "topic": "Irony"
+  }
+ ],
+ "12-levt1-3": [
+  {
+   "id": "12-levt1-3.q1",
+   "q": "Antarctica was once part of:",
+   "options": [
+    "Pangaea only",
+    "Gondwana",
+    "Asia",
+    "Europe"
+   ],
+   "answer": 1,
+   "hint": "Supercontinent.",
+   "explain": "Gondwana.",
+   "topic": "Gondwana"
+  },
+  {
+   "id": "12-levt1-3.q2",
+   "q": "The programme that took students to Antarctica:",
+   "options": [
+    "Students on Ice",
+    "Polar Kids",
+    "Snow School",
+    "Ice Age"
+   ],
+   "answer": 0,
+   "hint": "Education trip.",
+   "explain": "Students on Ice.",
+   "topic": "Journey"
+  },
+  {
+   "id": "12-levt1-3.q3",
+   "q": "Phytoplankton are:",
+   "options": [
+    "whales",
+    "tiny sea plants",
+    "penguins",
+    "ice"
+   ],
+   "answer": 1,
+   "hint": "Grass of the sea.",
+   "explain": "Tiny sea plants.",
+   "topic": "Phytoplankton"
+  },
+  {
+   "id": "12-levt1-3.q4",
+   "q": "The main concern in the chapter is:",
+   "options": [
+    "tourism",
+    "climate change",
+    "fishing",
+    "mining"
+   ],
+   "answer": 1,
+   "hint": "Global warming.",
+   "explain": "Climate change.",
+   "topic": "Climate change"
+  },
+  {
+   "id": "12-levt1-3.q5",
+   "q": "The ship was:",
+   "options": [
+    "Titanic",
+    "Akademik Shokalskiy",
+    "Endurance",
+    "Discovery"
+   ],
+   "answer": 1,
+   "hint": "Russian ship.",
+   "explain": "Akademik Shokalskiy.",
+   "topic": "Journey"
+  }
+ ],
+ "12-levt1-4": [
+  {
+   "id": "12-levt1-4.q1",
+   "q": "Dr Sadao was a:",
+   "options": [
+    "soldier",
+    "surgeon",
+    "teacher",
+    "sailor"
+   ],
+   "answer": 1,
+   "hint": "Medicine.",
+   "explain": "Surgeon.",
+   "topic": "The discovery"
+  },
+  {
+   "id": "12-levt1-4.q2",
+   "q": "The wounded man was:",
+   "options": [
+    "Japanese",
+    "an American prisoner of war",
+    "Chinese",
+    "British"
+   ],
+   "answer": 1,
+   "hint": "Enemy.",
+   "explain": "An American POW.",
+   "topic": "The discovery"
+  },
+  {
+   "id": "12-levt1-4.q3",
+   "q": "Who nursed the American along with Sadao?",
+   "options": [
+    "the General",
+    "his wife Hana",
+    "the servants",
+    "a nurse"
+   ],
+   "answer": 1,
+   "hint": "His wife.",
+   "explain": "Hana.",
+   "topic": "The servants leave"
+  },
+  {
+   "id": "12-levt1-4.q4",
+   "q": "The General promised to:",
+   "options": [
+    "arrest Sadao",
+    "send assassins",
+    "free the man",
+    "pay Sadao"
+   ],
+   "answer": 1,
+   "hint": "Secret killing.",
+   "explain": "Send private assassins.",
+   "topic": "The escape"
+  },
+  {
+   "id": "12-levt1-4.q5",
+   "q": "The story is written by:",
+   "options": [
+    "Pearl S. Buck",
+    "Kalki",
+    "Kipling",
+    "Hemingway"
+   ],
+   "answer": 0,
+   "hint": "American writer.",
+   "explain": "Pearl S. Buck.",
+   "topic": "Duty vs patriotism"
+  }
+ ],
+ "12-levt1-5": [
+  {
+   "id": "12-levt1-5.q1",
+   "q": "Derry's face was burnt by:",
+   "options": [
+    "fire",
+    "acid",
+    "the sun",
+    "an accident with a car"
+   ],
+   "answer": 1,
+   "hint": "Thrown.",
+   "explain": "Acid.",
+   "topic": "Derry"
+  },
+  {
+   "id": "12-levt1-5.q2",
+   "q": "Mr Lamb had a:",
+   "options": [
+    "glass eye",
+    "tin leg",
+    "hook hand",
+    "scarred face"
+   ],
+   "answer": 1,
+   "hint": "Lost in war.",
+   "explain": "A tin leg.",
+   "topic": "Mr Lamb"
+  },
+  {
+   "id": "12-levt1-5.q3",
+   "q": "Mr Lamb's gate was always:",
+   "options": [
+    "locked",
+    "open",
+    "broken",
+    "missing"
+   ],
+   "answer": 1,
+   "hint": "Welcomes all.",
+   "explain": "Open.",
+   "topic": "Mr Lamb"
+  },
+  {
+   "id": "12-levt1-5.q4",
+   "q": "Mr Lamb taught Derry to:",
+   "options": [
+    "hide",
+    "look beyond his scar",
+    "fight",
+    "leave town"
+   ],
+   "answer": 1,
+   "hint": "Live fully.",
+   "explain": "Look beyond appearance.",
+   "topic": "Lessons"
+  },
+  {
+   "id": "12-levt1-5.q5",
+   "q": "At the end Mr Lamb:",
+   "options": [
+    "leaves",
+    "falls from a ladder",
+    "gets rich",
+    "goes to hospital with Derry"
+   ],
+   "answer": 1,
+   "hint": "Tragic end.",
+   "explain": "Falls from a ladder.",
+   "topic": "Tragic end"
+  }
+ ],
+ "12-levt1-6": [
+  {
+   "id": "12-levt1-6.q1",
+   "q": "Zitkala-Sa was a:",
+   "options": [
+    "Dalit girl",
+    "Native American girl",
+    "British teacher",
+    "Japanese girl"
+   ],
+   "answer": 1,
+   "hint": "American Indian.",
+   "explain": "Native American girl.",
+   "topic": "Zitkala-Sa"
+  },
+  {
+   "id": "12-levt1-6.q2",
+   "q": "At school Zitkala-Sa's hair was:",
+   "options": [
+    "braided",
+    "cut short",
+    "dyed",
+    "washed"
+   ],
+   "answer": 1,
+   "hint": "Against her will.",
+   "explain": "Cut short.",
+   "topic": "Loss of identity"
+  },
+  {
+   "id": "12-levt1-6.q3",
+   "q": "Bama saw an elder carrying food:",
+   "options": [
+    "on his head",
+    "by its string",
+    "in a basket",
+    "on a bicycle"
+   ],
+   "answer": 1,
+   "hint": "Not to touch.",
+   "explain": "By its string.",
+   "topic": "Bama"
+  },
+  {
+   "id": "12-levt1-6.q4",
+   "q": "Bama's brother advised her to:",
+   "options": [
+    "fight",
+    "study hard",
+    "leave the village",
+    "stay silent"
+   ],
+   "answer": 1,
+   "hint": "Respect.",
+   "explain": "Study hard.",
+   "topic": "Fighting back"
+  },
+  {
+   "id": "12-levt1-6.q5",
+   "q": "Both stories are about:",
+   "options": [
+    "sports",
+    "discrimination",
+    "travel",
+    "war"
+   ],
+   "answer": 1,
+   "hint": "Theme.",
+   "explain": "Discrimination.",
+   "topic": "Bama"
+  }
  ]
 }
