@@ -80422,5 +80422,5981 @@
    "explain": "2 < 6.",
    "topic": "Tally"
   }
+ ],
+ "3-cesa1-1": [
+  {
+   "id": "3-cesa1-1.q1",
+   "q": "Where were the duck and hen going?",
+   "options": [
+    "the village fair",
+    "school",
+    "the forest",
+    "the river bank only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "To the village fair.",
+   "topic": "Helping a friend"
+  },
+  {
+   "id": "3-cesa1-1.q2",
+   "q": "Who could not swim?",
+   "options": [
+    "the hen",
+    "the duck",
+    "the ducklings",
+    "the fish"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "'I cannot swim,' said the hen.",
+   "topic": "Helping a friend"
+  },
+  {
+   "id": "3-cesa1-1.q3",
+   "q": "The young one of a cow is a:",
+   "options": [
+    "calf",
+    "kitten",
+    "puppy",
+    "chick"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Cow–calf.",
+   "topic": "Young ones"
+  },
+  {
+   "id": "3-cesa1-1.q4",
+   "q": "How many children are in the poem 'Colours'?",
+   "options": [
+    "two",
+    "one",
+    "three",
+    "six"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "'You' and 'I'.",
+   "topic": "Sharing crayons"
+  },
+  {
+   "id": "3-cesa1-1.q5",
+   "q": "If we share our crayons, we have:",
+   "options": [
+    "a full pack",
+    "no crayons",
+    "broken crayons",
+    "only red"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A full pack!",
+   "topic": "A full pack"
+  }
+ ],
+ "3-cesa1-2": [
+  {
+   "id": "3-cesa1-2.q1",
+   "q": "Whom did Badal live with?",
+   "options": [
+    "his mother",
+    "his grandmother",
+    "his uncle",
+    "his friend"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "He lived with his mother.",
+   "topic": "Kindness"
+  },
+  {
+   "id": "3-cesa1-2.q2",
+   "q": "What did Badal find on the way home?",
+   "options": [
+    "a shivering puppy",
+    "a kitten",
+    "a bird",
+    "a lost ball"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A puppy shivering in the cold.",
+   "topic": "Kindness"
+  },
+  {
+   "id": "3-cesa1-2.q3",
+   "q": "What did they name the puppy?",
+   "options": [
+    "Moti",
+    "Tommy",
+    "Sheru",
+    "Raja"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Moti.",
+   "topic": "Responsibility"
+  },
+  {
+   "id": "3-cesa1-2.q4",
+   "q": "Where did Badal fall?",
+   "options": [
+    "into a deep pit",
+    "into a river",
+    "off a tree",
+    "from a bus"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Into a deep pit.",
+   "topic": "Rescue"
+  },
+  {
+   "id": "3-cesa1-2.q5",
+   "q": "How did Moti find him?",
+   "options": [
+    "by following his scent",
+    "by seeing a map",
+    "by asking a cat",
+    "by luck"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Moti caught Badal's scent.",
+   "topic": "Rescue"
+  }
+ ],
+ "3-cesa1-3": [
+  {
+   "id": "3-cesa1-3.q1",
+   "q": "Which shape has no sharp edges?",
+   "options": [
+    "circle",
+    "square",
+    "triangle",
+    "rectangle"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Circle is round.",
+   "topic": "Circle"
+  },
+  {
+   "id": "3-cesa1-3.q2",
+   "q": "How many sides does a triangle have?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "0"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Three sides.",
+   "topic": "Triangle"
+  },
+  {
+   "id": "3-cesa1-3.q3",
+   "q": "All four sides of a ___ are equal.",
+   "options": [
+    "square",
+    "rectangle",
+    "triangle",
+    "circle"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Square.",
+   "topic": "Square"
+  },
+  {
+   "id": "3-cesa1-3.q4",
+   "q": "Who settled the fight?",
+   "options": [
+    "a wise star",
+    "the Sun",
+    "a teacher",
+    "a bird"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The star was wise.",
+   "topic": "Rectangle"
+  },
+  {
+   "id": "3-cesa1-3.q5",
+   "q": "The star said together they can create:",
+   "options": [
+    "beautiful pictures and patterns",
+    "more fights",
+    "nothing",
+    "noise"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Together we can create wonders.",
+   "topic": "Rectangle"
+  }
+ ],
+ "3-cesa1-4": [
+  {
+   "id": "3-cesa1-4.q1",
+   "q": "In the picture, a girl is playing:",
+   "options": [
+    "hopscotch",
+    "chess",
+    "cricket",
+    "video games"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A girl is playing hopscotch.",
+   "topic": "Traditional games"
+  },
+  {
+   "id": "3-cesa1-4.q2",
+   "q": "What does the child do with the kite?",
+   "options": [
+    "tug, pull and fly it",
+    "bounce it",
+    "kick it",
+    "eat it"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "I tug, pull, fly my kite.",
+   "topic": "Kite"
+  },
+  {
+   "id": "3-cesa1-4.q3",
+   "q": "What does the child do with the ball?",
+   "options": [
+    "bounce, throw and catch",
+    "fly it",
+    "tug it",
+    "swing it"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bounce, throw, catch.",
+   "topic": "Ball"
+  },
+  {
+   "id": "3-cesa1-4.q4",
+   "q": "Where does the child play?",
+   "options": [
+    "out in the garden",
+    "in a car",
+    "in a shop",
+    "in bed"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Out in the garden.",
+   "topic": "Ball"
+  },
+  {
+   "id": "3-cesa1-4.q5",
+   "q": "Which is an action word from the poem?",
+   "options": [
+    "swing",
+    "garden",
+    "ball",
+    "day"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Slide and swing.",
+   "topic": "With friends"
+  }
+ ],
+ "3-cesa1-5": [
+  {
+   "id": "3-cesa1-5.q1",
+   "q": "When did the toy shop open?",
+   "options": [
+    "9 a.m.",
+    "6 p.m.",
+    "noon",
+    "midnight"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "At 9 a.m.",
+   "topic": "The toy shop"
+  },
+  {
+   "id": "3-cesa1-5.q2",
+   "q": "Which board game did the girl choose?",
+   "options": [
+    "Snakes and Ladders",
+    "Chess",
+    "Ludo",
+    "Carrom"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Snakes and Ladders.",
+   "topic": "Toys that talk"
+  },
+  {
+   "id": "3-cesa1-5.q3",
+   "q": "Which toy train did the boy want?",
+   "options": [
+    "Vande Bharat",
+    "Rajdhani",
+    "Toy steam engine",
+    "Metro"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Vande Bharat train.",
+   "topic": "Vande Bharat"
+  },
+  {
+   "id": "3-cesa1-5.q4",
+   "q": "What did the boy call his mother?",
+   "options": [
+    "Aayi",
+    "Amma",
+    "Maa",
+    "Mummy"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Aayi.",
+   "topic": "Words for mother"
+  },
+  {
+   "id": "3-cesa1-5.q5",
+   "q": "Which toy said 'Zoooom'?",
+   "options": [
+    "the aeroplane",
+    "the phone",
+    "the doll",
+    "the elephant"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The aeroplane.",
+   "topic": "Toys that talk"
+  }
+ ],
+ "3-cesa1-6": [
+  {
+   "id": "3-cesa1-6.q1",
+   "q": "Where did Meena sail her boats?",
+   "options": [
+    "in a stream near a bamboo bridge",
+    "in the sea",
+    "in a bucket",
+    "in a pond in school"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Near the bamboo bridge.",
+   "topic": "Meena's boats"
+  },
+  {
+   "id": "3-cesa1-6.q2",
+   "q": "Why did the boy overturn the boats?",
+   "options": [
+    "because it was fun",
+    "he was angry",
+    "they were his",
+    "by mistake"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "'Because it is fun.'",
+   "topic": "The naughty boy"
+  },
+  {
+   "id": "3-cesa1-6.q3",
+   "q": "What did the boy not know?",
+   "options": [
+    "how to fold paper boats",
+    "how to swim",
+    "Meena's name",
+    "the way home"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "He didn't know how to fold paper.",
+   "topic": "Speaking up"
+  },
+  {
+   "id": "3-cesa1-6.q4",
+   "q": "What did Meena share?",
+   "options": [
+    "coloured paper",
+    "her lunch",
+    "her pencil",
+    "her kite"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Coloured paper of different sizes.",
+   "topic": "Sharing skills"
+  },
+  {
+   "id": "3-cesa1-6.q5",
+   "q": "How did the story end?",
+   "options": [
+    "both sailed boats together",
+    "they fought",
+    "Meena went home",
+    "the boats sank"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Both enjoyed watching the boats.",
+   "topic": "Sharing skills"
+  }
+ ],
+ "3-cesa1-7": [
+  {
+   "id": "3-cesa1-7.q1",
+   "q": "In the poem, all the laddoos become:",
+   "options": [
+    "one big laddoo",
+    "many small laddoos",
+    "a cake",
+    "a sea"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "If all the laddoos were one laddoo.",
+   "topic": "Imagination"
+  },
+  {
+   "id": "3-cesa1-7.q2",
+   "q": "The big child throws the laddoo into the:",
+   "options": [
+    "big sea",
+    "big tree",
+    "big pot",
+    "big house"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Into the BIG sea.",
+   "topic": "Splish-splash"
+  },
+  {
+   "id": "3-cesa1-7.q3",
+   "q": "What sound would it make?",
+   "options": [
+    "SPLISH-SPLASH",
+    "trin trin",
+    "tick tock",
+    "zoom"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A BIG SPLISH-SPLASH.",
+   "topic": "Splish-splash"
+  },
+  {
+   "id": "3-cesa1-7.q4",
+   "q": "Chapatti is made from:",
+   "options": [
+    "wheat flour",
+    "rice",
+    "sugar",
+    "milk"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Wheat.",
+   "topic": "From field to food"
+  },
+  {
+   "id": "3-cesa1-7.q5",
+   "q": "Which round thing can be eaten?",
+   "options": [
+    "laddoo",
+    "ball",
+    "wheel",
+    "coin"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Laddoo.",
+   "topic": "Round things"
+  }
+ ],
+ "3-cesa1-8": [
+  {
+   "id": "3-cesa1-8.q1",
+   "q": "'Thank God!' is a:",
+   "options": [
+    "Jataka tale",
+    "Panchatantra poem",
+    "science fact",
+    "news report"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A Jataka tale.",
+   "topic": "Hard work"
+  },
+  {
+   "id": "3-cesa1-8.q2",
+   "q": "Which two fruits were the best on the farm?",
+   "options": [
+    "watermelons and grapes",
+    "mangoes and apples",
+    "bananas and guavas",
+    "oranges and kiwis"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Watermelons and grapes.",
+   "topic": "A gift"
+  },
+  {
+   "id": "3-cesa1-8.q3",
+   "q": "Why didn't he take watermelons?",
+   "options": [
+    "they were too heavy",
+    "they were not ripe",
+    "the king disliked them",
+    "they were sold"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Too heavy for the journey.",
+   "topic": "A gift"
+  },
+  {
+   "id": "3-cesa1-8.q4",
+   "q": "What did the king throw at the farmer?",
+   "options": [
+    "grapes",
+    "watermelons",
+    "flowers",
+    "coins"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "He threw grapes playfully.",
+   "topic": "Grapes not watermelons"
+  },
+  {
+   "id": "3-cesa1-8.q5",
+   "q": "The farmer was:",
+   "options": [
+    "wise",
+    "foolish",
+    "angry",
+    "lazy"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The wise farmer replied with a smile.",
+   "topic": "Wisdom and humour"
+  }
+ ],
+ "3-cesa1-9": [
+  {
+   "id": "3-cesa1-9.q1",
+   "q": "Who wrote 'Madhu's Wish'?",
+   "options": [
+    "Sudha Murty",
+    "Ruskin Bond",
+    "Tagore",
+    "R. K. Narayan"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sudha Murty.",
+   "topic": "Kindness"
+  },
+  {
+   "id": "3-cesa1-9.q2",
+   "q": "Under which tree did Madhu eat lunch?",
+   "options": [
+    "banyan",
+    "mango",
+    "neem",
+    "peepal"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Under a banyan tree.",
+   "topic": "Kindness"
+  },
+  {
+   "id": "3-cesa1-9.q3",
+   "q": "What did Madhu wish for?",
+   "options": [
+    "only different types of food",
+    "gold",
+    "toys",
+    "a house"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Food, nothing else.",
+   "topic": "The wish"
+  },
+  {
+   "id": "3-cesa1-9.q4",
+   "q": "What problem did Madhu get?",
+   "options": [
+    "hiccups",
+    "a fever",
+    "a cut",
+    "a toothache"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "He got hiccups.",
+   "topic": "Hiccups"
+  },
+  {
+   "id": "3-cesa1-9.q5",
+   "q": "What finally stopped his hiccups?",
+   "options": [
+    "water",
+    "kheer",
+    "sharbat",
+    "badam milk"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A jug of water.",
+   "topic": "Importance of water"
+  }
+ ],
+ "3-cesa1-10": [
+  {
+   "id": "3-cesa1-10.q1",
+   "q": "Where does the Sun seem to go at night?",
+   "options": [
+    "behind a distant hill",
+    "into the sea always",
+    "into a cave",
+    "into a cloud house"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It sinks behind a distant hill.",
+   "topic": "Sunset"
+  },
+  {
+   "id": "3-cesa1-10.q2",
+   "q": "At night the world grows:",
+   "options": [
+    "dark and still",
+    "bright and noisy",
+    "hot",
+    "green"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dark and still.",
+   "topic": "Night"
+  },
+  {
+   "id": "3-cesa1-10.q3",
+   "q": "Which of these needs the Sun?",
+   "options": [
+    "plants",
+    "toys",
+    "a table",
+    "a chair"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Plants need sunlight.",
+   "topic": "Who needs the Sun"
+  },
+  {
+   "id": "3-cesa1-10.q4",
+   "q": "'Peep' in the poem means:",
+   "options": [
+    "begin to show a little",
+    "shout",
+    "fall",
+    "sleep"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Day begins to peep.",
+   "topic": "Sunrise"
+  },
+  {
+   "id": "3-cesa1-10.q5",
+   "q": "A white stick is used by people who:",
+   "options": [
+    "cannot see",
+    "cannot hear",
+    "play cricket",
+    "sell milk"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A man in dark glasses with a white stick.",
+   "topic": "Sunset"
+  }
+ ],
+ "3-cesa1-11": [
+  {
+   "id": "3-cesa1-11.q1",
+   "q": "What did Chanda Mama try to count?",
+   "options": [
+    "the stars",
+    "the clouds",
+    "the children",
+    "the trees"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The stars.",
+   "topic": "Changing Moon"
+  },
+  {
+   "id": "3-cesa1-11.q2",
+   "q": "Why couldn't he finish?",
+   "options": [
+    "he fell asleep and forgot",
+    "the stars ran away",
+    "the Sun stopped him",
+    "it rained"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "He fell asleep and forgot the count.",
+   "topic": "Counting"
+  },
+  {
+   "id": "3-cesa1-11.q3",
+   "q": "Who helped Chanda Mama?",
+   "options": [
+    "the Sun",
+    "a child",
+    "a cloud",
+    "a star"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The Sun.",
+   "topic": "The Sun helps"
+  },
+  {
+   "id": "3-cesa1-11.q4",
+   "q": "The number of stars is the same as the number of:",
+   "options": [
+    "lovely children",
+    "trees",
+    "birds",
+    "clouds"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "As the Sun said.",
+   "topic": "Too many to count"
+  },
+  {
+   "id": "3-cesa1-11.q5",
+   "q": "Which number comes just after 999?",
+   "options": [
+    "1000",
+    "990",
+    "9999",
+    "100"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "999 + 1 = 1000.",
+   "topic": "Counting"
+  }
+ ],
+ "3-cesa1-12": [
+  {
+   "id": "3-cesa1-12.q1",
+   "q": "Who is Nandini Aunty?",
+   "options": [
+    "a scientist",
+    "a teacher",
+    "a doctor",
+    "a pilot"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Vivaan's mother, a scientist.",
+   "topic": "Curiosity"
+  },
+  {
+   "id": "3-cesa1-12.q2",
+   "q": "What does 'Yaan' mean?",
+   "options": [
+    "vehicle",
+    "Moon",
+    "star",
+    "sky"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Yaan means vehicle.",
+   "topic": "Chandrayaan"
+  },
+  {
+   "id": "3-cesa1-12.q3",
+   "q": "Which vehicle is used to reach the Moon?",
+   "options": [
+    "a rocket",
+    "a train",
+    "a ship",
+    "a bus"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A rocket.",
+   "topic": "Rocket"
+  },
+  {
+   "id": "3-cesa1-12.q4",
+   "q": "When did Chandrayaan land on the Moon?",
+   "options": [
+    "23 August 2023",
+    "14 July 2023",
+    "15 August 1947",
+    "26 January 2023"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "23 August 2023.",
+   "topic": "Dates"
+  },
+  {
+   "id": "3-cesa1-12.q5",
+   "q": "Rani's brother's name is:",
+   "options": [
+    "Pratik",
+    "Vivaan",
+    "Badal",
+    "Madhu"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pratik.",
+   "topic": "Curiosity"
+  }
+ ],
+ "3-chve1-1": [
+  {
+   "id": "3-chve1-1.q1",
+   "q": "कविता के अनुसार हँसना किससे सीखें?",
+   "options": [
+    "फूलों से",
+    "पत्थरों से",
+    "धुएँ से",
+    "दीपक से"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "फूलों से नित हँसना सीखो।",
+   "topic": "फूल और भौंरे"
+  },
+  {
+   "id": "3-chve1-1.q2",
+   "q": "भौंरों से क्या सीखें?",
+   "options": [
+    "गाना",
+    "सोना",
+    "रोना",
+    "झुकना"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "भौंरों से गाना सीखो।",
+   "topic": "फूल और भौंरे"
+  },
+  {
+   "id": "3-chve1-1.q3",
+   "q": "फलों से लदी डालियाँ क्या सिखाती हैं?",
+   "options": [
+    "सिर झुकाना",
+    "ऊँचा उड़ना",
+    "तेज़ दौड़ना",
+    "चुप रहना"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "फल से लदी डाली से नम्रता सीखो।",
+   "topic": "झुकी डालियाँ"
+  },
+  {
+   "id": "3-chve1-1.q4",
+   "q": "दीपक से क्या सीखें?",
+   "options": [
+    "अँधेरा दूर करना",
+    "गाना",
+    "सेवा करना",
+    "झुकना"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दीपक अँधेरा मिटाता है।",
+   "topic": "सूरज और दीपक"
+  },
+  {
+   "id": "3-chve1-1.q5",
+   "q": "जलधारा से क्या सीखें?",
+   "options": [
+    "आगे बढ़ना",
+    "रुक जाना",
+    "सो जाना",
+    "छिप जाना"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "धारा सदा आगे बढ़ती है।",
+   "topic": "धरती, धारा, धुआँ"
+  }
+ ],
+ "3-chve1-2": [
+  {
+   "id": "3-chve1-2.q1",
+   "q": "चींटी कब काम करती है?",
+   "options": [
+    "धूप हो या वर्षा, हर हाल में",
+    "सिर्फ़ रात में",
+    "सिर्फ़ जाड़े में",
+    "कभी नहीं"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "वह हर मौसम में मेहनत करती है।",
+   "topic": "मेहनती चींटी"
+  },
+  {
+   "id": "3-chve1-2.q2",
+   "q": "चींटी क्या इकट्ठा करती है?",
+   "options": [
+    "दाने",
+    "पत्थर",
+    "पत्ते",
+    "पानी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दाना-दाना जोड़ती है।",
+   "topic": "दाना-दाना"
+  },
+  {
+   "id": "3-chve1-2.q3",
+   "q": "चींटी का शरीर कैसा है?",
+   "options": [
+    "छोटा",
+    "बहुत बड़ा",
+    "भारी",
+    "लंबा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "छोटा शरीर, बड़े इरादे।",
+   "topic": "छोटी पर हिम्मती"
+  },
+  {
+   "id": "3-chve1-2.q4",
+   "q": "कविता में चींटी कहाँ तक चढ़ जाती है?",
+   "options": [
+    "पहाड़ पर",
+    "चाँद पर",
+    "बादल पर",
+    "पेड़ के नीचे"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "वह पहाड़ भी चढ़ जाती है।",
+   "topic": "छोटी पर हिम्मती"
+  },
+  {
+   "id": "3-chve1-2.q5",
+   "q": "कविता का संदेश क्या है?",
+   "options": [
+    "मेहनत ही पूजा है",
+    "आराम ही सुख है",
+    "खेल ही सब कुछ है",
+    "डर ही बचाव है"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चींटी मेहनत का पाठ पढ़ाती है।",
+   "topic": "संदेश"
+  }
+ ],
+ "3-chve1-3": [
+  {
+   "id": "3-chve1-3.q1",
+   "q": "किस जीव के पैर नहीं होते?",
+   "options": [
+    "केंचुआ",
+    "कुत्ता",
+    "मुर्गी",
+    "गाय"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "केंचुआ पेट के बल रेंगता है।",
+   "topic": "बिना पैर"
+  },
+  {
+   "id": "3-chve1-3.q2",
+   "q": "दो पैर वाले जीवों को क्या कहते हैं?",
+   "options": [
+    "द्विपाद",
+    "चतुष्पाद",
+    "पंचपाद",
+    "बहुपाद"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "द्वि = दो, पाद = पैर।",
+   "topic": "द्विपाद"
+  },
+  {
+   "id": "3-chve1-3.q3",
+   "q": "रमेश के अनुसार सभी पक्षी क्या हैं?",
+   "options": [
+    "द्विपाद",
+    "चतुष्पाद",
+    "बिना पैर",
+    "पंचपाद"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पक्षियों के दो पैर होते हैं।",
+   "topic": "द्विपाद"
+  },
+  {
+   "id": "3-chve1-3.q4",
+   "q": "कंगारू किस देश में पाया जाता है?",
+   "options": [
+    "ऑस्ट्रेलिया",
+    "भारत",
+    "जापान",
+    "रूस"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सविता की माँ ने बताया।",
+   "topic": "कंगारू"
+  },
+  {
+   "id": "3-chve1-3.q5",
+   "q": "कंगारू पूँछ के सहारे चलते समय क्या कहलाता है?",
+   "options": [
+    "पंचपाद",
+    "द्विपाद",
+    "एकपाद",
+    "बिना पैर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चार पैर और पूँछ मिलाकर पाँच।",
+   "topic": "कंगारू"
+  }
+ ],
+ "3-chve1-4": [
+  {
+   "id": "3-chve1-4.q1",
+   "q": "कविता किसने लिखी है?",
+   "options": [
+    "महादेवी वर्मा",
+    "प्रकाश मनु",
+    "श्रीनाथ सिंह",
+    "सोहन लाल द्विवेदी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "‘बया हमारी चिड़िया रानी!’ महादेवी वर्मा की कविता है।",
+   "topic": "बया का घोंसला"
+  },
+  {
+   "id": "3-chve1-4.q2",
+   "q": "बया अपना घोंसला किससे बनाती है?",
+   "options": [
+    "तिनकों से",
+    "ईंटों से",
+    "कपड़े से",
+    "मिट्टी के घड़े से"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "तिनकों का महल।",
+   "topic": "बया का घोंसला"
+  },
+  {
+   "id": "3-chve1-4.q3",
+   "q": "बया का घोंसला कहाँ लटकता है?",
+   "options": [
+    "ऊँची डाल से",
+    "ज़मीन पर",
+    "पानी में",
+    "छत के नीचे पत्थर पर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "ऊँची डाल से लटकता है।",
+   "topic": "बया का घोंसला"
+  },
+  {
+   "id": "3-chve1-4.q4",
+   "q": "बच्चे कुंड में क्या भरेंगे?",
+   "options": [
+    "पानी",
+    "रेत",
+    "दूध",
+    "पत्ते"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बया के लिए पानी।",
+   "topic": "बच्चों का वादा"
+  },
+  {
+   "id": "3-chve1-4.q5",
+   "q": "बच्चे बया के पास कब रहेंगे?",
+   "options": [
+    "जब उसके बच्चे उड़ना सीखेंगे",
+    "जब बारिश होगी",
+    "जब रात होगी",
+    "कभी नहीं"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बच्चे उड़ते समय साथ रहेंगे।",
+   "topic": "साथ रहना"
+  }
+ ],
+ "3-chve1-5": [
+  {
+   "id": "3-chve1-5.q1",
+   "q": "सौरभ को आम किसने भेजे?",
+   "options": [
+    "चाचा ने",
+    "मामा ने",
+    "दादी ने",
+    "दुकानदार ने"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चाचा ने मीठे आम भेजे।",
+   "topic": "गुठली बोना"
+  },
+  {
+   "id": "3-chve1-5.q2",
+   "q": "सौरभ ने ज़मीन में क्या बोया?",
+   "options": [
+    "आम की गुठली",
+    "गेहूँ",
+    "आलू",
+    "फूल का बीज"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "उसने गुठली बोई।",
+   "topic": "गुठली बोना"
+  },
+  {
+   "id": "3-chve1-5.q3",
+   "q": "पौधा कब निकला?",
+   "options": [
+    "रिमझिम बारिश के बाद",
+    "जाड़े की रात में",
+    "आँधी में",
+    "कभी नहीं"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बारिश के बाद पौधा दिखा।",
+   "topic": "नन्हा पौधा"
+  },
+  {
+   "id": "3-chve1-5.q4",
+   "q": "नए पौधे की कोंपलें किस रंग की थीं?",
+   "options": [
+    "लाल",
+    "नीली",
+    "काली",
+    "सफ़ेद"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "लाल-लाल कोंपलें।",
+   "topic": "नन्हा पौधा"
+  },
+  {
+   "id": "3-chve1-5.q5",
+   "q": "पिताजी के अनुसार बड़ा पेड़ बनने में कितना समय लगेगा?",
+   "options": [
+    "चार-पाँच वर्ष",
+    "एक दिन",
+    "एक सप्ताह",
+    "सौ वर्ष"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मोटा तना बनने में 4–5 वर्ष।",
+   "topic": "बड़ा पेड़"
+  }
+ ],
+ "3-chve1-6": [
+  {
+   "id": "3-chve1-6.q1",
+   "q": "व्यक्ति रात भर कहाँ खड़ा रहा?",
+   "options": [
+    "ठंडी यमुना नदी में",
+    "आग के पास",
+    "महल की छत पर",
+    "बाग़ में"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "यमुना के ठंडे पानी में।",
+   "topic": "शर्त"
+  },
+  {
+   "id": "3-chve1-6.q2",
+   "q": "व्यक्ति रात भर क्या देखता रहा?",
+   "options": [
+    "महल का दीपक",
+    "चाँद",
+    "तारे",
+    "बीरबल का घर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "उसने महल के दीपक की रोशनी देखी।",
+   "topic": "अन्याय"
+  },
+  {
+   "id": "3-chve1-6.q3",
+   "q": "अकबर ने इनाम क्यों नहीं दिया?",
+   "options": [
+    "उन्होंने कहा दीपक की गर्मी से वह बचा",
+    "वह देर से आया",
+    "वह सो गया",
+    "उसने झूठ बोला"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अकबर ने दीपक को कारण बताया।",
+   "topic": "अन्याय"
+  },
+  {
+   "id": "3-chve1-6.q4",
+   "q": "बीरबल की हाँडी कहाँ लटकी थी?",
+   "options": [
+    "लंबे बाँस के ऊपर",
+    "चूल्हे पर",
+    "पेड़ की जड़ में",
+    "पानी में"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "आग से बहुत दूर ऊपर।",
+   "topic": "बीरबल की खिचड़ी"
+  },
+  {
+   "id": "3-chve1-6.q5",
+   "q": "अंत में क्या हुआ?",
+   "options": [
+    "अकबर ने व्यक्ति को सम्मान से इनाम दिया",
+    "बीरबल को सज़ा मिली",
+    "खिचड़ी पक गई",
+    "व्यक्ति भाग गया"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अकबर को बात समझ आ गई।",
+   "topic": "न्याय"
+  }
+ ],
+ "3-chve1-7": [
+  {
+   "id": "3-chve1-7.q1",
+   "q": "रूपम ने पत्र किसे लिखा?",
+   "options": [
+    "मित्र अभिषेक को",
+    "अपनी नानी को",
+    "अध्यापक को",
+    "अपने भाई को"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "‘प्रिय मित्र अभिषेक’।",
+   "topic": "पत्र का ढाँचा"
+  },
+  {
+   "id": "3-chve1-7.q2",
+   "q": "रूपम छुट्टियों में कहाँ गया था?",
+   "options": [
+    "गुवाहाटी, नाना-नानी के घर",
+    "दिल्ली",
+    "मुंबई",
+    "शिमला"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "गुवाहाटी असम में है।",
+   "topic": "गुवाहाटी"
+  },
+  {
+   "id": "3-chve1-7.q3",
+   "q": "गुवाहाटी किस नदी के तट पर है?",
+   "options": [
+    "ब्रह्मपुत्र",
+    "गंगा",
+    "यमुना",
+    "नर्मदा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "ब्रह्मपुत्र विशाल नदी है।",
+   "topic": "गुवाहाटी"
+  },
+  {
+   "id": "3-chve1-7.q4",
+   "q": "माजुली क्या है?",
+   "options": [
+    "नदी में स्थित भारत का सबसे बड़ा द्वीप",
+    "एक पहाड़",
+    "एक मंदिर",
+    "एक खेल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "माजुली ब्रह्मपुत्र में है।",
+   "topic": "माजुली"
+  },
+  {
+   "id": "3-chve1-7.q5",
+   "q": "नानी ने खेल के बारे में क्या कहा?",
+   "options": [
+    "स्वस्थ तन में स्वस्थ मन रहता है",
+    "खेल बेकार है",
+    "केवल पढ़ो",
+    "खेल से थकान होती है"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पढ़ाई के साथ खेल-कूद भी ज़रूरी।",
+   "topic": "खेल ज़रूरी"
+  }
+ ],
+ "3-chve1-8": [
+  {
+   "id": "3-chve1-8.q1",
+   "q": "तालाब में मछलियाँ क्यों नहीं थीं?",
+   "options": [
+    "मगरमच्छ सब खा चुका था",
+    "पानी सूख गया था",
+    "जाल डाला गया था",
+    "बाढ़ आई थी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "वह धीरे-धीरे सब चट कर गया।",
+   "topic": "भूखा मगरमच्छ"
+  },
+  {
+   "id": "3-chve1-8.q2",
+   "q": "गीदड़ को लाने का उपाय किसने सोचा?",
+   "options": [
+    "कछुए ने",
+    "मछली ने",
+    "हाथी ने",
+    "बंदर ने"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कछुआ मगरमच्छ का मित्र था।",
+   "topic": "कछुए की चाल"
+  },
+  {
+   "id": "3-chve1-8.q3",
+   "q": "मगरमच्छ ने क्या नाटक किया?",
+   "options": [
+    "मरे होने का",
+    "सोने का",
+    "रोने का",
+    "नाचने का"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "वह साँस रोके पड़ा रहा।",
+   "topic": "कछुए की चाल"
+  },
+  {
+   "id": "3-chve1-8.q4",
+   "q": "गीदड़ ने मगरमच्छ के बारे में क्या सुना होने की बात कही?",
+   "options": [
+    "मरने पर उसकी पूँछ हिलती रहती है",
+    "मरने पर वह गाता है",
+    "मरने पर वह उड़ जाता है",
+    "मरने पर उसका रंग बदलता है"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "यही गीदड़ की चाल थी।",
+   "topic": "गीदड़ की चतुराई"
+  },
+  {
+   "id": "3-chve1-8.q5",
+   "q": "मगरमच्छ ने पूँछ हिलाई तो क्या हुआ?",
+   "options": [
+    "गीदड़ भाग गया",
+    "गीदड़ पकड़ा गया",
+    "कछुआ भाग गया",
+    "मगरमच्छ सो गया"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "गीदड़ की चतुराई जीत गई।",
+   "topic": "भेद खुला"
+  }
+ ],
+ "3-chve1-9": [
+  {
+   "id": "3-chve1-9.q1",
+   "q": "फूलदेई किस राज्य का त्योहार है?",
+   "options": [
+    "उत्तराखंड",
+    "असम",
+    "केरल",
+    "गुजरात"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "उत्तराखंड का प्रसिद्ध पर्व।",
+   "topic": "बाल पर्व"
+  },
+  {
+   "id": "3-chve1-9.q2",
+   "q": "फूलदेई को और क्या कहा जाता है?",
+   "options": [
+    "बाल पर्व",
+    "फसल पर्व",
+    "जल पर्व",
+    "दीप पर्व"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बच्चे इसे मनाते हैं।",
+   "topic": "बाल पर्व"
+  },
+  {
+   "id": "3-chve1-9.q3",
+   "q": "फूलदेई कब मनाया जाता है?",
+   "options": [
+    "चैत्र मास की संक्रांति को",
+    "दीवाली पर",
+    "सावन में",
+    "माघ में"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "वसंत के आगमन पर।",
+   "topic": "कब मनाते हैं"
+  },
+  {
+   "id": "3-chve1-9.q4",
+   "q": "फूल चुनने वाली बच्चों की टोली को क्या कहते हैं?",
+   "options": [
+    "फुलारी",
+    "बाराती",
+    "मेला",
+    "सेना"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "टोली ‘फुलारी’ कहलाती है।",
+   "topic": "फुलारी"
+  },
+  {
+   "id": "3-chve1-9.q5",
+   "q": "जानकी और मित्रों ने कौन-से फूल चुने?",
+   "options": [
+    "बुरांस और फ्योंली",
+    "कमल और गुलाब",
+    "गेंदा और चमेली",
+    "सूरजमुखी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पहाड़ के फूल।",
+   "topic": "फुलारी"
+  }
+ ],
+ "3-chve1-10": [
+  {
+   "id": "3-chve1-10.q1",
+   "q": "‘रस्साकशी’ कविता किसने लिखी?",
+   "options": [
+    "कन्हैया लाल ‘मत्त’",
+    "महादेवी वर्मा",
+    "प्रकाश मनु",
+    "भगवान सिंह"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कविता के नीचे कवि का नाम है।",
+   "topic": "रस्साकशी"
+  },
+  {
+   "id": "3-chve1-10.q2",
+   "q": "रस्साकशी में बार-बार क्या बोला जाता है?",
+   "options": [
+    "जोर लगाओ, हेई सा!",
+    "चलो घर चलें",
+    "धीरे-धीरे",
+    "सो जाओ"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "यह जोश बढ़ाने के लिए है।",
+   "topic": "जोश"
+  },
+  {
+   "id": "3-chve1-10.q3",
+   "q": "रस्साकशी में रस्सा कैसे पकड़ते हैं?",
+   "options": [
+    "दोनों ओर से",
+    "एक ही ओर से",
+    "पैरों से",
+    "दाँतों से"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "दो टीमें दोनों ओर से खींचती हैं।",
+   "topic": "रस्साकशी"
+  },
+  {
+   "id": "3-chve1-10.q4",
+   "q": "‘सुनो भई गप्प’ में चींटी सिर पर क्या रखकर बाज़ार गई?",
+   "options": [
+    "रेल",
+    "टोकरी",
+    "छाता",
+    "किताब"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "यह मज़ेदार गप्प है।",
+   "topic": "सुनो भई गप्प"
+  },
+  {
+   "id": "3-chve1-10.q5",
+   "q": "कविता में शरीर का कौन-सा अंग गड़ाने को कहा गया है?",
+   "options": [
+    "पैर",
+    "आँख",
+    "कान",
+    "नाक"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पैर गड़ा कर, पीठ अड़ा कर।",
+   "topic": "ताकत लगाना"
+  }
+ ],
+ "3-chve1-11": [
+  {
+   "id": "3-chve1-11.q1",
+   "q": "पिटारा खोलने पर सबसे पहले क्या निकला?",
+   "options": [
+    "गप्पू गोला",
+    "घोड़ा",
+    "इंजन",
+    "भैंसा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पिटारे से गप्पू गोला निकला।",
+   "topic": "पिटारा"
+  },
+  {
+   "id": "3-chve1-11.q2",
+   "q": "गोले पर सुतली बाँधी तो वह क्या बना?",
+   "options": [
+    "कठपुतली",
+    "गुब्बारा",
+    "घोड़ा",
+    "ऊँट"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कठपुतली बनकर नाचने लगा।",
+   "topic": "पिटारा"
+  },
+  {
+   "id": "3-chve1-11.q3",
+   "q": "सुपारी काटने पर क्या निकला?",
+   "options": [
+    "नौ मन आटा",
+    "दो भैंसे",
+    "एक घोड़ा",
+    "नौ सौ ऊँट"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "सुपारी से नौ मन आटा।",
+   "topic": "एक से एक"
+  },
+  {
+   "id": "3-chve1-11.q4",
+   "q": "नारियल फोड़ने पर क्या निकला?",
+   "options": [
+    "एक घोड़ा",
+    "इंजन",
+    "आटा",
+    "सुपारी"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "उस आटे पर नारियल फोड़ा तो घोड़ा निकला।",
+   "topic": "एक से एक"
+  },
+  {
+   "id": "3-chve1-11.q5",
+   "q": "गुब्बारे में कितने छेद थे?",
+   "options": [
+    "बारह",
+    "दो",
+    "नौ",
+    "सौ"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "जिस पर छेद हुए थे बारा।",
+   "topic": "आसमान में"
+  }
+ ],
+ "3-chve1-12": [
+  {
+   "id": "3-chve1-12.q1",
+   "q": "सिमरन सबसे पहले क्या बनना चाहती थी?",
+   "options": [
+    "मधुमक्खी",
+    "पेड़",
+    "चिड़िया",
+    "तितली"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "पहले मधुमक्खी, फिर पेड़, फिर चिड़िया।",
+   "topic": "सिमरन की थकान"
+  },
+  {
+   "id": "3-chve1-12.q2",
+   "q": "मधुमक्खियों के पंख क्यों थक जाते हैं?",
+   "options": [
+    "दिन भर उड़कर रस इकट्ठा करने से",
+    "सोने से",
+    "तैरने से",
+    "गाने से"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "उड़ना उनका काम है।",
+   "topic": "मधुमक्खी"
+  },
+  {
+   "id": "3-chve1-12.q3",
+   "q": "पेड़ के पत्ते क्या करते हैं?",
+   "options": [
+    "दिन भर खाना बनाते हैं",
+    "पानी खींचते हैं",
+    "सोते रहते हैं",
+    "उड़ते हैं"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "जड़ें पानी खींचती हैं, पत्ते खाना बनाते हैं।",
+   "topic": "पेड़"
+  },
+  {
+   "id": "3-chve1-12.q4",
+   "q": "चिड़िया को किसमें बहुत मेहनत करनी पड़ती है?",
+   "options": [
+    "दाना ढूँढ़ने और घोंसला बनाने में",
+    "गाने में",
+    "सोने में",
+    "नहाने में"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "एक-एक दाना ढूँढ़ती है।",
+   "topic": "पेड़"
+  },
+  {
+   "id": "3-chve1-12.q5",
+   "q": "अंत में सिमरन ने क्या किया?",
+   "options": [
+    "उत्साह से स्कूल का काम करने बैठ गई",
+    "सो गई",
+    "खेलने चली गई",
+    "किताबें फेंक दीं"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "उसे परिश्रम का महत्व समझ आया।",
+   "topic": "सीख"
+  }
+ ],
+ "3-chve1-13": [
+  {
+   "id": "3-chve1-13.q1",
+   "q": "तिमक्का का जन्म किस राज्य में हुआ?",
+   "options": [
+    "कर्नाटक",
+    "केरल",
+    "बिहार",
+    "पंजाब"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "तुमकुरु ज़िला, कर्नाटक।",
+   "topic": "वृक्ष माता"
+  },
+  {
+   "id": "3-chve1-13.q2",
+   "q": "कन्नड़ में ‘सालूमरदा’ का क्या अर्थ है?",
+   "options": [
+    "पेड़ों की पंक्ति",
+    "बड़ा पेड़",
+    "फूलों का बाग़",
+    "नदी का किनारा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "इसीलिए ‘सालूमरदा तिमक्का’।",
+   "topic": "वृक्ष माता"
+  },
+  {
+   "id": "3-chve1-13.q3",
+   "q": "तिमक्का ने राजमार्ग पर कौन-से पेड़ लगाए?",
+   "options": [
+    "बरगद",
+    "आम",
+    "नीम",
+    "पीपल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "लगभग 385 बरगद।",
+   "topic": "बरगद की पंक्ति"
+  },
+  {
+   "id": "3-chve1-13.q4",
+   "q": "तिमक्का ने कुल कितने से अधिक पेड़ लगाए?",
+   "options": [
+    "8000",
+    "100",
+    "500",
+    "50"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "अनेक स्थानों पर 8000 से अधिक।",
+   "topic": "बरगद की पंक्ति"
+  },
+  {
+   "id": "3-chve1-13.q5",
+   "q": "तिमक्का को पद्म श्री कब मिला?",
+   "options": [
+    "2019 में",
+    "1950 में",
+    "2000 में",
+    "2023 में"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "भारत सरकार ने 2019 में सम्मानित किया।",
+   "topic": "सम्मान"
+  }
+ ],
+ "3-chve1-14": [
+  {
+   "id": "3-chve1-14.q1",
+   "q": "किसान पर कौन झपटा?",
+   "options": [
+    "भालू",
+    "शेर",
+    "हाथी",
+    "गीदड़"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "खेत जोतते समय भालू आया।",
+   "topic": "समझौता"
+  },
+  {
+   "id": "3-chve1-14.q2",
+   "q": "पहली बार किसान ने क्या बोया?",
+   "options": [
+    "आलू",
+    "गेहूँ",
+    "गन्ना",
+    "धान"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "भालू ने ऊपर की उपज माँगी थी।",
+   "topic": "आलू"
+  },
+  {
+   "id": "3-chve1-14.q3",
+   "q": "दूसरी बार भालू को क्या मिला?",
+   "options": [
+    "जड़ें",
+    "गेहूँ के दाने",
+    "आलू",
+    "गन्ना"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "गेहूँ के दाने ऊपर होते हैं।",
+   "topic": "गेहूँ"
+  },
+  {
+   "id": "3-chve1-14.q4",
+   "q": "तीसरी बार किसान ने क्या बोया?",
+   "options": [
+    "गन्ना",
+    "आलू",
+    "गाजर",
+    "मूली"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "गन्ने का तना बीच में होता है।",
+   "topic": "गन्ना"
+  },
+  {
+   "id": "3-chve1-14.q5",
+   "q": "‘सिर चकराना’ का अर्थ क्या है?",
+   "options": [
+    "कुछ समझ न आना",
+    "सिर में चोट",
+    "ख़ुश होना",
+    "नाचना"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "भालू उलझन में पड़ गया।",
+   "topic": "गन्ना"
+  }
+ ],
+ "3-chve1-15": [
+  {
+   "id": "3-chve1-15.q1",
+   "q": "कविता ‘भारत’ किसने लिखी?",
+   "options": [
+    "सोहन लाल द्विवेदी",
+    "महादेवी वर्मा",
+    "द्वारिका प्रसाद माहेश्वरी",
+    "प्रकाश मनु"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कविता के नीचे नाम है।",
+   "topic": "प्यारा भारत"
+  },
+  {
+   "id": "3-chve1-15.q2",
+   "q": "कविता में भारत का मुकुट किसे कहा गया है?",
+   "options": [
+    "हिमालय",
+    "गंगा",
+    "समुद्र",
+    "ताजमहल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "मुकुट हिमालय तेरा सुंदर।",
+   "topic": "हिमालय और समुद्र"
+  },
+  {
+   "id": "3-chve1-15.q3",
+   "q": "भारत के चरण कौन धोता है?",
+   "options": [
+    "समुद्र",
+    "गंगा",
+    "बादल",
+    "हिमालय"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "धोता तेरे चरण समुंदर।",
+   "topic": "हिमालय और समुद्र"
+  },
+  {
+   "id": "3-chve1-15.q4",
+   "q": "कविता में किन नदियों की धारा का नाम है?",
+   "options": [
+    "गंगा और यमुना",
+    "नर्मदा और ताप्ती",
+    "कावेरी और कृष्णा",
+    "ब्रह्मपुत्र और सिंधु"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "गंगा यमुना की हैं धारा।",
+   "topic": "नदियाँ और धन"
+  },
+  {
+   "id": "3-chve1-15.q5",
+   "q": "कविता में भारत के कौन-से पुत्र नामी बताए गए हैं?",
+   "options": [
+    "राम और कृष्ण",
+    "अकबर और बीरबल",
+    "सिमरन और सौरभ",
+    "रूपम और अभिषेक"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "राम कृष्ण से अंतर्यामी।",
+   "topic": "यश बढ़ाना"
+  }
+ ],
+ "3-chve1-16": [
+  {
+   "id": "3-chve1-16.q1",
+   "q": "चंद्रयान-3 चाँद के किस भाग पर उतरा?",
+   "options": [
+    "दक्षिणी ध्रुव",
+    "उत्तरी ध्रुव",
+    "बीच में",
+    "चाँद के पीछे बादलों में"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "ऐसा करने वाला भारत पहला देश है।",
+   "topic": "चंद्रयान मिशन"
+  },
+  {
+   "id": "3-chve1-16.q2",
+   "q": "पहले चंद्रयान ने चाँद पर क्या पता लगाया?",
+   "options": [
+    "पानी है",
+    "पेड़ हैं",
+    "लोग रहते हैं",
+    "नदी बहती है"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चाँद के चक्कर लगाकर।",
+   "topic": "पानी की खोज"
+  },
+  {
+   "id": "3-chve1-16.q3",
+   "q": "चंद्रयान-2 के साथ क्या हुआ?",
+   "options": [
+    "खराबी के कारण उतर नहीं पाया",
+    "वहीं रह गया और घर बना",
+    "वापस आ गया",
+    "समुद्र में गिरा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "वैज्ञानिकों ने हार नहीं मानी।",
+   "topic": "हार नहीं मानी"
+  },
+  {
+   "id": "3-chve1-16.q4",
+   "q": "चाँद पर उतरी मशीन का नाम क्या है?",
+   "options": [
+    "विक्रम लैंडर",
+    "मंगलयान",
+    "आर्यभट",
+    "गगनयान"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "विक्रम लैंडर उतरा।",
+   "topic": "विक्रम और प्रज्ञान"
+  },
+  {
+   "id": "3-chve1-16.q5",
+   "q": "चाँद पर घूमकर मिट्टी कौन जाँचता है?",
+   "options": [
+    "प्रज्ञान",
+    "विक्रम",
+    "अध्यापिका",
+    "रेडियो"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "प्रज्ञान रोवर।",
+   "topic": "विक्रम और प्रज्ञान"
+  }
+ ],
+ "3-chve1-17": [
+  {
+   "id": "3-chve1-17.q1",
+   "q": "सिंह का नाम क्या था?",
+   "options": [
+    "खरनखर",
+    "दधिपुच्छ",
+    "शेरू",
+    "मोती"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "जंगल का सिंह खरनखर।",
+   "topic": "भूखा सिंह"
+  },
+  {
+   "id": "3-chve1-17.q2",
+   "q": "माँद में कौन रहता था?",
+   "options": [
+    "दधिपुच्छ सियार",
+    "भालू",
+    "खरगोश",
+    "हिरन"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "वह माँद सियार की थी।",
+   "topic": "भूखा सिंह"
+  },
+  {
+   "id": "3-chve1-17.q3",
+   "q": "सियार को कैसे पता चला कि सिंह भीतर है?",
+   "options": [
+    "पैरों के निशान अंदर गए थे, लौटे नहीं",
+    "सिंह ने आवाज़ दी",
+    "किसी ने बताया",
+    "उसने सिंह को देखा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "निशान देखकर।",
+   "topic": "निशान"
+  },
+  {
+   "id": "3-chve1-17.q4",
+   "q": "सिंह ने उत्तर क्यों दिया?",
+   "options": [
+    "उसने सोचा माँद डर के मारे चुप है",
+    "वह गाना चाहता था",
+    "वह सो रहा था",
+    "सियार उसका मित्र था"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "वह शिकार खोना नहीं चाहता था।",
+   "topic": "सियार का उपाय"
+  },
+  {
+   "id": "3-chve1-17.q5",
+   "q": "कहानी किस पुस्तक से ली गई है?",
+   "options": [
+    "पंचतंत्र की कहानियाँ",
+    "रामायण",
+    "जातक कथाएँ",
+    "अकबर-बीरबल"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "नेशनल बुक ट्रस्ट की ‘पंचतंत्र की कहानियाँ’।",
+   "topic": "बच निकलना"
+  }
+ ],
+ "3-chve1-18": [
+  {
+   "id": "3-chve1-18.q1",
+   "q": "कविता किसने लिखी?",
+   "options": [
+    "द्वारिका प्रसाद माहेश्वरी",
+    "सोहन लाल द्विवेदी",
+    "श्रीनाथ सिंह",
+    "महादेवी वर्मा"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "कविता के नीचे नाम है।",
+   "topic": "कई प्रदेश, एक देश"
+  },
+  {
+   "id": "3-chve1-18.q2",
+   "q": "कविता के अनुसार बोलियाँ कितनी हैं?",
+   "options": [
+    "हज़ार",
+    "एक",
+    "दो",
+    "दस"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "बोलियाँ हज़ार हैं।",
+   "topic": "हज़ार बोलियाँ"
+  },
+  {
+   "id": "3-chve1-18.q3",
+   "q": "अनेक राग होने पर भी क्या एक है?",
+   "options": [
+    "गीत-बोल",
+    "रंग",
+    "कपड़े",
+    "घर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "किंतु गीत-बोल एक।",
+   "topic": "हज़ार बोलियाँ"
+  },
+  {
+   "id": "3-chve1-18.q4",
+   "q": "‘विविध रूप-रंग’ का अर्थ है?",
+   "options": [
+    "अलग-अलग तरह के रूप और रंग",
+    "एक ही रंग",
+    "कोई रंग नहीं",
+    "केवल सफ़ेद"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "हम सब अलग दिखते हैं।",
+   "topic": "विविध रूप-रंग"
+  },
+  {
+   "id": "3-chve1-18.q5",
+   "q": "हम कैसे चल रहे हैं?",
+   "options": [
+    "कदम मिलाकर",
+    "अलग-अलग रास्ते",
+    "पीछे मुड़कर",
+    "रुक-रुक कर"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "चल रहे मिला कदम।",
+   "topic": "कदम मिलाकर"
+  }
+ ],
+ "3-cemm1-1": [
+  {
+   "id": "3-cemm1-1.q1",
+   "q": "How did Deba and Deep keep track of their cows?",
+   "options": [
+    "One mark on the wall for each cow",
+    "They counted aloud to 100",
+    "They tied bells",
+    "They asked a neighbour"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Each cow leaving got one mark.",
+   "topic": "Marks for counting"
+  },
+  {
+   "id": "3-cemm1-1.q2",
+   "q": "Two marks were left after all cows returned. What does this mean?",
+   "options": [
+    "Two cows had not come back",
+    "Two extra cows came",
+    "All cows came back",
+    "They made a mistake in the morning"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Each returning cow strikes out one mark.",
+   "topic": "Marks for counting"
+  },
+  {
+   "id": "3-cemm1-1.q3",
+   "q": "Which animal name has the most letters: tiger, elephant, goat, rat?",
+   "options": [
+    "elephant",
+    "tiger",
+    "goat",
+    "rat"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "elephant has 8 letters.",
+   "topic": "Longest and shortest names"
+  },
+  {
+   "id": "3-cemm1-1.q4",
+   "q": "Which animal name has the fewest letters: ox, dog, lion, deer?",
+   "options": [
+    "ox",
+    "dog",
+    "lion",
+    "deer"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "ox has only 2 letters.",
+   "topic": "Longest and shortest names"
+  },
+  {
+   "id": "3-cemm1-1.q5",
+   "q": "How many letters are in the number name 'Forty Three' (not counting the space)?",
+   "options": [
+    "10",
+    "8",
+    "11",
+    "12"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "F-o-r-t-y (5) + T-h-r-e-e (5) = 10.",
+   "topic": "Number names"
+  }
+ ],
+ "3-cemm1-2": [
+  {
+   "id": "3-cemm1-2.q1",
+   "q": "A dice is shaped like a…",
+   "options": [
+    "cube",
+    "cone",
+    "cylinder",
+    "sphere"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "All six faces of a cube are squares.",
+   "topic": "Solid shapes"
+  },
+  {
+   "id": "3-cemm1-2.q2",
+   "q": "A birthday cap is shaped like a…",
+   "options": [
+    "cone",
+    "cube",
+    "cuboid",
+    "cylinder"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A cone has one pointed corner.",
+   "topic": "Solid shapes"
+  },
+  {
+   "id": "3-cemm1-2.q3",
+   "q": "A water bottle or tin can is shaped like a…",
+   "options": [
+    "cylinder",
+    "cone",
+    "cube",
+    "cuboid"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It has two flat round faces and a curved face.",
+   "topic": "Solid shapes"
+  },
+  {
+   "id": "3-cemm1-2.q4",
+   "q": "The line where two faces of a box meet is called…",
+   "options": [
+    "an edge",
+    "a face",
+    "a corner",
+    "a dot"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Two faces meet at an edge.",
+   "topic": "Faces, edges, corners"
+  },
+  {
+   "id": "3-cemm1-2.q5",
+   "q": "Which shape has curved edges?",
+   "options": [
+    "cylinder",
+    "cube",
+    "cuboid",
+    "a matchbox"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A cylinder's round faces have curved edges.",
+   "topic": "Straight and curved"
+  }
+ ],
+ "3-cemm1-3": [
+  {
+   "id": "3-cemm1-3.q1",
+   "q": "How many symbols do we use to write all numbers?",
+   "options": [
+    "10",
+    "5",
+    "20",
+    "100"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The symbols 0 to 9.",
+   "topic": "Ten symbols"
+  },
+  {
+   "id": "3-cemm1-3.q2",
+   "q": "Who invented the way of writing numbers with ten symbols?",
+   "options": [
+    "The ancient Indians",
+    "The Romans",
+    "The Chinese",
+    "Computers"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It is one of the greatest inventions in history.",
+   "topic": "Ten symbols"
+  },
+  {
+   "id": "3-cemm1-3.q3",
+   "q": "One more than 99 is…",
+   "options": [
+    "100",
+    "90",
+    "98",
+    "109"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "99 and one more makes 100.",
+   "topic": "Making 100"
+  },
+  {
+   "id": "3-cemm1-3.q4",
+   "q": "65 and ___ make 100.",
+   "options": [
+    "35",
+    "45",
+    "25",
+    "40"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "65 + 35 = 100.",
+   "topic": "Making 100"
+  },
+  {
+   "id": "3-cemm1-3.q5",
+   "q": "One clap, two snaps and three pats show which number?",
+   "options": [
+    "123",
+    "321",
+    "132",
+    "6"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1 hundred, 2 tens, 3 ones.",
+   "topic": "Clap, snap, pat"
+  }
+ ],
+ "3-cemm1-4": [
+  {
+   "id": "3-cemm1-4.q1",
+   "q": "Nandini had 7 balushahis and Chirag had 5. How many in all?",
+   "options": [
+    "12",
+    "2",
+    "11",
+    "13"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "7 + 5 = 12.",
+   "topic": "Adding on a ginladi"
+  },
+  {
+   "id": "3-cemm1-4.q2",
+   "q": "They had 15 stamps and Nani Maa gave 7 more. How many now?",
+   "options": [
+    "22",
+    "8",
+    "21",
+    "23"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "15 + 7 = 22.",
+   "topic": "Adding on a ginladi"
+  },
+  {
+   "id": "3-cemm1-4.q3",
+   "q": "Of 52 stamps, 37 show famous people. How many show monuments?",
+   "options": [
+    "15",
+    "25",
+    "89",
+    "14"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "52 − 37 = 15.",
+   "topic": "Taking away"
+  },
+  {
+   "id": "3-cemm1-4.q4",
+   "q": "Nani Maa picked 25 red and 36 white radishes. How many in all?",
+   "options": [
+    "61",
+    "51",
+    "11",
+    "60"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "25 + 36 = 61.",
+   "topic": "Adding on a ginladi"
+  },
+  {
+   "id": "3-cemm1-4.q5",
+   "q": "A box has 100 vegetables; 65 are tomatoes. How many carrots?",
+   "options": [
+    "35",
+    "45",
+    "65",
+    "165"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "100 − 65 = 35.",
+   "topic": "Hidden number trick"
+  }
+ ],
+ "3-cemm1-5": [
+  {
+   "id": "3-cemm1-5.q1",
+   "q": "Tracing the faces of a matchbox gives…",
+   "options": [
+    "rectangles",
+    "circles",
+    "triangles",
+    "only one square"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A matchbox is a cuboid with rectangular faces.",
+   "topic": "Rectangle and square"
+  },
+  {
+   "id": "3-cemm1-5.q2",
+   "q": "Every corner of a square is…",
+   "options": [
+    "a square corner",
+    "less than a square corner",
+    "more than a square corner",
+    "curved"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Squares have four square corners.",
+   "topic": "Square corners"
+  },
+  {
+   "id": "3-cemm1-5.q3",
+   "q": "When a cardboard box is opened flat, what shapes do we mostly see?",
+   "options": [
+    "Rectangles and squares",
+    "Circles",
+    "Stars",
+    "Ovals"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Each face is flat with straight edges.",
+   "topic": "Opened boxes"
+  },
+  {
+   "id": "3-cemm1-5.q4",
+   "q": "A circle is made with…",
+   "options": [
+    "a curved line",
+    "straight lines",
+    "square corners",
+    "four sides"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A circle has no straight edges.",
+   "topic": "Rangoli shapes"
+  },
+  {
+   "id": "3-cemm1-5.q5",
+   "q": "A square cut along its diagonals gives how many triangles?",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "8"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The book cuts a square into 4 triangles.",
+   "topic": "Rectangle and square"
+  }
+ ],
+ "3-cemm1-6": [
+  {
+   "id": "3-cemm1-6.q1",
+   "q": "200 and 50 more is…",
+   "options": [
+    "250",
+    "205",
+    "25",
+    "2050"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The triangles were 250.",
+   "topic": "Counting in tens"
+  },
+  {
+   "id": "3-cemm1-6.q2",
+   "q": "What comes just after 299?",
+   "options": [
+    "300",
+    "290",
+    "2100",
+    "301"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "299 + 1 = 300.",
+   "topic": "Up to 300"
+  },
+  {
+   "id": "3-cemm1-6.q3",
+   "q": "200 and 35 more is…",
+   "options": [
+    "235",
+    "2035",
+    "253",
+    "35"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "200 + 35 = 235.",
+   "topic": "Number sentences"
+  },
+  {
+   "id": "3-cemm1-6.q4",
+   "q": "15 less than 250 is…",
+   "options": [
+    "235",
+    "265",
+    "215",
+    "225"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "250 − 15 = 235.",
+   "topic": "Number sentences"
+  },
+  {
+   "id": "3-cemm1-6.q5",
+   "q": "235 lies between…",
+   "options": [
+    "200 and 250",
+    "250 and 300",
+    "100 and 150",
+    "300 and 350"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "235 is more than 200 and less than 250.",
+   "topic": "Number line"
+  }
+ ],
+ "3-cemm1-7": [
+  {
+   "id": "3-cemm1-7.q1",
+   "q": "Each rakhi needs 2 threads. How many threads for 5 rakhis?",
+   "options": [
+    "10",
+    "7",
+    "2",
+    "25"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "5 × 2 = 10.",
+   "topic": "Repeated addition"
+  },
+  {
+   "id": "3-cemm1-7.q2",
+   "q": "Each rakhi needs 4 beads. How many beads for 5 rakhis?",
+   "options": [
+    "20",
+    "9",
+    "16",
+    "45"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "5 × 4 = 20.",
+   "topic": "Repeated addition"
+  },
+  {
+   "id": "3-cemm1-7.q3",
+   "q": "2 + 2 + 2 + 2 + 2 can be written as…",
+   "options": [
+    "5 × 2",
+    "2 × 2",
+    "5 + 2",
+    "2 − 5"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Five times two.",
+   "topic": "Multiplication sign"
+  },
+  {
+   "id": "3-cemm1-7.q4",
+   "q": "A laddoo box has 3 rows of 3. How many laddoos?",
+   "options": [
+    "9",
+    "6",
+    "3",
+    "33"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "3 × 3 = 9.",
+   "topic": "Arrays"
+  },
+  {
+   "id": "3-cemm1-7.q5",
+   "q": "Two boxes of 9 laddoos make…",
+   "options": [
+    "18",
+    "11",
+    "9",
+    "29"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "2 × 9 = 18.",
+   "topic": "Same answer, different groups"
+  }
+ ],
+ "3-cemm1-8": [
+  {
+   "id": "3-cemm1-8.q1",
+   "q": "When one whole is shared equally between 2 people, each gets…",
+   "options": [
+    "a half",
+    "a whole",
+    "a quarter",
+    "nothing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Each equal share of two is a half.",
+   "topic": "Half"
+  },
+  {
+   "id": "3-cemm1-8.q2",
+   "q": "How many halves make one whole?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Two halves make a whole.",
+   "topic": "Half"
+  },
+  {
+   "id": "3-cemm1-8.q3",
+   "q": "How can Shabnam check if two pieces are equal?",
+   "options": [
+    "Fold one over the other",
+    "Smell them",
+    "Count the crumbs",
+    "Ask the teacher only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Equal halves fit exactly.",
+   "topic": "Checking by folding"
+  },
+  {
+   "id": "3-cemm1-8.q4",
+   "q": "If a chikki is eaten from 3 sides, what is left?",
+   "options": [
+    "Less than half",
+    "More than half",
+    "Exactly half",
+    "All of it"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The book asks to tick less than half.",
+   "topic": "Many ways to halve"
+  },
+  {
+   "id": "3-cemm1-8.q5",
+   "q": "Was Amit's way of sharing with Bala fair?",
+   "options": [
+    "No",
+    "Yes",
+    "Only in summer",
+    "Only at night"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Amit took all the useful parts.",
+   "topic": "Fair or not?"
+  }
+ ],
+ "3-cemm1-9": [
+  {
+   "id": "3-cemm1-9.q1",
+   "q": "How many crows did Birbal say were in the city?",
+   "options": [
+    "963",
+    "369",
+    "900",
+    "1000"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nine hundred and sixty three.",
+   "topic": "Birbal's count"
+  },
+  {
+   "id": "3-cemm1-9.q2",
+   "q": "How many hundreds are in 832?",
+   "options": [
+    "8",
+    "3",
+    "2",
+    "83"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "832 = 8 hundreds, 3 tens, 2 ones.",
+   "topic": "Tiles"
+  },
+  {
+   "id": "3-cemm1-9.q3",
+   "q": "468 lies between which neighbouring tens?",
+   "options": [
+    "460 and 470",
+    "400 and 500",
+    "450 and 500",
+    "470 and 480"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "468 is just before 470.",
+   "topic": "Neighbours"
+  },
+  {
+   "id": "3-cemm1-9.q4",
+   "q": "Which comes next when counting in hundreds: 700, 800, 900, …?",
+   "options": [
+    "1000",
+    "910",
+    "990",
+    "100"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Nine hundred and one more hundred is 1000.",
+   "topic": "Up to 1000"
+  },
+  {
+   "id": "3-cemm1-9.q5",
+   "q": "504 has how many tens?",
+   "options": [
+    "0",
+    "5",
+    "4",
+    "50"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "504 = 5 hundreds, 0 tens, 4 ones.",
+   "topic": "Tiles"
+  }
+ ],
+ "3-cemm1-10": [
+  {
+   "id": "3-cemm1-10.q1",
+   "q": "Leena and Adi measure the same table with hand spans. Will they get the same number?",
+   "options": [
+    "Not always, their hand spans differ",
+    "Always yes",
+    "Only on Monday",
+    "Only if the table is red"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Hand spans are different sizes.",
+   "topic": "Different answers"
+  },
+  {
+   "id": "3-cemm1-10.q2",
+   "q": "Which of these is a standard unit of length?",
+   "options": [
+    "metre",
+    "hand span",
+    "footstep",
+    "paper string"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Everyone's metre is the same.",
+   "topic": "Metre"
+  },
+  {
+   "id": "3-cemm1-10.q3",
+   "q": "To find the longest string, you should…",
+   "options": [
+    "place the strings side by side from one end",
+    "count their colours",
+    "weigh them",
+    "fold them randomly"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Start all strings at the same point.",
+   "topic": "Longest and shortest"
+  },
+  {
+   "id": "3-cemm1-10.q4",
+   "q": "What tool is used to make a metre-long rope?",
+   "options": [
+    "A metre rod or tape",
+    "A clock",
+    "A balance",
+    "A cup"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The book uses a metre rod or inch tape.",
+   "topic": "Metre"
+  },
+  {
+   "id": "3-cemm1-10.q5",
+   "q": "Shelly measures the door with…",
+   "options": [
+    "a paper string or footsteps (informal tools)",
+    "a thermometer",
+    "a calendar",
+    "a weighing scale"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The picture shows informal ways of measuring.",
+   "topic": "Informal units"
+  }
+ ],
+ "3-cemm1-11": [
+  {
+   "id": "3-cemm1-11.q1",
+   "q": "Why did Chintu refuse the juice challenge?",
+   "options": [
+    "The 6 glasses were big",
+    "He did not like juice",
+    "The juice was free",
+    "He was asleep"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A bigger glass means fewer glasses for the same amount.",
+   "topic": "Holding more"
+  },
+  {
+   "id": "3-cemm1-11.q2",
+   "q": "How did Ritu's sister find who drank the most milk?",
+   "options": [
+    "She poured each into same-sized glasses",
+    "She asked them",
+    "She weighed the children",
+    "She looked at the glass colours"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Same-sized glasses make comparing fair.",
+   "topic": "Holding more"
+  },
+  {
+   "id": "3-cemm1-11.q3",
+   "q": "Milk is measured using a…",
+   "options": [
+    "1 litre measure",
+    "metre rod",
+    "clock",
+    "calendar"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The milkman uses a litre measure.",
+   "topic": "1 litre"
+  },
+  {
+   "id": "3-cemm1-11.q4",
+   "q": "Which is usually heavier: a school bag or a pencil?",
+   "options": [
+    "School bag",
+    "Pencil",
+    "Both the same",
+    "Neither"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A school bag weighs more.",
+   "topic": "Heavier and lighter"
+  },
+  {
+   "id": "3-cemm1-11.q5",
+   "q": "Packets of sugar or flour often show which weight?",
+   "options": [
+    "1 kilogram",
+    "1 metre",
+    "1 litre",
+    "1 hour"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Weight is in kilograms.",
+   "topic": "Heavier and lighter"
+  }
+ ],
+ "3-cemm1-12": [
+  {
+   "id": "3-cemm1-12.q1",
+   "q": "Kishan had 364 saplings and brought 52 more. How many now?",
+   "options": [
+    "416",
+    "312",
+    "406",
+    "3652"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "364 + 52 = 416.",
+   "topic": "Carrying"
+  },
+  {
+   "id": "3-cemm1-12.q2",
+   "q": "An order is for 230 saplings; 75 are packed. How many more to pack?",
+   "options": [
+    "155",
+    "165",
+    "305",
+    "145"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "230 − 75 = 155.",
+   "topic": "Borrowing"
+  },
+  {
+   "id": "3-cemm1-12.q3",
+   "q": "10 tens make…",
+   "options": [
+    "1 hundred",
+    "1 ten",
+    "10 ones",
+    "1 thousand"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Combine 10 tens to form 1 hundred.",
+   "topic": "Carrying"
+  },
+  {
+   "id": "3-cemm1-12.q4",
+   "q": "To take 5 ones from 0 ones, we…",
+   "options": [
+    "change 1 ten into 10 ones",
+    "add 5",
+    "skip it",
+    "write 0"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Regroup a ten.",
+   "topic": "Borrowing"
+  },
+  {
+   "id": "3-cemm1-12.q5",
+   "q": "336 + 2 = ?",
+   "options": [
+    "338",
+    "334",
+    "356",
+    "3362"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Add 2 to the ones.",
+   "topic": "Box diagram"
+  }
+ ],
+ "3-cemm1-13": [
+  {
+   "id": "3-cemm1-13.q1",
+   "q": "How many months are there in a year?",
+   "options": [
+    "12",
+    "7",
+    "10",
+    "52"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "January to December.",
+   "topic": "Calendar"
+  },
+  {
+   "id": "3-cemm1-13.q2",
+   "q": "Which month has fewer than 30 days?",
+   "options": [
+    "February",
+    "July",
+    "March",
+    "December"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "February has 28 or 29 days.",
+   "topic": "Months"
+  },
+  {
+   "id": "3-cemm1-13.q3",
+   "q": "Hetal started breakfast at 7:00 and finished at 7:15. How long did she take?",
+   "options": [
+    "15 minutes",
+    "7 minutes",
+    "1 hour",
+    "30 minutes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "From 7:00 to 7:15 is 15 minutes.",
+   "topic": "Clock"
+  },
+  {
+   "id": "3-cemm1-13.q4",
+   "q": "Half past 8 is the same as…",
+   "options": [
+    "8:30",
+    "8:15",
+    "8:45",
+    "9:30"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Half an hour is 30 minutes.",
+   "topic": "Clock"
+  },
+  {
+   "id": "3-cemm1-13.q5",
+   "q": "A school closes on July 7 for 15 days. It opens on…",
+   "options": [
+    "July 22",
+    "July 15",
+    "July 21",
+    "August 7"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "7 + 15 = 22.",
+   "topic": "July and January"
+  }
+ ],
+ "3-cemm1-14": [
+  {
+   "id": "3-cemm1-14.q1",
+   "q": "Where is the Surajkund fair held?",
+   "options": [
+    "Faridabad district, Haryana",
+    "Mumbai",
+    "Kolkata",
+    "Chennai"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Soni and Avi go to Surajkund in Haryana.",
+   "topic": "Surajkund fair"
+  },
+  {
+   "id": "3-cemm1-14.q2",
+   "q": "A mala is symmetrical when…",
+   "options": [
+    "its two halves are exactly the same",
+    "it has one colour",
+    "it is long",
+    "it has 100 beads"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Matching halves mean symmetry.",
+   "topic": "Symmetry"
+  },
+  {
+   "id": "3-cemm1-14.q3",
+   "q": "How many beads of each colour did they use in the first malas?",
+   "options": [
+    "4 and 4",
+    "8 and 0",
+    "2 and 6",
+    "5 and 3"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "8 beads, 4 of one colour and 4 of another.",
+   "topic": "Symmetry"
+  },
+  {
+   "id": "3-cemm1-14.q4",
+   "q": "Kolam is a floor design from which state's stall?",
+   "options": [
+    "Tamil Nadu",
+    "Punjab",
+    "Assam",
+    "Gujarat"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Amma was making kolam at the Tamil Nadu stall.",
+   "topic": "Kolam"
+  },
+  {
+   "id": "3-cemm1-14.q5",
+   "q": "Which letter looks the same from left and right?",
+   "options": [
+    "A",
+    "F",
+    "J",
+    "G"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A has matching halves.",
+   "topic": "Symmetry"
+  }
+ ],
+ "3-ceev1-1": [
+  {
+   "id": "3-ceev1-1.q1",
+   "q": "What is the name of Bela's dog?",
+   "options": [
+    "Shiru",
+    "Moti",
+    "Tommy",
+    "Bishu"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shiru is a member of the family.",
+   "topic": "Caring for animals"
+  },
+  {
+   "id": "3-ceev1-1.q2",
+   "q": "Who is the youngest in Bela's family?",
+   "options": [
+    "Bishu",
+    "Banku",
+    "Bela",
+    "Dadaji"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They play peek-a-boo with little Bishu.",
+   "topic": "Bela's family"
+  },
+  {
+   "id": "3-ceev1-1.q3",
+   "q": "Chhupan-chhupai is another name for…",
+   "options": [
+    "hide and seek",
+    "kabaddi",
+    "cricket",
+    "chess"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Children hide and one finds them.",
+   "topic": "Playing together"
+  },
+  {
+   "id": "3-ceev1-1.q4",
+   "q": "What does Dadiji make on rainy days?",
+   "options": [
+    "Hot pakodas and tea",
+    "Ice cream",
+    "Cold drinks",
+    "Salad"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The family eats pakodas together.",
+   "topic": "Playing together"
+  },
+  {
+   "id": "3-ceev1-1.q5",
+   "q": "A mother's sister is often called…",
+   "options": [
+    "Mausi",
+    "Bua",
+    "Chachi",
+    "Mami"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The book's example: Urmila, mother's sister, called Mausi.",
+   "topic": "Big and small families"
+  }
+ ],
+ "3-ceev1-2": [
+  {
+   "id": "3-ceev1-2.q1",
+   "q": "How did Nita's family travel to the mela?",
+   "options": [
+    "By bus",
+    "By aeroplane",
+    "By boat",
+    "On horses"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bus number 401 took them.",
+   "topic": "Travelling safely"
+  },
+  {
+   "id": "3-ceev1-2.q2",
+   "q": "Where did Dadiji sit on the bus?",
+   "options": [
+    "In the seat reserved for older people",
+    "On the floor",
+    "Next to the driver's door",
+    "On the roof"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Buses keep seats for older people.",
+   "topic": "Caring for elders"
+  },
+  {
+   "id": "3-ceev1-2.q3",
+   "q": "If a child is lost at the mela, where should they go?",
+   "options": [
+    "The Lost and Found booth",
+    "The giant wheel",
+    "The sweet stall",
+    "The car park"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Volunteers there help reunite families.",
+   "topic": "Mela helpers"
+  },
+  {
+   "id": "3-ceev1-2.q4",
+   "q": "What did the children do before eating?",
+   "options": [
+    "Washed their hands",
+    "Took a nap",
+    "Bought toys",
+    "Rode the merry-go-round"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Mohan Chacha reminded them.",
+   "topic": "Good habits"
+  },
+  {
+   "id": "3-ceev1-2.q5",
+   "q": "How often is the Kumbh Mela held at a place?",
+   "options": [
+    "Once every 12 years",
+    "Every year",
+    "Every week",
+    "Every 100 years"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It is the world's biggest gathering.",
+   "topic": "Mela helpers"
+  }
+ ],
+ "3-ceev1-3": [
+  {
+   "id": "3-ceev1-3.q1",
+   "q": "Where does Rishi come from?",
+   "options": [
+    "Jammu",
+    "Kerala",
+    "Assam",
+    "Goa"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rishi travels from Jammu to the Himalayas.",
+   "topic": "Spring festivals"
+  },
+  {
+   "id": "3-ceev1-3.q2",
+   "q": "What flower did Nonikaa point to?",
+   "options": [
+    "Tulip",
+    "Lotus",
+    "Sunflower",
+    "Lily"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Kashmir has a tulip festival.",
+   "topic": "Flowers"
+  },
+  {
+   "id": "3-ceev1-3.q3",
+   "q": "Buransh is another name for…",
+   "options": [
+    "rhododendron",
+    "rose",
+    "tulip",
+    "marigold"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Red buransh flowers bloom in spring.",
+   "topic": "Flowers"
+  },
+  {
+   "id": "3-ceev1-3.q4",
+   "q": "Which festival in Kerala uses yellow amaltas flowers?",
+   "options": [
+    "Vishu",
+    "Bihu",
+    "Lohri",
+    "Holi"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Vishu Kani marks the Malayali new year.",
+   "topic": "Spring festivals"
+  },
+  {
+   "id": "3-ceev1-3.q5",
+   "q": "Thekua is prepared during which festival?",
+   "options": [
+    "Chhath Puja",
+    "Christmas",
+    "Onam",
+    "Eid-ul-Fitr"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The book's matching table starts with this.",
+   "topic": "Festival foods"
+  }
+ ],
+ "3-ceev1-4": [
+  {
+   "id": "3-ceev1-4.q1",
+   "q": "Which of these is a shrub?",
+   "options": [
+    "Tulsi (holy basil)",
+    "Banyan",
+    "Wheat",
+    "Pumpkin"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Tulsi has several woody stems close to the ground.",
+   "topic": "Shrubs"
+  },
+  {
+   "id": "3-ceev1-4.q2",
+   "q": "Rice, wheat and ragi are seeds of…",
+   "options": [
+    "grasses",
+    "trees",
+    "climbers",
+    "shrubs"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Grains are seeds of large grasses.",
+   "topic": "Herbs and grasses"
+  },
+  {
+   "id": "3-ceev1-4.q3",
+   "q": "Toor, moong and urad dal are seeds of…",
+   "options": [
+    "shrubs",
+    "grasses",
+    "creepers",
+    "trees"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Pulses are seeds of shrubs.",
+   "topic": "Shrubs"
+  },
+  {
+   "id": "3-ceev1-4.q4",
+   "q": "A pumpkin plant that spreads on the ground is a…",
+   "options": [
+    "creeper",
+    "climber",
+    "tree",
+    "shrub"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Creepers grow along the ground.",
+   "topic": "Climbers and creepers"
+  },
+  {
+   "id": "3-ceev1-4.q5",
+   "q": "Which plant is a tall grass?",
+   "options": [
+    "Bamboo",
+    "Neem",
+    "Rose",
+    "Jasmine"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bamboo and sugarcane are tall grasses.",
+   "topic": "Herbs and grasses"
+  }
+ ],
+ "3-ceev1-5": [
+  {
+   "id": "3-ceev1-5.q1",
+   "q": "What is soil made of?",
+   "options": [
+    "Broken rocks, old leaves, roots and tiny creatures",
+    "Only sand",
+    "Only water",
+    "Plastic"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Soil is the topmost layer of the Earth.",
+   "topic": "Life in the soil"
+  },
+  {
+   "id": "3-ceev1-5.q2",
+   "q": "Which animal comes out of wet soil after rain?",
+   "options": [
+    "Earthworm",
+    "Camel",
+    "Owl",
+    "Leopard"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Earthworms and millipedes appear in wet soil.",
+   "topic": "Life in the soil"
+  },
+  {
+   "id": "3-ceev1-5.q3",
+   "q": "Which bird stitches leaves to build its nest?",
+   "options": [
+    "Tailorbird",
+    "Crow",
+    "Pigeon",
+    "Owl"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It is named for its stitching.",
+   "topic": "Plant parts as food and shelter"
+  },
+  {
+   "id": "3-ceev1-5.q4",
+   "q": "Sunbirds and butterflies drink…",
+   "options": [
+    "nectar from flowers",
+    "milk",
+    "rainwater from puddles only",
+    "tea"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They visit flowers.",
+   "topic": "Plant parts as food and shelter"
+  },
+  {
+   "id": "3-ceev1-5.q5",
+   "q": "What sound does a pigeon make, as shown in the book?",
+   "options": [
+    "Gutru gu",
+    "Caw caw",
+    "Kuhu",
+    "Moo"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The table's example.",
+   "topic": "Bird sounds"
+  }
+ ],
+ "3-ceev1-6": [
+  {
+   "id": "3-ceev1-6.q1",
+   "q": "What did the monkey throw away after eating a mango?",
+   "options": [
+    "The seed",
+    "The tree",
+    "A stone",
+    "A leaf"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A new plant can grow from the seed.",
+   "topic": "Seeds spread"
+  },
+  {
+   "id": "3-ceev1-6.q2",
+   "q": "How do squirrels plant trees?",
+   "options": [
+    "They bury nuts and forget them",
+    "They water seeds",
+    "They dig wells",
+    "They carry pots"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Thousands of trees grow this way.",
+   "topic": "Seeds spread"
+  },
+  {
+   "id": "3-ceev1-6.q3",
+   "q": "Which of these do we get from plants?",
+   "options": [
+    "Medicine and fibre",
+    "Milk",
+    "Eggs",
+    "Wool"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Plants also give wood, fruit and fresh air.",
+   "topic": "Gifts of plants"
+  },
+  {
+   "id": "3-ceev1-6.q4",
+   "q": "Animals make soil fertile through…",
+   "options": [
+    "their waste",
+    "their sounds",
+    "their colours",
+    "sleeping"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Animal waste helps plants grow.",
+   "topic": "Seeds spread"
+  },
+  {
+   "id": "3-ceev1-6.q5",
+   "q": "What should we do if we are scared of an animal?",
+   "options": [
+    "Not hurt it and keep a safe distance",
+    "Throw stones",
+    "Chase it",
+    "Shout at it"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Animals generally do not hurt unless threatened.",
+   "topic": "Sharing our homes"
+  }
+ ],
+ "3-ceev1-7": [
+  {
+   "id": "3-ceev1-7.q1",
+   "q": "Where does water in wells come from?",
+   "options": [
+    "Water stored under the ground",
+    "The sky directly",
+    "The sea only",
+    "Water tanks on roofs"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rainwater soaks in and is stored underground.",
+   "topic": "Where rainwater goes"
+  },
+  {
+   "id": "3-ceev1-7.q2",
+   "q": "Surya and Barkha found the water for their taps came from…",
+   "options": [
+    "a tank on the roof",
+    "a river in the kitchen",
+    "the clouds",
+    "a bottle"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "They followed the pipes.",
+   "topic": "Water at home"
+  },
+  {
+   "id": "3-ceev1-7.q3",
+   "q": "What did they use when the pipeline burst?",
+   "options": [
+    "Two buckets of stored water",
+    "Juice",
+    "Sea water",
+    "Nothing at all"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Storing water helps on dry days.",
+   "topic": "Storing water"
+  },
+  {
+   "id": "3-ceev1-7.q4",
+   "q": "A surahi is a pot made of…",
+   "options": [
+    "clay",
+    "glass",
+    "plastic",
+    "paper"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Clay keeps water cool.",
+   "topic": "Storing water"
+  },
+  {
+   "id": "3-ceev1-7.q5",
+   "q": "What riddle answer 'comes down but never goes up'?",
+   "options": [
+    "Rain",
+    "Smoke",
+    "A kite",
+    "A bird"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The chapter opens with this riddle.",
+   "topic": "Rain"
+  }
+ ],
+ "3-ceev1-8": [
+  {
+   "id": "3-ceev1-8.q1",
+   "q": "What did Shirin eat at first?",
+   "options": [
+    "Only rice and potatoes",
+    "Many vegetables",
+    "Fruits and nuts",
+    "Only milk"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "She liked only rice and potatoes.",
+   "topic": "Shirin's story"
+  },
+  {
+   "id": "3-ceev1-8.q2",
+   "q": "What did the champion advise Shirin?",
+   "options": [
+    "Practise and eat a variety of healthy food",
+    "Stop running",
+    "Eat more sweets",
+    "Skip meals"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A balanced diet and practice.",
+   "topic": "Shirin's story"
+  },
+  {
+   "id": "3-ceev1-8.q3",
+   "q": "What happened after Shirin changed her food?",
+   "options": [
+    "She felt energetic and won a medal",
+    "She stopped running",
+    "She fell sick more",
+    "Nothing changed"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "She ran faster than before.",
+   "topic": "Shirin's story"
+  },
+  {
+   "id": "3-ceev1-8.q4",
+   "q": "How many dishes are in chhappan bhog?",
+   "options": [
+    "56",
+    "6",
+    "10",
+    "100"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Chhappan means fifty-six.",
+   "topic": "Why we eat"
+  },
+  {
+   "id": "3-ceev1-8.q5",
+   "q": "Which is a summer food?",
+   "options": [
+    "Kulfi and coconut water",
+    "Hot soup",
+    "Stew",
+    "Hot drinks"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Cool foods suit hot days.",
+   "topic": "Seasonal food"
+  }
+ ],
+ "3-ceev1-9": [
+  {
+   "id": "3-ceev1-9.q1",
+   "q": "How many times a day should we brush our teeth?",
+   "options": [
+    "Twice",
+    "Once a week",
+    "Never",
+    "Ten times"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Once after waking and once before bed.",
+   "topic": "Clean habits"
+  },
+  {
+   "id": "3-ceev1-9.q2",
+   "q": "What did Moyna's Dadu use to clean his teeth?",
+   "options": [
+    "Neem or babool twigs",
+    "Sand",
+    "Soap",
+    "A spoon"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "This is called datun.",
+   "topic": "Datun"
+  },
+  {
+   "id": "3-ceev1-9.q3",
+   "q": "How many glasses of water should we drink in a day?",
+   "options": [
+    "6 to 8",
+    "1",
+    "20",
+    "None"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The book lists 6–8 glasses.",
+   "topic": "Water and sleep"
+  },
+  {
+   "id": "3-ceev1-9.q4",
+   "q": "How long should we sleep?",
+   "options": [
+    "At least 8 hours",
+    "2 hours",
+    "Only in the afternoon",
+    "No sleep is needed"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Good sleep keeps us healthy.",
+   "topic": "Water and sleep"
+  },
+  {
+   "id": "3-ceev1-9.q5",
+   "q": "Why do monkeys groom each other?",
+   "options": [
+    "To keep their bodies free of insects",
+    "To fight",
+    "To sleep",
+    "To play music"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Animals keep clean too.",
+   "topic": "Clean habits"
+  }
+ ],
+ "3-ceev1-10": [
+  {
+   "id": "3-ceev1-10.q1",
+   "q": "Where do metals come from?",
+   "options": [
+    "Ores dug from inside the Earth",
+    "Trees",
+    "Clouds",
+    "Plastic"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Metals are extracted from ores.",
+   "topic": "Metals"
+  },
+  {
+   "id": "3-ceev1-10.q2",
+   "q": "Steel and brass are called…",
+   "options": [
+    "alloys",
+    "woods",
+    "glasses",
+    "plastics"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Alloys are mixtures of metals.",
+   "topic": "Metals"
+  },
+  {
+   "id": "3-ceev1-10.q3",
+   "q": "Things we can see through clearly are called…",
+   "options": [
+    "transparent",
+    "opaque",
+    "heavy",
+    "metal"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Most glass is transparent.",
+   "topic": "Transparent"
+  },
+  {
+   "id": "3-ceev1-10.q4",
+   "q": "Wood is…",
+   "options": [
+    "opaque",
+    "transparent",
+    "see-through",
+    "a metal"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "We cannot see through wood.",
+   "topic": "Opaque"
+  },
+  {
+   "id": "3-ceev1-10.q5",
+   "q": "What should we never do?",
+   "options": [
+    "Look at the sun directly",
+    "Look through a window",
+    "Touch a desk",
+    "Read a book"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It harms the eyes.",
+   "topic": "Transparent"
+  }
+ ],
+ "3-ceev1-11": [
+  {
+   "id": "3-ceev1-11.q1",
+   "q": "What is a potter's oven called?",
+   "options": [
+    "Kiln",
+    "Wheel",
+    "Mould",
+    "Tandoor"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The kiln bakes the pots.",
+   "topic": "Kiln"
+  },
+  {
+   "id": "3-ceev1-11.q2",
+   "q": "On what does the potter shape the clay?",
+   "options": [
+    "A spinning wheel",
+    "A table fan",
+    "A cooking pan",
+    "A blackboard"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The potter's wheel spins.",
+   "topic": "Potter's work"
+  },
+  {
+   "id": "3-ceev1-11.q3",
+   "q": "What was Mini's favourite clay item?",
+   "options": [
+    "Her piggy bank",
+    "A brick",
+    "A cup",
+    "A lamp"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "She painted patterns and saved money in it.",
+   "topic": "Patterns"
+  },
+  {
+   "id": "3-ceev1-11.q4",
+   "q": "How are bricks given their shape?",
+   "options": [
+    "In moulds",
+    "By spinning",
+    "By folding",
+    "By cutting cloth"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Like idli or kulfi moulds.",
+   "topic": "Bricks"
+  },
+  {
+   "id": "3-ceev1-11.q5",
+   "q": "Which animal has stripes as a pattern?",
+   "options": [
+    "Zebra",
+    "Elephant",
+    "Crow",
+    "Earthworm"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Patterns are found on animals.",
+   "topic": "Patterns"
+  }
+ ],
+ "3-ceev1-12": [
+  {
+   "id": "3-ceev1-12.q1",
+   "q": "Why is plastic waste dangerous to cows?",
+   "options": [
+    "They can die eating plastic mixed with food",
+    "It makes them fly",
+    "It gives them milk",
+    "It cleans them"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Animals eat plastic by mistake.",
+   "topic": "Harm from litter"
+  },
+  {
+   "id": "3-ceev1-12.q2",
+   "q": "What is the first rule of managing waste?",
+   "options": [
+    "Reduce the waste we create",
+    "Burn everything",
+    "Throw it on the road",
+    "Buy more things"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Reduce comes first.",
+   "topic": "Reduce"
+  },
+  {
+   "id": "3-ceev1-12.q3",
+   "q": "Making a quilt from old sarees is an example of…",
+   "options": [
+    "reusing",
+    "reducing",
+    "burning",
+    "littering"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Old things get a new use.",
+   "topic": "Reuse"
+  },
+  {
+   "id": "3-ceev1-12.q4",
+   "q": "Why is burning plastic harmful?",
+   "options": [
+    "It releases harmful gases",
+    "It smells nice",
+    "It makes rain",
+    "It grows plants"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Smoke from plastic harms health.",
+   "topic": "Harm from litter"
+  },
+  {
+   "id": "3-ceev1-12.q5",
+   "q": "Silluk, a clean village, is in which state?",
+   "options": [
+    "Arunachal Pradesh",
+    "Rajasthan",
+    "Kerala",
+    "Punjab"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The chapter tours Silluk.",
+   "topic": "How waste is made"
+  }
+ ],
+ "3-cebu1-1": [
+  {
+   "id": "3-cebu1-1.q1",
+   "q": "A line lying flat like a person resting is called a…",
+   "options": [
+    "sleeping line",
+    "standing line",
+    "zigzag line",
+    "swirling line"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Standing lines go up, sleeping lines lie down.",
+   "topic": "Kinds of lines"
+  },
+  {
+   "id": "3-cebu1-1.q2",
+   "q": "How do you draw a thick dark line?",
+   "options": [
+    "Press a little harder",
+    "Draw very gently",
+    "Use no pencil",
+    "Draw with water"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "More pressure gives darker lines.",
+   "topic": "Thick and thin"
+  },
+  {
+   "id": "3-cebu1-1.q3",
+   "q": "A line made of small dots is a…",
+   "options": [
+    "dotted line",
+    "dashed line",
+    "wavy line",
+    "sloping line"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dots one after another.",
+   "topic": "Kinds of lines"
+  },
+  {
+   "id": "3-cebu1-1.q4",
+   "q": "What material is used to make pots in this chapter?",
+   "options": [
+    "Clay",
+    "Glass",
+    "Plastic",
+    "Metal"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 6: making pots with clay.",
+   "topic": "Clay"
+  },
+  {
+   "id": "3-cebu1-1.q5",
+   "q": "When we draw objects, we observe their…",
+   "options": [
+    "lines, shapes and colours",
+    "smell only",
+    "price",
+    "weight only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The book asks to observe these.",
+   "topic": "Objects around us"
+  }
+ ],
+ "3-cebu1-2": [
+  {
+   "id": "3-cebu1-2.q1",
+   "q": "What is a jali?",
+   "options": [
+    "A grill with carved patterns",
+    "A type of food",
+    "A musical instrument",
+    "A kind of tree"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Jalis are window grills.",
+   "topic": "Jali"
+  },
+  {
+   "id": "3-cebu1-2.q2",
+   "q": "How can you make natural colours?",
+   "options": [
+    "Crush plant parts with a little water",
+    "Burn paper",
+    "Mix sand and stones",
+    "Use only chalk"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 2 continues with natural colours.",
+   "topic": "Natural colours"
+  },
+  {
+   "id": "3-cebu1-2.q3",
+   "q": "What colour does your tongue turn after eating jamun?",
+   "options": [
+    "Purple",
+    "Green",
+    "White",
+    "Yellow"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Jamun leaves a purple colour.",
+   "topic": "Natural colours"
+  },
+  {
+   "id": "3-cebu1-2.q4",
+   "q": "On a nature walk you should…",
+   "options": [
+    "gently touch and observe plants",
+    "pluck every flower",
+    "stay indoors",
+    "run without looking"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Observe lines, shapes and colours.",
+   "topic": "Nature walk"
+  },
+  {
+   "id": "3-cebu1-2.q5",
+   "q": "A motif taken from a leaf can be used to decorate…",
+   "options": [
+    "clothes and greeting cards",
+    "only walls of a fort",
+    "engines",
+    "soil"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Plant motifs appear in designs.",
+   "topic": "Plant motifs"
+  }
+ ],
+ "3-cebu1-3": [
+  {
+   "id": "3-cebu1-3.q1",
+   "q": "What is the first step in making an animal mask?",
+   "options": [
+    "Choose an animal",
+    "Paint the mask",
+    "Act like the animal",
+    "Cut the paper"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Step 1: choose an animal.",
+   "topic": "Animal mask"
+  },
+  {
+   "id": "3-cebu1-3.q2",
+   "q": "After wearing the mask, children should…",
+   "options": [
+    "walk and make sounds like the animal",
+    "sit quietly",
+    "sleep",
+    "read a book"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bring the animal alive.",
+   "topic": "Animal mask"
+  },
+  {
+   "id": "3-cebu1-3.q3",
+   "q": "In 'Animal Blocks', animals are drawn using…",
+   "options": [
+    "simple shapes",
+    "only letters",
+    "numbers",
+    "photos"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Think of shapes in an elephant's body.",
+   "topic": "Animal blocks"
+  },
+  {
+   "id": "3-cebu1-3.q4",
+   "q": "A story drawn in parts shows…",
+   "options": [
+    "what happened first, next and so on",
+    "only the end",
+    "only colours",
+    "a map"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Draw two or three sequences.",
+   "topic": "Picture story"
+  },
+  {
+   "id": "3-cebu1-3.q5",
+   "q": "Some animals live underground, such as…",
+   "options": [
+    "earthworms",
+    "eagles",
+    "fish",
+    "parrots"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Animals live in sky, water, land and underground.",
+   "topic": "Where animals live"
+  }
+ ],
+ "3-cebu1-4": [
+  {
+   "id": "3-cebu1-4.q1",
+   "q": "What makes a pattern?",
+   "options": [
+    "Shapes repeated again and again",
+    "One single dot",
+    "An empty page",
+    "A blank wall"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fun Fact in the chapter.",
+   "topic": "Patterns on clothes"
+  },
+  {
+   "id": "3-cebu1-4.q2",
+   "q": "Why do people look different?",
+   "options": [
+    "Everyone is unique",
+    "They wear masks",
+    "They are drawn badly",
+    "They are all twins"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Noses, eyes, hair and faces differ.",
+   "topic": "Everyone is unique"
+  },
+  {
+   "id": "3-cebu1-4.q3",
+   "q": "Activity 2 asks what you would wear to…",
+   "options": [
+    "a mela, a wedding and a birthday",
+    "the moon",
+    "the sea floor",
+    "a volcano"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "What to wear and when.",
+   "topic": "Dress for the occasion"
+  },
+  {
+   "id": "3-cebu1-4.q4",
+   "q": "In 'Draw Hands' you compare your hand with…",
+   "options": [
+    "an adult's hand",
+    "a dog's paw",
+    "a leaf",
+    "a glove only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Your own hand and an adult's hand.",
+   "topic": "Faces and hands"
+  },
+  {
+   "id": "3-cebu1-4.q5",
+   "q": "A drawing of a face should include…",
+   "options": [
+    "eyes, ears, nose and lips",
+    "wheels",
+    "roots",
+    "wings only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 3: draw a face.",
+   "topic": "Faces and hands"
+  }
+ ],
+ "3-cebu1-5": [
+  {
+   "id": "3-cebu1-5.q1",
+   "q": "A rangoli can be made by joining…",
+   "options": [
+    "dots",
+    "wires",
+    "nails",
+    "stones only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rangolis use dots and lines.",
+   "topic": "Floor designs"
+  },
+  {
+   "id": "3-cebu1-5.q2",
+   "q": "Where is a toran usually hung?",
+   "options": [
+    "At the entrance",
+    "Under the bed",
+    "Inside a cupboard",
+    "On the roof tank"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Display your toran at an entrance.",
+   "topic": "Garland and toran"
+  },
+  {
+   "id": "3-cebu1-5.q3",
+   "q": "A paper lantern is made by joining two edges of paper to form a…",
+   "options": [
+    "cylinder",
+    "cone",
+    "cube",
+    "triangle"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 3.",
+   "topic": "Paper lantern"
+  },
+  {
+   "id": "3-cebu1-5.q4",
+   "q": "A clay deepak should be dried…",
+   "options": [
+    "in the sun",
+    "in water",
+    "in the fridge",
+    "in the dark only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Then paint it with colours.",
+   "topic": "Clay deepak"
+  },
+  {
+   "id": "3-cebu1-5.q5",
+   "q": "How long should the toran thread be?",
+   "options": [
+    "About three feet or your arm's length",
+    "Ten metres",
+    "One centimetre",
+    "As long as a bus"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Step 1 of the toran.",
+   "topic": "Garland and toran"
+  }
+ ],
+ "3-cebu1-6": [
+  {
+   "id": "3-cebu1-6.q1",
+   "q": "Who composed our National Anthem?",
+   "options": [
+    "Rabindranath Tagore",
+    "Mahatma Gandhi",
+    "Swami Tejomayananda",
+    "Bharata Muni"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Composer: Rabindranath Tagore.",
+   "topic": "National Anthem"
+  },
+  {
+   "id": "3-cebu1-6.q2",
+   "q": "In which language was the National Anthem written?",
+   "options": [
+    "Bangla",
+    "Tamil",
+    "Punjabi",
+    "English"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Language: Bangla.",
+   "topic": "National Anthem"
+  },
+  {
+   "id": "3-cebu1-6.q3",
+   "q": "What should we do when the National Anthem is played?",
+   "options": [
+    "Stand up",
+    "Keep talking",
+    "Lie down",
+    "Walk away"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "As a mark of respect.",
+   "topic": "Stand up"
+  },
+  {
+   "id": "3-cebu1-6.q4",
+   "q": "Which of these is a drum?",
+   "options": [
+    "Dhol",
+    "Bansuri",
+    "Shehnai",
+    "Harmonium"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Damru, pakhavaj and dhol are drums.",
+   "topic": "Sounds around us"
+  },
+  {
+   "id": "3-cebu1-6.q5",
+   "q": "Sounds become music when they have…",
+   "options": [
+    "melody and rhythm",
+    "only loudness",
+    "silence",
+    "bad notes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Do You Know box.",
+   "topic": "Music"
+  }
+ ],
+ "3-cebu1-7": [
+  {
+   "id": "3-cebu1-7.q1",
+   "q": "How many notes are there in Indian classical music?",
+   "options": [
+    "Seven",
+    "Five",
+    "Ten",
+    "Three"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sa, Re, Ga, Ma, Pa, Dha, Ni.",
+   "topic": "Seven notes"
+  },
+  {
+   "id": "3-cebu1-7.q2",
+   "q": "The seven notes together are called…",
+   "options": [
+    "saptak",
+    "taal",
+    "laya",
+    "raga"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Seven notes form a saptak.",
+   "topic": "Seven notes"
+  },
+  {
+   "id": "3-cebu1-7.q3",
+   "q": "Laya means…",
+   "options": [
+    "tempo or speed of rhythm",
+    "a drum",
+    "a dance",
+    "a song's words"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Laya is like a heartbeat.",
+   "topic": "Laya"
+  },
+  {
+   "id": "3-cebu1-7.q4",
+   "q": "Who wrote the Natya Shastra?",
+   "options": [
+    "Bharata Muni",
+    "Tagore",
+    "Nandikeshwara",
+    "Pierpont"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "An ancient text on music, dance and drama.",
+   "topic": "Seven notes"
+  },
+  {
+   "id": "3-cebu1-7.q5",
+   "q": "In the Naradiya Shiksha song, 'Sa' is for the…",
+   "options": [
+    "peacock",
+    "elephant",
+    "horse",
+    "goat"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sa is for peacock so colourful.",
+   "topic": "Seven notes"
+  }
+ ],
+ "3-cebu1-8": [
+  {
+   "id": "3-cebu1-8.q1",
+   "q": "In the hiding game, the group sings louder when the child is…",
+   "options": [
+    "closer to the object",
+    "far from the object",
+    "outside the class",
+    "asleep"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Louder means closer.",
+   "topic": "Dynamics"
+  },
+  {
+   "id": "3-cebu1-8.q2",
+   "q": "The Odia song is about…",
+   "options": [
+    "a bullock cart going to a village",
+    "a train to the city",
+    "a ship at sea",
+    "a rocket to the moon"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bolodo Gaadi.",
+   "topic": "Odia folk song"
+  },
+  {
+   "id": "3-cebu1-8.q3",
+   "q": "Konnakol is a style where rhythms are made with the…",
+   "options": [
+    "voice",
+    "feet only",
+    "drums only",
+    "bells"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Voice syllables.",
+   "topic": "Rhythm syllables"
+  },
+  {
+   "id": "3-cebu1-8.q4",
+   "q": "Singing loud and soft is called…",
+   "options": [
+    "dynamics",
+    "melody",
+    "taal",
+    "notes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 2: Learn about dynamics.",
+   "topic": "Dynamics"
+  },
+  {
+   "id": "3-cebu1-8.q5",
+   "q": "Which language song is NOT listed in this chapter?",
+   "options": [
+    "Japanese",
+    "Kashmiri",
+    "Konkani",
+    "Tamil"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The chapter has Odia, Kashmiri, Konkani and Tamil songs.",
+   "topic": "Songs from home"
+  }
+ ],
+ "3-cebu1-9": [
+  {
+   "id": "3-cebu1-9.q1",
+   "q": "What is a shaker?",
+   "options": [
+    "A percussion instrument played by shaking",
+    "A string instrument",
+    "A wind instrument",
+    "A dance step"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Sound comes from shaking it.",
+   "topic": "Shaker"
+  },
+  {
+   "id": "3-cebu1-9.q2",
+   "q": "What can you fill a shaker with?",
+   "options": [
+    "Dry dal, rice or pebbles",
+    "Water",
+    "Milk",
+    "Sand mixed with oil"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Keep the bottle dry inside.",
+   "topic": "Shaker"
+  },
+  {
+   "id": "3-cebu1-9.q3",
+   "q": "A group playing instruments together is an…",
+   "options": [
+    "orchestra",
+    "alphabet",
+    "atlas",
+    "album"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Make a kitchen orchestra.",
+   "topic": "Kitchen orchestra"
+  },
+  {
+   "id": "3-cebu1-9.q4",
+   "q": "Which is a wind instrument?",
+   "options": [
+    "Shehnai",
+    "Tabla",
+    "Dholak",
+    "Manjeera"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shehnai is blown.",
+   "topic": "Many instruments"
+  },
+  {
+   "id": "3-cebu1-9.q5",
+   "q": "Do different fillings change a shaker's sound?",
+   "options": [
+    "Yes",
+    "No",
+    "Only on Sundays",
+    "Only if painted"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Different items make different sounds.",
+   "topic": "Shaker"
+  }
+ ],
+ "3-cebu1-10": [
+  {
+   "id": "3-cebu1-10.q1",
+   "q": "Which song is about Diwali?",
+   "options": [
+    "Jagmag Aayi Diwali",
+    "Jingle Bells",
+    "Aao Eid Manaye",
+    "Buddham Sharanam Gachchhami"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 1.",
+   "topic": "Diwali song"
+  },
+  {
+   "id": "3-cebu1-10.q2",
+   "q": "Who wrote and composed 'Jingle Bells'?",
+   "options": [
+    "James Lord Pierpont",
+    "Rabindranath Tagore",
+    "Swami Tejomayananda",
+    "Bharata Muni"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Lyricist and Composer: James Lord Pierpont.",
+   "topic": "Christmas"
+  },
+  {
+   "id": "3-cebu1-10.q3",
+   "q": "Groups singing Christmas songs together is called…",
+   "options": [
+    "carolling",
+    "chanting",
+    "drumming",
+    "rangoli"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Fun Fact.",
+   "topic": "Christmas"
+  },
+  {
+   "id": "3-cebu1-10.q4",
+   "q": "'Aao Eid Manaye' is about celebrating Eid with…",
+   "options": [
+    "unity and love",
+    "anger",
+    "silence",
+    "fireworks only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "About the song.",
+   "topic": "Eid song"
+  },
+  {
+   "id": "3-cebu1-10.q5",
+   "q": "'Buddham Sharanam Gachchhami' is a prayer dedicated to…",
+   "options": [
+    "Lord Buddha",
+    "Lord Rama",
+    "Jesus",
+    "Guru Nanak"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 5.",
+   "topic": "Prayer"
+  }
+ ],
+ "3-cebu1-11": [
+  {
+   "id": "3-cebu1-11.q1",
+   "q": "In D-A-N-C-E, what does the E stand for?",
+   "options": [
+    "Enjoy",
+    "Eat",
+    "Exercise",
+    "Escape"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Do, Actions, Narrate, Compose, Enjoy.",
+   "topic": "DANCE"
+  },
+  {
+   "id": "3-cebu1-11.q2",
+   "q": "In D-A-N-C-E, what does the C stand for?",
+   "options": [
+    "Compose",
+    "Clap",
+    "Cook",
+    "Climb"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Compose your own steps.",
+   "topic": "DANCE"
+  },
+  {
+   "id": "3-cebu1-11.q3",
+   "q": "To dance to beats, you can…",
+   "options": [
+    "stamp your feet and clap",
+    "sit still",
+    "close your ears",
+    "sleep"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 2.",
+   "topic": "Beats"
+  },
+  {
+   "id": "3-cebu1-11.q4",
+   "q": "Why is moving together important in a group dance?",
+   "options": [
+    "So everyone keeps the same beat",
+    "So one person wins",
+    "So the music stops",
+    "It is not important"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Moving together matters in groups.",
+   "topic": "Moving together"
+  },
+  {
+   "id": "3-cebu1-11.q5",
+   "q": "Which parts of the foot are used for beats?",
+   "options": [
+    "Toe, heel and flat foot",
+    "Only nails",
+    "Only knees",
+    "Elbows"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Using toe and flat foot or heel and flat foot.",
+   "topic": "Beats"
+  }
+ ],
+ "3-cebu1-12": [
+  {
+   "id": "3-cebu1-12.q1",
+   "q": "Which is a large body part in dance?",
+   "options": [
+    "Arms",
+    "Eyebrows",
+    "Fingers",
+    "Toes"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Head, arms, legs and waist are large.",
+   "topic": "Large and tiny parts"
+  },
+  {
+   "id": "3-cebu1-12.q2",
+   "q": "Which is a tiny body part in dance?",
+   "options": [
+    "Eyebrows",
+    "Legs",
+    "Waist",
+    "Head"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Eyes, eyebrows, cheeks and fingers are tiny.",
+   "topic": "Large and tiny parts"
+  },
+  {
+   "id": "3-cebu1-12.q3",
+   "q": "Dance means telling a story using…",
+   "options": [
+    "your whole body",
+    "only words",
+    "only a pencil",
+    "a computer"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Expressing without words.",
+   "topic": "Dance tells stories"
+  },
+  {
+   "id": "3-cebu1-12.q4",
+   "q": "When raising your hands in the breathing exercise, you…",
+   "options": [
+    "breathe in",
+    "hold your nose",
+    "shout",
+    "sit down"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Breathe in while raising your hands.",
+   "topic": "Breathing"
+  },
+  {
+   "id": "3-cebu1-12.q5",
+   "q": "A routine dance shows…",
+   "options": [
+    "the daily tasks you do",
+    "only animals",
+    "only festivals",
+    "nothing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Dance your routine.",
+   "topic": "Routine dance"
+  }
+ ],
+ "3-cebu1-13": [
+  {
+   "id": "3-cebu1-13.q1",
+   "q": "Which of these is a dance prop mentioned in the chapter?",
+   "options": [
+    "Ribbon",
+    "Spoon of sugar",
+    "Book",
+    "Pillow"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Use a ribbon or ring as a dance prop.",
+   "topic": "Props"
+  },
+  {
+   "id": "3-cebu1-13.q2",
+   "q": "Dancers can move in shapes like…",
+   "options": [
+    "circles, spirals and lines",
+    "squares of water",
+    "clouds",
+    "numbers only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Can you make shapes with your dance?",
+   "topic": "Dance shapes"
+  },
+  {
+   "id": "3-cebu1-13.q3",
+   "q": "In Activity 3, what does Group 3 do?",
+   "options": [
+    "Gives beats for the song",
+    "Dances",
+    "Sings",
+    "Watches"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Group 1 moves, Group 2 sings, Group 3 beats.",
+   "topic": "Three groups"
+  },
+  {
+   "id": "3-cebu1-13.q4",
+   "q": "Kitchen utensils can be used as…",
+   "options": [
+    "musical instruments",
+    "dance shoes",
+    "costumes",
+    "stages"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Making noise with utensils.",
+   "topic": "Props"
+  },
+  {
+   "id": "3-cebu1-13.q5",
+   "q": "Tap-tap-toe-tap is an example of a…",
+   "options": [
+    "movement pattern",
+    "song",
+    "drawing",
+    "costume"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 1: movement patterns.",
+   "topic": "Movement patterns"
+  }
+ ],
+ "3-cebu1-14": [
+  {
+   "id": "3-cebu1-14.q1",
+   "q": "How does the book show a peacock's dance?",
+   "options": [
+    "Head front and back, hands spread, walk on toes",
+    "Lie on the floor",
+    "Jump very high",
+    "Stand still"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "In four beats, in a soothing way.",
+   "topic": "Peacock dance"
+  },
+  {
+   "id": "3-cebu1-14.q2",
+   "q": "How can you show wind in winter?",
+   "options": [
+    "Swing your hands side to side",
+    "Spin a ball",
+    "Clap once",
+    "Sleep"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Story of Nature in Dance.",
+   "topic": "Seasons in dance"
+  },
+  {
+   "id": "3-cebu1-14.q3",
+   "q": "How can you show the sun in summer?",
+   "options": [
+    "Circular motion with a tired body",
+    "Big jumps",
+    "Swimming moves",
+    "Hiding"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The book's example.",
+   "topic": "Seasons in dance"
+  },
+  {
+   "id": "3-cebu1-14.q4",
+   "q": "Big steps are used to show…",
+   "options": [
+    "rain and storm in the monsoon",
+    "a quiet night",
+    "a sleeping cat",
+    "snow"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Monsoon movements.",
+   "topic": "Seasons in dance"
+  },
+  {
+   "id": "3-cebu1-14.q5",
+   "q": "To copy an elephant's walk, you use…",
+   "options": [
+    "long steps and full arms",
+    "tiny finger moves",
+    "only your eyes",
+    "whispering"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 1.",
+   "topic": "Nature moves"
+  }
+ ],
+ "3-cebu1-15": [
+  {
+   "id": "3-cebu1-15.q1",
+   "q": "Who is Vidushaka?",
+   "options": [
+    "A character from traditional Indian theatre",
+    "A dance step",
+    "A drum",
+    "A tree"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "He guides the children through theatre.",
+   "topic": "Vidushaka"
+  },
+  {
+   "id": "3-cebu1-15.q2",
+   "q": "In 'Speedy Steps', speed 5 is…",
+   "options": [
+    "normal walking speed",
+    "running",
+    "standing still",
+    "the slowest"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "1 is slowest, 10 fastest.",
+   "topic": "Speedy steps"
+  },
+  {
+   "id": "3-cebu1-15.q3",
+   "q": "At speed 10 you should…",
+   "options": [
+    "walk fastest but not run",
+    "run",
+    "crawl",
+    "stop"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "No running.",
+   "topic": "Speedy steps"
+  },
+  {
+   "id": "3-cebu1-15.q4",
+   "q": "The two most important spaces in theatre are…",
+   "options": [
+    "the space around you and within you",
+    "the stage and the car park",
+    "the ticket office and canteen",
+    "the roof and floor"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Your room and your mind.",
+   "topic": "Two spaces"
+  },
+  {
+   "id": "3-cebu1-15.q5",
+   "q": "'Walk like you are walking on thorns' is an example of…",
+   "options": [
+    "an imagined situation",
+    "a song",
+    "a math problem",
+    "a drawing"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Activity 2: You are in a situation.",
+   "topic": "Situations"
+  }
+ ],
+ "3-cebu1-16": [
+  {
+   "id": "3-cebu1-16.q1",
+   "q": "In the magic pit situation game, talking is…",
+   "options": [
+    "not allowed",
+    "required",
+    "only in English",
+    "shouting only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Others guess from actions.",
+   "topic": "Magic pit"
+  },
+  {
+   "id": "3-cebu1-16.q2",
+   "q": "Which situation is an example from the book?",
+   "options": [
+    "Falling down and going to the doctor",
+    "Flying to Mars",
+    "Swimming in lava",
+    "Building a ship"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Basic level example.",
+   "topic": "Magic pit"
+  },
+  {
+   "id": "3-cebu1-16.q3",
+   "q": "In object improvisation, a classroom object is used as…",
+   "options": [
+    "something else",
+    "only itself",
+    "a gift",
+    "rubbish"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Imagination changes its use.",
+   "topic": "Object improvisation"
+  },
+  {
+   "id": "3-cebu1-16.q4",
+   "q": "Good communication combines action (body language) and…",
+   "options": [
+    "expression",
+    "silence only",
+    "drawing",
+    "counting"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The chapter's lesson.",
+   "topic": "Communication"
+  },
+  {
+   "id": "3-cebu1-16.q5",
+   "q": "In the advanced version, how many students act together?",
+   "options": [
+    "Two",
+    "Ten",
+    "One",
+    "The whole school"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "One starts, another joins.",
+   "topic": "Guessing"
+  }
+ ],
+ "3-cebu1-17": [
+  {
+   "id": "3-cebu1-17.q1",
+   "q": "What is the 'magic tool' added in this chapter?",
+   "options": [
+    "Speech",
+    "A wand",
+    "Music",
+    "Costume only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Speech makes conversations possible.",
+   "topic": "Speech"
+  },
+  {
+   "id": "3-cebu1-17.q2",
+   "q": "Which pair is a role-play example?",
+   "options": [
+    "Patient and doctor",
+    "Sun and moon",
+    "Pen and paper",
+    "Table and chair"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Basic level examples.",
+   "topic": "Role play"
+  },
+  {
+   "id": "3-cebu1-17.q3",
+   "q": "Props in role play can be…",
+   "options": [
+    "real or suggestive",
+    "only expensive",
+    "only made of gold",
+    "forbidden"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Use props, real or suggestive.",
+   "topic": "Role play"
+  },
+  {
+   "id": "3-cebu1-17.q4",
+   "q": "Advanced role plays are based on…",
+   "options": [
+    "helping, sharing, honesty and respect",
+    "fighting",
+    "winning prizes",
+    "sleeping"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Situations based on concepts.",
+   "topic": "Values"
+  },
+  {
+   "id": "3-cebu1-17.q5",
+   "q": "The best way to act is to coordinate…",
+   "options": [
+    "body language, expressions and speech",
+    "only loud speech",
+    "only costumes",
+    "only lights"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Circle Time Notes.",
+   "topic": "Group scenes"
+  }
+ ],
+ "3-cebu1-18": [
+  {
+   "id": "3-cebu1-18.q1",
+   "q": "What is the difference between seeing and observing?",
+   "options": [
+    "Observing means paying close attention to learn more",
+    "They are always the same",
+    "Seeing is slower",
+    "Observing needs a camera"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Vidushaka explains observation.",
+   "topic": "Seeing vs observing"
+  },
+  {
+   "id": "3-cebu1-18.q2",
+   "q": "For how long should you observe a person?",
+   "options": [
+    "Two to three days",
+    "One second",
+    "Ten years",
+    "Never"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Take 2–3 days.",
+   "topic": "Study a person"
+  },
+  {
+   "id": "3-cebu1-18.q3",
+   "q": "Which person is suggested for observation?",
+   "options": [
+    "A neighbourhood shopkeeper",
+    "A dinosaur",
+    "A movie robot",
+    "A cartoon"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shopkeeper, milkman or parents.",
+   "topic": "Study a person"
+  },
+  {
+   "id": "3-cebu1-18.q4",
+   "q": "At the advanced level you…",
+   "options": [
+    "act out the person with emotions, gestures and voice",
+    "only draw them",
+    "forget them",
+    "copy their homework"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Enactment.",
+   "topic": "Storytelling"
+  },
+  {
+   "id": "3-cebu1-18.q5",
+   "q": "Observing helps an actor…",
+   "options": [
+    "get ideas for characters",
+    "sleep better",
+    "run faster",
+    "cook food"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Look around for inspiration.",
+   "topic": "Picture stories"
+  }
+ ],
+ "3-cebu1-19": [
+  {
+   "id": "3-cebu1-19.q1",
+   "q": "In the picture story activity, pictures can be used…",
+   "options": [
+    "in any order",
+    "only in one order",
+    "never",
+    "only upside down"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Be creative and unique.",
+   "topic": "Picture story"
+  },
+  {
+   "id": "3-cebu1-19.q2",
+   "q": "In the focus activity, you start counting from the…",
+   "options": [
+    "outer circle",
+    "middle only",
+    "bottom of the page",
+    "last page"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Count from the outer circle.",
+   "topic": "Focus activity"
+  },
+  {
+   "id": "3-cebu1-19.q3",
+   "q": "According to Vidushaka, in theatre there is…",
+   "options": [
+    "no right or wrong answer",
+    "only one correct answer",
+    "no fun",
+    "no story"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "All your ideas are awesome.",
+   "topic": "No right or wrong"
+  },
+  {
+   "id": "3-cebu1-19.q4",
+   "q": "What is the main message at the end?",
+   "options": [
+    "Enjoy and have fun in theatre",
+    "Stop acting",
+    "Only watch others",
+    "Be quiet always"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Make sure you enjoy.",
+   "topic": "Enjoy"
+  },
+  {
+   "id": "3-cebu1-19.q5",
+   "q": "After adding the balls circle by circle, you then…",
+   "options": [
+    "count them all together and compare",
+    "throw them",
+    "paint them",
+    "hide them"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Are both numbers the same?",
+   "topic": "Focus activity"
+  }
+ ],
+ "3-cebu1-20": [
+  {
+   "id": "3-cebu1-20.q1",
+   "q": "What is a bansuri made of?",
+   "options": [
+    "Bamboo",
+    "Glass",
+    "Iron",
+    "Plastic only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Bansuri is made from bamboo.",
+   "topic": "Bansuri"
+  },
+  {
+   "id": "3-cebu1-20.q2",
+   "q": "Who wrote the Abhinaya Darpana?",
+   "options": [
+    "Nandikeshwara",
+    "Bharata Muni",
+    "Tagore",
+    "Vidushaka"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "About a thousand years ago.",
+   "topic": "Abhinaya Darpana"
+  },
+  {
+   "id": "3-cebu1-20.q3",
+   "q": "Vaachika means expression through…",
+   "options": [
+    "speech, dialogue and songs",
+    "costumes",
+    "body movement",
+    "deep emotion"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Vaachika is speech.",
+   "topic": "Four parts of abhinaya"
+  },
+  {
+   "id": "3-cebu1-20.q4",
+   "q": "Aahaarya refers to…",
+   "options": [
+    "costumes, jewellery and painting",
+    "speech",
+    "feelings",
+    "beats"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Aahaarya is appearance.",
+   "topic": "Four parts of abhinaya"
+  },
+  {
+   "id": "3-cebu1-20.q5",
+   "q": "Which of these is common to all art forms?",
+   "options": [
+    "Rhythm and movement",
+    "Only colours",
+    "Only words",
+    "Only silence"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "All have movement and rhythm.",
+   "topic": "Connected arts"
+  }
+ ],
+ "3-ceky1-1": [
+  {
+   "id": "3-ceky1-1.q1",
+   "q": "Writing and gripping use…",
+   "options": [
+    "fine motor skills",
+    "gross motor skills",
+    "no muscles",
+    "only legs"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Small muscles of hands and fingers.",
+   "topic": "Gross and fine motor skills"
+  },
+  {
+   "id": "3-ceky1-1.q2",
+   "q": "When catching, your palms should be joined like a…",
+   "options": [
+    "cup",
+    "fist",
+    "flat wall",
+    "circle on the ground"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Join your palms to form a cup.",
+   "topic": "How to catch"
+  },
+  {
+   "id": "3-ceky1-1.q3",
+   "q": "Before throwing, how should you hold the ball?",
+   "options": [
+    "Firmly, with spread fingers",
+    "Loosely with two fingers",
+    "Behind your back",
+    "With your feet"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Grip step.",
+   "topic": "How to throw"
+  },
+  {
+   "id": "3-ceky1-1.q4",
+   "q": "In 'Pick Up and Throw', which team wins?",
+   "options": [
+    "The team with fewer balls on its side",
+    "The team with more balls",
+    "The tallest team",
+    "The quietest team"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Throw balls to the other side.",
+   "topic": "Throwing games"
+  },
+  {
+   "id": "3-ceky1-1.q5",
+   "q": "After catching, you should pull your elbows…",
+   "options": [
+    "towards your body",
+    "away from your body",
+    "up to the sky",
+    "behind the wall"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Hold the ball firmly and pull elbows in.",
+   "topic": "How to catch"
+  }
+ ],
+ "3-ceky1-2": [
+  {
+   "id": "3-ceky1-2.q1",
+   "q": "Where do you place the non-kicking leg?",
+   "options": [
+    "To the side of the ball",
+    "On top of the ball",
+    "Far behind you",
+    "In the air"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Then swing the other leg.",
+   "topic": "How to receive"
+  },
+  {
+   "id": "3-ceky1-2.q2",
+   "q": "When receiving, what do you do as the ball touches your foot?",
+   "options": [
+    "Move the foot slightly backwards",
+    "Kick it hard",
+    "Jump away",
+    "Sit down"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "This controls the ball.",
+   "topic": "How to receive"
+  },
+  {
+   "id": "3-ceky1-2.q3",
+   "q": "In 'Flick the Ball' you flick using the…",
+   "options": [
+    "top of your foot",
+    "back of your head",
+    "elbow",
+    "knee only"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Flick using the top of your foot.",
+   "topic": "Weaker leg"
+  },
+  {
+   "id": "3-ceky1-2.q4",
+   "q": "In Monkey in the Middle, if the middle player catches the ball…",
+   "options": [
+    "the player who passed it goes to the middle",
+    "the game ends",
+    "everyone sits",
+    "the ball is thrown away"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Rules of BM 11.",
+   "topic": "Team games"
+  },
+  {
+   "id": "3-ceky1-2.q5",
+   "q": "In Sit and Rise, who must sit?",
+   "options": [
+    "Players on the left and right of the receiver",
+    "Everyone",
+    "Only the teacher",
+    "Nobody"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "As soon as the ball is received.",
+   "topic": "Team games"
+  }
+ ],
+ "3-ceky1-3": [
+  {
+   "id": "3-ceky1-3.q1",
+   "q": "How should you stand before hitting with a bat?",
+   "options": [
+    "Sideways with knees slightly bent",
+    "Facing backwards",
+    "Sitting down",
+    "On one leg"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Stance for hitting.",
+   "topic": "Batting stance"
+  },
+  {
+   "id": "3-ceky1-3.q2",
+   "q": "Which hand goes at the top of the bat handle?",
+   "options": [
+    "The dominant hand",
+    "The weaker hand",
+    "Neither",
+    "Both hands apart"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Grip of the bat.",
+   "topic": "Grip"
+  },
+  {
+   "id": "3-ceky1-3.q3",
+   "q": "While receiving with a stick, your hands should be…",
+   "options": [
+    "soft and gentle",
+    "very stiff",
+    "off the stick",
+    "behind your back"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Yield slightly to reduce impact.",
+   "topic": "Receiving with a stick"
+  },
+  {
+   "id": "3-ceky1-3.q4",
+   "q": "In 'Strike the Balloon', the balloon must not…",
+   "options": [
+    "touch the ground",
+    "go up",
+    "be touched",
+    "be blown"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Keep it in the air.",
+   "topic": "Balloon games"
+  },
+  {
+   "id": "3-ceky1-3.q5",
+   "q": "During a hit, which body parts rotate?",
+   "options": [
+    "Shoulders and hips",
+    "Only ears",
+    "Only toes",
+    "Nothing moves"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Swing and rotate.",
+   "topic": "Batting stance"
+  }
+ ],
+ "3-ceky1-4": [
+  {
+   "id": "3-ceky1-4.q1",
+   "q": "Which is an example of a personal goal in this chapter?",
+   "options": [
+    "Holding a plank for 10 seconds",
+    "Winning a car",
+    "Sleeping all day",
+    "Eating sweets"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Introduction to Little Steps.",
+   "topic": "Set a goal"
+  },
+  {
+   "id": "3-ceky1-4.q2",
+   "q": "In a plank, your body should be…",
+   "options": [
+    "parallel to the ground",
+    "upside down",
+    "standing",
+    "curled up"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Lift up on elbows and toes.",
+   "topic": "Plank"
+  },
+  {
+   "id": "3-ceky1-4.q3",
+   "q": "In Chor-Police, when the guard turns around, thieves must…",
+   "options": [
+    "freeze like statues",
+    "run away",
+    "shout",
+    "sit down"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Anyone caught moving is out.",
+   "topic": "Vaccine Vijayate"
+  },
+  {
+   "id": "3-ceky1-4.q4",
+   "q": "In 'Find the House', players jump into…",
+   "options": [
+    "hoops",
+    "water",
+    "boxes",
+    "bags"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "There are fewer hoops than players.",
+   "topic": "Vaccine Vijayate"
+  },
+  {
+   "id": "3-ceky1-4.q5",
+   "q": "Vaccine Vijayate helps children learn about…",
+   "options": [
+    "vaccination and immunisation",
+    "cooking",
+    "painting",
+    "traffic"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "It also reduces fear of injections.",
+   "topic": "Vaccine Vijayate"
+  }
+ ],
+ "3-ceky1-5": [
+  {
+   "id": "3-ceky1-5.q1",
+   "q": "Seven Stones is also called…",
+   "options": [
+    "Pitthu or Lagori",
+    "Chess",
+    "Cricket",
+    "Ludo"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Satolia, Pitthu, Lagori, Nargoloi.",
+   "topic": "Many names"
+  },
+  {
+   "id": "3-ceky1-5.q2",
+   "q": "In Kumir Denga, 'Kumir' means…",
+   "options": [
+    "crocodile",
+    "rose",
+    "tree",
+    "river"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Denga means bank of the river.",
+   "topic": "Seven Stones"
+  },
+  {
+   "id": "3-ceky1-5.q3",
+   "q": "In hopscotch, how many squares are marked?",
+   "options": [
+    "Eight",
+    "Two",
+    "Twenty",
+    "Fifty"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Square-1 to square-8.",
+   "topic": "Hopscotch"
+  },
+  {
+   "id": "3-ceky1-5.q4",
+   "q": "In the Chain game, a caught runner…",
+   "options": [
+    "joins hands with the den to form a chain",
+    "goes home",
+    "becomes the winner",
+    "sits out"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "The chain keeps growing.",
+   "topic": "Seven Stones"
+  },
+  {
+   "id": "3-ceky1-5.q5",
+   "q": "In Kullam-Kara, 'Kullam' (pond) means you jump…",
+   "options": [
+    "inside the ring",
+    "outside the ring",
+    "on one leg",
+    "backwards"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Kara (bank) means jump outside.",
+   "topic": "Hopscotch"
+  }
+ ],
+ "3-ceky1-6": [
+  {
+   "id": "3-ceky1-6.q1",
+   "q": "How many aspects does Ashtanga Yoga have?",
+   "options": [
+    "Eight",
+    "Three",
+    "Five",
+    "Ten"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Ashta means eight.",
+   "topic": "Ashtanga Yoga"
+  },
+  {
+   "id": "3-ceky1-6.q2",
+   "q": "Ahimsa means…",
+   "options": [
+    "not hurting others",
+    "eating sweets",
+    "winning games",
+    "sleeping early"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "In action, word and thought.",
+   "topic": "Ahimsa"
+  },
+  {
+   "id": "3-ceky1-6.q3",
+   "q": "Who looked after the wounded swan?",
+   "options": [
+    "Prince Siddhartha",
+    "Prince Devadatta",
+    "Asha",
+    "The guard alone"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "He cared for it till it recovered.",
+   "topic": "Ahimsa"
+  },
+  {
+   "id": "3-ceky1-6.q4",
+   "q": "Why did Asha get a stomach ache?",
+   "options": [
+    "She ate without washing her hands",
+    "She ate too little",
+    "She slept late",
+    "She ran too fast"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Laddoos in the fair.",
+   "topic": "Shaucha"
+  },
+  {
+   "id": "3-ceky1-6.q5",
+   "q": "Shaucha is a part of…",
+   "options": [
+    "Niyama (good habits)",
+    "Yama only",
+    "Asana",
+    "Football"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Shaucha means cleanliness.",
+   "topic": "Shaucha"
+  }
+ ],
+ "3-ceky1-7": [
+  {
+   "id": "3-ceky1-7.q1",
+   "q": "Which asana is the tree pose?",
+   "options": [
+    "Vrikshasana",
+    "Bhujangasana",
+    "Vajrasana",
+    "Shavasana"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Stand on one leg like a tree.",
+   "topic": "Class 3 asanas"
+  },
+  {
+   "id": "3-ceky1-7.q2",
+   "q": "The relaxation position for supine asanas is…",
+   "options": [
+    "Shavasana",
+    "Tadasana",
+    "Dandasana",
+    "Makarasana"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Supine Vishranti.",
+   "topic": "Sthiti and Vishranti"
+  },
+  {
+   "id": "3-ceky1-7.q3",
+   "q": "Asana is which step of Ashtanga Yoga?",
+   "options": [
+    "The third",
+    "The first",
+    "The eighth",
+    "The fifth"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "After Yama and Niyama.",
+   "topic": "Four types of asanas"
+  },
+  {
+   "id": "3-ceky1-7.q4",
+   "q": "In Om chanting, 'U' makes vibrations in the…",
+   "options": [
+    "chest",
+    "feet",
+    "lower abdomen",
+    "hands"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "A in abdomen, U in chest, M in head.",
+   "topic": "Breath and eyes"
+  },
+  {
+   "id": "3-ceky1-7.q5",
+   "q": "In palming, you rub your palms until they are…",
+   "options": [
+    "warm",
+    "wet",
+    "cold",
+    "painted"
+   ],
+   "answer": 0,
+   "hint": "Recall the main idea of this topic.",
+   "explain": "Then cup them over closed eyes.",
+   "topic": "Breath and eyes"
+  }
  ]
 }
