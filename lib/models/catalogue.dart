@@ -148,15 +148,23 @@ class ClassLevel {
 }
 
 class VideoItem {
-  VideoItem({required this.youtubeId, required this.title, this.channel});
+  VideoItem({required this.youtubeId, required this.title, this.channel, this.minutes, this.idea});
   final String youtubeId;
   final String title;
   final String? channel;
+
+  /// Length in whole minutes, when known.
+  final int? minutes;
+
+  /// Index of the chapter idea (in its notes) that this video explains, if any.
+  final int? idea;
 
   factory VideoItem.fromJson(Map<String, dynamic> j) => VideoItem(
         youtubeId: j['youtubeId'] as String,
         title: j['title'] as String,
         channel: j['channel'] as String?,
+        minutes: (j['minutes'] as num?)?.toInt(),
+        idea: (j['idea'] as num?)?.toInt(),
       );
 }
 

@@ -1,0 +1,16 @@
+{"channels": {
+ "@magnetbrainseducation": {"id": "MB", "title": "Magnet Brains", "videos": [
+  {"id": "aaaaaaaaaa1", "title": "Class 8 Maths Chapter 1 | A Square and A Cube | Part 1", "duration": "PT25M"},
+  {"id": "aaaaaaaaaa2", "title": "Class 7 Maths Chapter 1 | A Square and A Cube", "duration": "PT25M"},
+  {"id": "aaaaaaaaaa3", "title": "Class 8 Maths A Square and A Cube #shorts", "duration": "PT1M"},
+  {"id": "aaaaaaaaaa4", "title": "A Square and A Cube - Class 8 Ganita Prakash Chapter 1 Part 2", "duration": "PT80M"},
+  {"id": "aaaaaaaaaa5", "title": "Class 8 Maths Ch 1 A Square and A Cube Part 3", "duration": "PT20M", "embeddable": false}
+ ]},
+ "@ncertofficial": {"id": "NC", "title": "NCERT OFFICIAL", "videos": [
+  {"id": "bbbbbbbbbb1", "title": "A Square and A Cube | Class VIII Mathematics", "duration": "PT30M"}
+ ]},
+ "@khanacademy": {"id": "KA", "title": "Khan Academy", "videos": [
+  {"id": "ccccccccccc", "title": "Graphs of linear functions", "duration": "PT9M"},
+  {"id": "ccccccccccd", "title": "Introduction to the cell cycle", "duration": "PT9M"}
+ ]}
+}}

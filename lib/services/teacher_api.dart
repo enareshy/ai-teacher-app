@@ -187,9 +187,7 @@ class TeacherApi {
   Future<List<VideoItem>> videos(ChapterRef r) async {
     try {
       await _ensureServer();
-      final q = r.curriculum == Curriculum.us
-          ? 'Grade ${r.classNo} ${r.subject.name} ${r.chapter.title}'
-          : 'NCERT Class ${r.classNo} ${r.subject.name} ${r.chapter.title}';
+      final q = r.curriculum == Curriculum.us ? videoTopic(r) : 'NCERT ${videoTopic(r)}';
       final uri = Uri.parse('${AppConfig.backendUrl}/api/videos/${Uri.encodeComponent(r.chapter.id)}')
           .replace(queryParameters: {'q': q});
       final res = await http.get(uri, headers: await _headers()).timeout(const Duration(seconds: 20));
@@ -202,6 +200,42 @@ class TeacherApi {
       ];
     } catch (_) {
       return const [];
+    }
+  }
+
+  /// The words a video search is joined to, so results stay on the chapter.
+  static String videoTopic(ChapterRef r) => r.curriculum == Curriculum.us
+      ? 'Grade ${r.classNo} ${r.subject.name} ${r.chapter.title}'
+      : 'Class ${r.classNo} ${r.subject.name} ${r.chapter.title}';
+
+  /// Searches YouTube through the teacher server, within this chapter's topic,
+  /// with strict safe search. [VideoSearch.reason] says why nothing came back.
+  Future<VideoSearch> searchVideos(ChapterRef r, String words) async {
+    try {
+      await _ensureServer();
+    } on NoServerException {
+      return const VideoSearch([], reason: VideoSearchReason.noServer);
+    }
+    try {
+      final uri = Uri.parse('${AppConfig.backendUrl}/api/videos/${Uri.encodeComponent(r.chapter.id)}/search')
+          .replace(queryParameters: {'q': words, 'topic': videoTopic(r)});
+      final res = await http.get(uri, headers: await _headers()).timeout(const Duration(seconds: 20));
+      if (res.statusCode != 200) return const VideoSearch([], reason: VideoSearchReason.error);
+      final data = jsonDecode(utf8.decode(res.bodyBytes)) as Map<String, dynamic>;
+      final list = [
+        for (final v in (data['videos'] as List? ?? const []))
+          if (v is Map<String, dynamic> && v['youtubeId'] is String && v['title'] is String)
+            VideoItem.fromJson(v),
+      ];
+      final reason = switch (data['reason']) {
+        'no-key' => VideoSearchReason.noKey,
+        'busy' => VideoSearchReason.busy,
+        'error' => VideoSearchReason.error,
+        _ => null,
+      };
+      return VideoSearch(list, reason: reason);
+    } catch (_) {
+      return const VideoSearch([], reason: VideoSearchReason.error);
     }
   }
 
@@ -524,4 +558,13 @@ class TeacherApiException implements Exception {
 String maskPhone(String e164) {
   if (e164.length <= 7) return e164;
   return '${e164.substring(0, 3)}${'*' * (e164.length - 7)}${e164.substring(e164.length - 4)}';
+}
+
+enum VideoSearchReason { noServer, noKey, busy, error }
+
+/// What a video search found, and why it found nothing when it didn't.
+class VideoSearch {
+  const VideoSearch(this.videos, {this.reason});
+  final List<VideoItem> videos;
+  final VideoSearchReason? reason;
 }

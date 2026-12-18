@@ -524,6 +524,73 @@ app.get("/api/videos/:chapterId", async (req, res) => {
   }
 });
 
+// Video search inside a chapter's Videos tab. The student's words are always
+// joined to the chapter's topic, YouTube's strict safe search is on, only videos
+// that can play inside the app come back, and with SEARCH_TRUSTED_ONLY=1 only
+// videos from TRUSTED_CHANNELS. Each search costs 100 of YouTube's 10,000 free
+// daily units, so results are kept for 30 days (the most YouTube's rules allow),
+// repeat searches cost nothing, and no more than SEARCH_DAILY_LIMIT (default 90)
+// new searches go to YouTube in a day.
+const SEARCH_DAILY = Number(process.env.SEARCH_DAILY_LIMIT || 90);
+const SEARCH_TRUSTED_ONLY = process.env.SEARCH_TRUSTED_ONLY === "1";
+const searchDay = { day: "", count: 0 };
+const searchHits = new Map();
+
+/** @param {string} s */
+const cleanQuery = (s) => s.normalize("NFC").replace(/[^\p{L}\p{N}\s'-]/gu, " ").replace(/\s+/g, " ").trim();
+
+app.get("/api/videos/:chapterId/search", async (req, res) => {
+  const chapterId = String(req.params.chapterId || "");
+  if (!/^[a-z0-9]{1,8}-[a-z0-9]{2,12}-\d{1,3}$/.test(chapterId)) {
+    return res.status(400).json({ error: "Unknown chapter" });
+  }
+  const q = cleanQuery(String(req.query.q || "")).slice(0, 60);
+  const topic = cleanQuery(String(req.query.topic || "")).slice(0, 120);
+  if (!q || !topic) return res.status(400).json({ error: "Type what you want to find." });
+  if (!YT_KEY) return res.json({ videos: [], reason: "no-key" });
+  const now = Date.now();
+  const mine = (searchHits.get(req.ip) || []).filter((/** @type {number} */ t) => now - t < 10 * 60 * 1000);
+  if (mine.length >= 20) return res.json({ videos: [], reason: "busy" });
+  mine.push(now);
+  searchHits.set(req.ip, mine);
+
+  const key = crypto.createHash("sha256").update(`${chapterId}|${q.toLowerCase()}`).digest("hex").slice(0, 32);
+  const file = path.join(CACHE_DIR, "video-search", `${key}.json`);
+  const old = await readCached(file);
+  if (old && now - old.at < VIDEO_DAYS * 864e5) return res.json({ videos: old.videos });
+
+  const today = new Date().toISOString().slice(0, 10);
+  if (searchDay.day !== today) Object.assign(searchDay, { day: today, count: 0 });
+  if (searchDay.count >= SEARCH_DAILY) return res.json({ videos: [], reason: "busy" });
+  searchDay.count++;
+  try {
+    const url = new URL("https://www.googleapis.com/youtube/v3/search");
+    for (const [k, v] of Object.entries({
+      part: "snippet", type: "video", videoEmbeddable: "true", videoSyndicated: "true",
+      safeSearch: "strict", maxResults: "25", q: `${topic} ${q}`, key: YT_KEY,
+    })) url.searchParams.set(k, v);
+    const r = await fetch(url, { signal: AbortSignal.timeout(15000) });
+    if (!r.ok) throw new Error(`YouTube search returned ${r.status}`);
+    const data = /** @type {any} */ (await r.json());
+    const videos = (data.items || [])
+      .filter((/** @type {any} */ it) => !SEARCH_TRUSTED_ONLY || TRUSTED.includes(it.snippet?.channelId))
+      .filter((/** @type {any} */ it) => (it.snippet?.liveBroadcastContent || "none") === "none")
+      .map((/** @type {any} */ it) => ({
+        youtubeId: it.id?.videoId,
+        title: decodeEntities(String(it.snippet?.title || "")),
+        channel: decodeEntities(String(it.snippet?.channelTitle || "")) || undefined,
+      }))
+      .filter((/** @type {any} */ v) => VideoItem.safeParse(v).success && !/#shorts?\b/i.test(v.title))
+      .slice(0, 12);
+    await fs.mkdir(path.dirname(file), { recursive: true });
+    await fs.writeFile(file, JSON.stringify({ at: now, videos }));
+    res.json({ videos });
+  } catch (e) {
+    console.error("video search", chapterId, e);
+    res.json({ videos: [], reason: "error" });
+  }
+});
+
 app.post("/api/ask", async (req, res) => {
   try {
     const body = AskBody.parse(req.body);

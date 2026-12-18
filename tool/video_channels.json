@@ -1,0 +1,82 @@
+{
+ "_about": "Trusted YouTube channels the video picker takes lessons from, by their @handle. Edit this list to add or remove channels; the picker skips a handle YouTube can't find and says so. \"books\" limits a channel to those US books.",
+ "ncert": [
+  {
+   "handle": "@magnetbrainseducation",
+   "name": "Magnet Brains"
+  },
+  {
+   "handle": "@ncertofficial",
+   "name": "NCERT Official"
+  },
+  {
+   "handle": "@KhanAcademyIndiaEnglish",
+   "name": "Khan Academy India - English"
+  },
+  {
+   "handle": "@LearnoHub",
+   "name": "LearnoHub"
+  }
+ ],
+ "us": [
+  {
+   "handle": "@khanacademy",
+   "name": "Khan Academy"
+  },
+  {
+   "handle": "@crashcourse",
+   "name": "CrashCourse"
+  },
+  {
+   "handle": "@AmoebaSisters",
+   "name": "Amoeba Sisters",
+   "books": [
+    "us-cbio",
+    "us-apbio"
+   ]
+  },
+  {
+   "handle": "@ProfessorDaveExplains",
+   "name": "Professor Dave Explains"
+  },
+  {
+   "handle": "@TheOrganicChemistryTutor",
+   "name": "The Organic Chemistry Tutor",
+   "books": [
+    "us-chem",
+    "us-phys",
+    "us-prealg",
+    "us-alg1",
+    "us-alg2",
+    "us-algtrig",
+    "us-precalc",
+    "us-calc1",
+    "us-stats"
+   ]
+  },
+  {
+   "handle": "@Bozemanscience",
+   "name": "Bozeman Science",
+   "books": [
+    "us-cbio",
+    "us-apbio",
+    "us-chem",
+    "us-phys"
+   ]
+  },
+  {
+   "handle": "@statquest",
+   "name": "StatQuest",
+   "books": [
+    "us-stats"
+   ]
+  },
+  {
+   "handle": "@coreyms",
+   "name": "Corey Schafer",
+   "books": [
+    "us-python"
+   ]
+  }
+ ]
+}

@@ -23,6 +23,34 @@ class VideosTab extends StatefulWidget {
 
 class _VideosTabState extends State<VideosTab> {
   Future<List<VideoItem>>? _fromServer;
+  List<VideoItem> _picked = const [];
+  final _search = TextEditingController();
+  String? _words;
+  Future<VideoSearch>? _results;
+
+  @override
+  void dispose() {
+    _search.dispose();
+    super.dispose();
+  }
+
+  void _find(String text) {
+    final words = text.trim();
+    setState(() {
+      if (words.isEmpty) {
+        _words = null;
+        _results = null;
+      } else {
+        _words = words;
+        _results = context.read<TeacherApi>().searchVideos(widget.chapterRef, words);
+      }
+    });
+  }
+
+  void _clear() {
+    _search.clear();
+    _find('');
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -45,8 +73,37 @@ class _VideosTabState extends State<VideosTab> {
         ],
       );
     }
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 12, 16, 0),
+          child: TextField(
+            controller: _search,
+            textInputAction: TextInputAction.search,
+            onSubmitted: _find,
+            decoration: InputDecoration(
+              prefixIcon: const Icon(Icons.search),
+              hintText: 'Search videos about ${widget.chapterRef.chapter.title}',
+              border: const OutlineInputBorder(borderRadius: BorderRadius.all(Radius.circular(28))),
+              isDense: true,
+              suffixIcon: _words == null
+                  ? null
+                  : IconButton(tooltip: 'Back to picked videos', icon: const Icon(Icons.close), onPressed: _clear),
+            ),
+          ),
+        ),
+        Expanded(child: _words == null ? _pickedView() : _searchView()),
+      ],
+    );
+  }
+
+  Widget _pickedView() {
     final bundled = context.read<Catalogue>().videos[widget.chapterRef.chapter.id] ?? const [];
-    if (bundled.isNotEmpty) return VideoTiles(videos: bundled, chapterRef: widget.chapterRef);
+    if (bundled.isNotEmpty) {
+      _picked = bundled;
+      return VideoTiles(videos: bundled, chapterRef: widget.chapterRef);
+    }
     _fromServer ??= context.read<TeacherApi>().videos(widget.chapterRef);
     return FutureBuilder<List<VideoItem>>(
       future: _fromServer,
@@ -55,8 +112,63 @@ class _VideosTabState extends State<VideosTab> {
           return const Center(child: CircularProgressIndicator());
         }
         final list = snap.data ?? const <VideoItem>[];
+        _picked = list;
         if (list.isEmpty) return _ComingSoon(chapterRef: widget.chapterRef);
         return VideoTiles(videos: list, chapterRef: widget.chapterRef);
+      },
+    );
+  }
+
+  Widget _searchView() {
+    return FutureBuilder<VideoSearch>(
+      future: _results,
+      builder: (context, snap) {
+        if (snap.connectionState != ConnectionState.done) {
+          return const Center(child: CircularProgressIndicator());
+        }
+        final found = snap.data ?? const VideoSearch([], reason: VideoSearchReason.error);
+        if (found.videos.isNotEmpty) {
+          return VideoTiles(videos: found.videos, chapterRef: widget.chapterRef);
+        }
+        // Nothing from YouTube: look in this chapter's own picked videos instead.
+        final words = {
+          for (final w in _words!.toLowerCase().split(RegExp(r'\s+'))) if (w.length > 2) w,
+        };
+        final local = [
+          for (final v in _picked)
+            if (words.any(v.title.toLowerCase().contains)) v,
+        ];
+        final note = switch (found.reason) {
+          VideoSearchReason.noServer => 'Searching YouTube needs the AI teacher server, which isn\'t set up in '
+              'this test app yet.',
+          VideoSearchReason.noKey => 'Video search isn\'t switched on on the teacher server yet.',
+          VideoSearchReason.busy => 'Video search is busy right now. Please try again later.',
+          VideoSearchReason.error => 'Search didn\'t work just now. Check the internet and try again.',
+          null => 'No videos found for "${_words!}" in this chapter.',
+        };
+        return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 12, 16, 0),
+            child: Text(
+              local.isEmpty ? note : '$note These picked videos for this chapter match your words.',
+              style: Theme.of(context).textTheme.bodyMedium,
+            ),
+          ),
+          if (local.isNotEmpty)
+            Expanded(child: VideoTiles(videos: local, chapterRef: widget.chapterRef))
+          else
+            Padding(
+              padding: const EdgeInsets.all(16),
+              child: Align(
+                alignment: Alignment.centerLeft,
+                child: TextButton.icon(
+                  icon: const Icon(Icons.arrow_back),
+                  label: const Text('Back to picked videos'),
+                  onPressed: _clear,
+                ),
+              ),
+            ),
+        ]);
       },
     );
   }
@@ -70,6 +182,7 @@ class VideoTiles extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final notes = context.read<Catalogue>().notes[chapterRef.chapter.id];
     return LayoutBuilder(builder: (context, box) {
       const gap = 16.0;
       final width = box.maxWidth - 2 * gap;
@@ -86,6 +199,9 @@ class VideoTiles extends StatelessWidget {
         itemCount: videos.length,
         itemBuilder: (context, i) => VideoTile(
           video: videos[i],
+          idea: notes == null || videos[i].idea == null || videos[i].idea! >= notes.ideas.length
+              ? null
+              : notes.label(videos[i].idea!),
           onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
             builder: (_) => VideoScreen(videos: videos, start: i, chapterRef: chapterRef),
           )),
@@ -97,8 +213,11 @@ class VideoTiles extends StatelessWidget {
 
 /// One video: its picture with a play mark, the title and the channel.
 class VideoTile extends StatelessWidget {
-  const VideoTile({super.key, required this.video, required this.onTap, this.playing = false});
+  const VideoTile({super.key, required this.video, required this.onTap, this.playing = false, this.idea});
   final VideoItem video;
+
+  /// The chapter idea this video explains, shown on its picture.
+  final String? idea;
   final VoidCallback onTap;
   final bool playing;
 
@@ -121,6 +240,44 @@ class VideoTile extends StatelessWidget {
               aspectRatio: 16 / 9,
               child: Stack(fit: StackFit.expand, children: [
                 VideoThumb(youtubeId: video.youtubeId),
+                if (idea != null)
+                  Positioned(
+                    left: 8,
+                    bottom: 8,
+                    right: 56,
+                    child: Align(
+                      alignment: Alignment.centerLeft,
+                      child: DecoratedBox(
+                        decoration: BoxDecoration(
+                          color: const Color(0xCC000000),
+                          borderRadius: BorderRadius.circular(12),
+                        ),
+                        child: Padding(
+                          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+                          child: Text('Explains: $idea',
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: const TextStyle(color: Colors.white, fontSize: 12)),
+                        ),
+                      ),
+                    ),
+                  ),
+                if (video.minutes != null)
+                  Positioned(
+                    right: 8,
+                    bottom: 8,
+                    child: DecoratedBox(
+                      decoration: BoxDecoration(
+                        color: const Color(0xCC000000),
+                        borderRadius: BorderRadius.circular(6),
+                      ),
+                      child: Padding(
+                        padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                        child: Text('${video.minutes} min',
+                            style: const TextStyle(color: Colors.white, fontSize: 12)),
+                      ),
+                    ),
+                  ),
                 Center(
                   child: DecoratedBox(
                     decoration: const BoxDecoration(color: Color(0x99000000), shape: BoxShape.circle),
@@ -192,8 +349,7 @@ class _ComingSoon extends StatelessWidget {
                 AppConfig.backendConfigured
                     ? 'Videos for this chapter are coming soon'
                     : 'Videos for this chapter are picked by the AI teacher, which isn\'t set up in this '
-                        'test app yet. Videos are ready for Class 10 Maths chapters 1, 4, 5 and 8, and '
-                        'Class 8 Science chapters 2, 4, 7 and 10.',
+                        'test app yet. You can still search above for this chapter\'s topic.',
                 textAlign: TextAlign.center),
             const SizedBox(height: 16),
             FilledButton.tonalIcon(

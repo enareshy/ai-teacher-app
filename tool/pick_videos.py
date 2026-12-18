@@ -1,0 +1,464 @@
+#!/usr/bin/env python3
+"""Picks 2 or 3 YouTube lessons for every chapter that has notes, from trusted
+channels only, and writes them to assets/data/videos.json.
+
+How it works, using as little of YouTube's free daily allowance as it can:
+1. Each trusted channel in tool/video_channels.json is looked up by @handle and
+   its full list of uploads is read (1 unit for every 50 videos).
+2. Every chapter is matched against those titles: the chapter's own title words
+   must be in the video title, an NCERT video must not name a different class,
+   and a US video can also match one of the chapter's OpenStax section titles.
+3. The best few per chapter are checked with YouTube (public, embeddable, not
+   age-restricted, not a Short or a live stream, 2 to 75 minutes long).
+4. Up to 3 are kept per chapter, each tagged with the chapter idea it explains
+   when its title names one. Chapters that already have videos keep them.
+
+Every pick is also written to tool/video_review.tsv so a person can check it.
+
+    YOUTUBE_API_KEY=... python3 tool/pick_videos.py            # pick
+    YOUTUBE_API_KEY=... python3 tool/pick_videos.py --refresh  # recheck saved videos
+    python3 tool/pick_videos.py --fixture tool/video_fixture.json  # offline test
+
+The key is read from the environment only. It never goes into the app.
+"""
+import argparse
+import json
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, 'assets', 'data')
+CACHE = os.path.join(ROOT, 'tool', '.video_cache')
+API = 'https://www.googleapis.com/youtube/v3/'
+KEEP = 3          # videos per chapter
+SHORTLIST = 7     # candidates checked with YouTube per chapter
+PER_CHANNEL = 2   # at most this many from one channel per chapter
+REUSE = 2         # one video can serve at most this many chapters (best fits first)
+
+STOP = set('''a an the of and or in on to for with by at as from is are be its it this that these those
+your our my their what how why when where which who into about over under between we you i
+chapter chapters ch chap lesson lessons class std standard grade ncert cbse part full complete
+explanation explained explain video videos lecture lectures intro introduction basics basic
+new syllabus book textbook notes solution solutions session term unit cl l'''.split())
+NOISE = re.compile(r'\b(shorts?|live|livestream|trailer|promo|announcement|admission|result|results|'
+                   r'paper|papers|sample|pyq|pyqs|marathon|giveaway)\b')
+SOFT_NOISE = re.compile(r'\b(mcq|mcqs|question answer|questions answers|extra questions|worksheet|'
+                        r'one shot|revision|quiz|test)\b')
+ROMAN = {'i': 1, 'ii': 2, 'iii': 3, 'iv': 4, 'v': 5, 'vi': 6, 'vii': 7, 'viii': 8, 'ix': 9,
+         'x': 10, 'xi': 11, 'xii': 12}
+CLASS_RE = [
+    re.compile(r'\b(?:class|std|standard|grade|cl)\s*[-:.]?\s*(\d{1,2}|xii|xi|x|ix|viii|vii|vi|v|iv|iii|ii|i)(?:st|nd|rd|th)?\b'),
+    re.compile(r'\b(\d{1,2})(?:st|nd|rd|th)\s*(?:class|std|standard|grade)\b'),
+    re.compile(r'कक्षा\s*[-:]?\s*(\d{1,2})'),
+]
+CH_RE = re.compile(r'\b(?:chapter|ch|chap|lesson)\s*[-.:#]?\s*(\d{1,2})\b|(?:पाठ|अध्याय)\s*[-:]?\s*(\d{1,2})')
+
+
+def words(s):
+    out = []
+    for w in re.findall(r'\w+', s.lower()):
+        if len(w) > 3 and w.endswith('s') and not w.endswith('ss'):
+            w = w[:-1]
+        out.append(w)
+    return out
+
+
+def content(s):
+    return {w for w in words(s) if w not in STOP and not w.isdigit()}
+
+
+def classes_in(title):
+    t = title.lower()
+    found = set()
+    for rx in CLASS_RE:
+        for m in rx.finditer(t):
+            g = m.group(1)
+            n = ROMAN.get(g) if not g.isdigit() else int(g)
+            if n and 1 <= n <= 12:
+                found.add(n)
+    return found
+
+
+def chapters_in(title):
+    return {int(a or b) for a, b in CH_RE.findall(title.lower())}
+
+
+def coverage(need, have):
+    return len(need & have) / len(need) if need else 0.0
+
+
+# ---------------------------------------------------------------- chapters --
+
+def load_chapters():
+    notes = json.load(open(os.path.join(DATA, 'notes.json')))
+    out = []
+    cat = json.load(open(os.path.join(DATA, 'catalogue.json')))
+    for cl in cat['classes']:
+        for s in cl['subjects']:
+            for b in s['books']:
+                for c in b['chapters']:
+                    if c['id'] in notes:
+                        out.append(dict(id=c['id'], syl='ncert', cls=cl['class'], subject=s['name'],
+                                        book=b['id'], no=c['no'], title=c['title'], sections=[],
+                                        labels=notes[c['id']].get('labels') or []))
+    us = json.load(open(os.path.join(DATA, 'us_catalogue.json')))
+    for cl in us['classes']:
+        for s in cl['subjects']:
+            for b in s['books']:
+                for c in b['chapters']:
+                    if c['id'] in notes:
+                        out.append(dict(id=c['id'], syl='us', cls=cl['class'], subject=s['name'],
+                                        book=b['id'], no=c['no'], title=c['title'],
+                                        sections=[x['t'] for x in c.get('sections', [])],
+                                        labels=notes[c['id']].get('labels') or []))
+    for c in out:
+        c['vocab'] = content(c['title']) | {w for x in c['sections'] + c['labels'] for w in content(x)}
+    return out
+
+
+# --------------------------------------------------------------------- api --
+
+class YouTube:
+    def __init__(self, key, fixture=None):
+        self.key, self.fixture, self.units = key, fixture, 0
+
+    def get(self, endpoint, **params):
+        self.units += 1
+        if self.fixture is not None:
+            return self.fixture_get(endpoint, params)
+        params['key'] = self.key
+        url = API + endpoint + '?' + urllib.parse.urlencode(params)
+        for attempt in range(4):
+            try:
+                with urllib.request.urlopen(url, timeout=30) as r:
+                    return json.load(r)
+            except urllib.error.HTTPError as e:
+                body = e.read().decode('utf-8', 'replace')
+                if 'quotaExceeded' in body or 'dailyLimitExceeded' in body:
+                    raise SystemExit("YouTube's free daily allowance is used up. Run again tomorrow; "
+                                     "lists already read are kept in tool/.video_cache.")
+                if e.code in (400, 401, 403):
+                    raise SystemExit(f'YouTube refused the request ({e.code}). Check the key allows '
+                                     f'"YouTube Data API v3". Details: {body[:300]}')
+                time.sleep(2 ** attempt)
+            except (urllib.error.URLError, TimeoutError):
+                time.sleep(2 ** attempt)
+        raise SystemExit(f'YouTube did not answer for {endpoint}.')
+
+    def fixture_get(self, endpoint, p):
+        f = self.fixture
+        if endpoint == 'channels':
+            ch = f['channels'].get(p.get('forHandle', ''))
+            if not ch:
+                return {'items': []}
+            return {'items': [{'id': ch['id'], 'snippet': {'title': ch['title']},
+                               'contentDetails': {'relatedPlaylists': {'uploads': 'UU' + ch['id']}}}]}
+        if endpoint == 'playlistItems':
+            ch = next(c for c in f['channels'].values() if 'UU' + c['id'] == p['playlistId'])
+            return {'items': [{'snippet': {'title': v['title'], 'description': v.get('description', ''),
+                                           'resourceId': {'videoId': v['id']}}} for v in ch['videos']]}
+        if endpoint == 'videos':
+            ids = p['id'].split(',')
+            items = []
+            for ch in f['channels'].values():
+                for v in ch['videos']:
+                    if v['id'] in ids and not v.get('gone'):
+                        items.append({'id': v['id'], 'snippet': {'title': v['title'], 'channelTitle': ch['title'],
+                                                                 'liveBroadcastContent': 'none'},
+                                      'contentDetails': {'duration': v.get('duration', 'PT10M'),
+                                                         'contentRating': v.get('rating', {})},
+                                      'status': {'embeddable': v.get('embeddable', True), 'privacyStatus': 'public',
+                                                 'uploadStatus': 'processed'}})
+            return {'items': items}
+        raise KeyError(endpoint)
+
+
+def cached(name, days, make):
+    os.makedirs(CACHE, exist_ok=True)
+    path = os.path.join(CACHE, re.sub(r'[^\w.-]', '_', name) + '.json')
+    if os.path.exists(path) and time.time() - os.path.getmtime(path) < days * 86400:
+        return json.load(open(path))
+    data = make()
+    json.dump(data, open(path, 'w'))
+    return data
+
+
+def channel_uploads(yt, handle, use_cache):
+    def make():
+        r = yt.get('channels', part='snippet,contentDetails', forHandle=handle)
+        if not r.get('items'):
+            return None
+        it = r['items'][0]
+        uploads = it['contentDetails']['relatedPlaylists']['uploads']
+        vids, token = [], None
+        while True:
+            q = dict(part='snippet', playlistId=uploads, maxResults=50)
+            if token:
+                q['pageToken'] = token
+            page = yt.get('playlistItems', **q)
+            for x in page.get('items', []):
+                sn = x['snippet']
+                vids.append(dict(id=sn['resourceId']['videoId'], title=sn['title'],
+                                 description=(sn.get('description') or '')[:300]))
+            token = page.get('nextPageToken')
+            if not token:
+                break
+        return dict(id=it['id'], title=it['snippet']['title'], videos=vids)
+    return cached('uploads-' + handle, 7, make) if use_cache else make()
+
+
+def minutes(iso):
+    m = re.fullmatch(r'P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?', iso or '')
+    if not m:
+        return 0
+    d, h, mi, s = (int(x or 0) for x in m.groups())
+    return d * 1440 + h * 60 + mi + s / 60
+
+
+def details(yt, ids):
+    """videoId -> {title, channel, minutes} for videos a student can watch in the app."""
+    ok = {}
+    ids = list(dict.fromkeys(ids))
+    for i in range(0, len(ids), 50):
+        r = yt.get('videos', part='snippet,contentDetails,status', id=','.join(ids[i:i + 50]), maxResults=50)
+        for it in r.get('items', []):
+            st, cd, sn = it.get('status', {}), it.get('contentDetails', {}), it.get('snippet', {})
+            if not st.get('embeddable') or st.get('privacyStatus') != 'public':
+                continue
+            if st.get('uploadStatus', 'processed') != 'processed':
+                continue
+            if (cd.get('contentRating') or {}).get('ytRating') == 'ytAgeRestricted':
+                continue
+            if sn.get('liveBroadcastContent', 'none') != 'none':
+                continue
+            mins = minutes(cd.get('duration'))
+            if not 2 <= mins <= 75:
+                continue
+            ok[it['id']] = dict(title=sn.get('title', ''), channel=sn.get('channelTitle'), minutes=round(mins))
+    return ok
+
+
+# ---------------------------------------------------------------- matching --
+
+def score(ch, v):
+    """How well a video title fits a chapter, or None when it doesn't fit."""
+    title = v['title']
+    low = title.lower()
+    if NOISE.search(low) or '#short' in low:
+        return None
+    have = content(title)
+    need = content(ch['title'])
+    s = 0.0
+    if ch['syl'] == 'ncert':
+        cls = classes_in(title)
+        if cls and ch['cls'] not in cls:
+            return None
+        if not need:
+            return None
+        cov = coverage(need, have)
+        nums = chapters_in(title)
+        if len(need) >= 3:
+            if cov < 0.6:
+                return None
+        elif cov < 1:
+            return None
+        if not cls and (len(need) < 3 or cov < 0.8):
+            return None
+        if len(need) == 1 and not (cls or ch['no'] in nums):
+            return None
+        s = cov + (0.3 if cls else 0) + (0.2 if ch['no'] in nums else 0) - (0.3 if nums and ch['no'] not in nums else 0)
+    else:
+        cov = coverage(need, have) if len(need) >= 2 else (1.0 if need and need <= have and len(have) <= 4 else 0)
+        best = 0.0
+        for sec in ch['sections']:
+            st = content(sec)
+            if len(st) >= 2:
+                c = coverage(st, have)
+                if c >= 0.75 and len(have - st - need) <= 4:
+                    best = max(best, c)
+            elif len(st) == 1 and st <= have and len(have) <= 3:
+                best = max(best, 0.8)
+        if cov < 0.75 and best < 0.75:
+            return None
+        # Most of the video title's own words must belong to this chapter, so a
+        # maths video called "Graphs of functions" can't land in a Python chapter.
+        if not have or len(have & ch['vocab']) / len(have) < 0.75:
+            return None
+        s = max(cov, best)
+    if ' '.join(words(ch['title'])) in ' '.join(words(title)):
+        s += 0.1
+    if SOFT_NOISE.search(low):
+        s -= 0.15
+    return round(s, 3)
+
+
+def idea_for(ch, title):
+    have = content(title)
+    best, at = 0.0, None
+    for i, lab in enumerate(ch['labels']):
+        need = content(lab)
+        if len(need) >= 1:
+            c = coverage(need, have)
+            if c > best and (c >= 0.67 if len(need) >= 2 else c == 1):
+                best, at = c, i
+    return at
+
+
+def channel_allows(ch_conf, chapter):
+    books = ch_conf.get('books')
+    return not books or any(chapter['book'].startswith(b) for b in books)
+
+
+def pick(args, yt):
+    conf = json.load(open(os.path.join(ROOT, 'tool', 'video_channels.json')))
+    chapters = load_chapters()
+    pools = {}
+    report = []
+    for syl in ('ncert', 'us'):
+        pools[syl] = []
+        for c in conf[syl]:
+            up = channel_uploads(yt, c['handle'], not args.no_cache)
+            if not up:
+                report.append(f'- Not found on YouTube: {c["handle"]} ({c.get("name", "")})')
+                continue
+            report.append(f'- {up["title"]} ({c["handle"]}): {len(up["videos"])} videos read')
+            for v in up['videos']:
+                pools[syl].append(dict(v, channel=up['title'], conf=c))
+    # Index by word so each chapter only scores videos that share a title word.
+    index = {}
+    for syl, vids in pools.items():
+        for n, v in enumerate(vids):
+            for w in content(v['title']):
+                index.setdefault((syl, w), set()).add(n)
+
+    out_path = os.path.join(DATA, 'videos.json')
+    current = json.load(open(out_path))
+    videos = current['videos']
+    shortlist = {}
+    for ch in chapters:
+        if videos.get(ch['id']) and not args.replace:
+            continue
+        keys = content(ch['title']) | {w for s in ch['sections'] for w in content(s)}
+        cand = set()
+        for w in keys:
+            cand |= index.get((ch['syl'], w), set())
+        scored = []
+        for n in cand:
+            v = pools[ch['syl']][n]
+            if not channel_allows(v['conf'], ch):
+                continue
+            s = score(ch, v)
+            if s is not None:
+                scored.append((s, v))
+        scored.sort(key=lambda x: -x[0])
+        seen = set()
+        top = []
+        for s, v in scored:
+            if v['id'] in seen:
+                continue
+            seen.add(v['id'])
+            top.append((s, v))
+            if len(top) >= SHORTLIST:
+                break
+        if top:
+            shortlist[ch['id']] = (ch, top)
+
+    ok = details(yt, [v['id'] for _, top in shortlist.values() for _, v in top])
+    review = ['chapter\tchapter title\tscore\tyoutubeId\tvideo title\tchannel\tminutes\tidea']
+    # Best fits first across all chapters, so a video shared by several chapters
+    # goes to the ones it suits most.
+    allfits = sorted(((s, cid, v) for cid, (ch, top) in shortlist.items() for s, v in top if v['id'] in ok),
+                     key=lambda x: -x[0])
+    chosen, per, titles, used = {}, {}, {}, {}
+    for s, cid, v in allfits:
+        ch = shortlist[cid][0]
+        d = ok[v['id']]
+        got = chosen.setdefault(cid, [])
+        if len(got) >= KEEP or used.get(v['id'], 0) >= REUSE:
+            continue
+        if per.get((cid, v['channel']), 0) >= PER_CHANNEL:
+            continue
+        key = ' '.join(sorted(content(d['title'])))
+        if key in titles.setdefault(cid, set()):
+            continue
+        titles[cid].add(key)
+        per[(cid, v['channel'])] = per.get((cid, v['channel']), 0) + 1
+        used[v['id']] = used.get(v['id'], 0) + 1
+        item = dict(youtubeId=v['id'], title=d['title'], channel=d['channel'] or v['channel'], minutes=d['minutes'])
+        idea = idea_for(ch, d['title'])
+        if idea is not None:
+            item['idea'] = idea
+        got.append(item)
+        review.append('\t'.join(str(x) for x in (cid, ch['title'], s, v['id'], d['title'], item['channel'],
+                                                  d['minutes'], '' if idea is None else ch['labels'][idea])))
+    added = 0
+    for cid, got in chosen.items():
+        if got:
+            videos[cid] = got
+            added += 1
+    current['videos'] = dict(sorted(videos.items()))
+    current['_source'] = ('Picked by tool/pick_videos.py from the trusted channels in tool/video_channels.json, '
+                          'checked against each chapter title; refreshed monthly as YouTube asks.')
+    json.dump(current, open(out_path, 'w'), ensure_ascii=False, indent=1)
+    open(os.path.join(ROOT, 'tool', 'video_review.tsv'), 'w').write('\n'.join(review) + '\n')
+    have = sum(1 for ch in chapters if videos.get(ch['id']))
+    missing = [ch for ch in chapters if not videos.get(ch['id'])]
+    lines = [f'Chapters with notes: {len(chapters)}', f'Chapters given new videos: {added}',
+             f'Chapters with videos now: {have}', f'Chapters still without videos: {len(missing)}',
+             f'YouTube allowance used: {yt.units} units', 'Channels:'] + report
+    open(os.path.join(ROOT, 'tool', 'video_missing.txt'), 'w').write(
+        '\n'.join(f"{c['id']}\t{c['title']}" for c in missing) + '\n')
+    return lines
+
+
+def refresh(yt):
+    out_path = os.path.join(DATA, 'videos.json')
+    current = json.load(open(out_path))
+    ids = [v['youtubeId'] for vs in current['videos'].values() for v in vs]
+    ok = details(yt, ids)
+    dropped = 0
+    for cid in list(current['videos']):
+        keep = []
+        for v in current['videos'][cid]:
+            d = ok.get(v['youtubeId'])
+            if not d:
+                dropped += 1
+                continue
+            v.update(title=d['title'], channel=d['channel'] or v.get('channel'), minutes=d['minutes'])
+            keep.append(v)
+        if keep:
+            current['videos'][cid] = keep
+        else:
+            del current['videos'][cid]
+    json.dump(current, open(out_path, 'w'), ensure_ascii=False, indent=1)
+    return [f'Videos checked: {len(ids)}', f'Removed (gone, private or no longer embeddable): {dropped}',
+            f'YouTube allowance used: {yt.units} units']
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--refresh', action='store_true', help='recheck saved videos only')
+    ap.add_argument('--replace', action='store_true', help='pick again for chapters that already have videos')
+    ap.add_argument('--no-cache', action='store_true')
+    ap.add_argument('--fixture', help='offline test data instead of YouTube')
+    args = ap.parse_args()
+    fixture = json.load(open(args.fixture)) if args.fixture else None
+    key = os.environ.get('YOUTUBE_API_KEY', '')
+    if not key and fixture is None:
+        raise SystemExit('Set YOUTUBE_API_KEY (a YouTube Data API v3 key) first.')
+    yt = YouTube(key, fixture)
+    lines = refresh(yt) if args.refresh else pick(args, yt)
+    text = '\n'.join(lines)
+    print(text)
+    summary = os.environ.get('GITHUB_STEP_SUMMARY')
+    if summary:
+        open(summary, 'a').write('## Chapter videos\n\n' + text.replace('\n', '\n\n') + '\n')
+
+
+if __name__ == '__main__':
+    sys.exit(main())

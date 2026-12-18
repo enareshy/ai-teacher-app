@@ -52,3 +52,4 @@ app.*.map.json
 
 # Build settings with real addresses and keys (copy config.example.json)
 /config.json
+tool/.video_cache/

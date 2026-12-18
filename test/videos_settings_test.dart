@@ -36,14 +36,49 @@ void main() {
 
   testWidgets('a chapter with no picked videos says videos need the AI teacher in a test build', (tester) async {
     final cat = await tester.runAsync(Catalogue.load);
-    final ref = cat!.chapterById('10-jesc1-1')!;
-    expect(cat.videos['10-jesc1-1'], isNull);
+    // Any chapter that has no picked videos yet.
+    final id = cat!.notes.keys.firstWhere((id) => cat.videos[id] == null && cat.chapterById(id) != null);
+    final ref = cat.chapterById(id)!;
     late Widget app;
     await tester.runAsync(() async => app = await host(VideosTab(chapterRef: ref)));
     await tester.pumpWidget(app);
     await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 50)));
     await tester.pumpAndSettle();
     expect(find.textContaining('Videos for this chapter are picked by the AI teacher'), findsOneWidget);
+  });
+
+  testWidgets('searching with no teacher server shows matching picked videos and says why', (tester) async {
+    final cat = await tester.runAsync(Catalogue.load);
+    final ref = cat!.chapterById('10-jemh1-5')!;
+    final first = cat.videos['10-jemh1-5']!.first;
+    final word = first.title.split(RegExp(r'\s+')).firstWhere((w) => w.length > 4);
+    late Widget app;
+    await tester.runAsync(() async => app = await host(VideosTab(chapterRef: ref)));
+    await tester.pumpWidget(app);
+    await tester.pump();
+    expect(find.byType(TextField), findsOneWidget);
+    await tester.enterText(find.byType(TextField), word);
+    await tester.testTextInput.receiveAction(TextInputAction.search);
+    await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 50)));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Searching YouTube needs the AI teacher server'), findsOneWidget);
+    expect(find.byType(VideoTile), findsWidgets);
+    await tester.tap(find.byTooltip('Back to picked videos'));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Searching YouTube'), findsNothing);
+  });
+
+  testWidgets('a video tagged with an idea says which idea it explains', (tester) async {
+    final cat = await tester.runAsync(Catalogue.load);
+    final ref = cat!.chapterById('10-jemh1-5')!;
+    final notes = cat.notes['10-jemh1-5']!;
+    final v = VideoItem(youtubeId: 'abcdefghijk', title: 'A lesson', channel: 'Teacher', minutes: 12, idea: 0);
+    late Widget app;
+    await tester.runAsync(() async => app = await host(VideoTiles(videos: [v], chapterRef: ref)));
+    await tester.pumpWidget(app);
+    await tester.pump();
+    expect(find.text('Explains: ${notes.label(0)}'), findsOneWidget);
+    expect(find.text('12 min'), findsOneWidget);
   });
 
   testWidgets('settings lists the AI accounts, privacy and delete my account', (tester) async {

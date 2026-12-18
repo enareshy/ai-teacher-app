@@ -185,27 +185,50 @@ offline use; offline, the avatar reads the chapter's notes aloud instead.
 
 ## 4. Videos
 
-The Videos tab shows clean tiles (picture and title); a tap plays the video inside the
-app in YouTube's privacy-enhanced player. Only videos you picked are shown: there is no
-search box, and links inside the player (logo, title, end-screen suggestions) do
-nothing. YouTube may still show its own ads and its logo in the player; the app can't
-remove those.
+The Videos tab shows clean tiles (picture, title, length, and the chapter idea the video
+explains); a tap plays the video inside the app in YouTube's privacy-enhanced player.
+Links inside the player (logo, title, end-screen suggestions) do nothing. YouTube may
+still show its own ads and its logo in the player; the app can't remove those.
 
-Where the list comes from, first match wins:
-1. `assets/data/videos.json` in the app (bundled, chapter id to list):
-   ```
-   "10-jesc1-1": [
-     {"youtubeId": "abc123XYZ00", "title": "Chemical Reactions and Equations", "channel": "Channel name"}
-   ]
-   ```
-2. The server's `CACHE_DIR/videos.json`, same format. Change it any time without a new app.
-3. If the server has `YOUTUBE_API_KEY`, it searches YouTube once per chapter for
-   embeddable, safe-search videos, keeps the top 5 for 30 days, and shares them with
-   every student. Set `TRUSTED_CHANNELS` (comma-separated channel ids) to only allow
-   channels you trust. Get the key free in Google Cloud Console (YouTube Data API v3).
+### The YouTube key (one key, two places)
 
-The chapter id is `class-bookcode-chapterNo`; find it in `assets/data/catalogue.json`.
-Chapters with no videos show "Videos for this chapter are coming soon".
+1. In Google Cloud Console, create a project, turn on **YouTube Data API v3**, and under
+   Credentials create an **API key**. Restrict it to "YouTube Data API v3". It's free
+   (10,000 units a day). Never put it in the app or paste it into a chat.
+2. In GitHub: your repo > Settings > Secrets and variables > Actions > New repository
+   secret. Name `YOUTUBE_API_KEY`, value the key.
+3. On the teacher server (when you host it): add `YOUTUBE_API_KEY=` to its `.env`.
+
+### Picked videos for every chapter
+
+Actions tab > **Pick chapter videos** > Run workflow > mode `pick`. It reads every video
+from the trusted channels in `tool/video_channels.json`, matches each chapter by its
+title (an NCERT video must not name another class; a US video must fit the chapter's
+OpenStax sections), checks each is public, embeddable, not age-restricted and 2 to 75
+minutes long, and keeps up to 3 per chapter. The result goes to the `video-picks`
+branch with `tool/video_review.tsv` (every pick, for checking) and
+`tool/video_missing.txt` (chapters with no match). Merge it into `main` once checked.
+A whole run uses about 1,000 to 2,000 units. The same workflow rechecks saved videos
+once a month (mode `refresh`) and drops any that were removed, as YouTube's rules ask.
+
+Lists are in `assets/data/videos.json` (chapter id to list); hand-picked entries are kept:
+```
+"10-jesc1-1": [
+  {"youtubeId": "abc123XYZ00", "title": "Chemical Reactions and Equations", "channel": "Channel name",
+   "minutes": 12, "idea": 0}
+]
+```
+`idea` is the index of the chapter idea in its notes. The server's `CACHE_DIR/videos.json`
+(same format) is used for chapters the app has none for.
+
+### Search box
+
+The search box in the Videos tab asks the teacher server, which joins the student's
+words to the chapter's topic, uses YouTube's strict safe search, returns only videos
+that can play in the app, and keeps results for 30 days so repeat searches are free.
+Each new search costs 100 units, so `SEARCH_DAILY_LIMIT` (default 90) caps new searches a
+day. `SEARCH_TRUSTED_ONLY=1` with `TRUSTED_CHANNELS` (channel ids) shows only those
+channels. With no server, search looks within the chapter's picked videos.
 
 ## 5. Updating the book list
 

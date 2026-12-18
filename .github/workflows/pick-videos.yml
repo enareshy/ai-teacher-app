@@ -1,0 +1,71 @@
+# Picks 2 or 3 YouTube lessons for every chapter from the trusted channels in
+# tool/video_channels.json, using the YOUTUBE_API_KEY repository secret.
+# The key is only used here and on the teacher server; it never goes into the app.
+#
+# Run by hand from the Actions tab ("Run workflow"):
+#   pick    -> new picks go to the "video-picks" branch with tool/video_review.tsv,
+#              to be checked before they are merged into main.
+#   refresh -> rechecks the saved videos and drops any that were removed or made
+#              private, then commits to main. Also runs by itself once a month,
+#              because YouTube's rules ask apps to refresh what they keep.
+name: Pick chapter videos
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "pick (new videos for review) or refresh (recheck saved videos)"
+        required: true
+        default: pick
+        type: choice
+        options: [pick, refresh]
+  schedule:
+    - cron: "17 3 1 * *"
+
+permissions:
+  contents: write
+
+jobs:
+  videos:
+    runs-on: ubuntu-latest
+    env:
+      YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      MODE: ${{ github.event.inputs.mode || 'refresh' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the key is set
+        id: key
+        run: |
+          if [ -z "$YOUTUBE_API_KEY" ]; then
+            echo "Add the YOUTUBE_API_KEY secret first (Settings > Secrets and variables > Actions)." | tee -a "$GITHUB_STEP_SUMMARY"
+            echo "ok=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=yes" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/cache@v4
+        if: steps.key.outputs.ok == 'yes'
+        with:
+          path: tool/.video_cache
+          key: video-cache-${{ github.run_id }}
+          restore-keys: video-cache-
+      - name: Pick videos
+        if: steps.key.outputs.ok == 'yes' && env.MODE == 'pick'
+        run: python3 tool/pick_videos.py
+      - name: Recheck saved videos
+        if: steps.key.outputs.ok == 'yes' && env.MODE == 'refresh'
+        run: python3 tool/pick_videos.py --refresh
+      - name: Save the result
+        if: steps.key.outputs.ok == 'yes'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "$MODE" = pick ]; then
+            git checkout -B video-picks
+            git add assets/data/videos.json tool/video_review.tsv tool/video_missing.txt
+            git commit -m "Picked chapter videos for review" || exit 0
+            git push -f origin video-picks
+          else
+            git add assets/data/videos.json
+            git commit -m "Monthly recheck of chapter videos" || exit 0
+            git push origin HEAD:main
+          fi
