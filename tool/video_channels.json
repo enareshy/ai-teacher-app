@@ -1,13 +1,15 @@
 {
- "_about": "Trusted YouTube channels the video picker takes lessons from, by their @handle. Edit this list to add or remove channels; the picker skips a handle YouTube can't find and says so. \"books\" limits a channel to those US books.",
+ "_about": "Trusted YouTube channels the video picker takes lessons from, by @handle (or by channel id). Edit this list to add or remove channels; the picker skips a channel YouTube can't find and says so. \"books\" limits a channel to those US books. \"playlists\": true also reads the channel's own playlists, because YouTube lists only a channel's newest 20,000 uploads.",
  "ncert": [
   {
    "handle": "@magnetbrainseducation",
-   "name": "Magnet Brains"
+   "name": "Magnet Brains",
+   "playlists": true
   },
   {
    "handle": "@ncertofficial",
-   "name": "NCERT Official"
+   "name": "NCERT Official",
+   "playlists": true
   },
   {
    "handle": "@KhanAcademyIndiaEnglish",
@@ -55,14 +57,14 @@
    ]
   },
   {
-   "handle": "@Bozemanscience",
    "name": "Bozeman Science",
    "books": [
     "us-cbio",
     "us-apbio",
     "us-chem",
     "us-phys"
-   ]
+   ],
+   "id": "UCEik-U3T6u6JA0XiHLbNbOw"
   },
   {
    "handle": "@statquest",

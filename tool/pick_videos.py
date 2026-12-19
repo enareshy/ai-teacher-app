@@ -94,6 +94,12 @@ def phrase_in(need, have):
     return n > 0 and any(have[i:i + n] == need for i in range(len(have) - n + 1))
 
 
+US_BOILER = re.compile(r'(?i)crash ?course(?: kids| biology| astronomy| chemistry| physics| computer science|'
+                       r' statistics| anatomy (?:&|and) physiology| ecology| big history)?\s*#?\s*\d*|'
+                       r'python (?:programming )?tutorials?(?: for beginners)?\s*\d*\s*:?|'
+                       r'\bpart\s*\d+\b|\bap bio(?:logy)?\b')
+
+
 def subjects_in(title):
     t = ' ' + re.sub(r'[^\w\u0900-\u097F]+', ' ', title.lower()) + ' '
     found = set()
@@ -224,6 +230,12 @@ class YouTube:
                 return {'items': []}
             return {'items': [{'id': ch['id'], 'snippet': {'title': ch['title']},
                                'contentDetails': {'relatedPlaylists': {'uploads': 'UU' + ch['id']}}}]}
+        if endpoint == 'playlists':
+            return {'items': [{'id': x['id'], 'snippet': {'title': x['title']}}
+                              for x in f.get('playlists', {}).get(p['channelId'], [])]}
+        if endpoint == 'playlistItems' and p['playlistId'] in f.get('playlist_items', {}):
+            return {'items': [{'snippet': {'title': v['title'], 'resourceId': {'videoId': v['id']}}}
+                              for v in f['playlist_items'][p['playlistId']]]}
         if endpoint == 'playlistItems':
             ch = next(c for c in f['channels'].values() if 'UU' + c['id'] == p['playlistId'])
             return {'items': [{'snippet': {'title': v['title'], 'description': v.get('description', ''),
@@ -254,34 +266,80 @@ def cached(name, days, make):
     return data
 
 
-def channel_uploads(yt, handle, use_cache):
+def channel_uploads(yt, conf, use_cache):
+    key = conf.get('handle') or conf['id']
+
     def make():
-        r = yt.get('channels', part='snippet,contentDetails', forHandle=handle)
+        if conf.get('handle'):
+            r = yt.get('channels', part='snippet,contentDetails', forHandle=conf['handle'])
+        else:
+            r = yt.get('channels', part='snippet,contentDetails', id=conf['id'])
         if not r.get('items'):
             return None
         it = r['items'][0]
         uploads = it['contentDetails']['relatedPlaylists']['uploads']
-        vids, token, note = [], None, ''
+        vids, note = playlist_videos(yt, uploads)
+        return dict(id=it['id'], title=it['snippet']['title'], videos=vids, note=note)
+    return cached('uploads-' + key, 7, make) if use_cache else make()
+
+
+def playlist_videos(yt, playlist_id):
+    vids, token, note = [], None, ''
+    while True:
+        q = dict(part='snippet', playlistId=playlist_id, maxResults=50)
+        if token:
+            q['pageToken'] = token
+        try:
+            page = yt.get('playlistItems', **q)
+        except ApiError as e:
+            if not vids:
+                raise
+            note = f'stopped after {len(vids)} videos: {e}'
+            break
+        for x in page.get('items', []):
+            sn = x['snippet']
+            vid = (sn.get('resourceId') or {}).get('videoId')
+            if vid:
+                vids.append(dict(id=vid, title=sn['title'], description=(sn.get('description') or '')[:300]))
+        token = page.get('nextPageToken')
+        if not token:
+            break
+    return vids, note
+
+
+def channel_playlists(yt, channel_id, wanted, use_cache, max_units):
+    """Videos from the channel's own playlists whose titles fit chapters still without videos.
+    YouTube lists only a channel's newest 20,000 uploads, so older lessons are reached this way."""
+    def make():
+        out, token = [], None
         while True:
-            q = dict(part='snippet', playlistId=uploads, maxResults=50)
+            q = dict(part='snippet', channelId=channel_id, maxResults=50)
             if token:
                 q['pageToken'] = token
-            try:
-                page = yt.get('playlistItems', **q)
-            except ApiError as e:
-                if not vids:
-                    raise
-                note = f'stopped after {len(vids)} videos: {e}'
-                break
-            for x in page.get('items', []):
-                sn = x['snippet']
-                vids.append(dict(id=sn['resourceId']['videoId'], title=sn['title'],
-                                 description=(sn.get('description') or '')[:300]))
+            page = yt.get('playlists', **q)
+            out += [dict(id=x['id'], title=x['snippet']['title']) for x in page.get('items', [])]
             token = page.get('nextPageToken')
             if not token:
                 break
-        return dict(id=it['id'], title=it['snippet']['title'], videos=vids, note=note)
-    return cached('uploads-' + handle, 7, make) if use_cache else make()
+        return out
+    lists = cached('playlists-' + channel_id, 7, make) if use_cache else make()
+    vids, read, skipped = [], 0, 0
+    for pl in lists:
+        if not wanted(pl['title']):
+            continue
+        path = os.path.join(CACHE, 'pl-' + re.sub(r'[^\w.-]', '_', pl['id']) + '.json')
+        fresh = use_cache and os.path.exists(path) and time.time() - os.path.getmtime(path) < 7 * 86400
+        if not fresh and yt.units >= max_units:
+            skipped += 1
+            continue
+        try:
+            got = cached('pl-' + pl['id'], 7, lambda: playlist_videos(yt, pl['id'])[0]) if use_cache \
+                else playlist_videos(yt, pl['id'])[0]
+        except ApiError:
+            continue
+        read += 1
+        vids += got
+    return vids, read, skipped
 
 
 def minutes(iso):
@@ -329,6 +387,9 @@ def score(ch, v):
     low = title.lower()
     if NOISE.search(low) or '#short' in low:
         return None
+    if ch['syl'] == 'us':
+        # Series names and channel tags aren't about the topic: "The Sun: Crash Course Astronomy #10".
+        title = US_BOILER.sub(' ', title.split('|')[0])
     have = content(title)
     need = content(ch['title'])
     # Subject words that are part of the chapter's own title ("The Science of Music") don't count.
@@ -420,23 +481,49 @@ def channel_allows(ch_conf, chapter):
 def pick(args, yt):
     conf = json.load(open(os.path.join(ROOT, 'tool', 'video_channels.json')))
     chapters = load_chapters()
+    have_now = json.load(open(os.path.join(DATA, 'videos.json')))['videos']
+    gap = {}   # class -> subject codes of NCERT chapters still without videos
+    for ch in chapters:
+        if ch['syl'] == 'ncert' and (args.replace or not have_now.get(ch['id'])):
+            gap.setdefault(ch['cls'], set()).update(SUBJECT_ALLOWS.get(ch['subject'], {'other'}))
+    all_codes = set().union(*gap.values()) if gap else set()
+
+    def wanted(pl_title):
+        cls, subj = classes_in(pl_title), subjects_in(pl_title)
+        if cls:
+            return any(c in gap and (not subj or subj & gap[c] or 'other' in gap[c]) for c in cls)
+        return bool(subj & all_codes)
     pools = {}
     report = []
     for syl in ('ncert', 'us'):
         pools[syl] = []
         for c in conf[syl]:
-            print(f'Reading {c["handle"]} ...', flush=True)
+            label = c.get('handle') or c.get('name') or c.get('id')
+            print(f'Reading {label} ...', flush=True)
             try:
-                up = channel_uploads(yt, c['handle'], not args.no_cache)
+                up = channel_uploads(yt, c, not args.no_cache)
             except ApiError as e:
-                report.append(f'- Could not read {c["handle"]} this time: {e}')
+                report.append(f'- Could not read {label} this time: {e}')
                 continue
             if not up:
-                report.append(f'- Not found on YouTube: {c["handle"]} ({c.get("name", "")})')
+                report.append(f'- Not found on YouTube: {label} ({c.get("name", "")})')
                 continue
-            report.append(f'- {up["title"]} ({c["handle"]}): {len(up["videos"])} videos read'
-                          + (f' ({up["note"]})' if up.get('note') else ''))
-            for v in up['videos']:
+            line = f'- {up["title"]} ({label}): {len(up["videos"])} videos read'
+            vids = up['videos']
+            if c.get('playlists'):
+                try:
+                    more, read, skipped = channel_playlists(yt, up['id'], wanted, not args.no_cache, args.max_units)
+                except ApiError as e:
+                    more, read, skipped = [], 0, 0
+                    line += f'; playlists not read: {e}'
+                known = {v['id'] for v in vids}
+                extra = [v for v in more if v['id'] not in known and not known.add(v['id'])]
+                vids = vids + extra
+                line += f', plus {len(extra)} older ones from {read} playlists'
+                if skipped:
+                    line += f' ({skipped} playlists left for the next run, to stay inside the daily allowance)'
+            report.append(line + (f' ({up["note"]})' if up.get('note') else ''))
+            for v in vids:
                 pools[syl].append(dict(v, channel=up['title'], conf=c))
     # Index by word so each chapter only scores videos that share a title word.
     index = {}
@@ -560,6 +647,8 @@ def main():
     ap.add_argument('--replace', action='store_true', help='pick again for chapters that already have videos')
     ap.add_argument('--no-cache', action='store_true')
     ap.add_argument('--fixture', help='offline test data instead of YouTube')
+    ap.add_argument('--max-units', type=int, default=7500,
+                    help='stop reading new playlists past this much of the 10,000-unit daily allowance')
     args = ap.parse_args()
     fixture = json.load(open(args.fixture)) if args.fixture else None
     key = os.environ.get('YOUTUBE_API_KEY', '')
