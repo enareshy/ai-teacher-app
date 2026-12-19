@@ -123,6 +123,10 @@ def load_chapters():
 
 # --------------------------------------------------------------------- api --
 
+class ApiError(Exception):
+    """One request YouTube would not answer; the run carries on without it."""
+
+
 class YouTube:
     def __init__(self, key, fixture=None):
         self.key, self.fixture, self.units = key, fixture, 0
@@ -133,22 +137,26 @@ class YouTube:
             return self.fixture_get(endpoint, params)
         params['key'] = self.key
         url = API + endpoint + '?' + urllib.parse.urlencode(params)
-        for attempt in range(4):
+        last = 'no answer'
+        for attempt in range(6):
             try:
-                with urllib.request.urlopen(url, timeout=30) as r:
+                with urllib.request.urlopen(url, timeout=60) as r:
                     return json.load(r)
             except urllib.error.HTTPError as e:
                 body = e.read().decode('utf-8', 'replace')
                 if 'quotaExceeded' in body or 'dailyLimitExceeded' in body:
                     raise SystemExit("YouTube's free daily allowance is used up. Run again tomorrow; "
                                      "lists already read are kept in tool/.video_cache.")
-                if e.code in (400, 401, 403):
-                    raise SystemExit(f'YouTube refused the request ({e.code}). Check the key allows '
+                if e.code in (401, 403) or 'keyInvalid' in body or 'accessNotConfigured' in body:
+                    raise SystemExit(f'YouTube refused the key ({e.code}). Check the key allows '
                                      f'"YouTube Data API v3". Details: {body[:300]}')
-                time.sleep(2 ** attempt)
-            except (urllib.error.URLError, TimeoutError):
-                time.sleep(2 ** attempt)
-        raise SystemExit(f'YouTube did not answer for {endpoint}.')
+                last = f'{e.code}: {body[:200]}'
+                if e.code in (400, 404):
+                    break
+            except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+                last = str(e)[:200]
+            time.sleep(min(2 ** attempt, 20))
+        raise ApiError(f'{endpoint} ({last})')
 
     def fixture_get(self, endpoint, p):
         f = self.fixture
@@ -195,12 +203,18 @@ def channel_uploads(yt, handle, use_cache):
             return None
         it = r['items'][0]
         uploads = it['contentDetails']['relatedPlaylists']['uploads']
-        vids, token = [], None
+        vids, token, note = [], None, ''
         while True:
             q = dict(part='snippet', playlistId=uploads, maxResults=50)
             if token:
                 q['pageToken'] = token
-            page = yt.get('playlistItems', **q)
+            try:
+                page = yt.get('playlistItems', **q)
+            except ApiError as e:
+                if not vids:
+                    raise
+                note = f'stopped after {len(vids)} videos: {e}'
+                break
             for x in page.get('items', []):
                 sn = x['snippet']
                 vids.append(dict(id=sn['resourceId']['videoId'], title=sn['title'],
@@ -208,7 +222,7 @@ def channel_uploads(yt, handle, use_cache):
             token = page.get('nextPageToken')
             if not token:
                 break
-        return dict(id=it['id'], title=it['snippet']['title'], videos=vids)
+        return dict(id=it['id'], title=it['snippet']['title'], videos=vids, note=note)
     return cached('uploads-' + handle, 7, make) if use_cache else make()
 
 
@@ -220,12 +234,18 @@ def minutes(iso):
     return d * 1440 + h * 60 + mi + s / 60
 
 
-def details(yt, ids):
+def details(yt, ids, strict=False):
     """videoId -> {title, channel, minutes} for videos a student can watch in the app."""
     ok = {}
     ids = list(dict.fromkeys(ids))
     for i in range(0, len(ids), 50):
-        r = yt.get('videos', part='snippet,contentDetails,status', id=','.join(ids[i:i + 50]), maxResults=50)
+        try:
+            r = yt.get('videos', part='snippet,contentDetails,status', id=','.join(ids[i:i + 50]), maxResults=50)
+        except ApiError as e:
+            if strict:
+                raise SystemExit(f'YouTube did not answer, so nothing was changed: {e}')
+            print(f'Skipped a batch of {len(ids[i:i + 50])} videos: {e}', flush=True)
+            continue
         for it in r.get('items', []):
             st, cd, sn = it.get('status', {}), it.get('contentDetails', {}), it.get('snippet', {})
             if not st.get('embeddable') or st.get('privacyStatus') != 'public':
@@ -322,11 +342,17 @@ def pick(args, yt):
     for syl in ('ncert', 'us'):
         pools[syl] = []
         for c in conf[syl]:
-            up = channel_uploads(yt, c['handle'], not args.no_cache)
+            print(f'Reading {c["handle"]} ...', flush=True)
+            try:
+                up = channel_uploads(yt, c['handle'], not args.no_cache)
+            except ApiError as e:
+                report.append(f'- Could not read {c["handle"]} this time: {e}')
+                continue
             if not up:
                 report.append(f'- Not found on YouTube: {c["handle"]} ({c.get("name", "")})')
                 continue
-            report.append(f'- {up["title"]} ({c["handle"]}): {len(up["videos"])} videos read')
+            report.append(f'- {up["title"]} ({c["handle"]}): {len(up["videos"])} videos read'
+                          + (f' ({up["note"]})' if up.get('note') else ''))
             for v in up['videos']:
                 pools[syl].append(dict(v, channel=up['title'], conf=c))
     # Index by word so each chapter only scores videos that share a title word.
@@ -420,7 +446,7 @@ def refresh(yt):
     out_path = os.path.join(DATA, 'videos.json')
     current = json.load(open(out_path))
     ids = [v['youtubeId'] for vs in current['videos'].values() for v in vs]
-    ok = details(yt, ids)
+    ok = details(yt, ids, strict=True)
     dropped = 0
     for cid in list(current['videos']):
         keep = []

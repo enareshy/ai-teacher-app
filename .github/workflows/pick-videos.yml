@@ -42,7 +42,7 @@ jobs:
           else
             echo "ok=yes" >> "$GITHUB_OUTPUT"
           fi
-      - uses: actions/cache@v4
+      - uses: actions/cache/restore@v4
         if: steps.key.outputs.ok == 'yes'
         with:
           path: tool/.video_cache
@@ -54,6 +54,12 @@ jobs:
       - name: Recheck saved videos
         if: steps.key.outputs.ok == 'yes' && env.MODE == 'refresh'
         run: python3 tool/pick_videos.py --refresh
+      # Keep the channel lists already read, even if this run stopped early.
+      - uses: actions/cache/save@v4
+        if: always() && steps.key.outputs.ok == 'yes'
+        with:
+          path: tool/.video_cache
+          key: video-cache-${{ github.run_id }}
       - name: Save the result
         if: steps.key.outputs.ok == 'yes'
         run: |
