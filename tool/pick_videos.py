@@ -44,11 +44,66 @@ STOP = set('''a an the of and or in on to for with by at as from is are be its i
 your our my their what how why when where which who into about over under between we you i
 chapter chapters ch chap lesson lessons class std standard grade ncert cbse part full complete
 explanation explained explain video videos lecture lectures intro introduction basics basic
-new syllabus book textbook notes solution solutions session term unit cl l'''.split())
+new syllabus book textbook notes solution solutions session term unit cl l
+का की के को में से है हैं और पर एक यह वह भी ने तो ही था थी थे कर एवं तथा या
+पाठ अध्याय कक्षा विषय भाग व्याख्या अभ्यास सम्पूर्ण संपूर्ण एव इव सः'''.split())
 NOISE = re.compile(r'\b(shorts?|live|livestream|trailer|promo|announcement|admission|result|results|'
-                   r'paper|papers|sample|pyq|pyqs|marathon|giveaway)\b')
-SOFT_NOISE = re.compile(r'\b(mcq|mcqs|question answer|questions answers|extra questions|worksheet|'
+                   r'paper|papers|sample|pyq|pyqs|marathon|giveaway|old video|last minute|'
+                   r'training|webinar|workshop|orientation|प्रशिक्षण|कार्यशाला|वेबिनार|'
+                   r'u\d+_l\d+\w*)\b')
+SOFT_NOISE = re.compile(r'\b(isl|audio ?book|audio prog\w*|mcq|mcqs|question answer|questions answers|extra questions|worksheet|'
                         r'one shot|revision|quiz|test)\b')
+# Videos that say they are about another subject never fit, whatever their title words.
+# Longer names come first so "political science" isn't also read as "science".
+SUBJECT_WORDS = [
+    ('political science', 'polsci'), ('computer science', 'cs'), ('home science', 'homesci'),
+    ('information technology', 'it'), ('social science', 'sst'), ('business studies', 'bst'), ('informatics practices', 'ip'),
+    ('physical education', 'pe'), ('jeev vigyan', 'bio'), ('जीव विज्ञान', 'bio'),
+    ('mathematics', 'maths'), ('maths', 'maths'), ('math', 'maths'), ('गणित', 'maths'),
+    ('physics', 'phy'), ('भौतिकी', 'phy'), ('chemistry', 'chem'), ('रसायन', 'chem'),
+    ('biology', 'bio'), ('biotechnology', 'biotech'), ('science', 'sci'), ('विज्ञान', 'sci'),
+    ('english', 'eng'), ('अंग्रेजी', 'eng'), ('hindi', 'hin'), ('हिंदी', 'hin'), ('हिन्दी', 'hin'),
+    ('sanskrit', 'san'), ('संस्कृत', 'san'), ('urdu', 'urdu'), ('history', 'hist'), ('इतिहास', 'hist'),
+    ('geography', 'geo'), ('भूगोल', 'geo'), ('civics', 'polsci'), ('economics', 'eco'),
+    ('अर्थशास्त्र', 'eco'), ('accountancy', 'acc'), ('accounts', 'acc'), ('sociology', 'soc'),
+    ('psychology', 'psy'), ('sst', 'sst'), ('evs', 'evs'), ('python', 'cs'), ('cs', 'cs'),
+    ('information technology', 'it'), ('ict', 'it'),
+]
+SUBJECT_ALLOWS = {
+    'Mathematics': {'maths'}, 'Science': {'sci', 'phy', 'chem', 'bio'}, 'Physics': {'phy', 'sci'},
+    'Chemistry': {'chem', 'sci'}, 'Biology': {'bio', 'sci', 'biotech'}, 'Biotechnology': {'biotech', 'bio', 'sci'},
+    'English': {'eng'}, 'English Elective': {'eng'}, 'Hindi': {'hin'}, 'Sanskrit': {'san'},
+    'Social Science': {'sst', 'hist', 'geo', 'polsci', 'eco'}, 'History': {'hist', 'sst'},
+    'Geography': {'geo', 'sst'}, 'Political Science': {'polsci', 'sst'}, 'Economics': {'eco', 'sst'},
+    'Accountancy': {'acc'}, 'Business Studies': {'bst'}, 'Sociology': {'soc'}, 'Psychology': {'psy'},
+    'Computer Science': {'cs', 'it'}, 'Informatics Practices': {'ip', 'cs', 'it'},
+    'Information Technology': {'it', 'cs', 'ip'}, 'Home Science': {'homesci'},
+    'EVS (The World Around Us)': {'evs', 'sci'}, 'Statistics': {'maths'}, 'Astronomy': {'phy', 'sci'},
+    'Physical Education and Well-being': {'pe'}, 'Health and Physical Education': {'pe'},
+}
+# Calculus words don't belong in a chapter before calculus unless the chapter itself uses them.
+CALCULUS = {'derivative', 'differentiation', 'differentiate', 'integral', 'integration', 'integrate',
+            'antiderivative', 'calculu'}
+
+
+PARTS = {'i': ('i', '1'), 'ii': ('ii', '2'), 'iii': ('iii', '3'), 'iv': ('iv', '4')}
+
+
+def phrase_in(need, have):
+    n = len(need)
+    return n > 0 and any(have[i:i + n] == need for i in range(len(have) - n + 1))
+
+
+def subjects_in(title):
+    t = ' ' + re.sub(r'[^\w\u0900-\u097F]+', ' ', title.lower()) + ' '
+    found = set()
+    for name, code in SUBJECT_WORDS:
+        if ' ' + name + ' ' in t:
+            found.add(code)
+            t = t.replace(' ' + name + ' ', ' ')
+    return found
+
+
 ROMAN = {'i': 1, 'ii': 2, 'iii': 3, 'iv': 4, 'v': 5, 'vi': 6, 'vii': 7, 'viii': 8, 'ix': 9,
          'x': 10, 'xi': 11, 'xii': 12}
 CLASS_RE = [
@@ -61,7 +116,10 @@ CH_RE = re.compile(r'\b(?:chapter|ch|chap|lesson)\s*[-.:#]?\s*(\d{1,2})\b|(?:प
 
 def words(s):
     out = []
-    for w in re.findall(r'\w+', s.lower()):
+    # Devanagari vowel signs aren't \w, so keep them inside words ("चश्मा", not "च", "श", "म").
+    for w in re.findall(r'[\w\u0900-\u0963\u0966-\u097F]+', s.lower()):
+        if len(w) < 2 and not w.isdigit() and w not in ROMAN:
+            continue
         if len(w) > 3 and w.endswith('s') and not w.endswith('ss'):
             w = w[:-1]
         out.append(w)
@@ -273,6 +331,15 @@ def score(ch, v):
         return None
     have = content(title)
     need = content(ch['title'])
+    # Subject words that are part of the chapter's own title ("The Science of Music") don't count.
+    named = subjects_in(title) - subjects_in(ch['title'])
+    allowed = SUBJECT_ALLOWS.get(ch['subject'], set())
+    if named and not named & allowed:
+        return None
+    if ch['syl'] == 'us' and have & CALCULUS and not ch['vocab'] & CALCULUS:
+        return None
+    if 'linear algebra' in low:
+        return None
     s = 0.0
     if ch['syl'] == 'ncert':
         cls = classes_in(title)
@@ -291,6 +358,18 @@ def score(ch, v):
             return None
         if len(need) == 1 and not (cls or ch['no'] in nums):
             return None
+        main = re.sub(r'\([^)]*\)', ' ', ch['title'])
+        if main != ch['title'] and content(main) and coverage(content(main), have) < 0.5:
+            return None   # "परिवार (चित्र और बातचीत)" needs परिवार, not just the bracketed part
+        tail = re.split(r'\s[–—-]\s|:\s', ch['title'])
+        if len(tail) > 1 and content(tail[-1]) and coverage(content(tail[-1]), have) < 0.5:
+            return None   # "Skills of Sports – Table Tennis" must not take the Athletics video
+        tw, vw = words(ch['title']), words(title)
+        if nums and ch['no'] not in nums and not phrase_in(tw, vw):
+            return None   # names another chapter and doesn't carry this chapter's full title
+        part = tw[-1] if tw and tw[-1] in PARTS else None
+        if part and not any(phrase_in(tw[:-1] + [x], vw) for x in PARTS[part]):
+            return None   # "House of Hundreds - I" must not take "House of Hundreds II"
         s = cov + (0.3 if cls else 0) + (0.2 if ch['no'] in nums else 0) - (0.3 if nums and ch['no'] not in nums else 0)
     else:
         cov = coverage(need, have) if len(need) >= 2 else (1.0 if need and need <= have and len(have) <= 4 else 0)
@@ -365,10 +444,13 @@ def pick(args, yt):
     out_path = os.path.join(DATA, 'videos.json')
     current = json.load(open(out_path))
     videos = current['videos']
+    bl_path = os.path.join(ROOT, 'tool', 'video_blocklist.json')
+    blocked = json.load(open(bl_path)).get('chapters', {}) if os.path.exists(bl_path) else {}
     shortlist = {}
     for ch in chapters:
         if videos.get(ch['id']) and not args.replace:
             continue
+        no = set(blocked.get(ch['id'], []))
         keys = content(ch['title']) | {w for s in ch['sections'] for w in content(s)}
         cand = set()
         for w in keys:
@@ -376,7 +458,7 @@ def pick(args, yt):
         scored = []
         for n in cand:
             v = pools[ch['syl']][n]
-            if not channel_allows(v['conf'], ch):
+            if not channel_allows(v['conf'], ch) or v['id'] in no:
                 continue
             s = score(ch, v)
             if s is not None:
