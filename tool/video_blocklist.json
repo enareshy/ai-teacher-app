@@ -1,5 +1,5 @@
 {
- "_note": "Videos checked by hand and found not to fit a chapter. The picker never gives these to that chapter again.",
+ "_note": "Videos checked by hand and found not to fit. 'chapters': never give these videos to that chapter. 'any': never use these videos. 'avoid_words': a chapter never takes a video whose title has these words.",
  "chapters": {
   "9-iemr1-3": [
    "wCy67J0SGuM"
@@ -32,6 +32,18 @@
   ],
   "us-prealg-5": [
    "wSBxW7LW3DA"
+  ]
+ },
+ "any": [
+  "VTGXaqMtSuc"
+ ],
+ "avoid_words": {
+  "us-prealg-1": [
+   "decimals",
+   "fractions"
+  ],
+  "us-alg1-1": [
+   "decimals"
   ]
  }
 }

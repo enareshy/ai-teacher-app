@@ -63,7 +63,7 @@ SUBJECT_WORDS = [
     ('physics', 'phy'), ('भौतिकी', 'phy'), ('chemistry', 'chem'), ('रसायन', 'chem'),
     ('biology', 'bio'), ('biotechnology', 'biotech'), ('science', 'sci'), ('विज्ञान', 'sci'),
     ('english', 'eng'), ('अंग्रेजी', 'eng'), ('hindi', 'hin'), ('हिंदी', 'hin'), ('हिन्दी', 'hin'),
-    ('sanskrit', 'san'), ('संस्कृत', 'san'), ('urdu', 'urdu'), ('history', 'hist'), ('इतिहास', 'hist'),
+    ('sanskrit', 'san'), ('संस्कृत', 'san'), ('urdu', 'urdu'), ('उर्दू', 'urdu'), ('history', 'hist'), ('इतिहास', 'hist'),
     ('geography', 'geo'), ('भूगोल', 'geo'), ('civics', 'polsci'), ('economics', 'eco'),
     ('अर्थशास्त्र', 'eco'), ('accountancy', 'acc'), ('accounts', 'acc'), ('sociology', 'soc'),
     ('psychology', 'psy'), ('sst', 'sst'), ('evs', 'evs'), ('python', 'cs'), ('cs', 'cs'),
@@ -336,6 +336,10 @@ def score(ch, v):
     allowed = SUBJECT_ALLOWS.get(ch['subject'], set())
     if named and not named & allowed:
         return None
+    if ch['subject'] in ('Hindi', 'Sanskrit') and re.search(r'[\u0600-\u06FF]', title):
+        return None   # the Urdu edition of a Hindi lesson
+    if have & ch.get('avoid', set()):
+        return None
     if ch['syl'] == 'us' and have & CALCULUS and not ch['vocab'] & CALCULUS:
         return None
     if 'linear algebra' in low:
@@ -445,12 +449,14 @@ def pick(args, yt):
     current = json.load(open(out_path))
     videos = current['videos']
     bl_path = os.path.join(ROOT, 'tool', 'video_blocklist.json')
-    blocked = json.load(open(bl_path)).get('chapters', {}) if os.path.exists(bl_path) else {}
+    bl = json.load(open(bl_path)) if os.path.exists(bl_path) else {}
+    blocked, blocked_any, avoid = bl.get('chapters', {}), bl.get('any', []), bl.get('avoid_words', {})
     shortlist = {}
     for ch in chapters:
         if videos.get(ch['id']) and not args.replace:
             continue
-        no = set(blocked.get(ch['id'], []))
+        no = set(blocked.get(ch['id'], [])) | set(blocked_any)
+        ch['avoid'] = {w for x in avoid.get(ch['id'], []) for w in content(x)}
         keys = content(ch['title']) | {w for s in ch['sections'] for w in content(s)}
         cand = set()
         for w in keys:
