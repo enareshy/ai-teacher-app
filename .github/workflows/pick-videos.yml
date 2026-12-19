@@ -5,6 +5,9 @@
 # Run by hand from the Actions tab ("Run workflow"):
 #   pick    -> new picks go to the "video-picks" branch with tool/video_review.tsv,
 #              to be checked before they are merged into main.
+#   search  -> like pick, and also searches YouTube for chapters still without videos,
+#              about 70 chapters a day to stay inside the free allowance. Runs by itself
+#              each day until every chapter has been searched once.
 #   refresh -> rechecks the saved videos and drops any that were removed or made
 #              private, then commits to main. Also runs by itself once a month,
 #              because YouTube's rules ask apps to refresh what they keep.
@@ -14,13 +17,18 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "pick (new videos for review) or refresh (recheck saved videos)"
+        description: "pick (new videos for review), search (pick plus YouTube searches) or refresh (recheck saved videos)"
         required: true
         default: pick
         type: choice
-        options: [pick, refresh]
+        options: [pick, search, refresh]
+      searches:
+        description: "search mode only: how many chapters to search today (100 units each)"
+        required: false
+        default: "70"
   schedule:
     - cron: "17 3 1 * *"
+    - cron: "40 9 * * *"
 
 permissions:
   contents: write
@@ -30,7 +38,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-      MODE: ${{ github.event.inputs.mode || 'refresh' }}
+      MODE: ${{ github.event.inputs.mode || (github.event.schedule == '40 9 * * *' && 'search' || 'refresh') }}
     steps:
       - uses: actions/checkout@v4
       - name: Check the key is set
@@ -51,6 +59,11 @@ jobs:
       - name: Pick videos
         if: steps.key.outputs.ok == 'yes' && env.MODE == 'pick'
         run: python3 tool/pick_videos.py
+      - name: Pick videos and search for missing chapters
+        if: steps.key.outputs.ok == 'yes' && env.MODE == 'search'
+        run: python3 tool/pick_videos.py --search "${SEARCHES:-70}" --max-units 8000
+        env:
+          SEARCHES: ${{ github.event.inputs.searches }}
       - name: Recheck saved videos
         if: steps.key.outputs.ok == 'yes' && env.MODE == 'refresh'
         run: python3 tool/pick_videos.py --refresh
@@ -65,7 +78,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ "$MODE" = pick ]; then
+          if [ "$MODE" = pick ] || [ "$MODE" = search ]; then
             git checkout -B video-picks
             git add assets/data/videos.json tool/video_review.tsv tool/video_missing.txt
             git commit -m "Picked chapter videos for review" || exit 0

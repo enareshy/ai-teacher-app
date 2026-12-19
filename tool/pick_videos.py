@@ -22,6 +22,7 @@ Every pick is also written to tool/video_review.tsv so a person can check it.
 The key is read from the environment only. It never goes into the app.
 """
 import argparse
+import html
 import json
 import os
 import re
@@ -209,7 +210,7 @@ class YouTube:
         self.key, self.fixture, self.units = key, fixture, 0
 
     def get(self, endpoint, **params):
-        self.units += 1
+        self.units += 100 if endpoint == 'search' else 1
         if self.fixture is not None:
             return self.fixture_get(endpoint, params)
         params['key'] = self.key
@@ -243,6 +244,10 @@ class YouTube:
                 return {'items': []}
             return {'items': [{'id': ch['id'], 'snippet': {'title': ch['title']},
                                'contentDetails': {'relatedPlaylists': {'uploads': 'UU' + ch['id']}}}]}
+        if endpoint == 'search':
+            return {'items': [{'id': {'videoId': x['id']}, 'snippet': {'title': x['title'], 'channelId': x['ch'],
+                                                                     'channelTitle': x.get('chTitle', '')}}
+                              for x in f.get('search', {}).get(p['q'], [])]}
         if endpoint == 'playlists':
             return {'items': [{'id': x['id'], 'snippet': {'title': x['title']}}
                               for x in f.get('playlists', {}).get(p['channelId'], [])]}
@@ -496,6 +501,57 @@ def channel_allows(ch_conf, chapter):
     return not books or any(chapter['book'].startswith(b) for b in books)
 
 
+def search_query(ch):
+    if ch['syl'] == 'us':
+        return f"{ch['title']} {ch['subject']}"
+    return f"Class {ch['cls']} {ch['subject']} {ch['title']} NCERT"
+
+
+def searched(chapter_id):
+    path = os.path.join(CACHE, 'search-' + chapter_id + '.json')
+    if os.path.exists(path) and time.time() - os.path.getmtime(path) < 30 * 86400:
+        return json.load(open(path))
+    return None
+
+
+def search_missing(yt, args, missing, trusted):
+    """One YouTube search per chapter still without videos (100 units each), kept 30 days.
+    Only results from the trusted channels count; the others are listed so a person can judge them."""
+    os.makedirs(CACHE, exist_ok=True)
+    todo = [c for c in missing if searched(c['id']) is None]
+    done, others = 0, {}
+    for ch in todo:
+        if done >= args.search or yt.units + 100 > args.max_units:
+            break
+        try:
+            r = yt.get('search', part='snippet', q=search_query(ch), type='video', safeSearch='strict',
+                       videoEmbeddable='true', videoSyndicated='true', maxResults=25,
+                       relevanceLanguage='hi' if ch['subject'] in ('Hindi', 'Sanskrit') else 'en')
+        except ApiError as e:
+            print(f'Search skipped for {ch["id"]}: {e}', flush=True)
+            continue
+        hits = []
+        for it in r.get('items', []):
+            sn = it.get('snippet', {})
+            vid = (it.get('id') or {}).get('videoId')
+            if vid and sn.get('liveBroadcastContent', 'none') == 'none':
+                hits.append(dict(id=vid, title=html.unescape(sn.get('title', '')), ch=sn.get('channelId'),
+                                 chTitle=sn.get('channelTitle', '')))
+        json.dump(hits, open(os.path.join(CACHE, 'search-' + ch['id'] + '.json'), 'w'), ensure_ascii=False)
+        done += 1
+        for h in hits:
+            if h['ch'] not in trusted:
+                k = (h['ch'], h['chTitle'])
+                others[k] = others.get(k, 0) + 1
+    left = len(todo) - done
+    out = [f'- Searched YouTube for {done} chapters still without videos; {left} left for later runs']
+    top = sorted(others.items(), key=lambda x: -x[1])[:25]
+    if top:
+        out.append('- Channels that came up in searches but are not on the trusted list (not used):')
+        out += [f'  - {t} ({i}): {n}' for (i, t), n in top]
+    return out
+
+
 def pick(args, yt):
     conf = json.load(open(os.path.join(ROOT, 'tool', 'video_channels.json')))
     chapters = load_chapters()
@@ -513,6 +569,7 @@ def pick(args, yt):
         return bool(subj & all_codes)
     pools = {}
     report = []
+    trusted = {}   # channel id -> (title, settings); search results from other channels are never used
     for syl in ('ncert', 'us'):
         pools[syl] = []
         for c in conf[syl]:
@@ -541,8 +598,12 @@ def pick(args, yt):
                 if skipped:
                     line += f' ({skipped} playlists left for the next run, to stay inside the daily allowance)'
             report.append(line + (f' ({up["note"]})' if up.get('note') else ''))
+            trusted[up['id']] = (up['title'], c)
             for v in vids:
                 pools[syl].append(dict(v, channel=up['title'], conf=c))
+    for syl in ('ncert', 'us'):
+        for c in conf.get('search_channels', {}).get(syl, []):
+            trusted.setdefault(c['id'], (c.get('name', ''), c))
     # Index by word so each chapter only scores videos that share a title word.
     index = {}
     for syl, vids in pools.items():
@@ -556,6 +617,8 @@ def pick(args, yt):
     bl_path = os.path.join(ROOT, 'tool', 'video_blocklist.json')
     bl = json.load(open(bl_path)) if os.path.exists(bl_path) else {}
     blocked, blocked_any, avoid = bl.get('chapters', {}), bl.get('any', []), bl.get('avoid_words', {})
+    if args.search:
+        report += search_missing(yt, args, [c for c in chapters if not videos.get(c['id'])], trusted)
     shortlist = {}
     for ch in chapters:
         if videos.get(ch['id']) and not args.replace:
@@ -566,9 +629,10 @@ def pick(args, yt):
         cand = set()
         for w in keys:
             cand |= index.get((ch['syl'], w), set())
+        found = [dict(id=x['id'], title=x['title'], channel=trusted[x['ch']][0], conf=trusted[x['ch']][1])
+                 for x in (searched(ch['id']) or []) if x['ch'] in trusted]
         scored = []
-        for n in cand:
-            v = pools[ch['syl']][n]
+        for v in [pools[ch['syl']][n] for n in cand] + found:
             if not channel_allows(v['conf'], ch) or v['id'] in no:
                 continue
             s = score(ch, v)
@@ -665,6 +729,8 @@ def main():
     ap.add_argument('--replace', action='store_true', help='pick again for chapters that already have videos')
     ap.add_argument('--no-cache', action='store_true')
     ap.add_argument('--fixture', help='offline test data instead of YouTube')
+    ap.add_argument('--search', type=int, default=0,
+                    help='search YouTube for up to this many chapters still without videos (100 units each)')
     ap.add_argument('--max-units', type=int, default=7500,
                     help='stop reading new playlists past this much of the 10,000-unit daily allowance')
     args = ap.parse_args()
