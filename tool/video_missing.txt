@@ -1,0 +1,276 @@
+1-ahsr1-3	मीना का दिन
+1-ahsr1-8	सावधान
+1-ahsr1-12	जमाल की माँ
+1-ahsr1-17	ऊपर-नीचे दाएँ-बाएँ
+2-bhsr1-7	स्कूल गए
+2-bhsr1-11	रंगीनी जोजो
+2-bhsr1-18	मित्रता (चित्र और बातचीत)
+2-bhsr1-22	आकाश (चित्र और बातचीत)
+3-cesa1-6	Paper Boats
+3-chve1-8	चतुर रीछ
+3-ceev1-5	Plants and Animals Live Together
+4-bansuri-5	Explore!
+4-bansuri-6	Imagine
+4-bansuri-7	Let's Create
+4-bansuri-8	Look Around
+4-bansuri-9	Sing and Play
+4-bansuri-10	Making Music
+4-bansuri-11	Songs and Stories
+4-bansuri-14	My Body in Dance
+4-bansuri-15	My Dance Tells Stories
+4-bansuri-16	Creating My Dance
+4-bansuri-18	Dances Around Me
+4-khel-yoga-3	Strike the Shuttlecock
+5-eemm1-14	Four Little Chicks
+6-fepr1-3	Unit 3 Nurturing Nature: Neem Baba; What a Bird Thought; Spices that Heal Us
+6-fepr1-5	Unit 5 Culture and Tradition: Hamara Bharat: Incredible India!; The Kites; Ila Sachani; National War Memorial
+6-fekr1-4	Paper Crafts
+7-gepr1-1	Unit 1 Learning Together: The Day the River Spoke; Try Again; Three Days to See
+7-gepr1-2	Unit 2 Wit and Humour: Animals, Birds, and Dr. Dolittle; A Funny Man; Say the Right Thing
+7-gepr1-3	Unit 3 Dreams and Discoveries: My Brother's Great Invention; Paper Boats; North, South, East, West
+7-gepr1-5	Unit 5 Bravehearts: A Homage to Our Brave Soldiers; My Dear Soldiers; Rani Abbakka
+8-hepr1-1	Unit 1 Wit and Wisdom: The Wit that Won Hearts; A Concrete Example; Wisdom Paves the Way
+8-hepr1-2	Unit 2 Values and Dispositions: A Tale of Valour: Major Somnath Sharma; Somebody's Mother; Verghese Kurien: I Too Had A Dream
+8-hepr1-3	Unit 3 Mystery and Magic: The Case of the Fifth Word; The Magic Brush of Dreams; Spectacular Wonders
+8-hepr1-4	Unit 4 Environment: The Cherry Tree; Harvest Hymn; Waiting for the Rain
+9-ihsh1-15	शब्दरूपाणि
+9-iehp1-21	Samagra Svasthya
+9-iehp1-22	Yogamaya Jivana
+10-jhsp1-5	तोप
+10-jhsp1-13	पतझर में टूटी पत्तियाँ
+10-jhsp1-14	कारतूस
+10-jhsy1-3	टोपी शुक्ला
+10-jehp1-1	Physical Education: Relation with other Subjects
+10-jehp1-3	Growth and Development during Adolescence
+10-jehp1-4	Individual Games and Sports I
+10-jehp1-5	Individual Games and Sports II
+10-jehp1-6	Team Games and Sports I
+10-jehp1-7	Team Games and Sports II
+10-jehp1-8	Yoga for Healthy Living
+10-jehp1-9	Dietary Considerations and Food Quality
+10-jehp1-10	Safety Measures for Healthy Living
+10-jehp1-11	Healthy Community Living
+10-jehp1-12	Social Health
+10-jehp1-13	Agencies and Awards Promoting Health, Sports and Yoga
+11-kehb1-2	We're Not Afraid to Die... if We Can All Be Together
+11-kehb1-8	Summarising
+11-kehb1-9	Sub-titling
+11-kehb1-10	Essay-writing
+11-kehb1-12	Creative Writing
+11-khar1-2	मियाँ नसीरुद्दीन
+11-khar1-3	अपू के साथ ढाई साल
+11-khar1-8	भारत माता
+11-khar1-11	घर की याद
+11-khar1-12	चंपा काले काले अच्छर नहीं चीन्हती
+11-khar1-13	साये में धूप
+11-khar1-14	अक्कमहादेवी
+11-khvt1-1	भारतीय गायिकाओं में बेजोड़ : लता मंगेशकर
+11-khvt1-2	राजस्थान की रजत बूँदें
+11-khvt1-3	आलो-आँधारि
+11-khvt1-4	भारतीय कलाएँ
+11-khat1-1	ईदगाह
+11-khat1-2	दोपहर का भोजन
+11-khat1-3	टार्च बेचनेवाले
+11-khat1-4	गूँगे
+11-khat1-5	ज्योतिबा फुले
+11-khat1-6	खानाबदोश
+11-khat1-7	उसकी माँ
+11-khat1-8	भारतवर्ष की उन्नति कैसे हो सकती है?
+11-khat1-9	कबीर
+11-khat1-10	सूरदास
+11-khat1-11	देव
+11-khat1-12	संध्या के बाद
+11-khat1-13	जाग तुझको दूर जाना
+11-khat1-15	हस्तक्षेप
+11-khat1-16	घर में वापसी
+11-khan1-1	हुसैन की कहानी अपनी ज़बानी
+11-khan1-2	आवारा मसीहा
+11-khsk1-1	कुशलप्रशासनम्
+11-khsk1-2	सूक्तिसुधा
+11-khsk1-3	ऋतुचर्या
+11-khsk1-4	वीरः सर्वदमनः
+11-khsk1-5	शुकशावकोदन्तः
+11-khsk1-6	भव्यः सत्याग्रहाश्रमः
+11-khsk1-7	सङ्गीतानुरागी सुब्बण्णः
+11-khsk1-8	वस्त्रविक्रयः
+11-khsk1-9	यद्भूतहितं तत्सत्यम्
+11-khsk1-10	स मे प्रियः
+11-khsk1-11	अथ शिक्षां प्रवक्ष्यामि
+11-khsk2-1	वेदामृतम्
+11-keac1-3	Recording of Transactions - I
+11-keac1-4	Recording of Transactions - II
+11-keac2-1	Financial Statements - I
+11-keac2-2	Financial Statements - II
+11-keec1-2	Indian Economy 1950-1990
+11-keec1-3	Liberalisation, Privatisation and Globalisation: An Appraisal
+11-keec1-4	Human Capital Formation in India
+11-keec1-5	Rural Development
+11-keec1-6	Employment: Growth, Informalisation and Other Issues
+11-keec1-8	Comparative Development Experiences of India and Its Neighbours
+11-kest1-1	Introduction
+11-kegy3-1	Introduction to Maps
+11-kegy3-2	Map Scale
+11-kegy3-3	Latitude, Longitude and Time
+11-kegy3-4	Map Projections
+11-kegy3-5	Topographical Maps
+11-kegy3-6	Introduction To Remote Sensing
+11-kesy1-5	Doing Sociology: Research Methods
+11-kebt1-1	Introduction
+11-kebt1-12	Tools and Techniques
+11-kefa1-1	Prehistoric Rock Paintings
+11-kefa1-2	Arts of the Indus Valley
+11-kefa1-3	Arts of the Mauryan Period
+11-kefa1-4	Post-Mauryan Trends in Indian Art and Architecture
+11-kefa1-5	Later Mural Traditions
+11-kefa1-6	Temple Architecture and Sculpture
+11-kefa1-7	Indian Bronze Sculpture
+11-kefa1-8	Some Aspects of Indo-Islamic Architecture
+11-kehe1-1	Introduction - HEFS: Evolution of the Discipline and its Relevance to Quality of Life
+11-kehe1-2	Understanding the Self
+11-kehe1-3	Food, Nutrition, Health and Fitness
+11-kehe1-4	Management of Resources
+11-kehe1-5	Fabrics Around Us
+11-kehe1-7	Concerns and Needs in Diverse Contexts
+11-kehe2-1	Nutrition, Health and Well-being
+11-kehe2-2	Our Apparel
+11-kehe2-3	Financial Management and Planning
+11-kehe2-4	Care and Maintenance of Fabrics
+11-kehp1-10	Tournaments and Competitions
+11-kehp1-11	Adventure Sports
+12-lech1-1	Solutions
+12-lekl1-2	Eveline
+12-lekl1-4	Tomorrow
+12-lekl1-5	One Centimetre
+12-lhar1-1	हरिवंश राय बच्चन: आत्मपरिचय, एक गीत
+12-lhar1-2	पतंग
+12-lhar1-3	कविता के बहाने / बात सीधी थी पर
+12-lhar1-4	कैमरे में बंद अपाहिज
+12-lhar1-5	उषा
+12-lhar1-6	बादल राग
+12-lhar1-7	कवितावली (उत्तर कांड से) / लक्ष्मण-मूर्च्छा और राम का विलाप
+12-lhar1-8	रुबाइयाँ
+12-lhar1-9	छोटा मेरा खेत / बगुलों के पंख
+12-lhar1-11	बाज़ार दर्शन
+12-lhar1-12	काले मेघा पानी दे
+12-lhar1-13	पहलवान की ढोलक
+12-lhar1-14	शिरीष के फूल
+12-lhar1-15	श्रम विभाजन और जाति-प्रथा
+12-lhvt1-1	सिल्वर वैडिंग
+12-lhvt1-2	जूझ
+12-lhat1-1	जयशंकर प्रसाद
+12-lhat1-3	अज्ञेय: यह दीप अकेला, मैंने देखा, एक बूँद
+12-lhat1-4	केदारनाथ सिंह (बनारस, दिशा)
+12-lhat1-5	रघुवीर सहाय
+12-lhat1-6	तुलसीदास
+12-lhat1-7	मलिक मुहम्मद जायसी: बारहमासा
+12-lhat1-8	विद्यापति
+12-lhat1-9	घनानंद
+12-lhat1-10	प्रेमघन की छाया-स्मृति
+12-lhat1-11	पंडित चंद्रधर शर्मा गुलेरी: सुमिरिनी के मनके
+12-lhat1-12	फणीश्वरनाथ ‘रेणु’: संवदिया
+12-lhat1-13	गांधी, नेहरू और यास्सेर अराफ़ात
+12-lhat1-14	असगर वजाहत: शेर, पहचान, चार हाथ, साझा
+12-lhat1-15	जहाँ कोई वापसी नहीं
+12-lhat1-16	ममता कालिया (दूसरा देवदास)
+12-lhat1-17	कुटज
+12-lhan1-1	सूरदास की झोंपड़ी
+12-lhan1-2	बिस्कोहर की माटी
+12-lhan1-3	अपना मालवा—खाऊ-उजाड़ू सभ्यता में
+12-lhsk1-9	कार्याकार्यव्यवस्थितिः
+12-lhsk2-8	कार्यं वा साधयेयम्, देहं वा पातयेयम्
+12-lhsk2-11	कथं शब्दानुशासनं कर्तव्यम्
+12-leac1-2	Reconstitution of a Partnership Firm – Admission
+12-leac1-3	Reconstitution of a Partnership Firm – Retirement/Death of a Partner
+12-leac2-4	Analysis of Financial Statements
+12-leca1-1	Overview of Computerised Accounting System
+12-leca1-3	Use of Spreadsheet in Business Applications
+12-leca1-4	Graphs and Charts for Business Data
+12-leec2-1	Introduction
+12-leec2-3	Production and Costs
+12-leec2-4	The Theory of the Firm under Perfect Competition
+12-leec2-5	Market Equilibrium
+12-leec1-1	Introduction
+12-lehs1-4	Thinkers, Beliefs and Buildings: Cultural Developments (c. 600 BCE - 600 CE)
+12-lehs2-1	Through the Eyes of Travellers: Perceptions of Society (c. tenth to seventeenth century)
+12-lehs2-2	Bhakti-Sufi Traditions: Changes in Religious Beliefs and Devotional Texts (c. eighth to eighteenth century)
+12-lehs2-4	Peasants, Zamindars and the State: Agrarian Society and the Mughal Empire
+12-lehs3-1	Colonialism and the Countryside: Exploring Official Archives
+12-lehs3-2	Rebels and the Raj: The Revolt of 1857 and Its Representations
+12-lehs3-3	Mahatma Gandhi and the Nationalist Movement: Civil Disobedience and Beyond
+12-lehs3-4	Framing the Constitution: The Beginning of a New Era
+12-legy1-8	International Trade
+12-legy2-3	Land Resources and Agriculture
+12-legy2-8	International Trade
+12-legy3-1	Data – Its Source and Compilation
+12-legy3-2	Data Processing
+12-legy3-3	Graphical Representation of Data
+12-leps1-5	Security in the Contemporary World
+12-leps1-6	Environment and Natural Resources
+12-lesy1-7	Suggestions for Project Work
+12-lebt1-2	Host–Vector System
+12-lebt1-5	Genome Technology and Engineering
+12-lebt1-6	Microbial Culture
+12-lebt1-9	Stem Cell Culture and Organ Culture
+12-lebt1-10	Bioprocessing and Biomanufacturing
+12-lebt1-11	Bioremediation
+12-lebt1-12	Recent Innovations in Biotechnology
+12-lefa1-1	The Manuscript Painting Tradition
+12-lefa1-2	The Rajasthani Schools of Painting
+12-lefa1-3	The Mughal School of Miniature Painting
+12-lefa1-4	The Deccani Schools of Painting
+12-lefa1-5	The Pahari Schools of Painting
+12-lefa1-6	The Bengal School and Cultural Nationalism
+12-lefa1-7	The Modern Indian Art
+12-lefa1-8	The Living Art Traditions of India
+12-lehe2-1	Design for Fabric and Apparel
+12-lehe2-2	Fashion Design and Merchandising
+12-lehe2-3	Care and Maintenance of Fabrics in Institutions
+12-lehe2-4	Hospitality Management
+12-lehe2-5	Consumer Education and Protection
+12-lehe2-6	Development Communication and Journalism
+12-lehe2-7	Corporate Communication and Public Relations
+us-prealg-9	Math Models and Geometry
+us-alg1-3	Math Models
+us-cbio-8	Patterns of Inheritance
+us-cbio-10	Biotechnology
+us-cbio-12	Diversity of Life
+us-cbio-14	Diversity of Plants
+us-cbio-15	Diversity of Animals
+us-cbio-18	Animal Reproduction and Development
+us-chem-19	Transition Metals and Coordination Chemistry
+us-phys-16	Mirrors and Lenses
+us-phys-17	Diffraction and Interference
+us-phys-21	The Quantum Nature of Light
+us-stats-1	Sampling and Data
+us-stats-13	F Distribution and One-way Anova
+us-apbio-1	The Study of Life
+us-apbio-12	Mendel's Experiments and Heredity
+us-apbio-13	Modern Understandings of Inheritance
+us-apbio-15	Genes and Proteins
+us-apbio-17	Biotechnology and Genomics
+us-apbio-18	Evolution and Origin of Species
+us-apbio-20	Phylogenies and the History of Life
+us-apbio-22	Prokaryotes: Bacteria and Archaea
+us-apbio-23	Plant Form and Physiology
+us-apbio-24	The Animal Body: Basic Form and Function
+us-apbio-29	The Musculoskeletal System
+us-apbio-32	Osmotic Regulation and Excretion
+us-astro-1	Science and the Universe: A Brief Tour
+us-astro-2	Observing the Sky: The Birth of Astronomy
+us-astro-7	Other Worlds: An Introduction to the Solar System
+us-astro-11	The Giant Planets
+us-astro-12	Rings, Moons, and Pluto
+us-astro-15	The Sun: A Garden-Variety Star
+us-astro-16	The Sun: A Nuclear Powerhouse
+us-astro-17	Analyzing Starlight
+us-astro-18	The Stars: A Celestial Census
+us-astro-19	Celestial Distances
+us-astro-20	Between the Stars: Gas and Dust in Space
+us-astro-21	The Birth of Stars and the Discovery of Planets outside the Solar System
+us-astro-28	The Evolution and Distribution of Galaxies
+us-python-1	Statements
+us-python-2	Expressions
+us-python-8	Strings
+us-python-12	Recursion
+us-python-13	Inheritance
+us-python-15	Data Science
