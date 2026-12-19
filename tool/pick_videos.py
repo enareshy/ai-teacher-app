@@ -403,7 +403,7 @@ def score(ch, v):
     if ch['syl'] == 'us':
         # "What is a variable? | Introduction to algebra | Khan Academy" is algebra, not Python.
         named = {k for k, rx in US_COURSES.items() if rx.search(low)}
-        allowed = US_ALLOWS.get(ch['book'].rsplit('-', 1)[0] if ch['book'][-1].isdigit() else ch['book'], {'math', 'stats'})
+        allowed = US_ALLOWS.get(re.sub(r'\d+$', '', ch['book']), {'math', 'stats'})
         if named and not named & allowed:
             return None
         # Series names and channel tags aren't about the topic: "The Sun: Crash Course Astronomy #10".
