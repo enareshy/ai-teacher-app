@@ -80,5 +80,7 @@
     "us-python"
    ]
   }
- ]
+ ],
+ "search_any_channel": true,
+ "_search_note": "search_any_channel: the owner allowed lessons from other channels found by YouTube strict safe search, only for chapters the trusted channels don't cover. They pass the same chapter, subject and class checks plus stricter ones, and are marked fromSearch in assets/data/videos.json."
 }

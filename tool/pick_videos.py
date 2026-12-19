@@ -617,6 +617,8 @@ def pick(args, yt):
     bl_path = os.path.join(ROOT, 'tool', 'video_blocklist.json')
     bl = json.load(open(bl_path)) if os.path.exists(bl_path) else {}
     blocked, blocked_any, avoid = bl.get('chapters', {}), bl.get('any', []), bl.get('avoid_words', {})
+    blocked_channels = set(bl.get('channels', []))
+    wider = bool(conf.get('search_any_channel'))
     if args.search:
         report += search_missing(yt, args, [c for c in chapters if not videos.get(c['id'])], trusted)
     shortlist = {}
@@ -629,15 +631,30 @@ def pick(args, yt):
         cand = set()
         for w in keys:
             cand |= index.get((ch['syl'], w), set())
-        found = [dict(id=x['id'], title=x['title'], channel=trusted[x['ch']][0], conf=trusted[x['ch']][1])
-                 for x in (searched(ch['id']) or []) if x['ch'] in trusted]
+        found = []
+        for x in searched(ch['id']) or []:
+            if x['ch'] in trusted:
+                found.append(dict(id=x['id'], title=x['title'], channel=trusted[x['ch']][0], conf=trusted[x['ch']][1]))
+            elif wider and x['ch'] not in blocked_channels:
+                # Allowed by the owner for chapters the trusted channels don't cover; marked in the data.
+                found.append(dict(id=x['id'], title=x['title'], channel=x.get('chTitle', ''),
+                                  conf={'wider': True, 'channelId': x['ch']}))
         scored = []
         for v in [pools[ch['syl']][n] for n in cand] + found:
             if not channel_allows(v['conf'], ch) or v['id'] in no:
                 continue
             s = score(ch, v)
-            if s is not None:
-                scored.append((s, v))
+            if s is None:
+                continue
+            if v['conf'].get('wider'):
+                # Stricter for channels nobody has vetted: the title must name the class (NCERT)
+                # or fit the chapter closely (US), and trusted lessons always rank first.
+                if ch['syl'] == 'ncert' and ch['cls'] not in classes_in(v['title']):
+                    continue
+                if ch['syl'] == 'us' and s < 0.9:
+                    continue
+                s -= 0.5
+            scored.append((s, v))
         scored.sort(key=lambda x: -x[0])
         seen = set()
         top = []
@@ -652,7 +669,7 @@ def pick(args, yt):
             shortlist[ch['id']] = (ch, top)
 
     ok = details(yt, [v['id'] for _, top in shortlist.values() for _, v in top])
-    review = ['chapter\tchapter title\tscore\tyoutubeId\tvideo title\tchannel\tminutes\tidea']
+    review = ['chapter\tchapter title\tscore\tyoutubeId\tvideo title\tchannel\tminutes\tidea\tsource']
     # Best fits first across all chapters, so a video shared by several chapters
     # goes to the ones it suits most.
     allfits = sorted(((s, cid, v) for cid, (ch, top) in shortlist.items() for s, v in top if v['id'] in ok),
@@ -673,20 +690,34 @@ def pick(args, yt):
         per[(cid, v['channel'])] = per.get((cid, v['channel']), 0) + 1
         used[v['id']] = used.get(v['id'], 0) + 1
         item = dict(youtubeId=v['id'], title=d['title'], channel=d['channel'] or v['channel'], minutes=d['minutes'])
+        if v['conf'].get('wider'):
+            item['fromSearch'] = True
+            item['channelId'] = v['conf']['channelId']
         idea = idea_for(ch, d['title'])
         if idea is not None:
             item['idea'] = idea
         got.append(item)
         review.append('\t'.join(str(x) for x in (cid, ch['title'], s, v['id'], d['title'], item['channel'],
-                                                  d['minutes'], '' if idea is None else ch['labels'][idea])))
+                                                  d['minutes'], '' if idea is None else ch['labels'][idea],
+                                                  'search' if v['conf'].get('wider') else 'trusted')))
     added = 0
     for cid, got in chosen.items():
         if got:
             videos[cid] = got
             added += 1
     current['videos'] = dict(sorted(videos.items()))
+    extra = {}
+    for got in current['videos'].values():
+        for it in got:
+            if it.get('fromSearch'):
+                extra[it['channel']] = extra.get(it['channel'], 0) + 1
+    if extra:
+        report.append('- Lessons from channels outside the trusted list (marked "fromSearch" in videos.json):')
+        report += [f'  - {k}: {n}' for k, n in sorted(extra.items(), key=lambda x: -x[1])]
     current['_source'] = ('Picked by tool/pick_videos.py from the trusted channels in tool/video_channels.json, '
-                          'checked against each chapter title; refreshed monthly as YouTube asks.')
+                          'checked against each chapter title; refreshed monthly as YouTube asks. Lessons marked '
+                          '"fromSearch" came from a strict safe search on other channels, for chapters the trusted '
+                          'channels do not cover; add a channel id to "channels" in tool/video_blocklist.json to drop it.')
     json.dump(current, open(out_path, 'w'), ensure_ascii=False, indent=1)
     open(os.path.join(ROOT, 'tool', 'video_review.tsv'), 'w').write('\n'.join(review) + '\n')
     have = sum(1 for ch in chapters if videos.get(ch['id']))

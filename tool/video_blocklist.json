@@ -1,5 +1,5 @@
 {
- "_note": "Videos checked by hand and found not to fit. 'chapters': never give these videos to that chapter. 'any': never use these videos. 'avoid_words': a chapter never takes a video whose title has these words.",
+ "_note": "Videos checked by hand and found not to fit. 'chapters': never give these videos to that chapter. 'any': never use these videos. 'avoid_words': a chapter never takes a video whose title has these words. 'channels': never use videos from these channel ids.",
  "chapters": {
   "9-iemr1-3": [
    "wCy67J0SGuM"
@@ -85,5 +85,6 @@
   "us-alg1-3": [
    "inequalities"
   ]
- }
+ },
+ "channels": []
 }

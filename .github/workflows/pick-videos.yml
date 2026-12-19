@@ -6,8 +6,9 @@
 #   pick    -> new picks go to the "video-picks" branch with tool/video_review.tsv,
 #              to be checked before they are merged into main.
 #   search  -> like pick, and also searches YouTube for chapters still without videos,
-#              about 70 chapters a day to stay inside the free allowance. Only results
-#              from the trusted channels count; the run summary lists the other channels.
+#              about 70 chapters a day to stay inside the free allowance. Runs by itself
+#              each morning; once every chapter has been searched it only re-picks from
+#              saved results, which costs almost nothing.
 #   refresh -> rechecks the saved videos and drops any that were removed or made
 #              private, then commits to main. Also runs by itself once a month,
 #              because YouTube's rules ask apps to refresh what they keep.
@@ -28,6 +29,7 @@ on:
         default: "70"
   schedule:
     - cron: "17 3 1 * *"
+    - cron: "40 9 * * *"
 
 permissions:
   contents: write
@@ -37,7 +39,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-      MODE: ${{ github.event.inputs.mode || 'refresh' }}
+      MODE: ${{ github.event.inputs.mode || (github.event.schedule == '40 9 * * *' && 'search' || 'refresh') }}
     steps:
       - uses: actions/checkout@v4
       - name: Check the key is set
