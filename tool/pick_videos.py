@@ -96,6 +96,8 @@ def phrase_in(need, have):
     return n > 0 and any(have[i:i + n] == need for i in range(len(have) - n + 1))
 
 
+OTHER_LANG = re.compile(r'\b(telugu|tamil|kannada|malayalam|marathi|bengali|bangla|gujarati|odia|oriya|punjabi|'
+                        r'assamese|urdu)\b')
 US_COURSES = {
     'math': re.compile(r'\b(pre-?algebra|algebra|geometry|precalculus|calculus|arithmetic|math|mathematics)\b'),
     'stats': re.compile(r'\b(statistics|probability)\b'),
@@ -542,12 +544,12 @@ def search_missing(yt, args, missing, trusted):
         for h in hits:
             if h['ch'] not in trusted:
                 k = (h['ch'], h['chTitle'])
-                others[k] = others.get(k, 0) + 1
+                others[(k[0], ' '.join(k[1].split()))] = others.get((k[0], ' '.join(k[1].split())), 0) + 1
     left = len(todo) - done
     out = [f'- Searched YouTube for {done} chapters still without videos; {left} left for later runs']
     top = sorted(others.items(), key=lambda x: -x[1])[:25]
     if top:
-        out.append('- Channels that came up in searches but are not on the trusted list (not used):')
+        out.append('- Other channels that came up most in these searches:')
         out += [f'  - {t} ({i}): {n}' for (i, t), n in top]
     return out
 
@@ -637,7 +639,7 @@ def pick(args, yt):
                 found.append(dict(id=x['id'], title=x['title'], channel=trusted[x['ch']][0], conf=trusted[x['ch']][1]))
             elif wider and x['ch'] not in blocked_channels:
                 # Allowed by the owner for chapters the trusted channels don't cover; marked in the data.
-                found.append(dict(id=x['id'], title=x['title'], channel=x.get('chTitle', ''),
+                found.append(dict(id=x['id'], title=x['title'], channel=' '.join(x.get('chTitle', '').split()),
                                   conf={'wider': True, 'channelId': x['ch']}))
         scored = []
         for v in [pools[ch['syl']][n] for n in cand] + found:
@@ -653,6 +655,8 @@ def pick(args, yt):
                     continue
                 if ch['syl'] == 'us' and s < 0.9:
                     continue
+                if OTHER_LANG.search(v['title'].lower()):
+                    continue   # explained in a language the app doesn't teach in
                 s -= 0.5
             scored.append((s, v))
         scored.sort(key=lambda x: -x[0])
@@ -689,7 +693,8 @@ def pick(args, yt):
         titles[cid].add(key)
         per[(cid, v['channel'])] = per.get((cid, v['channel']), 0) + 1
         used[v['id']] = used.get(v['id'], 0) + 1
-        item = dict(youtubeId=v['id'], title=d['title'], channel=d['channel'] or v['channel'], minutes=d['minutes'])
+        item = dict(youtubeId=v['id'], title=' '.join(d['title'].split()),
+                    channel=' '.join((d['channel'] or v['channel']).split()), minutes=d['minutes'])
         if v['conf'].get('wider'):
             item['fromSearch'] = True
             item['channelId'] = v['conf']['channelId']
