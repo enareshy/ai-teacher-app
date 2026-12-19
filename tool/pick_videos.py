@@ -67,7 +67,8 @@ SUBJECT_WORDS = [
     ('geography', 'geo'), ('भूगोल', 'geo'), ('civics', 'polsci'), ('economics', 'eco'),
     ('अर्थशास्त्र', 'eco'), ('accountancy', 'acc'), ('accounts', 'acc'), ('sociology', 'soc'),
     ('psychology', 'psy'), ('sst', 'sst'), ('evs', 'evs'), ('python', 'cs'), ('cs', 'cs'),
-    ('information technology', 'it'), ('ict', 'it'),
+    ('information technology', 'it'), ('ict', 'it'), ('legal studies', 'legal'),
+    ('entrepreneurship', 'ent'),
 ]
 SUBJECT_ALLOWS = {
     'Mathematics': {'maths'}, 'Science': {'sci', 'phy', 'chem', 'bio'}, 'Physics': {'phy', 'sci'},
@@ -94,6 +95,18 @@ def phrase_in(need, have):
     return n > 0 and any(have[i:i + n] == need for i in range(len(have) - n + 1))
 
 
+US_COURSES = {
+    'math': re.compile(r'\b(pre-?algebra|algebra|geometry|precalculus|calculus|arithmetic|math|mathematics)\b'),
+    'stats': re.compile(r'\b(statistics|probability)\b'),
+    'bio': re.compile(r'\b(biology|anatomy|physiology|ecology)\b'),
+    'chem': re.compile(r'\bchemistry\b'),
+    'phys': re.compile(r'\bphysics\b'),
+    'astro': re.compile(r'\b(astronomy|cosmology|space science|geology)\b'),
+    'cs': re.compile(r'\b(python|computer science|computing|programming|intro to cs)\b'),
+}
+US_ALLOWS = {'us-python': {'cs'}, 'us-stats': {'stats'}, 'us-astro': {'astro', 'phys'},
+             'us-cbio': {'bio'}, 'us-apbio': {'bio'}, 'us-chem': {'chem'}, 'us-phys': {'phys'},
+             'us-sci': {'bio', 'chem', 'phys', 'astro'}}
 US_BOILER = re.compile(r'(?i)crash ?course(?: kids| biology| astronomy| chemistry| physics| computer science|'
                        r' statistics| anatomy (?:&|and) physiology| ecology| big history)?\s*#?\s*\d*|'
                        r'python (?:programming )?tutorials?(?: for beginners)?\s*\d*\s*:?|'
@@ -388,6 +401,11 @@ def score(ch, v):
     if NOISE.search(low) or '#short' in low:
         return None
     if ch['syl'] == 'us':
+        # "What is a variable? | Introduction to algebra | Khan Academy" is algebra, not Python.
+        named = {k for k, rx in US_COURSES.items() if rx.search(low)}
+        allowed = US_ALLOWS.get(ch['book'].rsplit('-', 1)[0] if ch['book'][-1].isdigit() else ch['book'], {'math', 'stats'})
+        if named and not named & allowed:
+            return None
         # Series names and channel tags aren't about the topic: "The Sun: Crash Course Astronomy #10".
         title = US_BOILER.sub(' ', title.split('|')[0])
     have = content(title)
