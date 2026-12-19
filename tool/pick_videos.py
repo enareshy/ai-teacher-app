@@ -49,7 +49,7 @@ new syllabus book textbook notes solution solutions session term unit cl l
 पाठ अध्याय कक्षा विषय भाग व्याख्या अभ्यास सम्पूर्ण संपूर्ण एव इव सः'''.split())
 NOISE = re.compile(r'\b(shorts?|live|livestream|trailer|promo|announcement|admission|result|results|'
                    r'paper|papers|sample|pyq|pyqs|marathon|giveaway|old video|last minute|'
-                   r'training|webinar|workshop|orientation|प्रशिक्षण|कार्यशाला|वेबिनार|'
+                   r'training|webinar|workshop|orientation|tally|प्रशिक्षण|कार्यशाला|वेबिनार|'
                    r'u\d+_l\d+\w*)\b')
 SOFT_NOISE = re.compile(r'\b(isl|audio ?book|audio prog\w*|mcq|mcqs|question answer|questions answers|extra questions|worksheet|'
                         r'one shot|revision|quiz|test)\b')

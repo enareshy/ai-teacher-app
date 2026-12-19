@@ -4,9 +4,6 @@
   "9-iemr1-3": [
    "wCy67J0SGuM"
   ],
-  "us-alg1-1": [
-   "bDNCXYt0JAA"
-  ],
   "us-alg1-3": [
    "DrZJKdXlZ3I"
   ],
@@ -32,6 +29,9 @@
   ],
   "us-prealg-5": [
    "wSBxW7LW3DA"
+  ],
+  "us-alg2-3": [
+   "680o1GL-LRg"
   ]
  },
  "any": [
@@ -41,9 +41,6 @@
   "us-prealg-1": [
    "decimals",
    "fractions"
-  ],
-  "us-alg1-1": [
-   "decimals"
   ]
  }
 }
