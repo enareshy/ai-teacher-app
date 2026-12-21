@@ -56,6 +56,9 @@ jobs:
         env:
           APP_CONFIG: ${{ secrets.APP_CONFIG }}
           URL: ${{ github.event.inputs.backend_url }}
+          # Optional repository variable: the address of the small video-search
+          # service (tool/video_search_apps_script.gs). Not secret; the key stays there.
+          VIDEO_SEARCH_URL: ${{ vars.VIDEO_SEARCH_URL }}
         run: |
           if [ -n "$APP_CONFIG" ]; then
             printf '%s' "$APP_CONFIG" > config.json
@@ -63,6 +66,9 @@ jobs:
             printf '{"BACKEND_URL": "%s"}' "$URL" > config.json
           else
             echo '{}' > config.json
+          fi
+          if [ -n "$VIDEO_SEARCH_URL" ]; then
+            jq --arg u "$VIDEO_SEARCH_URL" '. + {VIDEO_SEARCH_URL: $u}' config.json > config.tmp && mv config.tmp config.json
           fi
       - name: Add the upload key, if it is set up
         # Optional secrets: UPLOAD_KEYSTORE_BASE64, UPLOAD_KEYSTORE_PASSWORD,
@@ -116,6 +122,9 @@ jobs:
         env:
           APP_CONFIG: ${{ secrets.APP_CONFIG }}
           URL: ${{ github.event.inputs.backend_url }}
+          # Optional repository variable: the address of the small video-search
+          # service (tool/video_search_apps_script.gs). Not secret; the key stays there.
+          VIDEO_SEARCH_URL: ${{ vars.VIDEO_SEARCH_URL }}
         run: |
           if [ -n "$APP_CONFIG" ]; then
             printf '%s' "$APP_CONFIG" > config.json
@@ -123,6 +132,9 @@ jobs:
             printf '{"BACKEND_URL": "%s"}' "$URL" > config.json
           else
             echo '{}' > config.json
+          fi
+          if [ -n "$VIDEO_SEARCH_URL" ]; then
+            jq --arg u "$VIDEO_SEARCH_URL" '. + {VIDEO_SEARCH_URL: $u}' config.json > config.tmp && mv config.tmp config.json
           fi
       - name: Add sample chapters that work with no internet
         # NCERT serves these over HTTP too; its HTTPS certificate isn't trusted

@@ -228,7 +228,28 @@ words to the chapter's topic, uses YouTube's strict safe search, returns only vi
 that can play in the app, and keeps results for 30 days so repeat searches are free.
 Each new search costs 100 units, so `SEARCH_DAILY_LIMIT` (default 90) caps new searches a
 day. `SEARCH_TRUSTED_ONLY=1` with `TRUSTED_CHANNELS` (channel ids) shows only those
-channels. With no server, search looks within the chapter's picked videos.
+channels.
+
+**Without the teacher server** (free, about 10 minutes), a small Google script can answer
+the search box instead, holding the key so the app never sees it:
+
+1. Go to script.google.com and click **New project**. Name it "AI Teacher video search".
+2. Delete what's in the editor and paste all of `tool/video_search_apps_script.gs`. Save.
+3. Click the gear (**Project settings**) > **Script properties** > **Add script property**.
+   Property `YOUTUBE_API_KEY`, value your YouTube key. Save.
+4. Click **Deploy** > **New deployment** > the gear next to "Select type" > **Web app**.
+   Execute as: **Me**. Who has access: **Anyone**. Click **Deploy**, allow the access it
+   asks for, and copy the **Web app URL** (it ends in `/exec`).
+5. In GitHub: Settings > Secrets and variables > Actions > **Variables** tab >
+   New repository variable. Name `VIDEO_SEARCH_URL`, value that address. The next build
+   uses it.
+
+The script allows 15 new searches a day while the chapter-video picker is still
+searching (both share the key's free allowance), and keeps each answer for 6 hours.
+Raise `DAILY_LIMIT` at the top of the script to about 80 once the picker is done.
+
+With neither, the search box looks through the lessons already in the app for the
+chapter and the rest of its class and subject.
 
 ## 5. Updating the book list
 

@@ -211,15 +211,24 @@ class TeacherApi {
   /// Searches YouTube through the teacher server, within this chapter's topic,
   /// with strict safe search. [VideoSearch.reason] says why nothing came back.
   Future<VideoSearch> searchVideos(ChapterRef r, String words) async {
-    try {
-      await _ensureServer();
-    } on NoServerException {
-      return const VideoSearch([], reason: VideoSearchReason.noServer);
+    Uri uri;
+    Map<String, String> headers = const {};
+    if (!AppConfig.backendConfigured && AppConfig.videoSearchUrl.isNotEmpty) {
+      // The small video-search service, for builds without the teacher server.
+      uri = Uri.parse(AppConfig.videoSearchUrl)
+          .replace(queryParameters: {'q': words, 'topic': videoTopic(r), 'chapter': r.chapter.id});
+    } else {
+      try {
+        await _ensureServer();
+      } on NoServerException {
+        return const VideoSearch([], reason: VideoSearchReason.noServer);
+      }
+      uri = Uri.parse('${AppConfig.backendUrl}/api/videos/${Uri.encodeComponent(r.chapter.id)}/search')
+          .replace(queryParameters: {'q': words, 'topic': videoTopic(r)});
+      headers = await _headers();
     }
     try {
-      final uri = Uri.parse('${AppConfig.backendUrl}/api/videos/${Uri.encodeComponent(r.chapter.id)}/search')
-          .replace(queryParameters: {'q': words, 'topic': videoTopic(r)});
-      final res = await http.get(uri, headers: await _headers()).timeout(const Duration(seconds: 20));
+      final res = await http.get(uri, headers: headers).timeout(const Duration(seconds: 20));
       if (res.statusCode != 200) return const VideoSearch([], reason: VideoSearchReason.error);
       final data = jsonDecode(utf8.decode(res.bodyBytes)) as Map<String, dynamic>;
       final list = [

@@ -119,6 +119,36 @@ class _VideosTabState extends State<VideosTab> {
     );
   }
 
+  /// Picked lessons that match the typed words: this chapter's first, then the
+  /// rest of the same class and subject, so a search never comes back empty-handed
+  /// when the app already has a fitting lesson.
+  List<VideoItem> _matchingPicked(String typed) {
+    final words = {
+      for (final w in typed.toLowerCase().split(RegExp(r'\s+'))) if (w.length > 2) w,
+    };
+    if (words.isEmpty) return const [];
+    bool fits(VideoItem v) => words.every(v.title.toLowerCase().contains);
+    final cat = context.read<Catalogue>();
+    final r = widget.chapterRef;
+    final out = <VideoItem>[for (final v in _picked) if (fits(v)) v];
+    final seen = {for (final v in out) v.youtubeId};
+    for (final c in cat.classesFor(r.curriculum)) {
+      if (c.number != r.classNo) continue;
+      for (final s in c.subjects) {
+        if (s.name != r.subject.name) continue;
+        for (final b in s.books) {
+          for (final ch in b.chapters) {
+            for (final v in cat.videos[ch.id] ?? const <VideoItem>[]) {
+              if (out.length >= 24) return out;
+              if (fits(v) && seen.add(v.youtubeId)) out.add(v);
+            }
+          }
+        }
+      }
+    }
+    return out;
+  }
+
   Widget _searchView() {
     return FutureBuilder<VideoSearch>(
       future: _results,
@@ -130,27 +160,26 @@ class _VideosTabState extends State<VideosTab> {
         if (found.videos.isNotEmpty) {
           return VideoTiles(videos: found.videos, chapterRef: widget.chapterRef);
         }
-        // Nothing from YouTube: look in this chapter's own picked videos instead.
-        final words = {
-          for (final w in _words!.toLowerCase().split(RegExp(r'\s+'))) if (w.length > 2) w,
-        };
-        final local = [
-          for (final v in _picked)
-            if (words.any(v.title.toLowerCase().contains)) v,
-        ];
+        // Nothing from YouTube: look through the lessons already picked for this
+        // chapter and the rest of its class and subject instead.
+        final local = _matchingPicked(_words!);
         final note = switch (found.reason) {
-          VideoSearchReason.noServer => 'Searching YouTube needs the AI teacher server, which isn\'t set up in '
-              'this test app yet.',
-          VideoSearchReason.noKey => 'Video search isn\'t switched on on the teacher server yet.',
-          VideoSearchReason.busy => 'Video search is busy right now. Please try again later.',
+          VideoSearchReason.noServer => local.isEmpty
+              ? 'No lessons in the app match "${_words!}" yet. Searching all of YouTube isn\'t switched on '
+                  'in this test app.'
+              : 'Lessons already in the app that match "${_words!}":',
+          VideoSearchReason.noKey => 'Video search isn\'t switched on yet.',
+          VideoSearchReason.busy => 'Video search has had a lot of use today. Please try again tomorrow.',
           VideoSearchReason.error => 'Search didn\'t work just now. Check the internet and try again.',
-          null => 'No videos found for "${_words!}" in this chapter.',
+          null => 'No videos found for "${_words!}".',
         };
         return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
           Padding(
             padding: const EdgeInsets.fromLTRB(16, 12, 16, 0),
             child: Text(
-              local.isEmpty ? note : '$note These picked videos for this chapter match your words.',
+              local.isEmpty || found.reason == VideoSearchReason.noServer
+                  ? note
+                  : '$note These lessons already in the app match your words.',
               style: Theme.of(context).textTheme.bodyMedium,
             ),
           ),

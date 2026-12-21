@@ -11,6 +11,10 @@ class AppConfig {
   static const backendUrl =
       String.fromEnvironment('BACKEND_URL', defaultValue: 'http://10.0.2.2:8080');
 
+  /// Optional address of a small video-search service (tool/video_search_apps_script.gs)
+  /// for builds without the full teacher server. It keeps the YouTube key off the device.
+  static const videoSearchUrl = String.fromEnvironment('VIDEO_SEARCH_URL');
+
   /// Optional shared token the backend checks (APP_TOKEN in backend/.env).
   /// Replace with the Firebase ID token once real sign-in is connected.
   static const appToken = String.fromEnvironment('APP_TOKEN', defaultValue: '');

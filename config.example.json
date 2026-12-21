@@ -7,5 +7,6 @@
   "FIREBASE_SENDER_ID": "",
   "FIREBASE_PROJECT_ID": "",
   "AI_PROVIDERS": "claude,chatgpt,gemini,grok",
-  "BACKUP_PROGRESS": "true"
+  "BACKUP_PROGRESS": "true",
+  "VIDEO_SEARCH_URL": ""
 }

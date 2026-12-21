@@ -61,11 +61,43 @@ void main() {
     await tester.testTextInput.receiveAction(TextInputAction.search);
     await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 50)));
     await tester.pumpAndSettle();
-    expect(find.textContaining('Searching YouTube needs the AI teacher server'), findsOneWidget);
+    expect(find.textContaining('Lessons already in the app that match'), findsOneWidget);
     expect(find.byType(VideoTile), findsWidgets);
     await tester.tap(find.byTooltip('Back to picked videos'));
     await tester.pumpAndSettle();
-    expect(find.textContaining('Searching YouTube'), findsNothing);
+    expect(find.textContaining('Lessons already in the app'), findsNothing);
+  });
+
+  testWidgets('searching with no server also finds lessons from other chapters of the subject', (tester) async {
+    final cat = await tester.runAsync(Catalogue.load);
+    final ref = cat!.chapterById('10-jemh1-5')!;
+    final here = {for (final v in cat.videos['10-jemh1-5']!) v.youtubeId};
+    final other = cat.videos['10-jemh1-8']!.first;
+    expect(here.contains(other.youtubeId), isFalse);
+    late Widget app;
+    await tester.runAsync(() async => app = await host(VideosTab(chapterRef: ref)));
+    await tester.pumpWidget(app);
+    await tester.pump();
+    await tester.enterText(find.byType(TextField), other.title);
+    await tester.testTextInput.receiveAction(TextInputAction.search);
+    await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 50)));
+    await tester.pumpAndSettle();
+    expect(find.descendant(of: find.byType(VideoTile), matching: find.text(other.title)), findsOneWidget);
+  });
+
+  testWidgets('a search with no match and no server says so plainly', (tester) async {
+    final cat = await tester.runAsync(Catalogue.load);
+    final ref = cat!.chapterById('10-jemh1-5')!;
+    late Widget app;
+    await tester.runAsync(() async => app = await host(VideosTab(chapterRef: ref)));
+    await tester.pumpWidget(app);
+    await tester.pump();
+    await tester.enterText(find.byType(TextField), 'zzqqxx');
+    await tester.testTextInput.receiveAction(TextInputAction.search);
+    await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 50)));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('No lessons in the app match'), findsOneWidget);
+    expect(find.text('Back to picked videos'), findsOneWidget);
   });
 
   testWidgets('a video tagged with an idea says which idea it explains', (tester) async {
