@@ -9,6 +9,7 @@ import '../widgets/class_cards.dart';
 import '../widgets/notes_tab.dart';
 import '../widgets/practice_tab.dart';
 import '../widgets/read_tab.dart';
+import '../widgets/study_clock.dart';
 import '../widgets/teacher_tab.dart';
 import '../widgets/videos_tab.dart';
 
@@ -63,7 +64,9 @@ class _ChapterScreenState extends State<ChapterScreen> {
       physics: const NeverScrollableScrollPhysics(),
       children: pages,
     );
-    return DefaultTabController(
+    return StudyClock(
+      chapterId: r.chapter.id,
+      child: DefaultTabController(
       length: count,
       initialIndex: initial,
       child: Scaffold(
@@ -110,6 +113,7 @@ class _ChapterScreenState extends State<ChapterScreen> {
               )
             : tabView,
       ),
+    ),
     );
   }
 }

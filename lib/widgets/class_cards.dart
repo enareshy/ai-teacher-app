@@ -9,9 +9,10 @@ import '../services/app_state.dart';
 import '../services/progress_service.dart';
 import '../services/rewards_service.dart';
 import 'teacher_avatar.dart';
+import 'study_clock.dart';
 
 void openClass(BuildContext context, ChapterRef r) => Navigator.of(context)
-    .push(MaterialPageRoute<void>(builder: (_) => ClassScreen(chapterRef: r)));
+    .push(MaterialPageRoute<void>(builder: (_) => StudyClock(chapterId: r.chapter.id, child: ClassScreen(chapterRef: r))));
 
 /// Invites the student to take the chapter's guided class.
 class StartClassCard extends StatelessWidget {

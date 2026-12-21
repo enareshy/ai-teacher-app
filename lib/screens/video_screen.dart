@@ -1,10 +1,14 @@
+import 'dart:async';
+
 import 'package:flutter/foundation.dart' show defaultTargetPlatform, kIsWeb, TargetPlatform;
 import 'package:flutter/services.dart' show LogicalKeyboardKey;
 import 'package:material_ui/material_ui.dart';
+import 'package:provider/provider.dart';
 import 'package:webview_flutter/webview_flutter.dart';
 import 'package:youtube_player_iframe/youtube_player_iframe.dart';
 
 import '../models/catalogue.dart';
+import '../services/progress_service.dart';
 import '../widgets/videos_tab.dart';
 import '../widgets/windows_video_player.dart';
 
@@ -32,9 +36,22 @@ class _VideoScreenState extends State<VideoScreen> {
 
   VideoItem get _video => widget.videos[_index];
 
+  /// A video counts as watched once it has been on screen this long.
+  static const watchedAfter = Duration(seconds: 30);
+  Timer? _watchTimer;
+
+  void _startWatchTimer() {
+    _watchTimer?.cancel();
+    final id = _video.youtubeId;
+    _watchTimer = Timer(watchedAfter, () {
+      if (mounted) context.read<ProgressService>().recordVideo(widget.chapterRef.chapter.id, id);
+    });
+  }
+
   @override
   void initState() {
     super.initState();
+    _startWatchTimer();
     if (_onWindows) return;
     final player = _player = YoutubePlayerController.fromVideoId(
       videoId: _video.youtubeId,
@@ -63,11 +80,13 @@ class _VideoScreenState extends State<VideoScreen> {
   void _select(int i) {
     if (i < 0 || i == _index) return;
     setState(() => _index = i);
+    _startWatchTimer();
     _player?.loadVideoById(videoId: _video.youtubeId);
   }
 
   @override
   void dispose() {
+    _watchTimer?.cancel();
     _player?.close();
     super.dispose();
   }

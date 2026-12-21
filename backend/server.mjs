@@ -1141,6 +1141,37 @@ app.post("/api/consent/verify", async (req, res) => {
 });
 
 // ---- progress backup (sync when back online) ------------------------------------------
+// The phone's summary for each subject, shown to the parent on /parent. It holds
+// counts and topic names only, no name and no chapter answers.
+const SubjectRow = z.object({
+  name: z.string().max(80),
+  total: z.number().int().min(0).max(500),
+  mastered: z.number().int().min(0).max(500),
+  practised: z.number().int().min(0).max(500),
+  read: z.number().int().min(0).max(500),
+  right: z.number().int().min(0).max(100000),
+  tried: z.number().int().min(0).max(100000),
+  answersWeek: z.number().int().min(0).max(100000),
+  answersLastWeek: z.number().int().min(0).max(100000),
+  minutesWeek: z.number().int().min(0).max(100000),
+  minutesLastWeek: z.number().int().min(0).max(100000),
+  minutesTotal: z.number().int().min(0).max(1000000),
+  videos: z.number().int().min(0).max(100000),
+  classes: z.number().int().min(0).max(500),
+  ideas: z.number().int().min(0).max(100000),
+  weak: z.array(z.string().max(120)).max(5),
+  last: z.number().int().nullable(),
+});
+const Report = z.object({
+  curriculum: z.enum(["ncert", "us"]),
+  current: z.number().int().min(1).max(12).nullable(),
+  streak: z.number().int().min(0).max(100000),
+  stars: z.number().int().min(0).max(10000000),
+  daysWeek: z.number().int().min(0).max(7),
+  minutesWeek: z.number().int().min(0).max(100000),
+  levels: z.array(z.object({ label: z.string().max(20), subjects: z.array(SubjectRow).max(40) })).max(13),
+  at: z.number().int(),
+});
 const SyncBody = z.object({
   deviceId: DeviceId,
   // The student said they are 18 or older; otherwise a parent's consent must be on record.
@@ -1149,6 +1180,11 @@ const SyncBody = z.object({
     read: z.array(z.string().max(80)).max(5000),
     attempts: z.array(z.record(z.string(), z.unknown())).max(20000),
     review: z.array(z.record(z.string(), z.unknown())).max(5000),
+    // Study seconds per day and chapter, and videos watched (from Dec 2026 builds).
+    study: z.record(z.string().max(10), z.record(z.string().max(80), z.number().int().min(0).max(86400))).optional(),
+    videos: z.array(z.record(z.string(), z.unknown())).max(2000).optional(),
+    rewards: z.record(z.string(), z.unknown()).optional(),
+    report: Report.optional(),
     at: z.number().int(),
   }),
 });
@@ -1173,6 +1209,139 @@ app.post("/api/sync", async (req, res) => {
     sendError(res, err);
   }
 });
+
+// ---- parent page: progress by subject on the parent's own phone --------------------------
+// A parent opens /parent, enters the mobile number that gave consent in the app and the
+// code sent to it, and sees the subject summary of every child that number agreed for.
+// These routes sit outside /api because the parent's browser has no student sign-in.
+const parentHits = new Map();
+/** @param {string} key @param {number} max */
+function allowParent(key, max) {
+  const now = Date.now();
+  const list = (parentHits.get(key) || []).filter((/** @type {number} */ t) => now - t < 60 * 60 * 1000);
+  if (list.length >= max) return false;
+  list.push(now);
+  parentHits.set(key, list);
+  return true;
+}
+/** Parent codes waiting to be entered, by the keyed phone number, kept 10 minutes.
+ * @type {Map<string, {code: string, expires: number, tries: number}>} */
+const parentCodes = new Map();
+const PARENT_SESSION_MS = 60 * 60 * 1000;
+
+/** Device ids whose parent consent is given and was given by this (keyed) number.
+ * @param {string} phoneKey @returns {Promise<string[]>} */
+async function childrenOf(phoneKey) {
+  const dir = path.join(CACHE_DIR, "consent");
+  const files = await fs.readdir(dir).catch(() => /** @type {string[]} */ ([]));
+  const out = [];
+  for (const f of files) {
+    if (!f.endsWith(".json")) continue;
+    const r = await readCached(path.join(dir, f));
+    if (r?.status === "given" && r.parentPhone === phoneKey && DeviceId.safeParse(r.deviceId).success) out.push(r.deviceId);
+  }
+  return out;
+}
+
+/** A signed session for an hour, so the page can refresh without a new code.
+ * @param {string} phoneKey */
+async function parentToken(phoneKey) {
+  const exp = Date.now() + PARENT_SESSION_MS;
+  return `${phoneKey}.${exp}.${await keyed(`parent|${phoneKey}|${exp}`)}`;
+}
+/** @param {string} token @returns {Promise<string|null>} the keyed phone number */
+async function parentFromToken(token) {
+  const [phoneKey, exp, sig] = token.split(".");
+  if (!phoneKey || !exp || !sig || Number(exp) < Date.now()) return null;
+  const want = await keyed(`parent|${phoneKey}|${exp}`);
+  if (want.length !== sig.length || !crypto.timingSafeEqual(Buffer.from(want), Buffer.from(sig))) return null;
+  return phoneKey;
+}
+
+/** The children's reports for a parent. @param {string} phoneKey */
+async function parentReport(phoneKey) {
+  const ids = await childrenOf(phoneKey);
+  const children = [];
+  for (const id of ids) {
+    const p = await readCached(progressFile(id));
+    const consent = await readCached(consentFile(id));
+    children.push({
+      // A short label so a parent with two children can tell the rows apart.
+      ref: (await keyed(`ref|${id}`)).slice(0, 6),
+      consentGiven: consent?.givenAt ?? null,
+      savedAt: p?.savedAt ?? null,
+      report: Report.safeParse(p?.report).success ? p.report : null,
+    });
+  }
+  return children;
+}
+
+const ParentStart = z.object({ parentPhone: ParentPhone });
+const ParentVerify = ParentStart.extend({ code: z.string().regex(/^\d{6}$/) });
+
+app.post("/parent-api/start", async (req, res) => {
+  try {
+    const { parentPhone } = ParentStart.parse(req.body);
+    const phoneKey = await keyed(parentPhone);
+    if (!allowParent(`ip|${req.ip}`, 20) || !allowParent(`phone|${phoneKey}`, 5)) {
+      return res.status(429).json({ error: "Too many codes asked for. Please try again in an hour." });
+    }
+    if (!CONSENT_DEMO && !process.env.SMS_WEBHOOK_URL) {
+      return res.status(503).json({ error: "Parent codes are not set up on the teacher server yet." });
+    }
+    // The answer is the same whether or not the number gave consent, so the page
+    // can't be used to find out which numbers have children on the app.
+    if ((await childrenOf(phoneKey)).length > 0) {
+      const code = CONSENT_DEMO ? DEMO_CODE : String(crypto.randomInt(0, 1_000_000)).padStart(6, "0");
+      if (!CONSENT_DEMO) {
+        await sendSms(parentPhone, `AI Teacher: your code to see your child's progress is ${code}. It expires in 10 minutes.`);
+      }
+      parentCodes.set(phoneKey, { code: await keyed(code), expires: Date.now() + 10 * 60 * 1000, tries: 0 });
+    }
+    res.json({ sent: true, demo: CONSENT_DEMO });
+  } catch (err) {
+    if (err instanceof Error && /SMS|no SMS/.test(err.message)) {
+      console.error(err);
+      return res.status(502).json({ error: "The code could not be sent just now. Please try again." });
+    }
+    sendError(res, err);
+  }
+});
+
+app.post("/parent-api/verify", async (req, res) => {
+  try {
+    if (!allowParent(`verify|${req.ip}`, 30)) return res.status(429).json({ error: "Too many tries. Please wait an hour." });
+    const { parentPhone, code } = ParentVerify.parse(req.body);
+    const phoneKey = await keyed(parentPhone);
+    const p = parentCodes.get(phoneKey);
+    if (!p || p.expires < Date.now()) {
+      return res.status(400).json({ error: "That code is not right or has expired. Please ask for a new one." });
+    }
+    if (p.code !== (await keyed(code))) {
+      p.tries += 1;
+      if (p.tries >= 5) parentCodes.delete(phoneKey);
+      return res.status(400).json({ error: "That code is not right or has expired. Please ask for a new one." });
+    }
+    parentCodes.delete(phoneKey);
+    res.json({ token: await parentToken(phoneKey), children: await parentReport(phoneKey) });
+  } catch (err) {
+    sendError(res, err);
+  }
+});
+
+app.post("/parent-api/report", async (req, res) => {
+  try {
+    if (!allowParent(`report|${req.ip}`, 120)) return res.status(429).json({ error: "Please wait a little and try again." });
+    const { token } = z.object({ token: z.string().max(300) }).parse(req.body);
+    const phoneKey = await parentFromToken(token);
+    if (!phoneKey) return res.status(401).json({ error: "Please enter your number and a new code again." });
+    res.json({ children: await parentReport(phoneKey) });
+  } catch (err) {
+    sendError(res, err);
+  }
+});
+
+app.get("/parent", (_req, res) => res.type("html").send(PARENT_PAGE));
 
 // ---- reports, deleting data, privacy pages ------------------------------------
 // A student or parent can flag a wrong or unsuitable teacher answer. Reports are
@@ -1225,13 +1394,108 @@ const PAGE = (/** @type {string} */ title, /** @type {string} */ body) => `<!doc
 </head><body><h1>${title}</h1>${body}</body></html>`;
 const CONTACT = process.env.PRIVACY_CONTACT || "the contact address shown on the app's Play Store page";
 
+// The parent page. Everything shown is put on the page as text (never as HTML),
+// because subject and topic names come from the phone.
+const PARENT_PAGE = `<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI Teacher: your child's progress</title>
+<style>
+body{font:16px/1.5 system-ui,sans-serif;max-width:760px;margin:1.5rem auto;padding:0 1rem;color:#222}
+h1{font-size:1.5rem}h2{font-size:1.2rem;margin:1.6rem 0 .4rem}h3{font-size:1rem;margin:1rem 0 .3rem}
+label{display:block;margin:.8rem 0 .2rem}input{font:inherit;padding:.5rem;width:100%;max-width:320px;box-sizing:border-box}
+button{font:inherit;padding:.55rem 1.1rem;margin-top:.8rem;border:0;border-radius:8px;background:#3949ab;color:#fff;cursor:pointer}
+.msg{margin-top:.8rem;color:#555}.err{color:#b00020}
+.stats{display:flex;flex-wrap:wrap;gap:.6rem}.stat{background:#f1f3f8;border-radius:10px;padding:.6rem .8rem;min-width:120px}
+.stat b{display:block;font-size:1.3rem}
+.subj{border:1px solid #dde;border-radius:10px;padding:.7rem .9rem;margin:.6rem 0}
+.bar{height:8px;background:#e6e8f0;border-radius:4px;overflow:hidden;margin:.4rem 0}.bar i{display:block;height:100%;background:#3949ab}
+.small{font-size:.9rem;color:#555}.weak{color:#8a4b00}
+</style></head><body>
+<h1>Your child's progress</h1>
+<p class="small">For parents who agreed to the backup in the AI Teacher app. Enter the same mobile number you used there.</p>
+<form id="start"><label for="phone">Your mobile number</label><input id="phone" inputmode="numeric" autocomplete="tel" placeholder="98765 43210" required>
+<button>Send code</button></form>
+<form id="verify" hidden><label for="code">The 6-digit code sent to your phone</label><input id="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" required>
+<button>Show progress</button></form>
+<div id="msg" class="msg" role="status"></div>
+<div id="out"></div>
+<script>
+const $ = (id) => document.getElementById(id);
+let phone = "", token = "";
+const say = (text, bad) => { $("msg").textContent = text; $("msg").className = bad ? "msg err" : "msg"; };
+const el = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
+async function post(url, body) {
+  const r = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  const data = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(data.error || "Something went wrong. Please try again.");
+  return data;
+}
+const mins = (m) => m < 60 ? m + " min" : Math.floor(m / 60) + " h" + (m % 60 ? " " + (m % 60) + " min" : "");
+const day = (ms) => ms ? new Date(ms).toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" }) : "not yet";
+function trend(now, before) {
+  if (!now && !before) return "";
+  if (!before) return " (nothing the week before)";
+  return now > before ? " (up from " + mins(before) + ")" : now < before ? " (down from " + mins(before) + ")" : " (same as the week before)";
+}
+function stat(value, label) { const d = el("div", null, "stat"); d.append(el("b", value), el("span", label, "small")); return d; }
+function show(children) {
+  const out = $("out"); out.textContent = "";
+  if (!children.length) { out.append(el("p", "No progress has been backed up for this number yet. Open the app on your child's phone with the internet on.")); return; }
+  children.forEach((c, n) => {
+    const r = c.report;
+    const head = r && r.current ? (r.curriculum === "us" ? "Grade " : "Class ") + r.current : "Child " + (n + 1);
+    out.append(el("h2", head + (children.length > 1 ? " · " + c.ref : "")));
+    out.append(el("p", "Last backed up: " + day(c.savedAt), "small"));
+    if (!r) { out.append(el("p", "The backup on the server is from an older app. It will show here after the app is updated.")); return; }
+    const s = el("div", null, "stats");
+    s.append(stat(mins(r.minutesWeek), "studied this week"), stat(r.daysWeek + " of 7", "days studied"), stat(r.streak + " days", "streak"), stat(String(r.stars), "stars"));
+    out.append(s);
+    for (const lv of r.levels) {
+      if (r.levels.length > 1) out.append(el("h3", lv.label));
+      if (!lv.subjects.length) out.append(el("p", "Nothing studied yet.", "small"));
+      for (const x of lv.subjects) {
+        const box = el("div", null, "subj");
+        box.append(el("strong", x.name));
+        const bar = el("div", null, "bar"); const fill = el("i");
+        const done = x.total ? (x.mastered + x.practised * 0.5 + x.read * 0.25) / x.total : 0;
+        fill.style.width = Math.round(done * 100) + "%"; bar.append(fill); box.append(bar);
+        box.append(el("div", x.mastered + " of " + x.total + " chapters mastered" + (x.practised ? " · " + x.practised + " practised" : "") + (x.read ? " · " + x.read + " read" : "")));
+        const acc = x.tried ? Math.round(x.right * 100 / x.tried) + "% right first try (" + x.tried + " questions)" : "No practice answers yet";
+        box.append(el("div", acc + " · " + mins(x.minutesWeek) + " this week" + trend(x.minutesWeek, x.minutesLastWeek), "small"));
+        box.append(el("div", x.videos + " videos watched · " + x.classes + " classes · last studied " + day(x.last), "small"));
+        if (x.weak.length) box.append(el("div", "Needs more practice: " + x.weak.join(", "), "small weak"));
+        out.append(box);
+      }
+    }
+  });
+  out.append(el("p", "You can withdraw consent at any time in the app (menu, Parent consent). That deletes this backup.", "small"));
+}
+$("start").onsubmit = async (e) => {
+  e.preventDefault();
+  const digits = $("phone").value.replace(/\\D/g, "").replace(/^(91|0)(?=\\d{10}$)/, "");
+  if (!/^[6-9]\\d{9}$/.test(digits)) return say("Please enter a 10-digit Indian mobile number.", true);
+  phone = "+91" + digits;
+  try {
+    const r = await post("/parent-api/start", { parentPhone: phone });
+    $("verify").hidden = false; $("code").focus();
+    say("If this number gave consent in the app, a code is on its way." + (r.demo ? " (Demo server: the code is 123456.)" : ""));
+  } catch (err) { say(err.message, true); }
+};
+$("verify").onsubmit = async (e) => {
+  e.preventDefault();
+  try {
+    const r = await post("/parent-api/verify", { parentPhone: phone, code: $("code").value.trim() });
+    token = r.token; $("start").hidden = true; $("verify").hidden = true; say(""); show(r.children);
+  } catch (err) { say(err.message, true); }
+};
+</script></body></html>`;
+
 app.get("/privacy", (_req, res) =>
   res.type("html").send(
     PAGE(
       "AI Teacher privacy policy",
       `<p>AI Teacher helps students learn from their NCERT and US STEM school books. This page says what the app keeps and why.</p>
 <h2>What the app keeps on the phone</h2><p>Your name if you type one, your class and syllabus, reading progress, practice scores, downloaded chapters and your chosen settings. You can remove all of it in Settings, Delete my account.</p>
-<h2>What the teacher server keeps</h2><p>Your mobile number is used only to sign you in. When a parent has agreed (or you are 18 or older), a backup of progress and practice scores is kept so it is not lost. The parent's mobile number is kept with the consent record. Questions you ask are sent to the AI to answer and are not stored with your name. Answers you report as wrong are kept, without your name, so a teacher can check them.</p>
+<h2>What the teacher server keeps</h2><p>Your mobile number is used only to sign you in. When a parent has agreed (or you are 18 or older), a backup of progress is kept so it is not lost: chapters read, practice answers and revision dates, study time per chapter, videos watched, stars, classes finished and a summary for each subject. It is kept under a random number for the phone, not the student's name. The parent who agreed can see the summary for each subject on <a href="/parent">the parent page</a>, after entering their mobile number and a code sent to it. The parent's mobile number is kept with the consent record. Questions you ask are sent to the AI to answer and are not stored with your name. Answers you report as wrong are kept, without your name, so a teacher can check them.</p>
 <h2>Children</h2><p>Students under 18 need a parent's consent, given with a code sent to the parent's phone, before any progress is backed up. The app shows no adverts of its own and does no tracking or profiling for adverts. Videos play from YouTube in privacy-enhanced mode; the video owner may show YouTube's own adverts.</p>
 <h2>Your own AI account</h2><p>If you link your own Claude, ChatGPT, Gemini or Grok key, it stays on your device and is sent only to that company to answer your questions.</p>
 <h2>Your rights</h2><p>You can download what is kept and delete it at any time from Settings in the app, or at <a href="/delete-account">the delete account page</a>. A parent can withdraw consent in the app. Questions: ${CONTACT}.</p>`,

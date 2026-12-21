@@ -16,6 +16,7 @@ import 'chapter_screen.dart';
 import 'consent_screens.dart';
 import 'packs_screen.dart';
 import 'parent_report_screen.dart';
+import 'progress_screen.dart';
 import 'revise_screen.dart';
 import 'settings_screen.dart';
 import 'subjects_screen.dart';
@@ -44,6 +45,13 @@ class HomeScreen extends StatelessWidget {
             ),
           ),
           IconButton(
+            tooltip: 'My progress',
+            icon: const Icon(Icons.insights_outlined),
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => const ProgressScreen()),
+            ),
+          ),
+          IconButton(
             tooltip: 'Search chapters',
             icon: const Icon(Icons.search),
             onPressed: () => showSearch(
@@ -59,6 +67,7 @@ class HomeScreen extends StatelessWidget {
                 'profile' => const ProfileScreen(),
                 'settings' => const SettingsScreen(),
                 'ai' => const AiAccountsScreen(),
+                'progress' => const ProgressScreen(),
                 'report' => const ParentReportScreen(),
                 'consent' => const ParentConsentScreen(),
                 _ => null,
@@ -79,8 +88,9 @@ class HomeScreen extends StatelessWidget {
               ),
               const PopupMenuItem(value: 'settings', child: ListTile(leading: Icon(Icons.settings_outlined), title: Text('Settings'))),
               const PopupMenuItem(value: 'ai', child: ListTile(leading: Icon(Icons.hub_outlined), title: Text('Your AI accounts'))),
-              const PopupMenuItem(value: 'report', child: ListTile(leading: Icon(Icons.insights_outlined), title: Text('Weekly report for parents'))),
-              const PopupMenuItem(value: 'consent', child: ListTile(leading: Icon(Icons.family_restroom_outlined), title: Text('Parent consent'))),
+              const PopupMenuItem(value: 'progress', child: ListTile(leading: Icon(Icons.insights_outlined), title: Text('My progress by subject'))),
+              const PopupMenuItem(value: 'report', child: ListTile(leading: Icon(Icons.family_restroom_outlined), title: Text('Weekly report for parents'))),
+              const PopupMenuItem(value: 'consent', child: ListTile(leading: Icon(Icons.verified_user_outlined), title: Text('Parent consent'))),
               const PopupMenuItem(value: 'out', child: ListTile(leading: Icon(Icons.logout), title: Text('Sign out'))),
             ],
           ),

@@ -9,7 +9,10 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../config.dart';
 import '../models/catalogue.dart';
 import '../services/consent_service.dart';
+import '../services/app_state.dart';
 import '../services/progress_service.dart';
+import '../services/rewards_service.dart';
+import '../services/subject_progress.dart';
 import '../services/teacher_api.dart';
 import 'net_status.dart';
 import 'offline_paths.dart';
@@ -83,8 +86,16 @@ class SyncService extends ChangeNotifier {
     required this.progress,
     required this.net,
     this.consent,
+    this.rewards,
+    this.state,
     DateTime Function()? clock,
   }) : _clock = clock ?? DateTime.now;
+
+  /// Stars, classes and streak, backed up with the progress when given.
+  final RewardsService? rewards;
+
+  /// The student's syllabus and class, for the subject report.
+  final AppState? state;
 
   final TeacherApi api;
   final Catalogue catalogue;
@@ -117,6 +128,7 @@ class SyncService extends ChangeNotifier {
       _queue.clear();
     }
     progress.addListener(_onProgress);
+    rewards?.addListener(_onProgress);
     net.addListener(_onNet);
     _couldBackup = backupAllowed;
     consent?.addListener(_onConsent);
@@ -238,6 +250,22 @@ class SyncService extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// What the progress backup holds: practice and study time, plus stars and
+  /// classes and the subject report when those services are given.
+  Map<String, dynamic> backup() {
+    final out = progress.snapshot();
+    final r = rewards;
+    if (r != null) {
+      out['rewards'] = r.snapshot();
+      final st = state;
+      out['report'] = SubjectTracker(catalogue: catalogue, progress: progress, rewards: r, clock: _clock).report(
+        curriculum: st?.curriculum ?? Curriculum.ncert,
+        current: st?.classNo,
+      );
+    }
+    return out;
+  }
+
   /// Sends waiting doubts and the progress backup. Stops quietly if the
   /// teacher can't be reached; it runs again when the connection comes back.
   Future<void> syncNow() async {
@@ -272,8 +300,7 @@ class SyncService extends ChangeNotifier {
       }
       // Without consent, progress stays on the phone (and is sent once a parent agrees).
       if (_progressDirty && backupAllowed) {
-        if (await api.syncProgress(deviceId, progress.snapshot(),
-            adult: consent?.age == AgeGroup.adult)) {
+        if (await api.syncProgress(deviceId, backup(), adult: consent?.age == AgeGroup.adult)) {
           _progressDirty = false;
           await _p.setBool('sync.progressDirty', false);
         }
@@ -293,6 +320,7 @@ class SyncService extends ChangeNotifier {
   void dispose() {
     _debounce?.cancel();
     progress.removeListener(_onProgress);
+    rewards?.removeListener(_onProgress);
     net.removeListener(_onNet);
     consent?.removeListener(_onConsent);
     super.dispose();

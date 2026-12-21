@@ -74,6 +74,7 @@ nothing to buy and no ads.
 | `lib/widgets/quiz_runner.dart` | Runs a set of questions: hint after a wrong first try, then the answer and a short explanation. |
 | `lib/screens/revise_screen.dart` | Revise today: missed questions come back after 1, 3, 7 and 21 days. |
 | `lib/services/progress_service.dart` | Progress kept on the phone only: chapter status (not started, read, practised, mastered), answers, revision schedule, recent mistakes for the teacher. |
+| `lib/services/subject_progress.dart`, `lib/screens/progress_screen.dart` | Progress by subject (My progress): chapters, first-try score, study time, videos, classes, weak topics and the summary sent with the consented backup for the parent page (`/parent` on the server). |
 | `lib/widgets/teacher_avatar.dart` | The animated teacher (drawn in code, mouth moves while she speaks). |
 | `lib/offline/` | Offline: download packs (`pack_service.dart`), ready-made answer matching (`answer_matcher.dart`, `offline_teacher.dart`), saved questions and progress sync (`sync_service.dart`), on-device photo reading (`ocr_mlkit.dart`), online/offline status. |
 | `lib/screens/consent_screens.dart` | Age question after sign-in, and the parent consent screen (parent's phone code, agree, withdraw and delete the backup). |

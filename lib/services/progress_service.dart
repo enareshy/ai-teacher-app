@@ -90,6 +90,23 @@ class ProgressService extends ChangeNotifier {
   final List<Attempt> _attempts = [];
   final Map<String, ReviewItem> _review = {};
 
+  /// Seconds of study a day, per chapter: day key (2026-12-21) -> chapter id -> seconds.
+  final Map<String, Map<String, int>> _study = {};
+
+  /// Videos watched: one entry per video per chapter, the newest time kept.
+  final List<VideoWatch> _videos = [];
+
+  /// Chapters on screen now, newest last. Time goes to the newest one.
+  final List<String> _open = [];
+  int? _since;
+
+  /// The most one stretch of time counts, so a phone left open on a chapter
+  /// doesn't add hours.
+  static const maxStretch = Duration(minutes: 30);
+
+  /// Days of study time kept.
+  static const keepDays = 120;
+
   Future<void> init() async {
     _p = await SharedPreferences.getInstance();
     _read.addAll(_p.getStringList('progress.read') ?? const []);
@@ -106,7 +123,21 @@ class ProgressService extends ChangeNotifier {
       _attempts.clear();
       _review.clear();
     }
+    try {
+      (jsonDecode(_p.getString('progress.study') ?? '{}') as Map<String, dynamic>).forEach((day, m) {
+        _study[day] = {for (final e in (m as Map<String, dynamic>).entries) e.key: e.value as int};
+      });
+      for (final v in jsonDecode(_p.getString('progress.videos') ?? '[]') as List) {
+        _videos.add(VideoWatch.fromJson(v as Map<String, dynamic>));
+      }
+    } catch (_) {
+      _study.clear();
+      _videos.clear();
+    }
   }
+
+  static String dayKey(DateTime d) =>
+      '${d.year}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}';
 
   DateTime get _today {
     final n = _clock();
@@ -119,6 +150,19 @@ class ProgressService extends ChangeNotifier {
     await _p.setStringList('progress.read', _read.toList());
     await _p.setString('progress.attempts', jsonEncode([for (final a in _attempts) a.toJson()]));
     await _p.setString('progress.review', jsonEncode([for (final r in _review.values) r.toJson()]));
+    await _saveStudy();
+  }
+
+  Future<void> _saveStudy() async {
+    final days = _study.keys.toList()..sort();
+    if (days.length > keepDays) {
+      for (final d in days.take(days.length - keepDays)) {
+        _study.remove(d);
+      }
+    }
+    if (_videos.length > 2000) _videos.removeRange(0, _videos.length - 2000);
+    await _p.setString('progress.study', jsonEncode(_study));
+    await _p.setString('progress.videos', jsonEncode([for (final v in _videos) v.toJson()]));
   }
 
   /// Everything saved here, for a backup on the teacher server.
@@ -126,7 +170,118 @@ class ProgressService extends ChangeNotifier {
         'read': _read.toList(),
         'attempts': [for (final a in _attempts) a.toJson()],
         'review': [for (final r in _review.values) r.toJson()],
+        'study': _study,
+        'videos': [for (final v in _videos) v.toJson()],
         'at': _clock().millisecondsSinceEpoch,
+      };
+
+  // ---- Study time and videos ----
+
+  /// A chapter (or a class on it) is on screen. Time counts until [stopStudy].
+  void startStudy(String chapterId) {
+    _flush();
+    _open.add(chapterId);
+    _since = _clock().millisecondsSinceEpoch;
+  }
+
+  /// The chapter left the screen.
+  void stopStudy(String chapterId) {
+    _flush();
+    final i = _open.lastIndexOf(chapterId);
+    if (i >= 0) _open.removeAt(i);
+    _since = _open.isEmpty ? null : _clock().millisecondsSinceEpoch;
+  }
+
+  /// The app went to the background: stop counting until [resumeStudy].
+  void pauseStudy() {
+    _flush();
+    _since = null;
+  }
+
+  void resumeStudy() {
+    if (_open.isNotEmpty) _since = _clock().millisecondsSinceEpoch;
+  }
+
+  /// Adds the time since the last check to the chapter on screen.
+  void _flush() {
+    final since = _since;
+    if (since == null || _open.isEmpty) return;
+    final now = _clock().millisecondsSinceEpoch;
+    _since = now;
+    final secs = ((now - since) ~/ 1000).clamp(0, maxStretch.inSeconds);
+    if (secs < 5) return; // a quick look doesn't count
+    addStudySeconds(_open.last, secs);
+  }
+
+  /// Adds [seconds] of study to a chapter, today.
+  void addStudySeconds(String chapterId, int seconds) {
+    if (seconds <= 0) return;
+    final day = _study.putIfAbsent(dayKey(_clock()), () => {});
+    day[chapterId] = (day[chapterId] ?? 0) + seconds;
+    // Saved and announced after the current frame, because this often runs
+    // while a screen is closing.
+    Future.microtask(() async {
+      await _saveStudy();
+      notifyListeners();
+    });
+  }
+
+  /// Seconds studied in the last [days] days ending [endDaysAgo] days ago
+  /// (0 = up to today), for the given chapters (all when null).
+  int studySeconds({int days = 7, int endDaysAgo = 0, Set<String>? chapters}) {
+    var n = 0;
+    for (var i = endDaysAgo; i < endDaysAgo + days; i++) {
+      final day = _study[dayKey(DateTime(_today.year, _today.month, _today.day - i))];
+      if (day == null) continue;
+      day.forEach((c, s) {
+        if (chapters == null || chapters.contains(c)) n += s;
+      });
+    }
+    return n;
+  }
+
+  /// All study seconds kept, per chapter.
+  Map<String, int> studyTotals() {
+    final out = <String, int>{};
+    for (final day in _study.values) {
+      day.forEach((c, s) => out[c] = (out[c] ?? 0) + s);
+    }
+    return out;
+  }
+
+  /// The last day with study time on a chapter, if any.
+  DateTime? lastStudyDay(String chapterId) {
+    String? last;
+    _study.forEach((day, m) {
+      if ((m[chapterId] ?? 0) > 0 && (last == null || day.compareTo(last!) > 0)) last = day;
+    });
+    return last == null ? null : DateTime.parse(last!);
+  }
+
+  /// A video was watched (it played for a while).
+  Future<void> recordVideo(String chapterId, String youtubeId) async {
+    _videos.removeWhere((v) => v.chapterId == chapterId && v.youtubeId == youtubeId);
+    _videos.add(VideoWatch(chapterId: chapterId, youtubeId: youtubeId, at: _clock().millisecondsSinceEpoch));
+    await _saveStudy();
+    notifyListeners();
+  }
+
+  /// Videos watched in a chapter.
+  List<VideoWatch> videosIn(String chapterId) => [for (final v in _videos) if (v.chapterId == chapterId) v];
+
+  bool watched(String chapterId, String youtubeId) =>
+      _videos.any((v) => v.chapterId == chapterId && v.youtubeId == youtubeId);
+
+  /// Every answer kept for a chapter, oldest first.
+  List<Attempt> attemptsIn(String chapterId) => [for (final a in _attempts) if (a.chapterId == chapterId) a];
+
+  bool wasRead(String chapterId) => _read.contains(chapterId);
+
+  /// Chapters read, practised or with a video watched.
+  Set<String> get chaptersWithActivity => {
+        ..._read,
+        for (final a in _attempts) a.chapterId,
+        for (final v in _videos) v.chapterId,
       };
 
   Future<void> markRead(String chapterId) async {
@@ -270,4 +425,17 @@ class ProgressService extends ChangeNotifier {
     final end = _dayStart(0);
     return _review.values.where((r) => r.due > end).length;
   }
+}
+
+/// A video watched in a chapter.
+class VideoWatch {
+  VideoWatch({required this.chapterId, required this.youtubeId, required this.at});
+  final String chapterId;
+  final String youtubeId;
+  final int at;
+
+  factory VideoWatch.fromJson(Map<String, dynamic> j) =>
+      VideoWatch(chapterId: j['c'] as String, youtubeId: j['v'] as String, at: j['at'] as int);
+
+  Map<String, dynamic> toJson() => {'c': chapterId, 'v': youtubeId, 'at': at};
 }

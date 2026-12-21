@@ -185,6 +185,9 @@ class RewardsService extends ChangeNotifier {
 
   Set<int> learnedIdeas(String chapterId) => Set.unmodifiable(_ideas[chapterId] ?? const <int>{});
 
+  /// How many key ideas a chapter has, once its notes were opened (0 before).
+  int ideaCount(String chapterId) => _ideaCounts[chapterId] ?? 0;
+
   bool allIdeasLearned(String chapterId, int count) => count > 0 && (_ideas[chapterId]?.length ?? 0) >= count;
 
   /// Marks key idea [index] of a chapter with [count] ideas as learned.

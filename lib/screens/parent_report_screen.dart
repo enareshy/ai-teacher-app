@@ -7,9 +7,11 @@ import '../services/progress_service.dart';
 import '../services/achievements.dart' as game;
 import '../services/rewards_service.dart';
 import '../layout.dart';
+import '../services/subject_progress.dart';
+import 'progress_screen.dart';
 
 /// A weekly report for parents, made on the phone from the last 7 days.
-/// Nothing is sent anywhere; a parent reads it on this screen.
+/// It stays on this phone unless a parent agreed to the backup (see BackupNote).
 class ParentReportScreen extends StatelessWidget {
   const ParentReportScreen({super.key});
 
@@ -33,6 +35,12 @@ class ParentReportScreen extends StatelessWidget {
         if (progress.status(id) == ChapterStatus.mastered) cat.chapterById(id)?.chapter.title ?? id
     ];
     final due = progress.dueToday().length;
+    final state = context.watch<AppState>();
+    final tracker = trackerOf(context);
+    final level = tracker.levelsWithActivity(state.curriculum, current: state.classNo)
+        .where((l) => l.number == state.classNo)
+        .firstOrNull;
+    final subjects = level == null ? const <SubjectProgress>[] : tracker.forLevel(level);
 
     String advice;
     if (days == 0) {
@@ -56,6 +64,7 @@ class ParentReportScreen extends StatelessWidget {
           const SizedBox(height: 12),
           Wrap(spacing: 10, runSpacing: 10, children: [
             _Stat(label: 'Days studied', value: '$days of 7'),
+            _Stat(label: 'Study time', value: studyTime(progress.studySeconds(days: 7))),
             _Stat(label: 'Classes finished', value: '${classes.length}'),
             _Stat(label: 'Questions answered', value: '${attempts.length}'),
             _Stat(label: 'Right first try', value: pct == null ? '-' : '$pct%'),
@@ -91,6 +100,30 @@ class ParentReportScreen extends StatelessWidget {
                 trailing: c.checks == 0 ? null : Text('${c.right}/${c.checks}'),
               ),
           ],
+          if (level != null) ...[
+            const SizedBox(height: 12),
+            Text('By subject · ${level.label}', style: t.textTheme.titleMedium),
+            const SizedBox(height: 4),
+            for (final s in subjects)
+              ListTile(
+                dense: true,
+                contentPadding: EdgeInsets.zero,
+                title: Text(s.name),
+                subtitle: Text([
+                  '${s.mastered} of ${s.total} chapters mastered',
+                  if (s.accuracy != null) '${s.accuracy}% right first try',
+                  '${studyTime(s.secondsThisWeek)} this week',
+                  if (s.weakTopics.isNotEmpty) 'practise ${s.weakTopics.first}',
+                ].join(' · ')),
+                trailing: SizedBox(
+                  width: 56,
+                  child: LinearProgressIndicator(value: s.completion, minHeight: 6),
+                ),
+                onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
+                  builder: (_) => SubjectProgressScreen(level: level, subject: s.subject),
+                )),
+              ),
+          ],
           const SizedBox(height: 12),
           Text('Needs more practice', style: t.textTheme.titleMedium),
           if (weak.isEmpty)
@@ -110,8 +143,7 @@ class ParentReportScreen extends StatelessWidget {
               child: Text('$due revision question${due == 1 ? ' is' : 's are'} waiting in Revise today.'),
             ),
           const SizedBox(height: 16),
-          Text('This report is made on this phone from your child\'s own study. It is not sent anywhere.',
-              style: t.textTheme.bodySmall, textAlign: TextAlign.center),
+          const BackupNote(),
         ],
       )),
     );

@@ -23,14 +23,17 @@ class ConsentService extends ChangeNotifier {
   late SharedPreferences _p;
 
   /// Change this when the notice's words change, so a new consent is asked for.
-  static const noticeVersion = '2026-12';
+  static const noticeVersion = '2026-12-21';
 
   /// What the parent agrees to. Plain words; see SETUP.md for what a lawyer should check.
   static const notice = [
-    'Your child\'s chapter progress and practice scores are backed up to the AI Teacher '
-        'server, so they are not lost if the phone is lost or changed.',
-    'The backup holds which chapters were read, practice answers and revision dates. It is '
-        'kept under a random number for this phone, not your child\'s name.',
+    'Your child\'s learning progress is backed up to the AI Teacher server, so it is not lost '
+        'if the phone is lost or changed.',
+    'The backup holds which chapters were read, practice answers, revision dates, study time '
+        'per chapter, videos watched, stars, classes finished and a summary for each subject. '
+        'It is kept under a random number for this phone, not your child\'s name.',
+    'You can see the summary for each subject on your own phone, on the teacher server\'s '
+        'parent page, with this mobile number and a code sent to it.',
     'It is used only to keep your child\'s learning safe and to help the teacher explain '
         'better. It is not sold, and not used for adverts.',
     'You can withdraw at any time from the menu (Parent consent). Withdrawing deletes the '

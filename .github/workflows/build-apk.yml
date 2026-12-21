@@ -49,6 +49,9 @@ jobs:
       - run: flutter pub get
       - run: flutter analyze
       - run: flutter test
+      - name: Test the teacher server
+        working-directory: backend
+        run: npm ci && npm test
       - name: Write build settings
         # APP_CONFIG is an optional repository secret holding the contents of
         # config.json (see config.example.json). Without it the app builds in

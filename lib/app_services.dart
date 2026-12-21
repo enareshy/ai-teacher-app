@@ -45,7 +45,13 @@ Future<List<SingleChildWidget>> startServices({required AuthService auth, NetSta
   final consent = ConsentService(api);
   await consent.init(); // makes this phone's backup id before the sync service reads it
   final sync = SyncService(
-      api: api, catalogue: catalogue, progress: progress, net: netStatus, consent: consent);
+      api: api,
+      catalogue: catalogue,
+      progress: progress,
+      net: netStatus,
+      consent: consent,
+      rewards: rewards,
+      state: state);
   await Future.wait([packs.init(), sync.init()]);
   return [
     ChangeNotifierProvider<AuthService>.value(value: auth),

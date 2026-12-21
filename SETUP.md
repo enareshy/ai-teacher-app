@@ -366,7 +366,28 @@ carry on as before. For a student under 18:
   same number. The server then deletes the backed-up progress, marks the record withdrawn,
   and refuses further backups from that phone. Progress on the phone itself stays.
 - If you change the notice wording, raise `noticeVersion` in `consent_service.dart`; every
-  child is then asked again.
+  child is then asked again. (It was raised to `2026-12-21` when the backup started to
+  include study time, videos watched and the summary by subject.)
+
+### Progress by subject and the parent page
+
+- On the phone, **My progress** (chart button on the home screen) shows each subject of the
+  student's class: chapters mastered, practised and read, first-try score, study time this
+  week against last week, videos watched, classes finished, weak topics and a next step.
+  Tapping a subject lists its chapters. The weekly parent report has the same summary.
+  This all works offline.
+- Study time counts while a chapter or a class is on screen and the app is in front (a
+  stretch counts 30 minutes at most, and under 5 seconds not at all). A video counts as
+  watched after 30 seconds on screen.
+- With consent, the backup also carries that summary by subject (counts and topic names,
+  no name). The parent opens `https://YOUR-SERVER/parent` on their own phone, enters the
+  number that gave consent and a code sent to it (demo code 123456), and sees every child
+  that number agreed for. The page keeps a signed session for an hour. A number that never
+  gave consent gets the same "code is on its way" answer, and no text is sent.
+- These routes (`/parent`, `/parent-api/...`) sit outside `/api`, because the parent's
+  browser has no student sign-in. They have their own limits: 5 codes an hour per number,
+  20 an hour per network address.
+- Server test: `cd backend && npm test`.
 
 Server settings (`.env`):
 - `CONSENT_DEMO=1` (or mock mode) accepts the demo code **123456** and sends no SMS.

@@ -6,7 +6,8 @@
   "scripts": {
     "start": "node --env-file-if-exists=.env server.mjs",
     "mock": "MOCK_MODE=1 node server.mjs",
-    "make-packs": "node --env-file-if-exists=.env make-packs.mjs"
+    "make-packs": "node --env-file-if-exists=.env make-packs.mjs",
+    "test": "node --test test/*.test.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.20.0",

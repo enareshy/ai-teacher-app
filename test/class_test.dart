@@ -215,8 +215,9 @@ void main() {
     ));
     await tester.pump();
     expect(find.text('Weekly report for parents'), findsOneWidget);
-    expect(find.text(r.chapter.title), findsOneWidget);
     expect(find.text('1 of 7'), findsOneWidget);
+    await tester.scrollUntilVisible(find.text(r.chapter.title), 200);
+    expect(find.text(r.chapter.title), findsOneWidget);
 
     await tester.pumpWidget(MultiProvider(
       providers: providers,
