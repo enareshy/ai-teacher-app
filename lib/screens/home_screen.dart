@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
+import '../play/play_home_card.dart';
 import '../config.dart';
 import '../layout.dart';
 import '../models/catalogue.dart';
@@ -178,6 +179,7 @@ class HomeScreen extends StatelessWidget {
           ];
           final extras = <Widget>[
             const SizedBox(height: 24),
+            if (state.curriculum == Curriculum.ncert) const PlayHomeCard(),
             Card(
               child: ListTile(
                 leading: Icon(

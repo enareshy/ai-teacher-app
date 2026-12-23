@@ -1,0 +1,793 @@
+{
+ "id": "10-jemh1-1",
+ "title": "The Prime Code",
+ "subtitle": "Class 10 Maths · Chapter 1 Real Numbers",
+ "storyEmoji": "🔐",
+ "colour": "FF4B3A8C",
+ "badge": {
+  "emoji": "🗝️",
+  "name": "Prime Code Master"
+ },
+ "story": [
+  "Welcome, code breaker! Our school's Number Lab has a vault with six locks.",
+  "Each lock opens only when you use one big idea from Real Numbers: prime factors, HCF and LCM, and numbers that refuse to be fractions.",
+  "In every level I'll show you a short video first. Then it's your turn to play and open the lock. You have three hearts in each level, and mistakes are fine. Ready? Let's crack the code!"
+ ],
+ "levels": [
+  {
+   "id": "primes",
+   "title": "Prime building blocks",
+   "emoji": "🧱",
+   "goal": "Break any number into primes with a factor tree.",
+   "win": "Lock one is open! You just used the Fundamental Theorem of Arithmetic like a real mathematician.",
+   "video": [
+    {
+     "title": "Every number has a secret code",
+     "tag": "Hook",
+     "visual": {
+      "type": "hero",
+      "emoji": "🔐",
+      "text": "Every number has a secret code",
+      "sub": "and only primes can write it"
+     },
+     "say": [
+      "Here's a question. Can you build every number just by multiplying primes?",
+      "Primes are numbers like 2, 3, 5, 7, 11 and 13. They have only two factors: 1 and themselves.",
+      "Today we'll discover that primes are the building blocks of every number."
+     ]
+    },
+    {
+     "title": "Primes are like atoms",
+     "tag": "Compare",
+     "visual": {
+      "type": "compare",
+      "left": {
+       "e": "⚛️",
+       "title": "In science",
+       "points": [
+        "Atoms join to make every substance",
+        "Water is H, H and O"
+       ]
+      },
+      "right": {
+       "e": "🔢",
+       "title": "In maths",
+       "points": [
+        "Primes multiply to make every composite number",
+        "60 is 2 × 2 × 3 × 5"
+       ]
+      },
+      "note": "Primes are the atoms of numbers"
+     },
+     "say": [
+      "In science, a few kinds of atoms combine to make every substance around you.",
+      "In maths, primes do the same job. Multiply them, and you get every composite number.",
+      "So you can think of primes as the atoms of numbers."
+     ]
+    },
+    {
+     "title": "Build numbers from primes",
+     "tag": "Example",
+     "visual": {
+      "type": "steps",
+      "items": [
+       "7 × 11 × 23 = 1771",
+       "3 × 7 × 11 × 23 = 5313",
+       "2 × 3 × 7 × 11 × 23 = 10626"
+      ]
+     },
+     "say": [
+      "Your book takes a few primes: 2, 3, 7, 11 and 23, and multiplies them.",
+      "7 times 11 times 23 gives 1771.",
+      "Add a 3, and we get 5313. Add a 2 as well, and we get 10626.",
+      "There are infinitely many primes, so we can build infinitely many numbers this way."
+     ]
+    },
+    {
+     "title": "Now go backwards: the factor tree",
+     "tag": "Example",
+     "visual": {
+      "type": "tree",
+      "n": 32760
+     },
+     "say": [
+      "Now let's go the other way. Take the big number 32760 from your book and break it down.",
+      "At each step, divide by the smallest prime that fits. 2 goes in, again and again.",
+      "Then 3 twice, then 5, then 7, and we are left with 13, which is prime.",
+      "So 32760 is 2 cubed, times 3 squared, times 5, times 7, times 13."
+     ]
+    },
+    {
+     "title": "The Fundamental Theorem of Arithmetic",
+     "tag": "Big idea",
+     "visual": {
+      "type": "fact",
+      "emoji": "📜",
+      "text": "Every composite number can be written as a product of primes, and this factorisation is unique, apart from the order of the primes.",
+      "sub": "2 × 3 × 5 × 7 is the same as 3 × 5 × 7 × 2"
+     },
+     "say": [
+      "This is the Fundamental Theorem of Arithmetic.",
+      "Every composite number can be factorised as a product of primes, and this factorisation is unique, apart from the order in which the primes come.",
+      "The first correct proof was given by Carl Friedrich Gauss, often called the Prince of Mathematicians."
+     ]
+    },
+    {
+     "title": "Where prime codes protect you",
+     "tag": "Real world",
+     "visual": {
+      "type": "emojis",
+      "items": [
+       {
+        "e": "🔒",
+        "t": "Website locks",
+        "s": "the RSA method"
+       },
+       {
+        "e": "✖️",
+        "t": "Easy",
+        "s": "multiply two huge primes"
+       },
+       {
+        "e": "🧩",
+        "t": "Very hard",
+        "s": "find those primes again"
+       }
+      ]
+     },
+     "say": [
+      "Primes even keep you safe online.",
+      "A well-known lock called RSA, used to protect websites and payments, starts by multiplying two huge primes.",
+      "Multiplying is easy for a computer. But breaking that giant product back into its two primes is so hard that it keeps the lock safe."
+     ]
+    }
+   ],
+   "game": {
+    "type": "tree",
+    "numbers": [
+     140,
+     156,
+     3825,
+     5005
+    ],
+    "intro": "Crack each number from your exercise. Tap a prime that divides it. Smallest primes first!"
+   }
+  },
+  {
+   "id": "zero",
+   "title": "The zero detective",
+   "emoji": "🕵️",
+   "goal": "Use unique prime factors to decide if a number can end in zero.",
+   "win": "Brilliant detective work! Uniqueness of prime factors solved every case.",
+   "video": [
+    {
+     "title": "The case of 4 to the power n",
+     "tag": "Mystery",
+     "visual": {
+      "type": "hero",
+      "emoji": "🕵️",
+      "text": "Can 4ⁿ ever end with 0?",
+      "sub": "4, 16, 64, 256, 1024 ..."
+     },
+     "say": [
+      "Here's a case for you, detective. Look at the powers of 4: 4, 16, 64, 256, 1024.",
+      "Will any power of 4 ever end with the digit zero?"
+     ]
+    },
+    {
+     "title": "The clue: what ending in zero needs",
+     "tag": "Idea",
+     "visual": {
+      "type": "steps",
+      "items": [
+       "Ends with 0 → divisible by 10",
+       "10 = 2 × 5",
+       "So the prime 5 must be in its factors"
+      ]
+     },
+     "say": [
+      "Clue number one. A number that ends with zero is divisible by 10.",
+      "And 10 is 2 times 5.",
+      "So its prime factorisation must contain the prime 5."
+     ]
+    },
+    {
+     "title": "Solving the case",
+     "tag": "Example",
+     "visual": {
+      "type": "steps",
+      "items": [
+       "4ⁿ = (2)²ⁿ",
+       "The only prime in it is 2",
+       "Unique factorisation: no 5 can appear",
+       "So 4ⁿ never ends with 0"
+      ]
+     },
+     "say": [
+      "Now, 4 to the power n is 2 to the power 2n. Its only prime is 2.",
+      "The uniqueness part of the theorem guarantees that no other prime can sneak in.",
+      "No 5 means no zero at the end. Case closed: 4 to the power n never ends with zero."
+     ]
+    },
+    {
+     "title": "Spotting composite numbers",
+     "tag": "Example",
+     "visual": {
+      "type": "steps",
+      "items": [
+       "7 × 11 × 13 + 13",
+       "= 13 × (7 × 11 + 1)",
+       "= 13 × 78",
+       "It has a factor 13, so it is composite"
+      ]
+     },
+     "say": [
+      "Another trick from your exercise. Is 7 times 11 times 13, plus 13, prime or composite?",
+      "Take 13 common. We get 13 times 78.",
+      "It has a factor other than 1 and itself, so it is composite."
+     ]
+    }
+   ],
+   "game": {
+    "type": "quiz",
+    "intro": "Solve each case. Think about which primes are inside the number.",
+    "qs": [
+     {
+      "q": "Can 6ⁿ end with the digit 0 for any natural number n?",
+      "emoji": "🔎",
+      "opts": [
+       "Yes, when n is even",
+       "No, because 6ⁿ = 2ⁿ × 3ⁿ has no prime 5",
+       "Yes, when n is 5",
+       "Only when n is 10"
+      ],
+      "a": 1,
+      "why": "Right. 6ⁿ = 2ⁿ × 3ⁿ. Without the prime 5 it can never end with 0.",
+      "hint": "Write 6ⁿ in primes. Is there a 5?"
+     },
+     {
+      "q": "Which of these can end with 0 for some n?",
+      "emoji": "🔢",
+      "opts": [
+       "9ⁿ",
+       "4ⁿ",
+       "30ⁿ",
+       "7ⁿ"
+      ],
+      "a": 2,
+      "why": "Yes! 30 = 2 × 3 × 5 has both 2 and 5, so 30ⁿ always ends with 0.",
+      "hint": "You need both 2 and 5 among the primes."
+     },
+     {
+      "q": "Why is 7 × 6 × 5 × 4 × 3 × 2 × 1 + 5 composite?",
+      "emoji": "🧮",
+      "opts": [
+       "Because it is odd",
+       "Because it equals 5 × (7 × 6 × 4 × 3 × 2 × 1 + 1), so 5 is a factor",
+       "Because it is bigger than 100",
+       "Because 7 is prime"
+      ],
+      "a": 1,
+      "why": "Exactly. Take 5 common: it is 5 × 1009, so 5 is a factor and the number is composite.",
+      "hint": "Try taking 5 common from both parts."
+     },
+     {
+      "q": "The theorem says prime factorisation is unique apart from…",
+      "emoji": "📜",
+      "opts": [
+       "the size of the number",
+       "the order of the prime factors",
+       "whether we use 1",
+       "the number of digits"
+      ],
+      "a": 1,
+      "why": "Yes. 2 × 3 × 5 and 5 × 3 × 2 are the same factorisation in a different order."
+     }
+    ]
+   }
+  },
+  {
+   "id": "hcflcm",
+   "title": "Bells, tracks and laddoos",
+   "emoji": "🔔",
+   "goal": "Find HCF and LCM from prime factors, and know when to use which.",
+   "win": "Lock three is open! You can now find HCF and LCM like a pro, and you know where each one is used.",
+   "video": [
+    {
+     "title": "When will they meet again?",
+     "tag": "Real world",
+     "visual": {
+      "type": "multiples",
+      "a": 12,
+      "b": 18,
+      "label": "Ravi and Sonia meet at the start after 36 minutes"
+     },
+     "say": [
+      "Sonia takes 18 minutes to go once around a sports field. Ravi takes 12 minutes. They start together.",
+      "Ravi is back at the start at 12, 24, 36 minutes. Sonia at 18, 36 minutes.",
+      "The first time both lists match is 36. That's the LCM of 12 and 18. They meet after 36 minutes."
+     ]
+    },
+    {
+     "title": "HCF and LCM from prime factors",
+     "tag": "Example",
+     "visual": {
+      "type": "steps",
+      "items": [
+       "6 = 2 × 3",
+       "20 = 2² × 5",
+       "HCF = 2 (smallest power of each common prime)",
+       "LCM = 2² × 3 × 5 = 60 (greatest power of each prime)"
+      ]
+     },
+     "say": [
+      "Let's find the HCF and LCM of 6 and 20 by prime factorisation.",
+      "6 is 2 times 3. 20 is 2 squared times 5.",
+      "For the HCF, take the smallest power of each common prime. Only 2 is common, so the HCF is 2.",
+      "For the LCM, take the greatest power of every prime involved: 2 squared, 3 and 5. That gives 60."
+     ]
+    },
+    {
+     "title": "HCF or LCM? Pick the right tool",
+     "tag": "Compare",
+     "visual": {
+      "type": "compare",
+      "vs": "or",
+      "left": {
+       "e": "✂️",
+       "title": "HCF",
+       "points": [
+        "Biggest equal parts",
+        "Largest square tile for a floor",
+        "Packing laddoos into equal boxes"
+       ]
+      },
+      "right": {
+       "e": "🔁",
+       "title": "LCM",
+       "points": [
+        "When repeats line up",
+        "Bells ringing together",
+        "Buses leaving together again"
+       ]
+      },
+      "note": "Cutting or sharing equally → HCF.  Meeting again → LCM."
+     },
+     "say": [
+      "So when do we use which?",
+      "The HCF answers sharing questions: the biggest equal pieces, the largest square tile that fits a floor, or the most equal boxes of laddoos.",
+      "The LCM answers meeting questions: when two bells ring together again, or when two buses leave the stand together again."
+     ]
+    },
+    {
+     "title": "A handy shortcut for two numbers",
+     "tag": "Big idea",
+     "visual": {
+      "type": "fact",
+      "emoji": "⚖️",
+      "text": "HCF(a, b) × LCM(a, b) = a × b",
+      "sub": "2 × 60 = 120 = 6 × 20"
+     },
+     "say": [
+      "Notice something. HCF of 6 and 20 is 2, LCM is 60. And 2 times 60 is 120, which is 6 times 20.",
+      "This works for any two positive integers: HCF times LCM equals the product of the two numbers.",
+      "So for 96 and 404, the HCF is 4, and the LCM is 96 times 404 divided by 4, which is 9696."
+     ]
+    },
+    {
+     "title": "Careful with three numbers",
+     "tag": "Watch out",
+     "visual": {
+      "type": "steps",
+      "items": [
+       "6 = 2 × 3,  72 = 2³ × 3²,  120 = 2³ × 3 × 5",
+       "HCF = 2 × 3 = 6",
+       "LCM = 2³ × 3² × 5 = 360",
+       "6 × 72 × 120 ≠ 6 × 360"
+      ]
+     },
+     "say": [
+      "Your book also does three numbers: 6, 72 and 120.",
+      "The HCF is 2 times 3, which is 6. The LCM is 2 cubed times 3 squared times 5, which is 360.",
+      "But careful! For three numbers, the product is not equal to HCF times LCM. The shortcut is only for two numbers."
+     ]
+    }
+   ],
+   "game": {
+    "type": "input",
+    "intro": "Ring the bells! Work out each answer in your notebook and type it in.",
+    "qs": [
+     {
+      "q": "Sonia takes 18 minutes and Ravi 12 minutes for one round. After how many minutes will they meet again at the start?",
+      "emoji": "🏃",
+      "a": "36",
+      "label": "Minutes",
+      "why": "36 minutes. LCM(18, 12) = 2² × 3² = 36.",
+      "hint": "Meeting again means LCM. 18 = 2 × 3², 12 = 2² × 3."
+     },
+     {
+      "q": "Find the HCF of 26 and 91.",
+      "emoji": "🔍",
+      "a": "13",
+      "why": "26 = 2 × 13 and 91 = 7 × 13. The only common prime is 13.",
+      "hint": "Write both in primes: 26 = 2 × 13, 91 = 7 × ?"
+     },
+     {
+      "q": "Now find the LCM of 26 and 91.",
+      "emoji": "🔁",
+      "a": "182",
+      "why": "LCM = 2 × 7 × 13 = 182. Check: 13 × 182 = 2366 = 26 × 91.",
+      "hint": "Use HCF × LCM = 26 × 91, with HCF 13."
+     },
+     {
+      "q": "Given HCF(306, 657) = 9, find LCM(306, 657).",
+      "emoji": "⚖️",
+      "a": "22338",
+      "why": "LCM = 306 × 657 ÷ 9 = 22338.",
+      "hint": "LCM = (306 × 657) ÷ HCF."
+     },
+     {
+      "q": "Find the LCM of 8, 9 and 25.",
+      "emoji": "🎯",
+      "a": "1800",
+      "why": "8 = 2³, 9 = 3², 25 = 5². No common primes, so LCM = 2³ × 3² × 5² = 1800.",
+      "hint": "Take the greatest power of each prime: 2³, 3², 5²."
+     }
+    ]
+   }
+  },
+  {
+   "id": "root2",
+   "title": "The square root of 2 mystery",
+   "emoji": "📄",
+   "goal": "Follow a proof by contradiction that √2 and √3 are irrational.",
+   "win": "You have just followed a 2,000-year-old style of proof. Lock four is open!",
+   "video": [
+    {
+     "title": "It's hiding in your notebook",
+     "tag": "Real world",
+     "visual": {
+      "type": "emojis",
+      "items": [
+       {
+        "e": "📄",
+        "t": "A4 paper",
+        "s": "long side ÷ short side = √2"
+       },
+       {
+        "e": "⬛",
+        "t": "Square tile, side 1 m",
+        "s": "its diagonal is √2 m"
+       }
+      ]
+     },
+     "say": [
+      "The square root of 2 is closer than you think.",
+      "Divide the long side of an A4 sheet by its short side, and you get the square root of 2. That's why A4 folded in half has the same shape.",
+      "And a square tile with side 1 metre has a diagonal of root 2 metres. But can root 2 be written as a fraction?"
+     ]
+    },
+    {
+     "title": "What irrational means",
+     "tag": "Idea",
+     "visual": {
+      "type": "fact",
+      "emoji": "🚫",
+      "text": "s is irrational if it cannot be written as p/q, where p and q are integers and q ≠ 0",
+      "sub": "√2, √3, √15, π, 0.10110111011110…"
+     },
+     "say": [
+      "A number is irrational if it cannot be written as p over q, where p and q are integers and q is not zero.",
+      "Examples you know are root 2, root 3, root 15, pi, and decimals like 0.1011011101111, which never repeat."
+     ]
+    },
+    {
+     "title": "The key fact we need",
+     "tag": "Big idea",
+     "visual": {
+      "type": "fact",
+      "emoji": "🔑",
+      "text": "If a prime p divides a², then p divides a",
+      "sub": "because the primes of a² are exactly the primes of a"
+     },
+     "say": [
+      "Here is the key. If a prime p divides a squared, then p divides a.",
+      "Why? The primes of a squared are just the primes of a, each used twice. Uniqueness means no new prime can appear."
+     ]
+    },
+    {
+     "title": "Proof by contradiction, like a detective",
+     "tag": "Compare",
+     "visual": {
+      "type": "compare",
+      "vs": "=",
+      "left": {
+       "e": "🕵️",
+       "title": "Detective",
+       "points": [
+        "Suppose the suspect is innocent",
+        "That leads to something impossible",
+        "So the suspect is guilty"
+       ]
+      },
+      "right": {
+       "e": "🧠",
+       "title": "Maths",
+       "points": [
+        "Suppose √2 is rational",
+        "That leads to a contradiction",
+        "So √2 is irrational"
+       ]
+      }
+     },
+     "say": [
+      "We'll use proof by contradiction. A detective does it all the time.",
+      "Suppose the suspect is innocent. If that leads to something impossible, the suspect must be guilty.",
+      "We'll suppose root 2 is rational, and show it leads to something impossible."
+     ]
+    },
+    {
+     "title": "Why √2 is irrational",
+     "tag": "Proof",
+     "visual": {
+      "type": "steps",
+      "items": [
+       "Assume √2 = a/b, with a and b coprime",
+       "Then √2·b = a, so 2b² = a²",
+       "2 divides a², so 2 divides a. Write a = 2c",
+       "2b² = 4c², so b² = 2c²",
+       "2 divides b², so 2 divides b",
+       "Now 2 is a common factor of a and b: contradiction!",
+       "So √2 is irrational"
+      ]
+     },
+     "say": [
+      "Assume root 2 equals a over b, where a and b are coprime, that is, they have no common factor except 1.",
+      "Multiply and square: 2 b squared equals a squared.",
+      "So 2 divides a squared, and by our key fact, 2 divides a. Write a as 2c.",
+      "Then 2 b squared equals 4 c squared, so b squared equals 2 c squared.",
+      "So 2 divides b squared, and 2 divides b too.",
+      "Now a and b both have the factor 2. But we said they were coprime. That's a contradiction!",
+      "Our assumption was wrong. Root 2 is irrational."
+     ]
+    }
+   ],
+   "game": {
+    "type": "order",
+    "intro": "Your book proves that √3 is irrational the same way. Put the proof steps in order.",
+    "steps": [
+     "Assume, to the contrary, that √3 is rational: √3 = a/b, with a and b coprime",
+     "Then b√3 = a. Squaring gives 3b² = a²",
+     "So 3 divides a², and therefore 3 divides a",
+     "Write a = 3c. Then 3b² = 9c², so b² = 3c²",
+     "So 3 divides b², and therefore 3 divides b",
+     "a and b have 3 as a common factor, which contradicts that they are coprime",
+     "So the assumption was wrong: √3 is irrational"
+    ],
+    "hints": [
+     "Every proof by contradiction starts by assuming the opposite.",
+     "Get rid of the root: multiply and square.",
+     "Use the key fact: a prime dividing a² divides a.",
+     "Now replace a with 3c.",
+     "Do the same for b.",
+     "Now we have found the contradiction.",
+     "Finish with the conclusion."
+    ],
+    "done": "Perfect! That is exactly how your book proves √3 is irrational."
+   }
+  },
+  {
+   "id": "sortnum",
+   "title": "Rational or irrational?",
+   "emoji": "🎯",
+   "goal": "Decide quickly which numbers are rational and which are irrational.",
+   "win": "Sharp eyes! You can spot irrational numbers in disguise.",
+   "video": [
+    {
+     "title": "The mixing rules",
+     "tag": "Big idea",
+     "visual": {
+      "type": "steps",
+      "numbered": false,
+      "items": [
+       "rational + irrational → irrational",
+       "rational − irrational → irrational",
+       "non-zero rational × irrational → irrational",
+       "non-zero rational ÷ irrational → irrational"
+      ]
+     },
+     "say": [
+      "Two quick rules from Class 9 that your book proves for some cases.",
+      "Add or subtract a rational and an irrational number, and the answer is irrational. So 5 minus root 3 is irrational.",
+      "Multiply or divide an irrational number by a non-zero rational, and it stays irrational. So 3 root 2 is irrational."
+     ]
+    },
+    {
+     "title": "Don't be fooled",
+     "tag": "Watch out",
+     "visual": {
+      "type": "compare",
+      "vs": "≠",
+      "left": {
+       "e": "🥧",
+       "title": "22/7",
+       "points": [
+        "a fraction, so rational",
+        "a handy guess for π"
+       ]
+      },
+      "right": {
+       "e": "⭕",
+       "title": "π",
+       "points": [
+        "irrational",
+        "never ends, never repeats"
+       ]
+      },
+      "note": "√9 = 3 and √16 = 4 are rational too"
+     },
+     "say": [
+      "Careful with two traps.",
+      "22 by 7 is a fraction, so it is rational. It is only a handy approximation of pi, which is irrational.",
+      "And not every root is irrational: root 9 is 3 and root 16 is 4, both rational."
+     ]
+    }
+   ],
+   "game": {
+    "type": "sort",
+    "intro": "Here come the numbers! Tap the right box for each one.",
+    "bins": [
+     "Rational",
+     "Irrational"
+    ],
+    "items": [
+     {
+      "t": "√2",
+      "bin": 1,
+      "why": "√2 is irrational, as we proved."
+     },
+     {
+      "t": "22/7",
+      "bin": 0,
+      "why": "22/7 is p/q, so it's rational. It only approximates π."
+     },
+     {
+      "t": "5 − √3",
+      "bin": 1,
+      "why": "Rational minus irrational is irrational."
+     },
+     {
+      "t": "√9",
+      "bin": 0,
+      "why": "√9 = 3, a rational number."
+     },
+     {
+      "t": "3√2",
+      "bin": 1,
+      "why": "A non-zero rational times an irrational is irrational."
+     },
+     {
+      "t": "0.75",
+      "bin": 0,
+      "why": "0.75 = 3/4, so it's rational."
+     },
+     {
+      "t": "1/√2",
+      "bin": 1,
+      "why": "1 divided by an irrational is irrational (Exercise 1.2)."
+     },
+     {
+      "t": "π",
+      "bin": 1,
+      "why": "π is irrational."
+     },
+     {
+      "t": "0.10110111011110…",
+      "bin": 1,
+      "why": "It never ends and never repeats, so it's irrational."
+     },
+     {
+      "t": "6 + √2",
+      "bin": 1,
+      "why": "Rational plus irrational is irrational."
+     }
+    ]
+   }
+  },
+  {
+   "id": "boss",
+   "title": "Open the vault",
+   "emoji": "🏆",
+   "boss": true,
+   "goal": "One last mixed challenge on the whole chapter.",
+   "win": "The vault is open! You've mastered Real Numbers and earned the Prime Code Master badge.",
+   "video": [
+    {
+     "title": "Everything you learned",
+     "tag": "Recap",
+     "visual": {
+      "type": "steps",
+      "items": [
+       "Every composite number = product of primes, in one way only",
+       "HCF: smallest powers of common primes. LCM: greatest powers",
+       "HCF × LCM = a × b, for two numbers",
+       "If prime p divides a², p divides a",
+       "√2, √3, √5 are irrational"
+      ]
+     },
+     "say": [
+      "Before the vault, a quick recap.",
+      "Every composite number is a product of primes in exactly one way.",
+      "HCF uses the smallest powers of common primes, and LCM the greatest powers. For two numbers, HCF times LCM is their product.",
+      "And if a prime divides a squared, it divides a. That's how we proved root 2 and root 3 are irrational. Good luck!"
+     ]
+    }
+   ],
+   "game": {
+    "type": "quiz",
+    "intro": "Final challenge! Answer all five to open the vault.",
+    "qs": [
+     {
+      "q": "What is the prime factorisation of 156?",
+      "opts": [
+       "2 × 78",
+       "2² × 3 × 13",
+       "4 × 3 × 13",
+       "2 × 3² × 13"
+      ],
+      "a": 1,
+      "why": "156 = 2 × 2 × 3 × 13 = 2² × 3 × 13. Only primes are allowed.",
+      "hint": "Every factor must be prime. Is 78 or 4 prime?"
+     },
+     {
+      "q": "HCF(96, 404) is 4. What is LCM(96, 404)?",
+      "opts": [
+       "9696",
+       "38784",
+       "400",
+       "2424"
+      ],
+      "a": 0,
+      "why": "96 × 404 ÷ 4 = 9696.",
+      "hint": "LCM = product ÷ HCF."
+     },
+     {
+      "q": "Two bells ring every 6 and every 20 minutes. They ring together now. When will they ring together next?",
+      "opts": [
+       "After 2 minutes",
+       "After 26 minutes",
+       "After 60 minutes",
+       "After 120 minutes"
+      ],
+      "a": 2,
+      "why": "LCM(6, 20) = 60 minutes.",
+      "hint": "Meeting again is an LCM question."
+     },
+     {
+      "q": "In the proof that √2 is irrational, what is the contradiction?",
+      "opts": [
+       "a is bigger than b",
+       "a and b both have the factor 2, though we took them coprime",
+       "√2 is less than 2",
+       "b is zero"
+      ],
+      "a": 1,
+      "why": "Yes. We assumed a and b had no common factor, but found 2 divides both."
+     },
+     {
+      "q": "Which is irrational?",
+      "opts": [
+       "√16",
+       "22/7",
+       "2 + √5",
+       "0.5"
+      ],
+      "a": 2,
+      "why": "Rational plus irrational is irrational, so 2 + √5 is irrational.",
+      "hint": "√16 = 4, 22/7 and 0.5 are fractions."
+     }
+    ]
+   }
+  }
+ ]
+}

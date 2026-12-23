@@ -81,6 +81,7 @@ flutter:
     - assets/data/
     - assets/stem/
     - assets/books/
+    - assets/play/
 
   # To add assets to your application, add an assets section, like this:
   # assets:

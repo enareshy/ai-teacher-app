@@ -48,11 +48,25 @@ Stars add up to levels (Beginner to Legend), there is a daily goal of 10 stars, 
 pop up with a banner when earned. All of it is private to the device: there is no leaderboard,
 nothing to buy and no ads.
 
+**Learn by playing (sample, 3 chapters).** Class 10 Maths ch 1 *Real Numbers* ("The Prime
+Code"), Science ch 1 *Chemical Reactions and Equations* ("Kitchen Lab Detective") and Economics
+ch 1 *Development* ("Mission Development") open on a **Play** tab instead of the PDF. Each is a
+story with 6 or 7 levels. A level starts with a short lesson video that the app draws and
+narrates itself (scenes build up while the teacher speaks, with captions, pause, replay, scene
+skip and speed; the phone's Indian English voice is used when it has one), then a game:
+factor tree, equation balancing, sorting, putting a proof in order, typed answers or a quiz,
+with three hearts, hints after every wrong move and up to 3 stars. Every fact, number and
+example comes from the 2026-27 NCERT chapter; real-world links are marked "Real world".
+The lessons are JSON files in `assets/play/` (format in `lib/play/play_models.dart`), so more
+chapters need only new files, plus the id in `PlayLibrary.ids`. A Home card lists them.
+
 ## What's in this folder
 
 | Path | What it is |
 |---|---|
 | `lib/` | The Flutter app (Dart). |
+| `lib/play/` | Play lessons: story map and levels, the narrated scene player (lesson video), the six game types, chemical formula helper. |
+| `assets/play/` | One JSON file per play lesson. |
 | `lib/screens/` | Sign-in, class picker, subjects, books and chapters, chapter page, video player. |
 | `lib/screens/settings_screen.dart` | Profile (name, class, board, school, avatar, parent link), Settings (language, offline packs, linked AI accounts, privacy, download my data, delete account, sign out), and the AI accounts screen. |
 | `lib/screens/video_screen.dart` | Plays a picked video inside the app in YouTube's privacy-enhanced player, with the chapter's other videos beside it. Links inside the player do nothing. |

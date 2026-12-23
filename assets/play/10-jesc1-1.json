@@ -1,0 +1,1141 @@
+{
+ "id": "10-jesc1-1",
+ "title": "Kitchen Lab Detective",
+ "subtitle": "Class 10 Science · Chapter 1 Chemical Reactions and Equations",
+ "storyEmoji": "🧪",
+ "colour": "FF0E6E5C",
+ "badge": {
+  "emoji": "🥼",
+  "name": "Master Chemist"
+ },
+ "story": [
+  "Strange things are happening at home! The milk has turned sour, the iron tawa has a reddish coat, and a packet of chips is puffed up like a balloon.",
+  "Every one of these is a chemical reaction. You are the new Kitchen Lab Detective, and I'm your senior partner.",
+  "In each case file, watch my short video, then solve the challenge with three hearts. Solve all seven files to become a Master Chemist!"
+ ],
+ "levels": [
+  {
+   "id": "clues",
+   "title": "Clues of a reaction",
+   "emoji": "🔍",
+   "goal": "Know the four signs that tell you a chemical reaction has happened.",
+   "win": "Case file one solved! You can now spot a chemical reaction from its clues.",
+   "video": [
+    {
+     "title": "Reactions are all around you",
+     "tag": "Hook",
+     "visual": {
+      "type": "emojis",
+      "items": [
+       {
+        "e": "🥛",
+        "t": "Milk left out in summer"
+       },
+       {
+        "e": "🍳",
+        "t": "Iron tawa in humid air"
+       },
+       {
+        "e": "🍇",
+        "t": "Grapes fermenting"
+       },
+       {
+        "e": "🍛",
+        "t": "Food being cooked"
+       },
+       {
+        "e": "🫃",
+        "t": "Food digested in our body"
+       },
+       {
+        "e": "🫁",
+        "t": "We breathe and respire"
+       }
+      ]
+     },
+     "say": [
+      "Think about milk left out on a summer day, or an iron tawa kept in humid air.",
+      "Or grapes that ferment, food being cooked, food digested in your body, even the way you respire.",
+      "In each case the substance changes into something new. Whenever that happens, a chemical reaction has taken place."
+     ]
+    },
+    {
+     "title": "Case 1: the burning ribbon",
+     "tag": "Activity 1.1",
+     "visual": {
+      "type": "equation",
+      "left": [
+       "Mg",
+       "O2"
+      ],
+      "right": [
+       "MgO"
+      ],
+      "name": "Magnesium burns with a dazzling white flame and becomes white magnesium oxide powder"
+     },
+     "say": [
+      "In Activity 1.1, a clean magnesium ribbon is burnt, held with tongs, away from the eyes.",
+      "It burns with a dazzling white flame and turns into a white powder. That powder is magnesium oxide, made when magnesium reacts with oxygen in the air."
+     ]
+    },
+    {
+     "title": "Case 2 and 3: colour, gas and heat",
+     "tag": "Activities 1.2, 1.3",
+     "visual": {
+      "type": "compare",
+      "vs": "&",
+      "left": {
+       "e": "🧫",
+       "title": "Lead nitrate + potassium iodide",
+       "points": [
+        "two clear solutions",
+        "a yellow solid appears"
+       ]
+      },
+      "right": {
+       "e": "🫧",
+       "title": "Zinc + dilute acid",
+       "points": [
+        "bubbles of hydrogen gas",
+        "the flask gets warm"
+       ]
+      }
+     },
+     "say": [
+      "In Activity 1.2, two colourless solutions, lead nitrate and potassium iodide, are mixed. A yellow solid appears.",
+      "In Activity 1.3, zinc granules meet dilute acid. Bubbles of hydrogen gas rise around the zinc, and the flask feels warm."
+     ]
+    },
+    {
+     "title": "The four clues",
+     "tag": "Big idea",
+     "visual": {
+      "type": "emojis",
+      "items": [
+       {
+        "e": "🧊",
+        "t": "Change in state"
+       },
+       {
+        "e": "🎨",
+        "t": "Change in colour"
+       },
+       {
+        "e": "💨",
+        "t": "A gas is given off"
+       },
+       {
+        "e": "🌡️",
+        "t": "Change in temperature"
+       }
+      ]
+     },
+     "say": [
+      "So here are your four detective clues.",
+      "A change in state, a change in colour, a gas given off, or a change in temperature.",
+      "Spot any of these, and a chemical reaction has probably taken place."
+     ]
+    }
+   ],
+   "game": {
+    "type": "sort",
+    "intro": "Look at each observation from the lab. Which clue does it show?",
+    "bins": [
+     "Change in colour",
+     "Gas given off",
+     "Change in temperature",
+     "Change in state"
+    ],
+    "items": [
+     {
+      "t": "Bubbles rise around zinc in dilute acid",
+      "e": "🫧",
+      "bin": 1,
+      "why": "The bubbles are hydrogen gas."
+     },
+     {
+      "t": "The blue copper sulphate solution fades when an iron nail is dipped in it",
+      "e": "🔵",
+      "bin": 0,
+      "why": "The blue colour fades: a colour change."
+     },
+     {
+      "t": "Quick lime and water make the beaker hot",
+      "e": "🔥",
+      "bin": 2,
+      "why": "A large amount of heat is released."
+     },
+     {
+      "t": "Brown fumes come out when lead nitrate is heated",
+      "e": "🟤",
+      "bin": 1,
+      "why": "The brown fumes are nitrogen dioxide gas."
+     },
+     {
+      "t": "White silver chloride turns grey in sunlight",
+      "e": "☀️",
+      "bin": 0,
+      "why": "White to grey is a colour change."
+     },
+     {
+      "t": "Hydrogen and oxygen gases form liquid water",
+      "e": "💧",
+      "bin": 3,
+      "why": "Gases become a liquid: a change in state."
+     },
+     {
+      "t": "Zinc and acid make the test tube warm",
+      "e": "🌡️",
+      "bin": 2,
+      "why": "The tube gets warmer: a temperature change."
+     },
+     {
+      "t": "Lime solution on a wall reacts with carbon dioxide gas to form solid calcium carbonate",
+      "e": "🧱",
+      "bin": 3,
+      "why": "A solid forms from a solution and a gas: a change in state."
+     }
+    ]
+   }
+  },
+  {
+   "id": "balance",
+   "title": "Balance the equation",
+   "emoji": "⚖️",
+   "goal": "Write chemical equations and balance them with the hit-and-trial method.",
+   "win": "Perfect balance! Atoms are never created or destroyed, and your equations prove it.",
+   "video": [
+    {
+     "title": "From sentences to equations",
+     "tag": "Idea",
+     "visual": {
+      "type": "steps",
+      "numbered": false,
+      "chem": true,
+      "items": [
+       "Magnesium + Oxygen → Magnesium oxide",
+       "Mg + O2 → MgO",
+       "Reactants on the left, products on the right"
+      ]
+     },
+     "say": [
+      "Writing 'magnesium burns in oxygen to give magnesium oxide' every time is long. So we use a word equation: magnesium plus oxygen gives magnesium oxide.",
+      "Even shorter, we use formulas: Mg + O₂ → MgO.||Even shorter, we use formulas: M g plus O 2 gives M g O.",
+      "Reactants go on the left, products on the right, and the arrow points to the products."
+     ]
+    },
+    {
+     "title": "Why we must balance",
+     "tag": "Big idea",
+     "visual": {
+      "type": "equation",
+      "left": [
+       "Mg",
+       "O2"
+      ],
+      "right": [
+       "MgO"
+      ],
+      "atoms": true,
+      "name": "A skeletal equation: oxygen is not equal on both sides"
+     },
+     "say": [
+      "Count the atoms in Mg + O₂ → MgO.||Count the atoms in M g plus O 2 gives M g O.",
+      "One magnesium on each side, but two oxygen atoms on the left and only one on the right.",
+      "Mass can neither be created nor destroyed in a reaction. So the number of each kind of atom must be the same on both sides. This skeletal equation must be balanced."
+     ]
+    },
+    {
+     "title": "Like a fair weighing scale",
+     "tag": "Compare",
+     "visual": {
+      "type": "compare",
+      "vs": "=",
+      "left": {
+       "e": "⚖️",
+       "title": "Shop scale",
+       "points": [
+        "Both pans must weigh the same",
+        "Add more packets, not change a packet"
+       ]
+      },
+      "right": {
+       "e": "🧪",
+       "title": "Equation",
+       "points": [
+        "Both sides need the same atoms",
+        "Change the number in front: 4H₂O",
+        "Never change the formula: not H₂O₄"
+       ]
+      }
+     },
+     "say": [
+      "Think of a shopkeeper's scale. To balance it, you add more packets to a pan. You don't cut open a packet and change what's inside.",
+      "In an equation, we put a number in front, like 4H₂O. We can never change the formula itself into H₂O₄.||In an equation, we put a number in front, like 4 H 2 O. We can never change the formula itself into H 2 O 4."
+     ]
+    },
+    {
+     "title": "Balancing iron and steam, step by step",
+     "tag": "Example",
+     "visual": {
+      "type": "steps",
+      "chem": true,
+      "items": [
+       "Fe + H2O → Fe3O4 + H2",
+       "Balance O first: Fe + 4H2O → Fe3O4 + H2",
+       "Then H: Fe + 4H2O → Fe3O4 + 4H2",
+       "Then Fe: 3Fe + 4H2O → Fe3O4 + 4H2",
+       "Add states: 3Fe(s) + 4H2O(g) → Fe3O4(s) + 4H2(g)"
+      ]
+     },
+     "say": [
+      "Your book balances iron and steam: Fe + H₂O → Fe₃O₄ + H₂.||Your book balances iron and steam: F e plus H 2 O gives F e 3 O 4 plus H 2.",
+      "Start with the biggest compound, Fe₃O₄, and its oxygen. Four oxygens on the right, so write 4H₂O on the left.||Start with the biggest compound, F e 3 O 4, and its oxygen. Four oxygens on the right, so write 4 H 2 O on the left.",
+      "Now there are 8 hydrogen atoms on the left, so write 4H₂ on the right.||Now there are 8 hydrogen atoms on the left, so write 4 H 2 on the right.",
+      "Last, three irons on the right, so 3Fe on the left. Balanced!||Last, three irons on the right, so 3 F e on the left. Balanced!",
+      "We can add states: (s) solid, (l) liquid, (g) gas, (aq) a solution in water. Here the water is steam, so it gets (g).||We can add states: s for solid, l for liquid, g for gas, and a q for a solution in water. Here the water is steam, so it gets g."
+     ]
+    },
+    {
+     "title": "Equations in your life",
+     "tag": "Real world",
+     "visual": {
+      "type": "equation",
+      "left": [
+       {
+        "c": 6,
+        "f": "CO2"
+       },
+       {
+        "c": 12,
+        "f": "H2O"
+       }
+      ],
+      "right": [
+       "C6H12O6",
+       {
+        "c": 6,
+        "f": "O2"
+       },
+       {
+        "c": 6,
+        "f": "H2O"
+       }
+      ],
+      "cond": "sunlight, chlorophyll",
+      "name": "Photosynthesis in every green leaf",
+      "atoms": true
+     },
+     "say": [
+      "Conditions can be written over the arrow.",
+      "Every green leaf runs this balanced equation: carbon dioxide and water, with sunlight and chlorophyll, make glucose and oxygen.",
+      "Count them yourself: carbon, hydrogen and oxygen all match on both sides."
+     ]
+    }
+   ],
+   "game": {
+    "type": "balance",
+    "intro": "Tap the arrows to change the numbers in front. All the atom counts must match. Use the smallest whole numbers.",
+    "eqs": [
+     {
+      "left": [
+       "Mg",
+       "O2"
+      ],
+      "right": [
+       "MgO"
+      ],
+      "name": "Burning magnesium",
+      "why": "2Mg + O₂ → 2MgO. Two magnesium and two oxygen on each side."
+     },
+     {
+      "left": [
+       "Fe",
+       "H2O"
+      ],
+      "right": [
+       "Fe3O4",
+       "H2"
+      ],
+      "name": "Iron and steam",
+      "why": "3Fe + 4H₂O → Fe₃O₄ + 4H₂, just like your book."
+     },
+     {
+      "left": [
+       "H2",
+       "Cl2"
+      ],
+      "right": [
+       "HCl"
+      ],
+      "name": "Hydrogen + chlorine → hydrogen chloride",
+      "why": "H₂ + Cl₂ → 2HCl."
+     },
+     {
+      "left": [
+       "Na",
+       "H2O"
+      ],
+      "right": [
+       "NaOH",
+       "H2"
+      ],
+      "name": "Sodium + water → sodium hydroxide + hydrogen",
+      "why": "2Na + 2H₂O → 2NaOH + H₂."
+     },
+     {
+      "left": [
+       "BaCl2",
+       "Al2(SO4)3"
+      ],
+      "right": [
+       "BaSO4",
+       "AlCl3"
+      ],
+      "name": "Barium chloride + aluminium sulphate",
+      "why": "3BaCl₂ + Al₂(SO₄)₃ → 3BaSO₄ + 2AlCl₃. Tough one, well done!"
+     }
+    ]
+   }
+  },
+  {
+   "id": "combine",
+   "title": "Joining together",
+   "emoji": "🧱",
+   "goal": "Combination reactions, and reactions that give out heat.",
+   "win": "Case solved! You know why whitewashed walls shine and why a beaker of quick lime gets hot.",
+   "video": [
+    {
+     "title": "Quick lime meets water",
+     "tag": "Activity 1.4",
+     "visual": {
+      "type": "equation",
+      "chem": true,
+      "left": [
+       "CaO",
+       "H2O"
+      ],
+      "right": [
+       "Ca(OH)2"
+      ],
+      "cond": "gives out heat",
+      "name": "Quick lime + water → slaked lime, and a lot of heat"
+     },
+     "say": [
+      "In Activity 1.4, a little calcium oxide, called quick lime, is put in a beaker and water is added slowly.",
+      "Touch the beaker: it's hot! Calcium oxide reacts strongly with water to make slaked lime, calcium hydroxide, and releases a large amount of heat.",
+      "Two reactants, one single product. That's a combination reaction."
+     ]
+    },
+    {
+     "title": "Why whitewashed walls shine",
+     "tag": "Real world",
+     "visual": {
+      "type": "equation",
+      "left": [
+       "Ca(OH)2",
+       "CO2"
+      ],
+      "right": [
+       "CaCO3",
+       "H2O"
+      ],
+      "name": "A thin layer of calcium carbonate forms in two to three days"
+     },
+     "say": [
+      "A solution of this slaked lime is used for whitewashing walls.",
+      "It slowly reacts with carbon dioxide in the air to form a thin layer of calcium carbonate. After two or three days, the walls get a shiny finish.",
+      "Fun fact: marble has the same formula, CaCO₃.||Fun fact: marble has the same formula, C a C O 3."
+     ]
+    },
+    {
+     "title": "More things joining up",
+     "tag": "Example",
+     "visual": {
+      "type": "steps",
+      "chem": true,
+      "items": [
+       "Burning coal: C + O2 → CO2",
+       "Making water: 2H2 + O2 → 2H2O"
+      ]
+     },
+     "say": [
+      "Burning coal is a combination reaction: carbon and oxygen join to make carbon dioxide.",
+      "So is making water from hydrogen and oxygen."
+     ]
+    },
+    {
+     "title": "Reactions that give out heat",
+     "tag": "Compare",
+     "visual": {
+      "type": "emojis",
+      "items": [
+       {
+        "e": "🔥",
+        "t": "Burning natural gas",
+        "s": "CH₄ + 2O₂ → CO₂ + 2H₂O"
+       },
+       {
+        "e": "🏃",
+        "t": "Respiration",
+        "s": "glucose + oxygen gives energy"
+       },
+       {
+        "e": "🍂",
+        "t": "Vegetable waste becoming compost"
+       }
+      ]
+     },
+     "say": [
+      "Reactions that release heat along with the products are called exothermic reactions.",
+      "The gas stove burning natural gas is one. Respiration is another: glucose from your food combines with oxygen in your cells and gives you energy.",
+      "Even a compost pit, where vegetable waste rots into compost, gives out heat."
+     ]
+    }
+   ],
+   "game": {
+    "type": "quiz",
+    "intro": "Case questions on joining reactions.",
+    "qs": [
+     {
+      "q": "A substance X is used for whitewashing. What is X?",
+      "emoji": "🖌️",
+      "chem": true,
+      "opts": [
+       "Calcium oxide, CaO",
+       "Slaked lime, Ca(OH)2",
+       "Calcium carbonate, CaCO3",
+       "Sodium chloride, NaCl"
+      ],
+      "a": 1,
+      "why": "A solution of slaked lime, calcium hydroxide, is used for whitewashing.",
+      "hint": "It is made when quick lime reacts with water."
+     },
+     {
+      "q": "Why is CaO + H₂O → Ca(OH)₂ called a combination reaction?",
+      "emoji": "🧱",
+      "opts": [
+       "Because heat is given out",
+       "Because two reactants form a single product",
+       "Because a gas is given off",
+       "Because a precipitate forms"
+      ],
+      "a": 1,
+      "why": "Two or more reactants forming one single product is a combination reaction.",
+      "hint": "Count the products."
+     },
+     {
+      "q": "What gives whitewashed walls their shiny finish after two or three days?",
+      "emoji": "✨",
+      "opts": [
+       "Water drying",
+       "A layer of calcium carbonate formed with carbon dioxide from the air",
+       "Sunlight bleaching the wall",
+       "Paint added to the lime"
+      ],
+      "a": 1,
+      "why": "Calcium hydroxide reacts with carbon dioxide to form a thin, shiny layer of calcium carbonate."
+     },
+     {
+      "q": "Which of these is an exothermic process?",
+      "emoji": "🌡️",
+      "opts": [
+       "Respiration",
+       "Silver chloride turning grey in sunlight",
+       "Electrolysis of water",
+       "Heating lead nitrate"
+      ],
+      "a": 0,
+      "why": "Respiration releases energy, so it is exothermic. The others need energy to happen.",
+      "hint": "Which one releases energy instead of needing it?"
+     },
+     {
+      "q": "Magnesium burning in air to form magnesium oxide, with heat given out, is a…",
+      "emoji": "✨",
+      "opts": [
+       "decomposition reaction",
+       "combination reaction and exothermic",
+       "double displacement reaction",
+       "endothermic reaction"
+      ],
+      "a": 1,
+      "why": "Magnesium and oxygen form a single product, and heat is given out."
+     }
+    ]
+   }
+  },
+  {
+   "id": "breakup",
+   "title": "Breaking apart",
+   "emoji": "💥",
+   "goal": "Decomposition reactions, and the heat, light or electricity they need.",
+   "win": "Excellent! You know what breaks substances apart, and why old cameras needed silver.",
+   "video": [
+    {
+     "title": "Green crystals change colour",
+     "tag": "Activity 1.5",
+     "visual": {
+      "type": "equation",
+      "chem": true,
+      "left": [
+       {
+        "c": 2,
+        "f": "FeSO4"
+       }
+      ],
+      "right": [
+       "Fe2O3",
+       "SO2",
+       "SO3"
+      ],
+      "cond": "heat",
+      "name": "Ferrous sulphate → ferric oxide + sulphur dioxide + sulphur trioxide"
+     },
+     "say": [
+      "In Activity 1.5, green crystals of ferrous sulphate are heated in a dry boiling tube.",
+      "The green colour changes, and you can smell burning sulphur.",
+      "One substance breaks into simpler ones: ferric oxide, a solid, and two gases, sulphur dioxide and sulphur trioxide. This is a decomposition reaction."
+     ]
+    },
+    {
+     "title": "Limestone to cement, and brown fumes",
+     "tag": "Real world",
+     "visual": {
+      "type": "steps",
+      "chem": true,
+      "items": [
+       "CaCO3 → CaO + CO2 (heat): limestone to quick lime, used to make cement",
+       "2Pb(NO3)2 → 2PbO + 4NO2 + O2 (heat): brown fumes of nitrogen dioxide"
+      ]
+     },
+     "say": [
+      "Heating limestone, calcium carbonate, gives quick lime and carbon dioxide. Industries use this, for example to make cement.",
+      "Decomposition by heating is called thermal decomposition.",
+      "Heat lead nitrate, and brown fumes of nitrogen dioxide come out."
+     ]
+    },
+    {
+     "title": "Electricity and light can break things too",
+     "tag": "Activities 1.7, 1.8",
+     "visual": {
+      "type": "compare",
+      "vs": "&",
+      "left": {
+       "e": "🔋",
+       "title": "Electricity",
+       "points": [
+        "Current through water with a little acid",
+        "Bubbles of hydrogen and oxygen gas",
+        "One tube collects double the gas"
+       ]
+      },
+      "right": {
+       "e": "☀️",
+       "title": "Light",
+       "points": [
+        "2AgCl → 2Ag + Cl₂",
+        "White silver chloride turns grey",
+        "Used in black and white photography"
+       ]
+      }
+     },
+     "say": [
+      "In Activity 1.7, an electric current is passed through water with a few drops of dilute sulphuric acid. Bubbles of gas form at both electrodes, and one test tube collects double the gas of the other.",
+      "In Activity 1.8, white silver chloride is kept in sunlight. It turns grey as it breaks into silver and chlorine.",
+      "Silver bromide does the same. These reactions were used in black and white photography."
+     ]
+    },
+    {
+     "title": "Joining versus breaking",
+     "tag": "Compare",
+     "visual": {
+      "type": "compare",
+      "vs": "vs",
+      "left": {
+       "e": "🧱",
+       "title": "Combination",
+       "points": [
+        "Many → one",
+        "Often gives out heat"
+       ]
+      },
+      "right": {
+       "e": "💥",
+       "title": "Decomposition",
+       "points": [
+        "One → many",
+        "Needs heat, light or electricity"
+       ]
+      },
+      "note": "Reactions that absorb energy are endothermic"
+     },
+     "say": [
+      "So decomposition is the opposite of combination. One substance breaks into two or more.",
+      "To break the reactant, it needs energy as heat, light or electricity.",
+      "Reactions that absorb energy are called endothermic reactions."
+     ]
+    }
+   ],
+   "game": {
+    "type": "sort",
+    "intro": "Each substance is breaking apart. What energy is doing the breaking?",
+    "bins": [
+     "Heat",
+     "Light",
+     "Electricity"
+    ],
+    "items": [
+     {
+      "t": "Green ferrous sulphate crystals heated in a boiling tube",
+      "e": "🟢",
+      "bin": 0,
+      "why": "It is heated over a flame: thermal decomposition."
+     },
+     {
+      "t": "Silver chloride kept in sunlight turns grey",
+      "e": "⚪",
+      "bin": 1,
+      "why": "Sunlight breaks silver chloride into silver and chlorine."
+     },
+     {
+      "t": "Water with a few drops of acid, connected to a 6 volt battery",
+      "e": "🔋",
+      "bin": 2,
+      "why": "Electric current breaks water into hydrogen and oxygen."
+     },
+     {
+      "t": "Limestone turned into quick lime for cement",
+      "e": "🏗️",
+      "bin": 0,
+      "why": "Limestone is heated: thermal decomposition."
+     },
+     {
+      "t": "Silver bromide on black and white photo film",
+      "e": "📷",
+      "bin": 1,
+      "why": "Light breaks silver bromide into silver and bromine."
+     },
+     {
+      "t": "Lead nitrate gives brown fumes",
+      "e": "🟤",
+      "bin": 0,
+      "why": "Lead nitrate is heated over a flame."
+     }
+    ]
+   }
+  },
+  {
+   "id": "swap",
+   "title": "Swap and replace",
+   "emoji": "🔄",
+   "goal": "Displacement and double displacement reactions.",
+   "win": "Great! You can tell when one element pushes another out, and when two compounds swap partners.",
+   "video": [
+    {
+     "title": "The iron nail mystery",
+     "tag": "Activity 1.9",
+     "visual": {
+      "type": "equation",
+      "chem": true,
+      "left": [
+       "Fe",
+       "CuSO4"
+      ],
+      "right": [
+       "FeSO4",
+       "Cu"
+      ],
+      "name": "The blue colour fades and the nail turns brownish"
+     },
+     "say": [
+      "In Activity 1.9, clean iron nails are kept in blue copper sulphate solution for about 20 minutes.",
+      "The blue colour fades, and the nails turn brownish. Why?",
+      "Iron has pushed copper out of copper sulphate. Copper metal coats the nail. This is a displacement reaction."
+     ]
+    },
+    {
+     "title": "A stronger player takes the place",
+     "tag": "Compare",
+     "visual": {
+      "type": "steps",
+      "chem": true,
+      "items": [
+       "Zn + CuSO4 → ZnSO4 + Cu",
+       "Pb + CuCl2 → PbCl2 + Cu",
+       "Zinc and lead are more reactive than copper"
+      ]
+     },
+     "say": [
+      "Think of a team. A stronger player can take the place of a weaker one.",
+      "Zinc and lead are more reactive than copper, so they take copper's place in its compounds."
+     ]
+    },
+    {
+     "title": "Two pairs swap partners",
+     "tag": "Activity 1.10",
+     "visual": {
+      "type": "equation",
+      "chem": true,
+      "left": [
+       "Na2SO4",
+       "BaCl2"
+      ],
+      "right": [
+       "BaSO4",
+       {
+        "c": 2,
+        "f": "NaCl"
+       }
+      ],
+      "name": "A white solid, barium sulphate, forms: a precipitate"
+     },
+     "say": [
+      "Now mix sodium sulphate and barium chloride solutions. A white solid that won't dissolve appears. That solid is a precipitate, barium sulphate.",
+      "It's like two dance pairs swapping partners: the barium joins the sulphate, and the sodium joins the chloride.",
+      "When ions are exchanged like this, it is a double displacement reaction. A reaction that gives a precipitate is also called a precipitation reaction."
+     ]
+    }
+   ],
+   "game": {
+    "type": "sort",
+    "chem": true,
+    "intro": "Final sorting case! Put each equation from your book in the right box.",
+    "bins": [
+     "Combination",
+     "Decomposition",
+     "Displacement",
+     "Double displacement"
+    ],
+    "items": [
+     {
+      "t": "CaO + H2O → Ca(OH)2",
+      "bin": 0,
+      "why": "Two reactants, one product."
+     },
+     {
+      "t": "2AgCl → 2Ag + Cl2",
+      "bin": 1,
+      "why": "One reactant breaks into two products."
+     },
+     {
+      "t": "Zn + CuSO4 → ZnSO4 + Cu",
+      "bin": 2,
+      "why": "Zinc pushes copper out."
+     },
+     {
+      "t": "Na2SO4 + BaCl2 → BaSO4 + 2NaCl",
+      "bin": 3,
+      "why": "Ions swap partners and a precipitate forms."
+     },
+     {
+      "t": "CaCO3 → CaO + CO2",
+      "bin": 1,
+      "why": "Limestone breaks down on heating."
+     },
+     {
+      "t": "C + O2 → CO2",
+      "bin": 0,
+      "why": "Carbon and oxygen join into one product."
+     },
+     {
+      "t": "Fe2O3 + 2Al → Al2O3 + 2Fe",
+      "bin": 2,
+      "why": "Aluminium displaces iron from iron oxide."
+     },
+     {
+      "t": "Pb + CuCl2 → PbCl2 + Cu",
+      "bin": 2,
+      "why": "Lead displaces copper."
+     }
+    ]
+   }
+  },
+  {
+   "id": "redox",
+   "title": "Rust, chips and oxygen",
+   "emoji": "🥔",
+   "goal": "Oxidation and reduction, corrosion and rancidity.",
+   "win": "Case cracked! Now you know why iron rusts and why chips packets are full of nitrogen.",
+   "video": [
+    {
+     "title": "Copper turns black, then back",
+     "tag": "Activity 1.11",
+     "visual": {
+      "type": "steps",
+      "chem": true,
+      "items": [
+       "2Cu + O2 → 2CuO (heat): brown copper gets a black coat",
+       "CuO + H2 → Cu + H2O (heat): the black coat turns brown again"
+      ]
+     },
+     "say": [
+      "Heat copper powder in a china dish, and its surface gets coated with black copper oxide. Oxygen has been added to copper.",
+      "Pass hydrogen over the hot black copper oxide, and it turns brown again as copper comes back."
+     ]
+    },
+    {
+     "title": "Who gains, who loses?",
+     "tag": "Big idea",
+     "visual": {
+      "type": "compare",
+      "vs": "↔",
+      "left": {
+       "e": "➕",
+       "title": "Oxidised",
+       "points": [
+        "gains oxygen",
+        "or loses hydrogen",
+        "H₂ → H₂O"
+       ]
+      },
+      "right": {
+       "e": "➖",
+       "title": "Reduced",
+       "points": [
+        "loses oxygen",
+        "or gains hydrogen",
+        "CuO → Cu"
+       ]
+      },
+      "note": "One gets oxidised while the other gets reduced: a redox reaction"
+     },
+     "say": [
+      "In copper oxide plus hydrogen, copper oxide loses oxygen. It is reduced.",
+      "Hydrogen gains oxygen. It is oxidised.",
+      "So one reactant is oxidised while the other is reduced. That's called a redox reaction. In zinc oxide plus carbon, carbon is oxidised and zinc oxide is reduced."
+     ]
+    },
+    {
+     "title": "Corrosion: metals under attack",
+     "tag": "Real world",
+     "visual": {
+      "type": "emojis",
+      "items": [
+       {
+        "e": "🔩",
+        "t": "Iron",
+        "s": "reddish brown rust"
+       },
+       {
+        "e": "🥄",
+        "t": "Silver",
+        "s": "black coating"
+       },
+       {
+        "e": "🗽",
+        "t": "Copper",
+        "s": "green coating"
+       },
+       {
+        "e": "🌉",
+        "t": "Damage",
+        "s": "car bodies, bridges, railings, ships"
+       }
+      ]
+     },
+     "say": [
+      "Shiny new iron gets coated with a reddish brown powder over time. That's rusting.",
+      "Silver gets a black coat and copper a green one. When moisture, acids and other things around a metal attack it, we call it corrosion.",
+      "Corrosion damages car bodies, bridges, iron railings and ships, and an enormous amount of money is spent every year to replace damaged iron."
+     ]
+    },
+    {
+     "title": "Rancidity: why chips packets are puffed",
+     "tag": "Real world",
+     "visual": {
+      "type": "emojis",
+      "items": [
+       {
+        "e": "🧈",
+        "t": "Fats and oils oxidised",
+        "s": "smell and taste go bad"
+       },
+       {
+        "e": "🫙",
+        "t": "Airtight containers",
+        "s": "slow down oxidation"
+       },
+       {
+        "e": "🧪",
+        "t": "Antioxidants",
+        "s": "added to oily foods"
+       },
+       {
+        "e": "🥔",
+        "t": "Chips packets",
+        "s": "flushed with nitrogen"
+       }
+      ]
+     },
+     "say": [
+      "Smell old namkeen or oily snacks kept for too long. When fats and oils are oxidised, they go rancid and their smell and taste change.",
+      "To stop this, makers add antioxidants, and we keep food in airtight containers.",
+      "And chips packets are flushed with nitrogen gas, so oxygen can't spoil the chips. That's why the packet feels puffed!"
+     ]
+    }
+   ],
+   "game": {
+    "type": "quiz",
+    "intro": "Last set of clues before the final case.",
+    "qs": [
+     {
+      "q": "In CuO + H₂ → Cu + H₂O, which substance is reduced?",
+      "emoji": "🟤",
+      "opts": [
+       "H₂",
+       "CuO",
+       "Cu",
+       "H₂O"
+      ],
+      "a": 1,
+      "why": "Copper oxide loses oxygen, so it is reduced. Hydrogen is oxidised.",
+      "hint": "Reduced means it loses oxygen."
+     },
+     {
+      "q": "In 4Na + O₂ → 2Na₂O, sodium is…",
+      "emoji": "🧂",
+      "opts": [
+       "oxidised, because it gains oxygen",
+       "reduced, because it gains oxygen",
+       "neither",
+       "decomposed"
+      ],
+      "a": 0,
+      "why": "Sodium gains oxygen, so sodium is oxidised."
+     },
+     {
+      "q": "For 2PbO + C → 2Pb + CO₂, which statements are incorrect? (a) Lead is getting reduced (b) Carbon dioxide is getting oxidised (c) Carbon is getting oxidised (d) Lead oxide is getting reduced",
+      "emoji": "🧐",
+      "opts": [
+       "(a) and (b)",
+       "(a) and (c)",
+       "(a), (b) and (c)",
+       "all"
+      ],
+      "a": 0,
+      "why": "It is lead oxide that is reduced, not lead, and carbon that is oxidised, not carbon dioxide. So (a) and (b) are incorrect.",
+      "hint": "Look at the reactants: which one loses oxygen and which one gains it?"
+     },
+     {
+      "q": "Why do chips makers flush packets with nitrogen?",
+      "emoji": "🥔",
+      "opts": [
+       "To make packets look bigger only",
+       "To stop the chips from getting oxidised",
+       "To add flavour",
+       "To kill germs with heat"
+      ],
+      "a": 1,
+      "why": "Without oxygen, the oils in the chips can't be oxidised and go rancid."
+     },
+     {
+      "q": "Rusting of iron is an example of…",
+      "emoji": "🔩",
+      "opts": [
+       "rancidity",
+       "corrosion",
+       "decomposition",
+       "precipitation"
+      ],
+      "a": 1,
+      "why": "Metal attacked by moisture and air is corrosion. Rusting is corrosion of iron."
+     }
+    ]
+   }
+  },
+  {
+   "id": "boss",
+   "title": "The final case",
+   "emoji": "🏆",
+   "boss": true,
+   "goal": "Mixed questions on the whole chapter.",
+   "win": "Every case is solved! You are now a Master Chemist.",
+   "video": [
+    {
+     "title": "Your detective notebook",
+     "tag": "Recap",
+     "visual": {
+      "type": "steps",
+      "items": [
+       "Clues: state, colour, gas, temperature",
+       "Balance: same atoms on both sides",
+       "Combination: many → one. Decomposition: one → many",
+       "Displacement: a more reactive element pushes another out",
+       "Double displacement: ions swap, often a precipitate",
+       "Oxidation: gain oxygen or lose hydrogen. Reduction: the reverse",
+       "Exothermic gives out heat. Endothermic absorbs energy"
+      ]
+     },
+     "say": [
+      "Let's open your detective notebook one last time.",
+      "Look for the clues of a reaction, and always balance your equations.",
+      "Remember the types: combination, decomposition, displacement and double displacement.",
+      "Oxidation is gaining oxygen or losing hydrogen, and reduction is the reverse. Exothermic reactions give out heat, endothermic ones absorb energy. Now crack the final case!"
+     ]
+    }
+   ],
+   "game": {
+    "type": "quiz",
+    "intro": "The final case: five questions.",
+    "qs": [
+     {
+      "q": "Fe₂O₃ + 2Al → Al₂O₃ + 2Fe is an example of a…",
+      "opts": [
+       "combination reaction",
+       "double displacement reaction",
+       "decomposition reaction",
+       "displacement reaction"
+      ],
+      "a": 3,
+      "why": "Aluminium displaces iron from iron oxide.",
+      "hint": "Is one element taking another's place?"
+     },
+     {
+      "q": "What happens when dilute hydrochloric acid is added to iron filings?",
+      "opts": [
+       "Hydrogen gas and iron chloride are produced",
+       "Chlorine gas and iron hydroxide are produced",
+       "No reaction takes place",
+       "Iron salt and water are produced"
+      ],
+      "a": 0,
+      "why": "Iron reacts with the acid to give iron chloride and hydrogen gas."
+     },
+     {
+      "q": "Why should a magnesium ribbon be cleaned with sandpaper before burning?",
+      "opts": [
+       "To make it shiny for the photo",
+       "To remove the coating on its surface so it burns well in air",
+       "To make it thinner",
+       "To add sand to the reaction"
+      ],
+      "a": 1,
+      "why": "Magnesium gets a coating on its surface in air, which stops it from burning properly. Rubbing removes it."
+     },
+     {
+      "q": "Why is one test tube's gas double the other in electrolysis of water?",
+      "opts": [
+       "Water has two hydrogen atoms for each oxygen atom, so double hydrogen forms",
+       "Oxygen is heavier",
+       "The battery is weak",
+       "One tube is bigger"
+      ],
+      "a": 0,
+      "why": "Water is H₂O: two hydrogen for one oxygen, so twice as much hydrogen gas collects."
+     },
+     {
+      "q": "Which is an endothermic reaction?",
+      "opts": [
+       "Burning natural gas",
+       "Respiration",
+       "Silver chloride decomposing in sunlight",
+       "Quick lime with water"
+      ],
+      "a": 2,
+      "why": "Decomposition needs energy, here light, so it is endothermic."
+     }
+    ]
+   }
+  }
+ ]
+}

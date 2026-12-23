@@ -1,0 +1,1087 @@
+{
+ "id": "10-jess2-1",
+ "title": "Mission Development",
+ "subtitle": "Class 10 Economics · Chapter 1 Development",
+ "storyEmoji": "🏛️",
+ "colour": "FFA2492A",
+ "badge": {
+  "emoji": "🌏",
+  "name": "Development Advisor"
+ },
+ "story": [
+  "Congratulations! You've just been made the Youth Advisor to your town's Development Council.",
+  "Everyone wants progress, but they don't agree on what progress means. A farmer, a factory owner, a student, a mother: each has a different dream.",
+  "In each mission, watch my briefing video, then make your decisions with three hearts. Complete all seven missions to become a Development Advisor!"
+ ],
+ "levels": [
+  {
+   "id": "goals",
+   "title": "Different people, different dreams",
+   "emoji": "🧑‍🤝‍🧑",
+   "goal": "See why development means different things to different people.",
+   "win": "Mission one complete! You understand that people can have different, and even conflicting, goals.",
+   "video": [
+    {
+     "title": "What does progress mean to you?",
+     "tag": "Hook",
+     "visual": {
+      "type": "hero",
+      "emoji": "🤔",
+      "text": "What would make your life better?",
+      "sub": "Ask five people and you'll get five answers"
+     },
+     "say": [
+      "Quick question. What would make your life better? A good school? A job for your parents? A safe road home?",
+      "Each of us has hopes about how we want to live, and about what our country should be like. Thinking about these questions, and how to reach them, is what development is about."
+     ]
+    },
+    {
+     "title": "Every person, a different dream",
+     "tag": "Example",
+     "visual": {
+      "type": "emojis",
+      "items": [
+       {
+        "e": "🧑‍🌾",
+        "t": "Landless rural labourer",
+        "s": "more days of work, better wages, a good local school, no discrimination"
+       },
+       {
+        "e": "🚜",
+        "t": "Prosperous farmer from Punjab",
+        "s": "higher support prices for crops, children settled abroad"
+       },
+       {
+        "e": "👧",
+        "t": "Girl from a rich urban family",
+        "s": "as much freedom as her brother, to study abroad"
+       }
+      ]
+     },
+     "say": [
+      "Your book gives some examples. Landless rural labourers want more days of work and better wages, a local school that gives their children quality education, and no social discrimination.",
+      "Prosperous farmers from Punjab want a high family income through higher support prices for their crops, and to settle their children abroad.",
+      "A girl from a rich urban family wants as much freedom as her brother, and to decide what she wants to do in life, maybe even study abroad."
+     ]
+    },
+    {
+     "title": "When dreams clash",
+     "tag": "Compare",
+     "visual": {
+      "type": "compare",
+      "vs": "vs",
+      "left": {
+       "e": "🏭",
+       "title": "Industrialists",
+       "points": [
+        "want more electricity",
+        "so they want big dams"
+       ]
+      },
+      "right": {
+       "e": "🏞️",
+       "title": "People who would be displaced",
+       "points": [
+        "dams may submerge their land",
+        "they may prefer small check dams or tanks"
+       ]
+      },
+      "note": "What is development for one may be destructive for another"
+     },
+     "say": [
+      "Sometimes goals clash. To get more electricity, industrialists may want more dams.",
+      "But a dam may submerge land and disrupt the lives of people who are displaced, such as tribals. They may prefer small check dams or tanks to irrigate their land. People have even held demonstrations against raising the height of the Sardar Sarovar Dam on the Narmada.",
+      "So two things are clear. Different persons can have different developmental goals. And what is development for one may not be development for another. It may even be destructive for the other."
+     ]
+    }
+   ],
+   "game": {
+    "type": "quiz",
+    "intro": "Council meeting! Answer the questions that people bring to you.",
+    "qs": [
+     {
+      "q": "A landless labourer and a prosperous farmer want different things. Why?",
+      "emoji": "🧑‍🌾",
+      "opts": [
+       "Because one of them is wrong",
+       "Because their life situations are different",
+       "Because only money matters",
+       "Because the farmer lives in Punjab"
+      ],
+      "a": 1,
+      "why": "Right. People's goals come from their life situations, so they differ.",
+      "hint": "Think about what each person's everyday life is like."
+     },
+     {
+      "q": "Which pair shows CONFLICTING goals, not just different ones?",
+      "emoji": "⚡",
+      "opts": [
+       "A student wants a library; a farmer wants better seeds",
+       "Industrialists want a big dam; people living there don't want their land submerged",
+       "A girl wants to study; a boy wants to play cricket",
+       "A labourer wants more work; a teacher wants a new school"
+      ],
+      "a": 1,
+      "why": "Yes. Getting one goal, the dam, harms the other group's goal of keeping their land.",
+      "hint": "Conflicting means one person's gain is another's loss."
+     },
+     {
+      "q": "What might people who could be displaced by a big dam prefer instead?",
+      "emoji": "💧",
+      "opts": [
+       "Bigger dams",
+       "Small check dams or tanks to irrigate their land",
+       "Moving to a city",
+       "Nothing at all"
+      ],
+      "a": 1,
+      "why": "Your book says they may prefer small check dams or tanks."
+     },
+     {
+      "q": "A girl wants as much freedom as her brother and that he shares household work. How might her brother feel?",
+      "emoji": "🏠",
+      "opts": [
+       "He may not like it, so their goals conflict",
+       "He must always agree",
+       "It doesn't affect him",
+       "He wants the same freedom"
+      ],
+      "a": 0,
+      "why": "Your book uses this example: her brother may not like it, so the goals conflict."
+     }
+    ]
+   }
+  },
+  {
+   "id": "money",
+   "title": "More than money",
+   "emoji": "💛",
+   "goal": "Income matters, but so do security, freedom, equal treatment and respect.",
+   "win": "Mission two complete! You see that a good life is about more than income.",
+   "video": [
+    {
+     "title": "What everyone wants: more income",
+     "tag": "Idea",
+     "visual": {
+      "type": "emojis",
+      "items": [
+       {
+        "e": "🛠️",
+        "t": "Regular work"
+       },
+       {
+        "e": "💰",
+        "t": "Better wages"
+       },
+       {
+        "e": "🌾",
+        "t": "A decent price for crops"
+       }
+      ]
+     },
+     "say": [
+      "Look again at people's dreams, and you'll notice one thing in common: they want regular work, better wages, and a decent price for the crops or things they produce.",
+      "In other words, they want more income."
+     ]
+    },
+    {
+     "title": "…and things money can't measure",
+     "tag": "Big idea",
+     "visual": {
+      "type": "emojis",
+      "items": [
+       {
+        "e": "⚖️",
+        "t": "Equal treatment"
+       },
+       {
+        "e": "🕊️",
+        "t": "Freedom"
+       },
+       {
+        "e": "🛡️",
+        "t": "Security"
+       },
+       {
+        "e": "🙏",
+        "t": "Respect of others"
+       },
+       {
+        "e": "🤝",
+        "t": "Friendship"
+       }
+      ]
+     },
+     "say": [
+      "But people also seek equal treatment, freedom, security, and the respect of others. They resent discrimination.",
+      "Think of your friends. You can't buy friendship, yet it means a lot to your life.",
+      "Many such things are hard to measure, so they are often ignored. But it would be wrong to think that what cannot be measured is not important."
+     ]
+    },
+    {
+     "title": "Choosing a job",
+     "tag": "Real world",
+     "visual": {
+      "type": "compare",
+      "vs": "or",
+      "left": {
+       "e": "🏢",
+       "title": "Job A",
+       "points": [
+        "less pay",
+        "regular, secure employment",
+        "time for family"
+       ]
+      },
+      "right": {
+       "e": "💼",
+       "title": "Job B",
+       "points": [
+        "high pay",
+        "no job security",
+        "no time for family"
+       ]
+      },
+      "note": "Before accepting a job far away, you'd also think of family facilities, the working atmosphere and the chance to learn"
+     },
+     "say": [
+      "Imagine you get two job offers. One pays less, but the work is regular and you feel secure.",
+      "The other pays more, but there's no job security and no time for your family. That reduces your security and freedom.",
+      "And for a job in a far-off place, you'd also think about facilities for your family, the working atmosphere, and the chance to learn."
+     ]
+    },
+    {
+     "title": "Goals help each other",
+     "tag": "Example",
+     "visual": {
+      "type": "steps",
+      "items": [
+       "Women in paid work → more dignity at home and in society",
+       "More respect for women → more sharing of housework",
+       "A safe and secure environment → more women take up jobs or run a business"
+      ]
+     },
+     "say": [
+      "These goals are linked. When women are engaged in paid work, their dignity in the household and society increases.",
+      "When there is respect for women, there is more sharing of housework and more acceptance of women working outside.",
+      "And a safe and secure environment lets more women take up different jobs or run a business."
+     ]
+    }
+   ],
+   "game": {
+    "type": "sort",
+    "intro": "People in your town tell you what they want. Is it about income, or about other goals?",
+    "bins": [
+     "Income goal",
+     "Other goal"
+    ],
+    "items": [
+     {
+      "t": "More days of work in a year",
+      "e": "📅",
+      "bin": 0,
+      "why": "More work means more income."
+     },
+     {
+      "t": "Being treated equally at the village well",
+      "e": "⚖️",
+      "bin": 1,
+      "why": "Equal treatment is a non-material goal."
+     },
+     {
+      "t": "A better price for my wheat",
+      "e": "🌾",
+      "bin": 0,
+      "why": "A decent price for crops raises income."
+     },
+     {
+      "t": "Walking home safely at night",
+      "e": "🌙",
+      "bin": 1,
+      "why": "Security is a goal beyond income."
+     },
+     {
+      "t": "Higher wages at the factory",
+      "e": "🏭",
+      "bin": 0,
+      "why": "Better wages are an income goal."
+     },
+     {
+      "t": "Freedom to choose what to study",
+      "e": "🎓",
+      "bin": 1,
+      "why": "Freedom is one of the other important goals."
+     },
+     {
+      "t": "Being respected by others",
+      "e": "🙏",
+      "bin": 1,
+      "why": "Respect can't be bought, but it matters."
+     }
+    ]
+   }
+  },
+  {
+   "id": "average",
+   "title": "The average trap",
+   "emoji": "📊",
+   "goal": "Compare countries by per capita income, and see what averages hide.",
+   "win": "Mission three complete! You can calculate averages and you know what they can hide.",
+   "video": [
+    {
+     "title": "How do we compare countries?",
+     "tag": "Idea",
+     "visual": {
+      "type": "fact",
+      "emoji": "➗",
+      "text": "Per capita income = total income of the country ÷ total population",
+      "sub": "also called average income"
+     },
+     "say": [
+      "To compare countries, income is considered one of the most important things.",
+      "But total income isn't fair, because countries have different populations. So we divide the total income by the total population.",
+      "That gives the average income, also called per capita income."
+     ]
+    },
+    {
+     "title": "How the World Bank sorts countries",
+     "tag": "Real world",
+     "visual": {
+      "type": "steps",
+      "numbered": false,
+      "items": [
+       "High income: US$ 66,500 a year and above (2024)",
+       "Low income: about US$ 2,300 or less",
+       "India: low middle income, about US$ 11,000 (2024)"
+      ]
+     },
+     "say": [
+      "The World Bank's World Development Report uses per capita income to classify countries.",
+      "Your book says countries with per capita income of 66,500 US dollars a year and above in 2024 are called high income or rich countries, and those with about 2,300 dollars or less are low income countries.",
+      "India comes in the low middle income group, with a per capita income of just about 11,000 dollars a year in 2024."
+     ]
+    },
+    {
+     "title": "Same average, very different lives",
+     "tag": "Compare",
+     "visual": {
+      "type": "table",
+      "title": "Monthly incomes of five citizens (Rs)",
+      "head": [
+       "Country",
+       "I",
+       "II",
+       "III",
+       "IV",
+       "V",
+       "Average"
+      ],
+      "rows": [
+       [
+        "A",
+        "9500",
+        "10500",
+        "9800",
+        "10000",
+        "10200",
+        "10000"
+       ],
+       [
+        "B",
+        "500",
+        "500",
+        "500",
+        "500",
+        "48000",
+        "10000"
+       ]
+      ]
+     },
+     "say": [
+      "Now look at two countries, A and B, with five citizens each.",
+      "In country A, everyone earns close to ten thousand rupees a month. In country B, four people earn just 500 rupees, and one earns 48,000.",
+      "Both have the same average: ten thousand rupees. But if a lottery decided your citizen number, most of us would choose country A, because income there is shared more equally."
+     ]
+    },
+    {
+     "title": "What averages hide",
+     "tag": "Big idea",
+     "visual": {
+      "type": "fact",
+      "emoji": "🙈",
+      "text": "Averages are useful for comparison, but they hide how income is shared among people",
+      "sub": "We made the chairs and we use them, or we made the chairs and he took them?"
+     },
+     "say": [
+      "So averages are useful for comparing, but they don't tell us how the income is distributed among people.",
+      "When you hear that a country's average income has gone up, ask: has life got better for everyone, or only for a few?"
+     ]
+    }
+   ],
+   "game": {
+    "type": "input",
+    "intro": "Budget office! Use your notebook and type the answers.",
+    "qs": [
+     {
+      "q": "Country A: 9500, 10500, 9800, 10000, 10200 rupees a month. What is the average?",
+      "emoji": "🅰️",
+      "a": "10000",
+      "label": "Rupees",
+      "why": "Total 50,000 ÷ 5 citizens = Rs 10,000.",
+      "hint": "Add all five, then divide by 5."
+     },
+     {
+      "q": "Country B: 500, 500, 500, 500, 48000 rupees a month. What is the average?",
+      "emoji": "🅱️",
+      "a": "10000",
+      "label": "Rupees",
+      "why": "Total 50,000 ÷ 5 = Rs 10,000. Same average, very unequal lives!",
+      "hint": "Add all five, then divide by 5."
+     },
+     {
+      "q": "Four families have an average income of Rs 5000. Three earn Rs 4000, Rs 7000 and Rs 3000. What does the fourth earn?",
+      "emoji": "👨‍👩‍👧",
+      "a": "6000",
+      "label": "Rupees",
+      "why": "Total must be 4 × 5000 = 20,000. 20,000 − 14,000 = Rs 6000.",
+      "hint": "Total = average × number of families."
+     },
+     {
+      "q": "In rural Uttar Pradesh, 82% of girls aged 10–14 attend school. What percentage do NOT?",
+      "emoji": "🎒",
+      "a": "18",
+      "also": [
+       "18%"
+      ],
+      "label": "Percent",
+      "why": "100 − 82 = 18% of rural girls aged 10–14 are not in school.",
+      "hint": "Subtract from 100."
+     },
+     {
+      "q": "And 85% of rural boys aged 10–14 attend school. What percentage do NOT?",
+      "emoji": "🎒",
+      "a": "15",
+      "also": [
+       "15%"
+      ],
+      "label": "Percent",
+      "why": "100 − 85 = 15%.",
+      "hint": "Subtract from 100."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kerala",
+   "title": "The Kerala surprise",
+   "emoji": "🌴",
+   "goal": "Why income alone can't tell us how well people live.",
+   "win": "Mission four complete! You've discovered why health and schools matter as much as income.",
+   "video": [
+    {
+     "title": "Who earns the most?",
+     "tag": "Example",
+     "visual": {
+      "type": "bars",
+      "title": "Per capita income, 2023–24 (Rs)",
+      "items": [
+       {
+        "t": "Haryana",
+        "v": 325759,
+        "show": "Rs 3,25,759"
+       },
+       {
+        "t": "Kerala",
+        "v": 281001,
+        "show": "Rs 2,81,001"
+       },
+       {
+        "t": "Bihar",
+        "v": 60337,
+        "show": "Rs 60,337"
+       }
+      ],
+      "note": "Source: Economic Survey 2024–25"
+     },
+     "say": [
+      "Here is the per capita income of three states for 2023 to 24.",
+      "On average, a person in Haryana earned 3 lakh 25 thousand 759 rupees in the year.",
+      "Kerala comes next with 2 lakh 81 thousand and 1 rupees, and a person in Bihar earned only around 60 thousand 337 rupees.",
+      "So if income were the only measure, Haryana would be the most developed of the three. But wait…"
+     ]
+    },
+    {
+     "title": "Now look at babies",
+     "tag": "Surprise",
+     "visual": {
+      "type": "bars",
+      "title": "Infant mortality rate: babies who die before age one, per 1,000 live births (2020)",
+      "items": [
+       {
+        "t": "Haryana",
+        "v": 28
+       },
+       {
+        "t": "Kerala",
+        "v": 6,
+        "hi": true
+       },
+       {
+        "t": "Bihar",
+        "v": 27
+       }
+      ],
+      "note": "Lower is better"
+     },
+     "say": [
+      "Now look at the infant mortality rate: out of 1,000 babies born, how many die before their first birthday.",
+      "In Kerala, it is 6. In Haryana, which earns more, it is 28.",
+      "Think how much a baby means to a family. Here, lower is better, and Kerala is far ahead."
+     ]
+    },
+    {
+     "title": "Schools tell the same story",
+     "tag": "Compare",
+     "visual": {
+      "type": "table",
+      "title": "Haryana, Kerala and Bihar",
+      "head": [
+       "State",
+       "Infant mortality (2020)",
+       "Literacy % (2017–18)",
+       "Attendance, age 15–17 (2017–18)"
+      ],
+      "rows": [
+       [
+        "Haryana",
+        "28",
+        "82",
+        "73"
+       ],
+       [
+        "Kerala",
+        "6",
+        "94",
+        "94"
+       ],
+       [
+        "Bihar",
+        "27",
+        "62",
+        "69"
+       ]
+      ],
+      "source": "Sources: Economic Survey 2024–25, NSSO, NFHS-5"
+     },
+     "say": [
+      "Kerala also has the highest literacy rate: 94 percent, compared with 82 in Haryana and 62 in Bihar.",
+      "And 94 out of every 100 children aged 15 to 17 in Kerala attend school.",
+      "In Bihar, the figure is 69. That means if you went to school in Bihar, nearly one-third of your classmates would be missing."
+     ]
+    },
+    {
+     "title": "Money in your pocket can't buy everything",
+     "tag": "Real world",
+     "visual": {
+      "type": "emojis",
+      "items": [
+       {
+        "e": "🌫️",
+        "t": "A pollution-free environment"
+       },
+       {
+        "e": "💊",
+        "t": "Unadulterated medicines"
+       },
+       {
+        "e": "🦠",
+        "t": "Protection from infectious diseases"
+       },
+       {
+        "e": "🏫",
+        "t": "A school, if no one else in your area studies"
+       }
+      ]
+     },
+     "say": [
+      "Why does Kerala do better? Because money in your pocket can't buy everything you need to live well.",
+      "Normally your money can't buy you a pollution-free environment, or make sure medicines are not adulterated, or protect you from infectious diseases unless the whole community takes steps.",
+      "Many such things are best and cheapest when provided collectively. Kerala has adequate basic health and educational facilities, and in some states the Public Distribution System, the ration shop, works well."
+     ]
+    }
+   ],
+   "game": {
+    "type": "quiz",
+    "intro": "The Council wants your advice, based on the data.",
+    "qs": [
+     {
+      "q": "Which state had the highest per capita income in 2023–24?",
+      "emoji": "💰",
+      "opts": [
+       "Kerala",
+       "Haryana",
+       "Bihar"
+      ],
+      "a": 1,
+      "why": "Haryana: Rs 3,25,759.",
+      "hint": "Look at the first bar chart."
+     },
+     {
+      "q": "Is Haryana ahead of Kerala in literacy rate too?",
+      "emoji": "📚",
+      "opts": [
+       "Yes, it is ahead",
+       "No. Kerala's literacy is 94% and Haryana's 82%"
+      ],
+      "a": 1,
+      "why": "Haryana earns more, but Kerala is ahead in literacy, infant mortality and school attendance."
+     },
+     {
+      "q": "What is cheaper for a locality: each house hiring its own guard, or security for the whole locality?",
+      "emoji": "🛡️",
+      "opts": [
+       "Each house hiring its own guard",
+       "Collective security for the whole locality"
+      ],
+      "a": 1,
+      "why": "Your book says many important things are cheapest when provided collectively."
+     },
+     {
+      "q": "In a study, 90% of rural people in Tamil Nadu used a ration shop, but only 35% in West Bengal. Where are people likely to be better off?",
+      "emoji": "🍚",
+      "opts": [
+       "Tamil Nadu, because the ration shop system works well for more people",
+       "West Bengal, because people buy from the market",
+       "Both are the same"
+      ],
+      "a": 0,
+      "why": "Where the Public Distribution System works well, health and nutrition are likely to be better."
+     },
+     {
+      "q": "Kerala has a low infant mortality rate mainly because…",
+      "emoji": "👶",
+      "opts": [
+       "it has the highest income",
+       "it has adequate basic health and educational facilities",
+       "it has no cities",
+       "babies there are bigger"
+      ],
+      "a": 1,
+      "why": "Exactly what your book says: adequate basic health and educational facilities."
+     }
+    ]
+   }
+  },
+  {
+   "id": "hdi",
+   "title": "Human development",
+   "emoji": "🧭",
+   "goal": "Measure development by health, education and income together.",
+   "win": "Mission five complete! You can read the Human Development Report like an economist.",
+   "video": [
+    {
+     "title": "A better measure",
+     "tag": "Big idea",
+     "visual": {
+      "type": "emojis",
+      "items": [
+       {
+        "e": "❤️",
+        "t": "Health",
+        "s": "life expectancy"
+       },
+       {
+        "e": "📚",
+        "t": "Education",
+        "s": "years of schooling"
+       },
+       {
+        "e": "💵",
+        "t": "Income",
+        "s": "per capita income"
+       }
+      ]
+     },
+     "say": [
+      "Income is important, but not enough. So the Human Development Report, published by the United Nations Development Programme, compares countries using three things.",
+      "The educational levels of the people, their health status, and per capita income.",
+      "By putting the word human before development, it reminds us that what matters most is what happens to the people of a country."
+     ]
+    },
+    {
+     "title": "India and its neighbours, 2023",
+     "tag": "Compare",
+     "visual": {
+      "type": "table",
+      "title": "Human Development Report 2025",
+      "head": [
+       "Country",
+       "Income per person (2021 PPP $)",
+       "Life expectancy",
+       "Years of schooling (25+)",
+       "HDI rank"
+      ],
+      "rows": [
+       [
+        "Sri Lanka",
+        "12,616",
+        "77.5",
+        "10.8",
+        "89"
+       ],
+       [
+        "India",
+        "9,047",
+        "72",
+        "6.9",
+        "130"
+       ],
+       [
+        "Bangladesh",
+        "8,498",
+        "74.7",
+        "6.8",
+        "130"
+       ],
+       [
+        "Nepal",
+        "4,726",
+        "70.4",
+        "4.5",
+        "145"
+       ],
+       [
+        "Myanmar",
+        "4,919",
+        "66.9",
+        "6.4",
+        "150"
+       ],
+       [
+        "Pakistan",
+        "5,501",
+        "67.6",
+        "4.3",
+        "168"
+       ]
+      ],
+      "source": "HDI ranks are out of 193 countries"
+     },
+     "say": [
+      "Here are India and its neighbours from the Human Development Report 2025.",
+      "Sri Lanka, a small neighbour, is ahead of India in every column: income, life expectancy, schooling, and rank.",
+      "India's HDI rank is 130 out of 193 countries.",
+      "And look at Bangladesh: its income per person is lower than India's, but people there are expected to live longer, 74.7 years against 72."
+     ]
+    },
+    {
+     "title": "Check your own health score",
+     "tag": "Activity 3",
+     "visual": {
+      "type": "fact",
+      "emoji": "⚖️",
+      "text": "BMI = weight in kg ÷ (height in metres)²",
+      "sub": "Compare it with the BMI-for-age tables in your book, without body shaming anyone"
+     },
+     "say": [
+      "Nutrition scientists use the Body Mass Index to check nourishment.",
+      "Divide your weight in kilograms by the square of your height in metres.",
+      "Then compare it with the BMI-for-age tables in your book, and talk about food and exercise habits without body shaming anyone."
+     ]
+    }
+   ],
+   "game": {
+    "type": "quiz",
+    "intro": "Read Table 1.6 like an economist.",
+    "qs": [
+     {
+      "q": "Which neighbour does better than India on human development?",
+      "emoji": "🏝️",
+      "opts": [
+       "Pakistan",
+       "Nepal",
+       "Sri Lanka",
+       "Myanmar"
+      ],
+      "a": 2,
+      "why": "Sri Lanka, with HDI rank 89, is ahead of India in every column."
+     },
+     {
+      "q": "Which country has the lowest mean years of schooling in the table?",
+      "emoji": "📚",
+      "opts": [
+       "Pakistan, 4.3 years",
+       "Nepal, 4.5 years",
+       "India, 6.9 years",
+       "Myanmar, 6.4 years"
+      ],
+      "a": 0,
+      "why": "Pakistan: 4.3 years."
+     },
+     {
+      "q": "Bangladesh earns less per person than India. What does it do better?",
+      "emoji": "❤️",
+      "opts": [
+       "Years of schooling",
+       "Life expectancy",
+       "Income",
+       "Nothing"
+      ],
+      "a": 1,
+      "why": "Life expectancy in Bangladesh is 74.7 years, against 72 in India."
+     },
+     {
+      "q": "What does the UNDP use that the World Bank's main criterion does not?",
+      "emoji": "🧭",
+      "opts": [
+       "Only per capita income",
+       "Health and education along with income",
+       "Only the size of the army",
+       "The number of cities"
+      ],
+      "a": 1,
+      "why": "The World Bank's main criterion is per capita income. The UNDP adds health and education."
+     },
+     {
+      "q": "A student weighs 45 kg and is 1.5 m tall. What is the BMI?",
+      "emoji": "⚖️",
+      "opts": [
+       "30",
+       "20",
+       "67.5",
+       "15"
+      ],
+      "a": 1,
+      "why": "45 ÷ (1.5 × 1.5) = 45 ÷ 2.25 = 20.",
+      "hint": "Square the height first: 1.5 × 1.5 = 2.25."
+     }
+    ]
+   }
+  },
+  {
+   "id": "sustain",
+   "title": "Will it last?",
+   "emoji": "🌱",
+   "goal": "Renewable and non-renewable resources, and sustainable development.",
+   "win": "Mission six complete! You think about the future, not just today.",
+   "video": [
+    {
+     "title": "Borrowed from our children",
+     "tag": "Hook",
+     "visual": {
+      "type": "fact",
+      "emoji": "👶",
+      "text": "“We have not inherited the world from our forefathers — we have borrowed it from our children.”"
+     },
+     "say": [
+      "Suppose a country is quite developed. We'd want that level of development to go up, or at least last, for future generations.",
+      "But since the second half of the twentieth century, scientists have warned that the present type and levels of development are not sustainable.",
+      "Your book puts it beautifully: we have not inherited the world from our forefathers, we have borrowed it from our children."
+     ]
+    },
+    {
+     "title": "Groundwater: renewable, but overused",
+     "tag": "Real world",
+     "visual": {
+      "type": "steps",
+      "items": [
+       "About 300 districts: water level down by over 4 metres in 20 years",
+       "Nearly one-third of the country overuses groundwater",
+       "In 25 years, 60% could be doing the same",
+       "Worst: Punjab and Western U.P., hard rock plateaus, some coasts, growing cities"
+      ]
+     },
+     "say": [
+      "Groundwater is a renewable resource. Rain fills it up again, just as crops and plants grow again.",
+      "But we can still overuse it. About 300 districts have reported the water level falling by over 4 metres in the past 20 years.",
+      "Nearly one-third of the country is overusing groundwater, and in another 25 years, 60 percent of the country could be doing the same.",
+      "If we take out more than the rain puts back, we are overusing it."
+     ]
+    },
+    {
+     "title": "Crude oil: a stock that runs out",
+     "tag": "Compare",
+     "visual": {
+      "type": "bars",
+      "title": "How many years crude oil reserves will last",
+      "items": [
+       {
+        "t": "Middle East",
+        "v": 70,
+        "show": "70 years"
+       },
+       {
+        "t": "World",
+        "v": 47,
+        "show": "47 years"
+       },
+       {
+        "t": "USA",
+        "v": 10.5,
+        "show": "10.5 years"
+       }
+      ],
+      "note": "Source: Energy Institute's Statistical Review of World Energy, 2024"
+     },
+     "say": [
+      "Non-renewable resources, like crude oil, have a fixed stock on earth. They get exhausted after years of use.",
+      "At the present rate of extraction, the Middle East's oil would last about 70 years, the world's about 47, and the USA's only about 10 and a half.",
+      "India doesn't have enough oil of its own and imports it. If oil prices rise, it becomes a burden for everyone."
+     ]
+    },
+    {
+     "title": "One planet, one future",
+     "tag": "Big idea",
+     "visual": {
+      "type": "fact",
+      "emoji": "🌏",
+      "text": "Environmental damage does not respect national or state boundaries",
+      "sub": "Our future is linked together"
+     },
+     "say": [
+      "The consequences of environmental damage don't stop at state or national borders. Our future is linked together.",
+      "That's why scientists, economists, philosophers and social scientists are all working together on sustainable development."
+     ]
+    }
+   ],
+   "game": {
+    "type": "sort",
+    "intro": "The Council has a list of resources. Which ones are replenished by nature, and which have a fixed stock?",
+    "bins": [
+     "Renewable",
+     "Non-renewable"
+    ],
+    "items": [
+     {
+      "t": "Groundwater",
+      "e": "💧",
+      "bin": 0,
+      "why": "Rain replenishes it, though it can still be overused."
+     },
+     {
+      "t": "Crude oil",
+      "e": "🛢️",
+      "bin": 1,
+      "why": "A fixed stock that gets exhausted."
+     },
+     {
+      "t": "Crops and plants",
+      "e": "🌾",
+      "bin": 0,
+      "why": "Nature replenishes them."
+     },
+     {
+      "t": "Coal",
+      "e": "⛏️",
+      "bin": 1,
+      "why": "Like oil, it is a fixed stock that takes millions of years to form."
+     },
+     {
+      "t": "Forests",
+      "e": "🌳",
+      "bin": 0,
+      "why": "Forests can grow back if we use them carefully."
+     },
+     {
+      "t": "Natural gas",
+      "e": "🔥",
+      "bin": 1,
+      "why": "A fixed stock under the ground."
+     }
+    ]
+   }
+  },
+  {
+   "id": "boss",
+   "title": "The Council decides",
+   "emoji": "🏆",
+   "boss": true,
+   "goal": "Mixed questions from the whole chapter.",
+   "win": "The Council accepts your report! You are now a Development Advisor.",
+   "video": [
+    {
+     "title": "Your advisor's report",
+     "tag": "Recap",
+     "visual": {
+      "type": "steps",
+      "items": [
+       "People have different, even conflicting, goals",
+       "Income matters, but so do equality, freedom, security and respect",
+       "Per capita income = total income ÷ population, but averages hide inequality",
+       "Health and education matter: Kerala vs Haryana",
+       "HDI: health, education and income together",
+       "Development must be sustainable"
+      ]
+     },
+     "say": [
+      "Before the Council votes, let's go over your report.",
+      "People have different, even conflicting, goals, and development is about more than income.",
+      "Per capita income is useful, but averages hide how income is shared, and health and education tell us how people really live.",
+      "And development must last for future generations. Good luck, advisor!"
+     ]
+    }
+   ],
+   "game": {
+    "type": "quiz",
+    "intro": "The final vote: five questions from your book's exercises.",
+    "qs": [
+     {
+      "q": "Development of a country can generally be determined by…",
+      "opts": [
+       "its per capita income",
+       "its average literacy level",
+       "health status of its people",
+       "all the above"
+      ],
+      "a": 3,
+      "why": "All three together give a better picture of development."
+     },
+     {
+      "q": "What is the main criterion used by the World Bank to classify countries?",
+      "opts": [
+       "Life expectancy",
+       "Per capita income",
+       "Literacy rate",
+       "Size of population"
+      ],
+      "a": 1,
+      "why": "Per capita income. Its limitation: it doesn't show how income is distributed, or health and education."
+     },
+     {
+      "q": "Kerala has lower per capita income than Haryana but better human development. What should we conclude?",
+      "opts": [
+       "Per capita income is useless",
+       "Per capita income is useful, but we need other measures too",
+       "Haryana is more developed in every way",
+       "Kerala's data is wrong"
+      ],
+      "a": 1,
+      "why": "Income is still important, but it is not an adequate measure on its own."
+     },
+     {
+      "q": "In 2019–21, what share of adults in Madhya Pradesh had a BMI below normal, compared with Kerala's 8.5% of men and 10% of women?",
+      "opts": [
+       "About 8%",
+       "28% of men and 28% of women",
+       "50%",
+       "1%"
+      ],
+      "a": 1,
+      "why": "28% in Madhya Pradesh, far more than in Kerala (NFHS-5)."
+     },
+     {
+      "q": "Why is sustainability important for development?",
+      "opts": [
+       "So that development today doesn't take away resources from future generations",
+       "So that only rich countries develop",
+       "Because oil will last forever",
+       "It is not important"
+      ],
+      "a": 0,
+      "why": "Resources like groundwater and crude oil can be overused or exhausted, so development must last for the future."
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -214,4 +214,50 @@ void main() {
     final err2 = tester.takeException();
     if (err2 != null) diag('NOTES EXCEPTION $err2');
   });
+  testWidgets('play lessons: story, video and first game', (tester) async {
+    late List<SingleChildWidget> providers;
+    late Catalogue cat;
+    await tester.runAsync(() async {
+      providers = await startServices(auth: MockAuthService());
+      cat = await Catalogue.load();
+    });
+    String seen() => tester.allWidgets.whereType<Text>().map((t) => t.data ?? '').where((s) => s.isNotEmpty).take(40).join(' | ');
+    Future<void> wait(int halfSeconds) async {
+      for (var i = 0; i < halfSeconds; i++) {
+        await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 500)));
+        await tester.pump(const Duration(milliseconds: 100));
+      }
+    }
+
+    for (final id in ['10-jemh1-1', '10-jesc1-1', '10-jess2-1']) {
+      await tester.pumpWidget(MultiProvider(
+        providers: providers,
+        child: MaterialApp(
+          key: ValueKey('play$id'),
+          theme: buildTheme(Brightness.light),
+          home: ChapterScreen(chapterRef: cat.chapterById(id)!),
+        ),
+      ));
+      await wait(4);
+      diag('PLAY $id MAP: ${seen()}');
+      final start = find.text('Start the game');
+      if (start.evaluate().isEmpty) {
+        diag('PLAY $id no Start button');
+        continue;
+      }
+      await tester.tap(start.first);
+      await wait(16);
+      diag('PLAY $id VIDEO: ${seen()}');
+      final play = find.textContaining('Play the ');
+      if (play.evaluate().isNotEmpty) {
+        await tester.tap(play.first);
+        await wait(3);
+        diag('PLAY $id GAME: ${seen()}');
+      } else {
+        diag('PLAY $id no game button');
+      }
+      final err = tester.takeException();
+      if (err != null) diag('PLAY $id EXCEPTION $err');
+    }
+  });
 }
