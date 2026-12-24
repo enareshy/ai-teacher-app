@@ -52,7 +52,7 @@ nothing to buy and no ads.
 the top of its chapter list): every book is a winding path of chapter "worlds". In each book chapter 1
 is open, and each chapter opens the next once it is finished: its boss beaten, its practice mastered,
 or its Play game won. Each chapter ends in a boss battle (also on its Practice tab): 8 questions against
-the clock with 3 hearts, built on the phone from the chapter's practice questions (5 per chapter, 15 in Class 10), its 4 key ideas
+the clock with 3 hearts, built on the phone from the chapter's practice questions (5 per chapter, 15 in most Class 9 and 10 chapters), its 4 key ideas
 and its ready answers, with the student's weak topics and not-yet-right questions picked first. A win
 pays 10 stars plus 2 per heart left (later wins pay only what they add) and a crown on the map; there
 are four boss badges. 1,503 of the 1,513 NCERT chapters have a boss; Class 9 Hindi *Reva* (10 chapters)

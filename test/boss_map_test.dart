@@ -156,7 +156,7 @@ void main() {
       expect(missing.length, lessThanOrEqualTo(10));
     });
 
-    test('Class 10 chapters have 10 more checked questions, so a boss has 15 of its own to pick from', () async {
+    test('Class 9 and 10 chapters have 10 more checked questions, so a boss has 15 of its own to pick from', () async {
       final cat = await Catalogue.load();
       final ten = cat.classes.firstWhere((c) => c.number == 10);
       var more = 0;
@@ -178,6 +178,9 @@ void main() {
         }
       }
       expect(more, greaterThanOrEqualTo(119));
+      final nine = cat.classes.firstWhere((c) => c.number == 9);
+      final nineMore = [for (final s in nine.subjects) for (final b in s.books) for (final ch in b.chapters) if ((cat.questions[ch.id] ?? const []).any((q) => q.id.contains('.x'))) ch.id];
+      expect(nineMore.length, greaterThanOrEqualTo(132));
     });
   });
 
