@@ -41,6 +41,8 @@ class BadgeFacts {
     required this.listened,
     required this.dailyGoalDays,
     required this.cardsSeen,
+    this.bossWins = 0,
+    this.flawlessBosses = 0,
   });
   final int stars;
   final int streak;
@@ -52,6 +54,10 @@ class BadgeFacts {
   final int listened;
   final int dailyGoalDays;
   final int cardsSeen;
+
+  /// Chapters whose boss battle was won, and won with every heart left.
+  final int bossWins;
+  final int flawlessBosses;
 }
 
 class Award {
@@ -80,6 +86,11 @@ class Award {
     Award('streak_7', 'Week of learning', 'Learn something 7 days in a row.', Icons.whatshot, (f) => f.streak >= 7),
     Award('stars_50', '50 stars', 'Collect 50 stars.', Icons.auto_awesome, (f) => f.stars >= 50),
     Award('stars_200', '200 stars', 'Collect 200 stars.', Icons.military_tech, (f) => f.stars >= 200),
+    Award('boss_1', 'Boss beaten', 'Win a chapter\'s boss battle.', Icons.shield, (f) => f.bossWins >= 1),
+    Award('boss_flawless', 'Flawless victory', 'Win a boss battle without losing a heart.', Icons.diamond,
+        (f) => f.flawlessBosses >= 1),
+    Award('boss_10', 'Boss hunter', 'Win the boss battles of 10 chapters.', Icons.castle, (f) => f.bossWins >= 10),
+    Award('boss_50', 'World conqueror', 'Win the boss battles of 50 chapters.', Icons.public, (f) => f.bossWins >= 50),
     Award('streak_30', 'Month of learning', 'Learn something 30 days in a row.', Icons.emoji_events,
         (f) => f.streak >= 30),
   ];

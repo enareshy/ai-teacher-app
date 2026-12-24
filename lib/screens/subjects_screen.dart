@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../layout.dart';
 import '../models/catalogue.dart';
+import '../play/chapter_map.dart';
 import '../theme.dart';
 import 'home_screen.dart';
 import 'packs_screen.dart';
@@ -96,6 +97,20 @@ class BooksScreen extends StatelessWidget {
         child: ListView(
           padding: const EdgeInsets.all(16),
           children: [
+            if (subject.books.any((b) => b.curriculum == Curriculum.ncert && b.chapters.isNotEmpty))
+              Card(
+                color: const Color(0xFFE6F4EA),
+                child: ListTile(
+                  key: const ValueKey('open-chapter-map'),
+                  leading: const Text('🗺️', style: TextStyle(fontSize: 30)),
+                  title: const Text('Play the chapter map',
+                      style: TextStyle(fontWeight: FontWeight.w700, color: Colors.black87)),
+                  subtitle: const Text('Beat each chapter\'s boss to open the next world.',
+                      style: TextStyle(color: Colors.black54)),
+                  trailing: const Icon(Icons.chevron_right, color: Colors.black54),
+                  onTap: () => openChapterMap(context, classNo, subject),
+                ),
+              ),
             for (final b in subject.books) ...[
               Padding(
                 padding: const EdgeInsets.fromLTRB(4, 12, 4, 4),

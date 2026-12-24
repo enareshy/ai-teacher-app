@@ -44,9 +44,20 @@ Oda Class that led to them is in a separate shared doc.
 one card per key idea with a worked example, and a quick win at the end), as a mind map that
 fills in as ideas are learned, or as a plain list. Listen has the avatar teacher read the notes
 aloud in English or Hindi. The quick win is 3 questions that earn stars once a day per chapter.
-Stars add up to levels (Beginner to Legend), there is a daily goal of 10 stars, and 13 badges
+Stars add up to levels (Beginner to Legend), there is a daily goal of 10 stars, and 17 badges
 pop up with a banner when earned. All of it is private to the device: there is no leaderboard,
 nothing to buy and no ads.
+
+**Chapter map and boss battles (every NCERT chapter).** Each NCERT subject has a map (the card at
+the top of its chapter list): every book is a winding path of chapter "worlds". In each book chapter 1
+is open, and each chapter opens the next once it is finished: its boss beaten, its practice mastered,
+or its Play game won. Each chapter ends in a boss battle (also on its Practice tab): 8 questions against
+the clock with 3 hearts, built on the phone from the chapter's 5 practice questions, its 4 key ideas
+and its ready answers, with the student's weak topics and not-yet-right questions picked first. A win
+pays 10 stars plus 2 per heart left (later wins pay only what they add) and a crown on the map; there
+are four boss badges. 1,503 of the 1,513 NCERT chapters have a boss; Class 9 Hindi *Reva* (10 chapters)
+has no questions yet, so its worlds open by reading. The map is only a game: every chapter can still
+be studied from the chapter list. Code in `lib/play/boss.dart`, `boss_screen.dart`, `chapter_map.dart`.
 
 **Learn by playing (sample, 3 chapters).** Class 10 Maths ch 1 *Real Numbers* ("The Prime
 Code"), Science ch 1 *Chemical Reactions and Equations* ("Kitchen Lab Detective") and Economics

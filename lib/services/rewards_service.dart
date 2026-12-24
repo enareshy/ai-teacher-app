@@ -56,6 +56,7 @@ class RewardsService extends ChangeNotifier {
   final Set<String> _listened = {};
   final Set<String> _goalDays = {};
   int _cardsSeen = 0;
+  final Map<String, BossRecord> _bosses = {}; // chapter id -> boss battle results
   final Map<String, int> _badges = {}; // badge id -> when earned
   final List<Celebration> _toCelebrate = [];
 
@@ -87,6 +88,8 @@ class RewardsService extends ChangeNotifier {
       _listened.addAll([for (final x in g['listened'] as List? ?? const []) x as String]);
       _goalDays.addAll([for (final x in g['goalDays'] as List? ?? const []) x as String]);
       _cardsSeen = (g['cards'] as int?) ?? 0;
+      (g['bosses'] as Map<String, dynamic>? ?? const {})
+          .forEach((k, v) => _bosses[k] = BossRecord.fromJson(v as Map<String, dynamic>));
       (g['badges'] as Map<String, dynamic>? ?? const {}).forEach((k, v) => _badges[k] = v as int);
     } catch (_) {}
   }
@@ -113,6 +116,7 @@ class RewardsService extends ChangeNotifier {
           'listened': _listened.toList(),
           'goalDays': _goalDays.toList(),
           'cards': _cardsSeen,
+          'bosses': {for (final e in _bosses.entries) e.key: e.value.toJson()},
           'badges': _badges,
         }));
   }
@@ -163,6 +167,8 @@ class RewardsService extends ChangeNotifier {
         listened: _listened.length,
         dailyGoalDays: _goalDays.length,
         cardsSeen: _cardsSeen,
+        bossWins: _bosses.values.where((b) => b.wins > 0).length,
+        flawlessBosses: _bosses.values.where((b) => b.bestHearts >= BossRecord.fullHearts).length,
       );
 
   void _checkBadges() {
@@ -243,6 +249,37 @@ class RewardsService extends ChangeNotifier {
   bool quickWinDoneToday(String chapterId) => _quickWinDay[chapterId] == _key(_clock());
   int quickWinBest(String chapterId) => _quickWinBest[chapterId] ?? 0;
 
+  // Boss battles at the end of a chapter.
+
+  BossRecord? boss(String chapterId) => _bosses[chapterId];
+  bool bossBeaten(String chapterId) => (_bosses[chapterId]?.wins ?? 0) > 0;
+
+  /// Chapters whose boss battle was won at least once.
+  Set<String> get bossesBeaten => {for (final e in _bosses.entries) if (e.value.wins > 0) e.key};
+
+  /// Records a boss battle. A win pays [starsForWin] the first time; a later
+  /// win pays only what a better result adds, so a boss can't be farmed for
+  /// stars. Returns the stars given.
+  Future<int> bossResult(String chapterId, {required bool won, required int heartsLeft, required int starsForWin}) async {
+    final old = _bosses[chapterId] ?? BossRecord();
+    final rec = BossRecord(
+      tries: old.tries + 1,
+      wins: old.wins + (won ? 1 : 0),
+      bestHearts: won && heartsLeft > old.bestHearts ? heartsLeft : old.bestHearts,
+      paid: old.paid,
+      lastAt: _clock().millisecondsSinceEpoch,
+    );
+    final add = won ? (starsForWin - old.paid).clamp(0, 1 << 20) : 0;
+    rec.paid += add;
+    _bosses[chapterId] = rec;
+    if (add > 0) {
+      await addStars(add);
+    } else {
+      await _changed();
+    }
+    return add;
+  }
+
   /// Records a finished class and gives its stars. Returns the stars given.
   Future<int> finishClass(String chapterId, String title, {required int right, required int checks}) async {
     _classes.add(ClassRecord(
@@ -303,5 +340,31 @@ class RewardsService extends ChangeNotifier {
         'badges': _badges.keys.toList(),
         'days': _days.toList(),
         'classes': [for (final c in _classes) c.toJson()],
+        'bosses': {for (final e in _bosses.entries) e.key: e.value.toJson()},
       };
+}
+
+/// What happened in one chapter's boss battles.
+class BossRecord {
+  BossRecord({this.tries = 0, this.wins = 0, this.bestHearts = 0, this.paid = 0, this.lastAt = 0});
+  static const fullHearts = 3;
+  final int tries;
+  final int wins;
+
+  /// Most hearts left in a win.
+  final int bestHearts;
+
+  /// Stars already given for this boss.
+  int paid;
+  final int lastAt;
+
+  factory BossRecord.fromJson(Map<String, dynamic> j) => BossRecord(
+        tries: (j['t'] as num?)?.toInt() ?? 0,
+        wins: (j['w'] as num?)?.toInt() ?? 0,
+        bestHearts: (j['h'] as num?)?.toInt() ?? 0,
+        paid: (j['p'] as num?)?.toInt() ?? 0,
+        lastAt: (j['at'] as num?)?.toInt() ?? 0,
+      );
+
+  Map<String, dynamic> toJson() => {'t': tries, 'w': wins, 'h': bestHearts, 'p': paid, 'at': lastAt};
 }

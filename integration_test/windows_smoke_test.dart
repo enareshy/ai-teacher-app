@@ -11,6 +11,7 @@ import 'package:ncert_learn/app_services.dart';
 import 'package:ncert_learn/models/catalogue.dart';
 import 'package:ncert_learn/offline/net_status.dart';
 import 'package:ncert_learn/offline/offline_paths.dart';
+import 'package:ncert_learn/play/chapter_map.dart';
 import 'package:ncert_learn/screens/chapter_screen.dart';
 import 'package:ncert_learn/services/auth_service.dart';
 import 'package:ncert_learn/services/pdf_loader.dart';
@@ -259,5 +260,55 @@ void main() {
       final err = tester.takeException();
       if (err != null) diag('PLAY $id EXCEPTION $err');
     }
+  });
+
+  testWidgets('chapter map and boss battle', (tester) async {
+    late List<SingleChildWidget> providers;
+    late Catalogue cat;
+    await tester.runAsync(() async {
+      providers = await startServices(auth: MockAuthService());
+      cat = await Catalogue.load();
+    });
+    String seen() => tester.allWidgets.whereType<Text>().map((t) => t.data ?? '').where((s) => s.isNotEmpty).take(40).join(' | ');
+    Future<void> wait(int halfSeconds) async {
+      for (var i = 0; i < halfSeconds; i++) {
+        await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 500)));
+        await tester.pump(const Duration(milliseconds: 100));
+      }
+    }
+
+    final ten = cat.classes.firstWhere((c) => c.number == 10);
+    final science = ten.subjects.firstWhere((s) => s.name == 'Science');
+    await tester.pumpWidget(MultiProvider(
+      providers: providers,
+      child: MaterialApp(
+        key: const ValueKey('map'),
+        theme: buildTheme(Brightness.light),
+        home: ChapterMapScreen(classNo: 10, subject: science),
+      ),
+    ));
+    await wait(3);
+    diag('MAP: ${seen()}');
+    final first = science.books.first.chapters.first.id;
+    final world = find.byKey(ValueKey('world-$first'));
+    if (world.evaluate().isEmpty) {
+      diag('MAP no first world');
+      return;
+    }
+    await tester.tap(world);
+    await wait(2);
+    diag('MAP SHEET: ${seen()}');
+    final fight = find.text('Fight the boss');
+    if (fight.evaluate().isEmpty) {
+      diag('MAP no Fight button');
+      return;
+    }
+    await tester.tap(fight);
+    await wait(2);
+    await tester.tap(find.text('Start the battle'));
+    await wait(2);
+    diag('BOSS: ${seen()}');
+    final err = tester.takeException();
+    if (err != null) diag('MAP EXCEPTION $err');
   });
 }

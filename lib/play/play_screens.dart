@@ -27,6 +27,17 @@ class PlayProgress {
     }
   }
 
+  /// Whether every level of the lesson has been won.
+  static Future<bool> finished(String lessonId) async {
+    try {
+      final lesson = await PlayLibrary.load(lessonId);
+      final stars = await load(lessonId);
+      return lesson.levels.isNotEmpty && lesson.levels.every((l) => (stars[l.id] ?? 0) > 0);
+    } catch (_) {
+      return false;
+    }
+  }
+
   /// Saves [stars] if it beats the best so far and returns how many new
   /// stars that adds.
   static Future<int> record(String lessonId, String levelId, int stars) async {

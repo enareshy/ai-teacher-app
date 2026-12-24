@@ -6,6 +6,8 @@ import 'package:provider/provider.dart';
 import '../models/catalogue.dart';
 import '../models/practice.dart';
 import '../offline/answer_matcher.dart';
+import '../play/boss.dart';
+import '../play/boss_screen.dart';
 import '../services/app_state.dart';
 import '../services/progress_service.dart';
 import '../services/rewards_service.dart';
@@ -150,6 +152,9 @@ class _PracticeTabState extends State<PracticeTab> with AutomaticKeepAliveClient
             ),
           ),
         ),
+        if (widget.chapterRef.curriculum == Curriculum.ncert &&
+            BossBattle.canFight(context.read<Catalogue>(), _id))
+          _BossCard(chapterRef: widget.chapterRef),
         const SizedBox(height: 16),
         Text('Tap-to-answer questions', style: t.textTheme.titleMedium),
         const SizedBox(height: 4),
@@ -223,6 +228,41 @@ class _PracticeTabState extends State<PracticeTab> with AutomaticKeepAliveClient
             ),
           ),
       ],
+    );
+  }
+}
+
+/// The way into the chapter's boss battle.
+class _BossCard extends StatelessWidget {
+  const _BossCard({required this.chapterRef});
+  final ChapterRef chapterRef;
+
+  @override
+  Widget build(BuildContext context) {
+    final r = chapterRef;
+    final rec = context.watch<RewardsService>().boss(r.chapter.id);
+    final chapters = r.book.chapters;
+    final i = chapters.indexWhere((c) => c.id == r.chapter.id);
+    final next = i >= 0 && i + 1 < chapters.length
+        ? ChapterRef(classNo: r.classNo, subject: r.subject, book: r.book, chapter: chapters[i + 1])
+        : null;
+    final beaten = rec != null && rec.wins > 0;
+    return Card(
+      color: const Color(0xFF3D1C5C),
+      child: ListTile(
+        key: const ValueKey('boss-card'),
+        contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+        leading: Text(beaten ? '👑' : '🐉', style: const TextStyle(fontSize: 32)),
+        title: const Text('Boss battle', style: TextStyle(color: Colors.white, fontWeight: FontWeight.w700)),
+        subtitle: Text(
+          beaten
+              ? 'Beaten, best with ${rec.bestHearts} ${rec.bestHearts == 1 ? 'heart' : 'hearts'} left. Fight again for more stars.'
+              : '${BossBattle.rounds} questions against the clock, ${BossBattle.hearts} hearts. Win to open the next chapter on the map.',
+          style: const TextStyle(color: Colors.white70),
+        ),
+        trailing: const Icon(Icons.bolt, color: Color(0xFFFFC857)),
+        onTap: () => openBossBattle(context, r, next: next),
+      ),
     );
   }
 }
