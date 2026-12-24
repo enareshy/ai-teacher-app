@@ -155,6 +155,30 @@ void main() {
       expect(covered.length, greaterThanOrEqualTo(1500));
       expect(missing.length, lessThanOrEqualTo(10));
     });
+
+    test('Class 10 chapters have 10 more checked questions, so a boss has 15 of its own to pick from', () async {
+      final cat = await Catalogue.load();
+      final ten = cat.classes.firstWhere((c) => c.number == 10);
+      var more = 0;
+      for (final s in ten.subjects) {
+        for (final b in s.books) {
+          for (final ch in b.chapters) {
+            final extra = (cat.questions[ch.id] ?? const <PracticeQuestion>[]).where((q) => q.id.contains('.x')).toList();
+            if (extra.isEmpty) continue;
+            more++;
+            expect(extra.length, 10, reason: ch.id);
+            for (final q in extra) {
+              expect(q.options.length, 4, reason: q.id);
+              expect(q.options.toSet().length, 4, reason: q.id);
+              expect(q.topic, isNotEmpty, reason: q.id);
+            }
+            expect({for (final q in cat.questions[ch.id]!) q.q}.length, cat.questions[ch.id]!.length,
+                reason: 'no repeated question in ${ch.id}');
+          }
+        }
+      }
+      expect(more, greaterThanOrEqualTo(119));
+    });
   });
 
   group('boss rewards', () {

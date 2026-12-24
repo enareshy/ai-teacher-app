@@ -35,7 +35,8 @@ void main() {
   test('a class is built from notes and questions: warm-up, a check after each idea, homework', () {
     final r = cat.chapterById('10-jemh1-1')!;
     final notes = cat.notes[r.chapter.id]!;
-    final qs = cat.questions[r.chapter.id]!;
+    // The chapter's first 5 questions (Class 10 chapters also have 10 more, ids ending .x1 to .x10).
+    final qs = cat.questions[r.chapter.id]!.where((q) => !q.id.contains('.x')).toList();
 
     final plan = LessonPlan.build(chapter: r, notes: notes, questions: qs)!;
     expect(plan.steps.length, notes.ideas.length + 1, reason: 'an opening step, then one step per idea');
