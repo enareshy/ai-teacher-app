@@ -1,0 +1,85 @@
+# Makes more practice questions for every chapter of one NCERT class with the
+# AI teacher, reading each chapter's book pages, through the Message Batches API
+# (half price). Uses the ANTHROPIC_API_KEY repository secret. It counts the
+# tokens first and stops, sending nothing, if the estimate is over the limit.
+# New questions go to the "more-questions" branch with tool/question_review.tsv,
+# to be checked before they are merged into main.
+#
+# Run by hand from the Actions tab ("Run workflow").
+name: Make practice questions
+
+on:
+  workflow_dispatch:
+    inputs:
+      class:
+        description: "Class (1 to 12)"
+        required: true
+        default: "10"
+      per_chapter:
+        description: "New questions per chapter"
+        required: true
+        default: "10"
+      max_usd:
+        description: "Stop before sending if the estimate is over this many US dollars"
+        required: true
+        default: "15"
+      chapters:
+        description: "Only these chapter ids, comma separated (leave empty for the whole class)"
+        required: false
+        default: ""
+      batch_ids:
+        description: "Only collect the results of batches already sent (leave empty normally)"
+        required: false
+        default: ""
+      dry_run:
+        description: "Only count tokens and show the cost"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: make-questions
+  cancel-in-progress: false
+
+jobs:
+  questions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the key is set
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then
+            echo "Add the ANTHROPIC_API_KEY secret first (Settings > Secrets and variables > Actions)." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm ci
+        working-directory: backend
+      - name: Make the questions
+        working-directory: backend
+        env:
+          CLASS: ${{ github.event.inputs.class }}
+          PER_CHAPTER: ${{ github.event.inputs.per_chapter }}
+          MAX_USD: ${{ github.event.inputs.max_usd }}
+          CHAPTERS: ${{ github.event.inputs.chapters }}
+          BATCH_IDS: ${{ github.event.inputs.batch_ids }}
+          DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '' }}
+        run: node make-questions.mjs
+      - name: Save the result for review
+        if: github.event.inputs.dry_run != 'true'
+        env:
+          CLASS: ${{ github.event.inputs.class }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B more-questions
+          git add assets/data/questions.json tool/question_review.tsv
+          git commit -m "More practice questions for Class $CLASS, for review" || exit 0
+          git push -f origin more-questions

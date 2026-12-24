@@ -59,6 +59,12 @@ are four boss badges. 1,503 of the 1,513 NCERT chapters have a boss; Class 9 Hin
 has no questions yet, so its worlds open by reading. The map is only a game: every chapter can still
 be studied from the chapter list. Code in `lib/play/boss.dart`, `boss_screen.dart`, `chapter_map.dart`.
 
+**More practice questions.** The "Make practice questions" workflow (Actions tab) writes more
+questions for every chapter of one class from its NCERT pages, with `backend/make-questions.mjs`
+and the `ANTHROPIC_API_KEY` repository secret, at the Message Batches API's half price. It counts the
+tokens first and sends nothing if the estimate is over the limit you set (US$15 by default). New
+questions land on the `more-questions` branch with `tool/question_review.tsv` for checking.
+
 **Learn by playing (sample, 3 chapters).** Class 10 Maths ch 1 *Real Numbers* ("The Prime
 Code"), Science ch 1 *Chemical Reactions and Equations* ("Kitchen Lab Detective") and Economics
 ch 1 *Development* ("Mission Development") open on a **Play** tab instead of the PDF. Each is a
