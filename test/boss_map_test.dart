@@ -182,6 +182,33 @@ void main() {
       final nineMore = [for (final s in nine.subjects) for (final b in s.books) for (final ch in b.chapters) if ((cat.questions[ch.id] ?? const []).any((q) => q.id.contains('.x'))) ch.id];
       expect(nineMore.length, greaterThanOrEqualTo(132));
     });
+
+    test('Classes 6 to 8, 11 and 12 also have 10 more checked questions per chapter', () async {
+      final cat = await Catalogue.load();
+      final counts = <int, int>{};
+      for (final cl in cat.classes.where((c) => const [6, 7, 8, 11, 12].contains(c.number))) {
+        for (final s in cl.subjects) {
+          for (final b in s.books) {
+            for (final ch in b.chapters) {
+              final all = cat.questions[ch.id] ?? const <PracticeQuestion>[];
+              final extra = all.where((q) => q.id.contains('.x')).toList();
+              if (extra.isEmpty) continue;
+              counts[cl.number] = (counts[cl.number] ?? 0) + 1;
+              expect(extra.length, 10, reason: ch.id);
+              for (final q in extra) {
+                expect(q.options.toSet().length, 4, reason: q.id);
+                expect(q.answer, inInclusiveRange(0, 3), reason: q.id);
+                expect(q.topic, isNotEmpty, reason: q.id);
+              }
+              expect({for (final q in all) q.q}.length, all.length, reason: 'no repeated question in ${ch.id}');
+            }
+          }
+        }
+      }
+      expect(counts[11], greaterThanOrEqualTo(326));
+      expect(counts[12], greaterThanOrEqualTo(286));
+      expect((counts[6] ?? 0) + (counts[7] ?? 0) + (counts[8] ?? 0), greaterThanOrEqualTo(176));
+    });
   });
 
   group('boss rewards', () {

@@ -66,7 +66,7 @@ void main() {
             expect(cat.notes[ch.id], isNotNull, reason: 'notes for ${ch.id}');
             expect(cat.notes[ch.id]!.ideas.length, 4, reason: ch.id);
             final qs = cat.questions[ch.id];
-            expect(qs?.length, 5, reason: 'questions for ${ch.id}');
+            expect(qs?.where((q) => !q.id.contains('.x')).length, 5, reason: 'questions for ${ch.id}');
             for (final q in qs!) {
               expect(q.options.toSet().length, 4, reason: q.id);
             }
