@@ -183,10 +183,10 @@ void main() {
       expect(nineMore.length, greaterThanOrEqualTo(132));
     });
 
-    test('Classes 6 to 8, 11 and 12 also have 10 more checked questions per chapter', () async {
+    test('Classes 1 to 8, 11 and 12 also have 10 more checked questions per chapter', () async {
       final cat = await Catalogue.load();
       final counts = <int, int>{};
-      for (final cl in cat.classes.where((c) => const [6, 7, 8, 11, 12].contains(c.number))) {
+      for (final cl in cat.classes.where((c) => const [1, 2, 3, 4, 5, 6, 7, 8, 11, 12].contains(c.number))) {
         for (final s in cl.subjects) {
           for (final b in s.books) {
             for (final ch in b.chapters) {
@@ -208,6 +208,7 @@ void main() {
       expect(counts[11], greaterThanOrEqualTo(326));
       expect(counts[12], greaterThanOrEqualTo(286));
       expect((counts[6] ?? 0) + (counts[7] ?? 0) + (counts[8] ?? 0), greaterThanOrEqualTo(176));
+      expect([for (var c = 1; c <= 5; c++) counts[c] ?? 0].reduce((a, b) => a + b), greaterThanOrEqualTo(270));
     });
   });
 
